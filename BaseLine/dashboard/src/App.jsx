@@ -1,0 +1,78 @@
+import React, { useState, useEffect } from 'react';
+import ControlTower from './components/ControlTower';
+import GlobalMetrics from './components/GlobalMetrics';
+import DocumentList from './components/DocumentList';
+import DocumentView from './components/DocumentView';
+import { experiments as loadedExperiments } from './data'; // Load real data from index.js
+
+function App() {
+  const [experiments, setExperiments] = useState([]);
+  const [selectedExperimentId, setSelectedExperimentId] = useState(null);
+  const [selectedDocId, setSelectedDocId] = useState(null);
+  const [view, setView] = useState('dashboard'); // 'dashboard' | 'document'
+
+  // Load Data (simulating API fetch or just local load)
+  useEffect(() => {
+    // Use real loaded experiments
+    setExperiments(loadedExperiments);
+    if (loadedExperiments.length > 0) {
+      setSelectedExperimentId(loadedExperiments[0].id);
+    }
+  }, []);
+
+  const activeExperiment = experiments.find(e => e.id === selectedExperimentId);
+
+  const handleSelectDoc = (docId) => {
+    setSelectedDocId(docId);
+    setView('document');
+  };
+
+  const handleBackToDashboard = () => {
+    setSelectedDocId(null);
+    setView('dashboard');
+  };
+
+  if (!activeExperiment) return <div className="flex items-center justify-center h-screen">Loading...</div>;
+
+  return (
+    <div className="min-h-screen bg-gray-50 text-foreground flex flex-col font-sans">
+      
+      {/* Top Bar */}
+      <ControlTower 
+        experiments={experiments}
+        selectedExperimentId={selectedExperimentId}
+        onExperimentChange={setSelectedExperimentId}
+      />
+
+      <main className="flex-1 p-6 max-w-[1600px] mx-auto w-full">
+        {view === 'dashboard' ? (
+          <div className="space-y-8 animate-in fade-in duration-500">
+            {/* Global Analytics Section */}
+            <section>
+               <h2 className="text-2xl font-bold mb-6 text-primary/80">Global Performance</h2>
+               <GlobalMetrics experiment={activeExperiment} />
+            </section>
+
+            {/* Document List Section */}
+            <section>
+               <DocumentList 
+                  documents={activeExperiment.documents} 
+                  onSelectDoc={handleSelectDoc}
+               />
+            </section>
+          </div>
+        ) : (
+          <div className="h-[calc(100vh-100px)] animate-in slide-in-from-right-10 duration-300">
+             <DocumentView 
+                doc={activeExperiment.documents.find(d => d.id === selectedDocId)}
+                onBack={handleBackToDashboard}
+             />
+          </div>
+        )}
+      </main>
+    </div>
+  );
+}
+
+export default App;
+
