@@ -1,0 +1,197 @@
+import tieval.base
+from typing import List, Union, Iterable, Literal, Tuple, Optional
+import dspy
+
+from entities import Timex, Event, TLink, Entity, Signal, EventInstance
+import parser
+from tlink_closure import TlinkClosure
+
+class Document:
+
+    def __init__(self, 
+                 name: str = None, 
+                 text: str = None, 
+                 entities: set[Entity] = None, 
+                 tlinks: Iterable[TLink] = None, 
+                 language: str = "english", 
+                 tieval_doc: tieval.base.Document=None, 
+                 html_path: str = None,
+                 create_closure: bool = True,
+                 ignore_event_instances: bool = False,
+                ):
+
+        # ====== handle html_path ======
+        if html_path is not None:
+            self.name, self.text, self.entities, self.tlinks, self.language = parser.from_timeml_file(html_path)
+            self.timexs = {ent for ent in self.entities if isinstance(ent, Timex)}
+            self.events = {ent for ent in self.entities if isinstance(ent, Event)}
+            self.signals = {ent for ent in self.entities if isinstance(ent, Signal)}
+            dct_timex = [tmx for tmx in self.timexs if tmx.is_dct]
+            if dct_timex:
+                self.dct = dct_timex[0]
+            else:
+                self.dct = None
+        
+        # ====== handle tieval_doc ======
+        elif tieval_doc is not None:
+            self.name = tieval_doc.name
+            self.text = tieval_doc.text
+            self.entities = {Timex(tieval_timex=ent) if isinstance(ent, tieval.entities.Timex) else Event(tieval_event=ent) for ent in tieval_doc.entities}
+            self.timexs = {ent for ent in self.entities if isinstance(ent, Timex)}
+            self.events = {ent for ent in self.entities if isinstance(ent, Event)}
+            self.signals = set()  # tieval doesn't have signals, so empty set
+            self.tlinks = set()
+            for tlink in tieval_doc.tlinks:
+                try:
+                    self.tlinks.add(TLink(tieval_tlink=tlink))
+                except Exception as e:
+                    print(e)
+                    continue
+            dct_timex = [tmx for tmx in self.timexs if tmx.is_dct]
+            if dct_timex:
+                self.dct = dct_timex[0]
+            else:
+                self.dct = None
+            self.language = tieval_doc._text.language
+        
+        # ====== handle name, text, entities, tlinks, language ======
+        else:
+            self.name = name
+            self.text = text
+            self.entities = entities if entities is not None else set()
+            self.timexs = {ent for ent in self.entities if isinstance(ent, Timex)}
+            self.events = {ent for ent in self.entities if isinstance(ent, Event)}
+            self.signals = {ent for ent in self.entities if isinstance(ent, Signal)}
+            self.tlinks = set(tlinks) if tlinks is not None else set()
+            dct_timex = [tmx for tmx in self.timexs if tmx.is_dct]
+            if dct_timex:
+                self.dct = dct_timex[0]
+            else:
+                self.dct = None
+            self.language = language
+
+        self.marked_text = self._get_marked_text() if self.text is not None else None
+        if create_closure:  
+            if ignore_event_instances:
+                self.ignore_event_instances()
+            self.tlink_closure = self.create_closure()
+        else:
+            self.tlink_closure = None
+    
+
+
+    def __repr__(self) -> str:
+        return f'Document(name={self.name})'
+
+    def __str__(self) -> str:
+        return self.text
+    
+
+    def _get_marked_text(self) -> str:
+        """
+        Mark entities in text with <entityType(id)> format.
+        
+        Adds markup to text that clearly identifies temporal entities for 
+        relationship prediction. Entities are marked with their text and ID
+        in a format that's easy for language models to process.
+        
+        Returns:
+            Text with entities marked as <entityName(id)>
+            
+        Example:
+            >>> get_marked_text("John arrived yesterday", events, timexs)
+            "John <arrived(e1)> <yesterday(t1)>"
+        """
+        # Combine all entities and sort by position (forward to maintain offsets)
+        all_entities = list(self.entities)
+
+        all_entities.sort(key=lambda x: x.offsets[0] if x.offsets is not None else -1, reverse=False)
+        
+        marked_text = self.text
+        offset = 0
+        for entity in all_entities:
+            if entity.offsets is None:
+                continue
+            start, end = entity.offsets[0], entity.offsets[1]
+            original_text = entity.text
+            
+            # Create marked version: <entityText(id)>
+            marked_entity = f"<{entity.format_str()}>"
+            
+            # Replace in text with offset adjustment
+            marked_text = marked_text[:start + offset] + marked_entity + marked_text[end + offset:]
+            offset += (len(marked_entity) - len(original_text))
+        
+        return marked_text
+    
+
+    def create_closure(self) -> TlinkClosure:
+        return TlinkClosure(entities=self.entities, tlinks=self.tlinks)
+
+    def ignore_event_instances(self):
+        for tlink in self.tlinks:
+            if isinstance(tlink.source, EventInstance):
+                tlink.source = tlink.source.event
+            if isinstance(tlink.target, EventInstance):
+                tlink.target = tlink.target.event
+                
+    def get_pairs_for_classification(self, all_pairs: bool = False, formated: bool = False) -> List[Union[Tuple[Entity, Entity], str]]:
+        """
+        Get entity pairs for temporal relationship classification.
+              
+        Args:
+            all_pairs: Whether to generate all possible pairs from entities or to extract pairs from existing TLinks
+            formated: Whether to return formatted pairs or not
+            
+        Returns:
+            List of tuples representing entity pairs for classification
+        """
+        pairs = []
+
+        if all_pairs:
+            # Generate all possible pairs from entities
+            all_entities = list(self.timexs) + list(self.events) + list(self.signals)
+            for entity in all_entities:
+                for other_entity in all_entities:
+                    if entity != other_entity:
+                        if formated:
+                            pairs.append(entity.format_str() + " -- " + other_entity.format_str())
+                        else:
+                            pairs.append((entity, other_entity))
+        else:
+            for tlink in self.tlinks:
+                if formated:
+                    pairs.append(tlink.source.format_str() + " -- " + tlink.target.format_str())
+                else:
+                    pairs.append((tlink.source, tlink.target))
+        
+        return pairs
+
+    
+    def to_dspy_format(self, task: Literal["timex", "event", "tlink"], guidelines: str = None) -> dspy.Example:
+        """
+        Convert the document to a dspy example for timex, event, or tlink prediction.
+        Args:
+            task: The task to convert the document to (timex, event, or tlink)
+        Returns:
+            dspy example for timex, event, or tlink prediction
+        """
+        if task == "timex":
+            return None # TODO: add timex examples
+        elif task == "event":
+            return None # TODO: add event examples
+        elif task == "tlink":
+            # Calculate tlink closure if not already done
+            if self.tlink_closure is None:
+                raise ValueError("Tlink closure not calculated")
+            
+            tlink_example = dspy.Example({
+                "marked_text": self.marked_text,
+                "entities_pairs": self.get_pairs_for_classification(all_pairs=True),
+                "guidelines": guidelines,
+                "tlink_annotations": self.tlink_closure.initial_tlinks.values(),
+                "tlink_closure": self.tlink_closure.get_tlinks(relation_mode="all")
+                }).with_inputs("marked_text", "entities_pairs", "guidelines")
+            return tlink_example
+        else:
+            raise ValueError(f"Invalid task: {task}, task must be one of timex, event, or tlink")
