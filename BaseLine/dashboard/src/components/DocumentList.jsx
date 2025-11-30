@@ -2,7 +2,7 @@ import React from 'react';
 import { Eye, GitCompare } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
-export default function DocumentList({ documents, onSelectDoc, selectedDocs, onToggleCompare }) {
+export default function DocumentList({ documents, onSelectDoc, selectedDocs, onToggleCompare, mode }) {
   
   return (
     <div className="bg-white rounded-lg border border-border shadow-sm">
@@ -20,7 +20,7 @@ export default function DocumentList({ documents, onSelectDoc, selectedDocs, onT
                     <th className="p-3">Doc Name</th>
                     <th className="p-3 text-center">Accuracy</th>
                     <th className="p-3 text-center">F1 Score</th>
-                    <th className="p-3 text-center">Contradictions</th>
+                    {mode !== 'pairs' && <th className="p-3 text-center">Contradictions</th>}
                     <th className="p-3 text-right">Actions</th>
                 </tr>
             </thead>
@@ -32,7 +32,7 @@ export default function DocumentList({ documents, onSelectDoc, selectedDocs, onT
                         </td>
                         <td className="p-3 text-center">{(doc.metrics.accuracy * 100).toFixed(1)}%</td>
                         <td className="p-3 text-center">{(doc.metrics.f1 * 100).toFixed(1)}%</td>
-                        <td className="p-3 text-center">{doc.run_data.contradiction_counter}</td>
+                        {mode !== 'pairs' && <td className="p-3 text-center">{doc.run_data.contradiction_counter}</td>}
                         <td className="p-3 text-right">
                             <button 
                                 onClick={() => onSelectDoc(doc.id)}

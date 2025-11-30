@@ -21,7 +21,7 @@ export default function ControlTower({
           >
             {experiments.map(exp => (
               <option key={exp.id} value={exp.id}>
-                {exp.modelName} (BS: {exp.batchSize}, {exp.isOptimized ? 'Opt' : 'Unopt'})
+                {exp.modelName} ({exp.mode === 'pairs' ? 'Pairs' : 'Closure'}, BS: {exp.batchSize}, {exp.isOptimized ? 'Opt' : 'Unopt'})
               </option>
             ))}
           </select>

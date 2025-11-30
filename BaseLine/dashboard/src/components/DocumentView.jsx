@@ -15,17 +15,21 @@ const HIGHLIGHT_COLORS = {
 };
 
 export default function DocumentView({ doc, onBack }) {
-    const [activeTab, setActiveTab] = useState('direct_predictions');
+    // 1. Identify mode
+    const isPairsMode = doc.mode === 'pairs';
+
+    const [activeTab, setActiveTab] = useState(isPairsMode ? 'all_pairs' : 'direct_predictions');
     const [selectedEntityIds, setSelectedEntityIds] = useState(null);
     const [responseModalContent, setResponseModalContent] = useState(null);
     const [filterGold, setFilterGold] = useState('ALL');
     const [filterPred, setFilterPred] = useState('ALL');
     const [filterCorrectness, setFilterCorrectness] = useState('ALL');
 
-    // Parse predictions_responses once
-    const parsedResponses = useMemo(() => {
+    // 2. Handle Responses (New Optimized Format vs Old Format)
+    const uniqueResponses = doc.run_data.unique_responses;
+    const oldPredictionsResponses = useMemo(() => {
         const raw = doc.run_data.predictions_responses;
-        if (!raw) return {};
+        if (!raw) return null;
         if (typeof raw === 'object') return raw;
         try {
             return JSON.parse(raw);
@@ -142,8 +146,12 @@ export default function DocumentView({ doc, onBack }) {
                         <span className="flex items-center gap-1"><BarChart3 className="w-4 h-4 text-purple-500" /> R: {(doc.metrics.recallMacro * 100).toFixed(1)}%</span>
                         <span className="flex items-center gap-1"><Database className="w-4 h-4 text-blue-500" /> F1 Mac: {(doc.metrics.f1Macro * 100).toFixed(1)}%</span>
                         <span className="flex items-center gap-1"><Database className="w-4 h-4 text-cyan-500" /> F1 Mic: {(doc.metrics.f1Micro * 100).toFixed(1)}%</span>
-                        <span className="flex items-center gap-1"><AlertTriangle className="w-4 h-4 text-orange-500" /> Contra: {doc.run_data.contradiction_counter}</span>
-                        <span className="flex items-center gap-1"><RefreshCw className="w-4 h-4 text-gray-500" /> Iters: {doc.run_data.number_of_iterations}</span>
+                        {!isPairsMode && (
+                            <>
+                                <span className="flex items-center gap-1"><AlertTriangle className="w-4 h-4 text-orange-500" /> Contra: {doc.run_data.contradiction_counter}</span>
+                                <span className="flex items-center gap-1"><RefreshCw className="w-4 h-4 text-gray-500" /> Iters: {doc.run_data.number_of_iterations}</span>
+                            </>
+                        )}
                     </div>
                 </div>
             </div>
@@ -162,24 +170,30 @@ export default function DocumentView({ doc, onBack }) {
                         {/* Right: Pairs */}
                         <div className="flex flex-col h-[600px] border border-border rounded-lg bg-white overflow-hidden">
                             {/* Tabs */}
-                            <div className="flex border-b border-border overflow-x-auto">
-                                {['all_pairs', 'direct_predictions', 'inferred_tlinks', 'corrected_tlinks'].map(tab => (
-                                    <button
-                                        key={tab}
-                                        onClick={() => setActiveTab(tab)}
-                                        className={cn(
-                                            "flex-1 py-3 text-xs font-medium uppercase tracking-wider border-b-2 transition-colors whitespace-nowrap px-4",
-                                            activeTab === tab 
-                                                ? "border-primary text-primary bg-secondary/30" 
-                                                : "border-transparent text-muted-foreground hover:text-foreground"
-                                        )}
-                                    >
-                                        {tab.replace('_', ' ')} <span className="ml-1 opacity-60">
-                                            ({doc.pairs.filter(p => p.entity1.id !== p.entity2.id && (tab === 'all_pairs' || (p.sourceGroups && p.sourceGroups.includes(tab)))).length})
-                                        </span>
-                                    </button>
-                                ))}
-                            </div>
+                            {!isPairsMode ? (
+                                <div className="flex border-b border-border overflow-x-auto">
+                                    {['all_pairs', 'direct_predictions', 'inferred_tlinks', 'corrected_tlinks'].map(tab => (
+                                        <button
+                                            key={tab}
+                                            onClick={() => setActiveTab(tab)}
+                                            className={cn(
+                                                "flex-1 py-3 text-xs font-medium uppercase tracking-wider border-b-2 transition-colors whitespace-nowrap px-4",
+                                                activeTab === tab 
+                                                    ? "border-primary text-primary bg-secondary/30" 
+                                                    : "border-transparent text-muted-foreground hover:text-foreground"
+                                            )}
+                                        >
+                                            {tab.replace('_', ' ')} <span className="ml-1 opacity-60">
+                                                ({doc.pairs.filter(p => p.entity1.id !== p.entity2.id && (tab === 'all_pairs' || (p.sourceGroups && p.sourceGroups.includes(tab)))).length})
+                                            </span>
+                                        </button>
+                                    ))}
+                                </div>
+                            ) : (
+                                <div className="p-3 border-b border-border bg-secondary/20 font-medium text-sm text-foreground">
+                                    All Classified Pairs ({doc.pairs.length})
+                                </div>
+                            )}
 
                             {/* Filters */}
                             <div className="flex gap-4 p-3 border-b border-border bg-secondary/20 overflow-x-auto">
@@ -241,12 +255,28 @@ export default function DocumentView({ doc, onBack }) {
                                         </thead>
                                         <tbody>
                                             {displayedPairs.map(pair => {
-                                                const isCorrect = pair.goldRelation === pair.predRelation;
+                                                // Determine which relation to show based on the active tab
+                                                let effectivePred = pair.predRelation;
+
+                                                if (activeTab === 'corrected_tlinks' && pair.correctedRelation && pair.correctedRelation !== "NONE") {
+                                                    effectivePred = pair.correctedRelation;
+                                                } else if (activeTab === 'direct_predictions' && pair.directRelation && pair.directRelation !== "NONE") {
+                                                    effectivePred = pair.directRelation;
+                                                }
+                                                
+                                                const isCorrect = pair.goldRelation === effectivePred;
                                                 const pairEntityIds = `${pair.entity1.id}|${pair.entity2.id}`;
                                                 const isSelected = selectedEntityIds === pairEntityIds;
                                                 const pairKey = `${pair.entity1.text} -- ${pair.entity2.text}`;
                                                 const pairKeyParens = `(${pairKey})`;
-                                                const responseContent = parsedResponses && (parsedResponses[pairKey] || parsedResponses[pairKeyParens]);
+                                                
+                                                let responseContent = null;
+                                                if (uniqueResponses && typeof pair.responseIdx === 'number') {
+                                                    responseContent = uniqueResponses[pair.responseIdx];
+                                                } else if (oldPredictionsResponses) {
+                                                    responseContent = oldPredictionsResponses[pairKey] || oldPredictionsResponses[pairKeyParens];
+                                                }
+
                                                 const hasResponse = !!responseContent;
 
                                                 return (
@@ -277,7 +307,7 @@ export default function DocumentView({ doc, onBack }) {
                                                                     ? "bg-green-100 text-green-700 border-green-200" 
                                                                     : "bg-red-100 text-red-700 border-red-200"
                                                             )}>
-                                                                {pair.predRelation}
+                                                                {effectivePred}
                                                             </span>
                                                         </td>
                                                         <td className="p-3 text-center">
@@ -350,76 +380,29 @@ function formatRawResponse(data) {
 
 // Document Analytics Section Component
 function DocumentAnalyticsSection({ doc, activeTab }) {
-    const analytics = useMemo(() => {
-        // Get pairs for the current tab, excluding reflexive pairs
-        const tabPairs = doc.pairs
-            .filter(p => activeTab === 'all_pairs' || (p.sourceGroups && p.sourceGroups.includes(activeTab)))
-            .filter(p => p.entity1.id !== p.entity2.id);
+    // Simply retrieve the pre-calculated view data for the current tab
+    // Fallback to 'all_pairs' or empty object if missing (safety check)
+    const viewData = doc.view_data && doc.view_data[activeTab] 
+        ? doc.view_data[activeTab] 
+        : (doc.view_data?.['all_pairs'] || {});
 
-        if (tabPairs.length === 0) {
-            return { matrix: [], perClass: [], labels: [] };
-        }
+    // Extract data from the view object
+    // Note: Python backend sends 'confusionMatrix' and 'perClassMetrics'
+    const matrix = viewData.confusionMatrix || [];
+    const perClassData = viewData.perClassMetrics || {};
+    const labels = doc.relationLabels || []; // Use global labels from doc metadata
 
-        // Get unique labels
-        const labels = [...new Set([
-            ...tabPairs.map(p => p.goldRelation),
-            ...tabPairs.map(p => p.predRelation)
-        ])].sort();
+    // Convert perClassData object to array for the table
+    const perClassRows = Object.entries(perClassData).map(([relation, metrics]) => ({
+        relation,
+        precision: metrics.p,
+        recall: metrics.r,
+        f1: metrics.f1,
+        support: metrics.support
+    }));
 
-        // Build confusion matrix
-        const matrix = Array(labels.length).fill(null).map(() => Array(labels.length).fill(0));
-        const classCounts = {};
-
-        labels.forEach(label => {
-            classCounts[label] = { tp: 0, fp: 0, fn: 0, tn: 0, total: 0 };
-        });
-
-        tabPairs.forEach(pair => {
-            const goldIdx = labels.indexOf(pair.goldRelation);
-            const predIdx = labels.indexOf(pair.predRelation);
-            
-            if (goldIdx !== -1 && predIdx !== -1) {
-                matrix[goldIdx][predIdx]++;
-            }
-
-            // Update class counts for per-class metrics
-            labels.forEach(label => {
-                if (pair.goldRelation === label && pair.predRelation === label) {
-                    classCounts[label].tp++;
-                } else if (pair.goldRelation === label && pair.predRelation !== label) {
-                    classCounts[label].fn++;
-                } else if (pair.goldRelation !== label && pair.predRelation === label) {
-                    classCounts[label].fp++;
-                } else {
-                    classCounts[label].tn++;
-                }
-                if (pair.goldRelation === label) {
-                    classCounts[label].total++;
-                }
-            });
-        });
-
-        // Calculate per-class metrics
-        const perClass = labels.map(label => {
-            const counts = classCounts[label];
-            const precision = counts.tp + counts.fp > 0 ? counts.tp / (counts.tp + counts.fp) : 0;
-            const recall = counts.tp + counts.fn > 0 ? counts.tp / (counts.tp + counts.fn) : 0;
-            const f1 = precision + recall > 0 ? 2 * (precision * recall) / (precision + recall) : 0;
-            
-            return {
-                relation: label,
-                precision,
-                recall,
-                f1,
-                support: counts.total
-            };
-        });
-
-        return { matrix, perClass, labels };
-    }, [doc, activeTab]);
-
-    const { matrix, perClass, labels } = analytics;
-    const maxVal = Math.max(...matrix.flat(), 1);
+    // Calculate max value for heatmap coloring
+    const maxVal = matrix.length > 0 ? Math.max(...matrix.flat(), 1) : 1;
 
     // Heatmap colors
     const getColor = (val, max) => {
@@ -451,7 +434,7 @@ function DocumentAnalyticsSection({ doc, activeTab }) {
                                 </tr>
                             </thead>
                             <tbody>
-                                {perClass.map((row) => (
+                                {perClassRows.map((row) => (
                                     <tr key={row.relation} className="border-b last:border-0">
                                         <td className="p-2 font-medium">{row.relation}</td>
                                         <td className="p-2">{(row.precision * 100).toFixed(1)}%</td>

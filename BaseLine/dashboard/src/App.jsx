@@ -58,6 +58,7 @@ function App() {
                <DocumentList 
                   documents={activeExperiment.documents} 
                   onSelectDoc={handleSelectDoc}
+                  mode={activeExperiment.mode}
                />
             </section>
           </div>
