@@ -14,15 +14,15 @@ from Document import Document
 from data_utils import create_batch_examples
 from collections import defaultdict
 
-def get_predictor(mode: Literal["closure", "pairs"] = "closure", optimized_path: str = None):
+def get_predictor(mode: Literal["closure", "pairs"] = "closure", optimized_path: str = None, start_point: bool = False):
     if mode == "closure":
-        tlink_extractor = IterativeTLinkExtractor()
+        tlink_extractor = IterativeTLinkExtractor(start_point=start_point)
         if optimized_path:
-            optimized_predictor = BatchTLinkPredictor()
+            optimized_predictor = BatchTLinkPredictor(start_point=start_point)
             optimized_predictor.load(optimized_path)
             tlink_extractor.classifier = optimized_predictor.classifier
     elif mode == "pairs":
-        tlink_extractor = BatchTLinkPredictor()
+        tlink_extractor = BatchTLinkPredictor(start_point=start_point)
         if optimized_path:
             tlink_extractor.load(optimized_path)
     else:
@@ -304,10 +304,9 @@ def run_tlinks_extraction(
     config: Dict = None,
     model: str = "GPT OSS 120B",
     batch_size: int = 50,
-    correction_method: str = "ilp",
     optimized_path: str = None,
-    save_dir_path: str = None,
-    checkpoint_callback = None
+    save_dir_path: str = "results/tlinks_extraction_results",
+    start_point: bool = False,
 ) -> Dict:
     """
     Run tlinks extraction for a given model and configuration.
@@ -317,10 +316,8 @@ def run_tlinks_extraction(
         config: Configuration dict (if provided, overrides other params)
         model: Model identifier (default: "GPT OSS 120B")
         batch_size: Batch size for processing (default: 50)
-        correction_method: Correction method to use (default: "ilp")
         optimized_path: Path to the optimized prompts (default: None)
         save_result: Whether to save result to pickle file (default: True)
-        checkpoint_callback: Function to call after each document is processed
     
     Returns:
         Experiment results dictionary
@@ -329,13 +326,12 @@ def run_tlinks_extraction(
     if config is not None:
         model = config.get("model", model or "GPT OSS 120B")
         batch_size = config.get("batch_size", batch_size)
-        correction_method = config.get("correction_method", correction_method)
         optimized = config.get("optimized", optimized)
         completed_docs = config.get("completed_docs", {})
 
     
     print("\n" + "="*80)
-    print(f"Running tlinks extraction: {model} | {correction_method} | BS={batch_size} | {'Optimized' if optimized_path else 'Unoptimized'}")
+    print(f"Running tlinks extraction: {model} | BS={batch_size} | {'Optimized' if optimized_path else 'Unoptimized'}")
     print("="*80)
     
     # doc_results = completed_docs.copy() if completed_docs else {}
@@ -344,13 +340,16 @@ def run_tlinks_extraction(
     if not success:
         raise Exception(f"Failed to configure model: {model}")
     
-    tlink_extractor = get_predictor(mode="closure", optimized_path=optimized_path)
+    tlink_extractor = get_predictor(mode="closure", optimized_path=optimized_path, start_point=start_point)
     
     with open("tlinks_guidelines.txt", "r") as f:
         guidelines = f.read()
-    experiment_results = ExperimentResults(model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path, docs=docs)
+    
+    if start_point:
+        guidelines = ""
+    experiment_results = ExperimentResults(model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path, docs=docs, start_point=start_point)
     for doc in docs:
-        doc_result = DocumentResult(doc=doc, model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path)
+        doc_result = DocumentResult(doc=doc, model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path, start_point=start_point)
         doc_name = doc.name
         # if doc_name in doc_results:
         #     print(f"\n--- Skipping {doc_name} (already completed) ---")
@@ -368,10 +367,6 @@ def run_tlinks_extraction(
                 doc_name=doc_name,
                 guidelines=guidelines,
                 batch_size=batch_size,
-                correction_method=correction_method,
-                verbose=False,
-                record_run=False,
-                replay_run=False
             )
             running_time = time.time() - start_time
 
@@ -381,8 +376,10 @@ def run_tlinks_extraction(
             doc_result.set_num_iterations(run_data.get("number_of_iterations", 0))
             doc_result.set_num_contradictions(run_data.get("contradiction_counter", 0))
             doc_result.set_predictions_responses(run_data.get("predictions_responses", {}))
-            doc_result.set_direct_predictions(run_data.get("direct_predictions", []))
-            doc_result.set_corrected_tlinks(run_data.get("all_corrected_tlinks", []))
+            doc_result.set_direct_predictions(run_data.get("direct_predictions", dict()))
+            doc_result.set_corrected_tlinks(run_data.get("all_corrected_tlinks", dict()))
+            doc_result.set_inferred_tlinks(run_data.get("inferred_tlinks", dict()))
+            doc_result.set_running_time(run_data.get("running_time", 0.0))
             doc_result.compute_all()
 
             experiment_results.add_doc_result(doc_result)
@@ -394,7 +391,8 @@ def run_tlinks_extraction(
 
     experiment_results.compute_all()
     experiment_results.save_result_object()
-    experiment_results.to_json(save=True)
+    mode = "start_point_closure" if start_point else "closure"
+    experiment_results.to_json(save=True, mode=mode)
     
     return experiment_results
 
@@ -403,7 +401,8 @@ def run_pairs_classification(
     model: str = "GPT OSS 120B",
     batch_size: int = 50,
     optimized_path: str = None,
-    save_dir_path: str = None,
+    save_dir_path: str = "results/pairs_classification_results",
+    start_point: bool = False,
 ) -> Dict:
     """
     Run pairs classification for a given model and configuration.
@@ -416,126 +415,47 @@ def run_pairs_classification(
     if not success:
         raise Exception(f"Failed to configure model: {model}")
     
-    pairs_classifier = get_predictor(mode="pairs", optimized_path=optimized_path)
+    pairs_classifier = get_predictor(mode="pairs", optimized_path=optimized_path, start_point=start_point)
     
-    
-    doc_results = defaultdict(dict)
-    batch_results = dict()
-    batch_examples = create_batch_examples(docs, batch_size=batch_size)
-    print(f"Total batches: {len(batch_examples)} across {len(docs)} documents")
+    docs_dict = {doc.name: doc for doc in docs}
+    batch_examples = create_batch_examples(docs_dict, batch_size=batch_size)
+    num_examples = sum(len(batch_examples) for batch_examples in batch_examples.values())
+    experiment_results = ExperimentResults(model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path, docs=docs)
+    print(f"Total examples: {num_examples} across {len(docs)} documents")
     for doc_name in batch_examples.keys():
-        doc_entry = {
-            "pairs": [],
-            "marked_text": [],
-            "gold": [],
-            "predicted": [],
-            "unpredicted": [],
-            "predictions_responses": [],
-            "running_time": 0.0,
-            "confusion_matrix": {},
-            "accuracy": 0.0,
-            "f1_macro": 0.0,
-            "f1_micro": 0.0,
-            "f1_per_class": {},
-            "precision_macro": 0.0,
-            "recall_macro": 0.0,
-        }
+        print(f"Processing {doc_name}")
+        doc_result = DocumentResult(doc=docs_dict[doc_name], model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path)
+        doc_predicted_tlinks = list()
+        doc_predictions_responses = dict()
+        doc_running_time = 0.0
+        batch_number = 0
         for idx, example in enumerate(batch_examples[doc_name]):
-            batch_entry = dict()
+            batch_number += 1
+            batch_start = time.time()
             try:
-                batch_start = time.time()
                 pred_tlinks, run_data = pairs_classifier(
                     marked_text=example.marked_text,
                     entity_pairs=example.entity_pairs,
                     guidelines=example.guidelines
                 )
-                
+                doc_predicted_tlinks.extend(pred_tlinks)
+                doc_predictions_responses.update(run_data.get("predictions_responses", {}))
                 batch_time = time.time() - batch_start
-                
-                batch_entry["confusion_matrix"] = compute_confusion_matrix(pred_tlinks, example.gold_tlinks)
-                batch_metrics = compute_metrics_from_matrix(batch_entry["confusion_matrix"])
-                batch_entry["doc_name"] = doc_name
-                batch_entry["pairs"] = example.entity_pairs
-                batch_entry["marked_text"] = example.marked_text
-                batch_entry["gold"] = example.gold_tlinks
-                batch_entry["predicted"] = pred_tlinks
-                batch_entry["unpredicted"] = run_data["unpredicted_pairs"]
-                batch_entry["predictions_responses"] = run_data["predictions_responses"]
-                batch_entry["running_time"] = batch_time
-                batch_entry["accuracy"] = batch_metrics.get("accuracy", 0.0)
-                batch_entry["f1_macro"] = batch_metrics.get("macro_f1", 0.0)
-                batch_entry["f1_micro"] = batch_metrics.get("micro_f1", 0.0)
-                batch_entry["f1_per_class"] = {rel: m['f1'] for rel, m in batch_metrics.get('per_relation', {}).items()}
-                batch_entry["precision_macro"] = batch_metrics.get("macro_precision", 0.0)
-                batch_entry["recall_macro"] = batch_metrics.get("macro_recall", 0.0)
-                batch_results[example.batch_id] = batch_entry
-
-                doc_entry["pairs"].extend(example.entity_pairs)
-                doc_entry["marked_text"] = example.marked_text
-                doc_entry["gold"].extend(example.gold_tlinks)
-                doc_entry["predicted"].extend(pred_tlinks)
-                doc_entry["unpredicted"].extend(run_data["unpredicted_pairs"])
-                doc_entry["predictions_responses"].extend(run_data["predictions_responses"])
-                doc_entry["running_time"] += batch_time
+                doc_running_time += batch_time
+                print(f"Batch {batch_number}/{len(batch_examples[doc_name])}: time: {batch_time:.2f}s")
 
             except Exception as e:
                 print(f"❌ Error processing {example.batch_id}: {e}")
                 continue
         
-            doc_entry["confusion_matrix"] = compute_confusion_matrix(doc_entry["predicted"], doc_entry["gold"])
-            doc_metrics = compute_metrics_from_matrix(doc_entry["confusion_matrix"])
-            doc_entry["accuracy"] = doc_metrics.get("accuracy", 0.0)
-            doc_entry["f1_macro"] = doc_metrics.get("macro_f1", 0.0)
-            doc_entry["f1_micro"] = doc_metrics.get("micro_f1", 0.0)
-            doc_entry["f1_per_class"] = {rel: m['f1'] for rel, m in doc_metrics.get('per_relation', {}).items()}
-            doc_entry["precision_macro"] = doc_metrics.get("macro_precision", 0.0)
-            doc_entry["recall_macro"] = doc_metrics.get("macro_recall", 0.0)
-            doc_results[doc_name] = doc_entry
-        
-         
-    valid_docs = [r for r in doc_results.values() if "error" not in r]
-    if valid_docs:
-        aggregate_metrics = {
-            "avg_accuracy": sum(r["accuracy"] for r in valid_docs) / len(valid_docs),
-            "avg_f1_macro": sum(r["f1_macro"] for r in valid_docs) / len(valid_docs),
-            "avg_f1_micro": sum(r["f1_micro"] for r in valid_docs) / len(valid_docs),
-            "avg_precision_macro": sum(r["precision_macro"] for r in valid_docs) / len(valid_docs),
-            "avg_recall_macro": sum(r["recall_macro"] for r in valid_docs) / len(valid_docs),
-            "total_time": sum(r["running_time"] for r in valid_docs),
-            "num_docs": len(valid_docs)
-        }
-    else:
-        aggregate_metrics = {
-            "avg_accuracy": 0.0,
-            "avg_f1_macro": 0.0,
-            "avg_f1_micro": 0.0,
-            "avg_precision_macro": 0.0,
-            "avg_recall_macro": 0.0,
-            "total_time": 0.0,
-            "num_docs": 0
-        }
-    
-    result = {
-        "model": model,
-        "batch_size": batch_size,
-        "optimized_path": optimized_path,
-        "save_dir_path": save_dir_path,
-        "doc_results": doc_results,
-        "batch_results": batch_results,
-        "aggregate_metrics": aggregate_metrics,
-        "aggregated_confusion_matrix": aggregate_confusion_matrices(doc_results),
-        "timestamp": datetime.now().isoformat()
-    }
-    
-    if save_dir_path:
-        safe_name = (f"{get_safe_model_name(model)}_"
-                    f"bs{batch_size}_"
-                    f"{'opt' if optimized_path else 'unopt'}")
-        result_path = save_dir_path / f"pairs_classification_result_{safe_name}.pkl"
-        save_pickle(result, result_path)
-                
-
-
-
-                
-    return result
+        doc_result.set_predicted_tlinks(doc_predicted_tlinks)
+        doc_result.set_predictions_responses(doc_predictions_responses)
+        doc_result.set_running_time(doc_running_time)
+        doc_result.set_num_iterations(len(batch_examples[doc_name]))
+        doc_result.compute_all()
+        experiment_results.add_doc_result(doc_result)
+    experiment_results.compute_all()
+    experiment_results.save_result_object()
+    mode = "start_point_pairs" if start_point else "pairs"
+    experiment_results.to_json(save=True, mode=mode)
+    return experiment_results

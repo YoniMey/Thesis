@@ -4,7 +4,7 @@ import json
 import os
 from typing import List, Literal, Tuple
 from entities import TLink, EventInstance
-from temporal_relations import Relations, RELATION_STRING_TO_ENUM
+from temporal_relations import Relations, RELATION_STRING_TO_ENUM, RELATION_STRING_TO_ENUM_START_POINT
 import re
 import pickle
 import temporal_relations
@@ -83,7 +83,49 @@ def configure_dspy_llm(model_label=None, stream=False, openrouter_client=False) 
 # =================================================================
 # STEP 1: DEFINE THE SIGNATURES (WITH BATCH CLASSIFICATION)
 # =================================================================
+class BatchStartPointClassificationSignature(dspy.Signature):
+    """
+    Given a text and a list of entity pairs, classify the temporal relation strictly between the STARTING POINTS of the events.
+    Ignore the duration or end time of the events.
+    """
+    
+    marked_text: str = dspy.InputField(
+        desc="The full text containing the entities id's."
+    )
+    
+    entities_pairs: str = dspy.InputField(
+        desc="A numbered list of entity pairs. We want to determine if the first entity STARTED before, after, or at the same time as the second entity."
+    )
+    
+    guidelines = dspy.InputField(
+        desc="Guidelines focusing on determining the temporal order of event onsets/start times."
+    )
+    
+    timeline_analysis: str = dspy.OutputField(
+        desc="Step 1: Analyze the timeline specifically focusing on *when events begin*. "
+             "Look for aspectual markers (e.g., 'began', 'started', 'since') and syntactic cues that indicate the order of onsets. "
+             "Ignore how long events last; focus only on their anchoring to the timeline's start."
+    )
+    
+    temporal_relationships: str = dspy.OutputField(
+        desc="""Step 2: Based on your timeline analysis, provide start-point relationships in JSON Lines format.
+        
+        For each relationship, explain the reasoning strictly based on the starting time of the events.
 
+        RELATION_TYPE must be one of: 
+        - BEFORE (Source starts before Target starts)
+        - AFTER (Source starts after Target starts)
+        - SIMULTANEOUS (Source and Target start at the same time)
+        - UNKNOWN (It is impossible to determine the order of start points)
+
+        Requirements:
+        - Classify the start-point relationship for each pair in the list.
+        - Use exact entity text and IDs from the provided pairs.
+        - Use the following format:
+        {"source_entity": source_entity, "target_entity": target_entity, "explanation": explanation, "relationship_type": relationship_type}
+        ...
+        """
+    )
 
 class BatchTLinkClassificationSignature(dspy.Signature):
     """
@@ -178,13 +220,15 @@ class ReflectionSignature(dspy.Signature):
 # =================================================================
 
 class IterativeTLinkExtractor(dspy.Module):
-    def __init__(self):
+    def __init__(self, start_point: bool = False):
         super().__init__()
         # Use the new batch signature for the classifier
-        self.classifier = dspy.ChainOfThought(BatchTLinkClassificationSignature)
+        signature = BatchStartPointClassificationSignature if start_point else BatchTLinkClassificationSignature
+        self.classifier = dspy.ChainOfThought(signature)
+        self.start_point = start_point
         # self.reflector = dspy.ChainOfThought(ReflectionSignature)
-        self.contradictions_dealing = dspy.ChainOfThought(TLinksContradictionsSignature)
-        self.run_record = RunRecord()
+        # self.contradictions_dealing = dspy.ChainOfThought(TLinksContradictionsSignature)
+        # self.run_record = RunRecord()
 
     
 
@@ -194,36 +238,24 @@ class IterativeTLinkExtractor(dspy.Module):
                 entities_pairs: List[tuple], 
                 doc_name: str,
                 guidelines: str = None, 
-                batch_size: int = 100, 
-                correction_method: str = "greedy",
-                verbose: bool = False, 
-                record_run: bool = False,
-                replay_run: bool = False,
-                replay_path: str = "run_record_1.pkl",
-                record_path: str = "run_record_2.pkl",
+                batch_size: int = 100,
                 initial_tlinks: List[TLink] = set(),
                 ):
         if guidelines is None:
             with open("tlinks_guidelines.txt", "r") as f:
                 guidelines = f.read()
         print("Starting IterativeTLinkExtractor")
-        if verbose:
-            print(f"Marked text: {marked_text}")
-            print(f"Entities pairs: {len(entities_pairs)}")
+
             
         all_entities = set()
         for pair in entities_pairs:
             all_entities.add(pair[0])
             all_entities.add(pair[1])
-        tlinks_closure = TlinkClosure(entities=all_entities, tlinks=initial_tlinks)
-        loaded_run_record = RunRecord.load_run_record(doc_name=doc_name, batch_size=batch_size, path=replay_path)
-        run_record = RunRecord(batch_size=batch_size)
+        tlinks_closure = TlinkClosure(entities=all_entities, tlinks=initial_tlinks, start_point=self.start_point)
         batch_number = 0
         prev_batch = None
         overall_contradiction_counter = 0
         predictions_responses = dict()
-
-
         direct_predictions = dict()
         all_corrected_tlinks = dict()
         inferred_tlinks = dict()
@@ -237,79 +269,63 @@ class IterativeTLinkExtractor(dspy.Module):
             print(f"Unlabeled pairs: {len(tlinks_closure.unlabeled_pairs)}")
             print(f"Batch number: {batch_number}")
             print("="*100)
-            batch_predicted_tlinks = loaded_run_record.get_batch_predicted_tlinks(batch_number)
-            if not replay_run or batch_predicted_tlinks is None:
-                batch_predicted_tlinks = []
+            batch_predicted_tlinks = []
 
-                # run_record.add_batch_tlinks_closure(batch_number, deepcopy(tlinks_closure))
-                # batch_to_predict = tlinks_closure.get_unlabeled_pairs(n=batch_size)
-                batch_to_predict = tlinks_closure.get_next_batch(batch_size=batch_size)
-                batch_repeat_indicator = prev_batch is not None and batch_to_predict == prev_batch
-                if batch_repeat_indicator:
-                    batch_predicted_tlinks = [TLink(pair[0], pair[1], Relations.UNKNOWN) for pair in batch_to_predict]
-                    print("Auto batch prediction")
-                    prev_batch = None
-                else:
-                    prev_batch = batch_to_predict
-                    formatted_batch_str = self._format_batch_for_llm(batch_to_predict, mode="classifier")
+            batch_to_predict = tlinks_closure.get_next_batch(batch_size=batch_size)
+            batch_repeat_indicator = prev_batch is not None and batch_to_predict == prev_batch
+            if batch_repeat_indicator:
+                batch_predicted_tlinks = [TLink(pair[0], pair[1], Relations.UNKNOWN) for pair in batch_to_predict]
+                print("Auto batch prediction")
+                prev_batch = None
+            else:
+                prev_batch = batch_to_predict
+                formatted_batch_str = self._format_batch_for_llm(batch_to_predict, mode="classifier")
 
 
-                    # ====================== CLASSIFIER MODULE ======================
-                    print("Running classifier")
-                    print("="*100)
-                    input_string = f"{marked_text}\n{formatted_batch_str}\n{guidelines}"
-                    classifier_total_tokens = count_tokens(input_string)
-                    print(f"Classifier input tokens: {classifier_total_tokens}")
+                # ====================== CLASSIFIER MODULE ======================
+                print("Running classifier")
+                print("="*100)
+                input_string = f"{marked_text}\n{formatted_batch_str}\n{guidelines}"
+                classifier_total_tokens = count_tokens(input_string)
+                print(f"Classifier input tokens: {classifier_total_tokens}")
 
-                    start_time = time.time()
-                    try:
-                        prediction = self.classifier(marked_text=marked_text, entities_pairs=formatted_batch_str, guidelines=guidelines)
-                    except Exception as e:
-                        print(f"Error in classifier: {e}")
-                        if "AdapterParseError" in str(e) or "JSONDecodeError" in str(e):
-                            print("Detected parsing error, likely due to malformed LM response. Creating fallback predictions.")
-                            # Create fallback predictions with UNKNOWN relations
-                            # batch_predicted_tlinks = [TLink(pair[0], pair[1], Relations.UNKNOWN) for pair in batch_to_predict]
-                            # run_record.add_batch_predicted_tlinks(batch_number, batch_predicted_tlinks)
-                            # Skip to the next iteration to process these fallback tlinks
+                start_time = time.time()
+                try:
+                    prediction = self.classifier(marked_text=marked_text, entities_pairs=formatted_batch_str, guidelines=guidelines)
+                except Exception as e:
+                    print(f"Error in classifier: {e}")
+                    if "AdapterParseError" in str(e) or "JSONDecodeError" in str(e):
+                        print("Detected parsing error, likely due to malformed LM response. Creating fallback predictions.")
+                        break
+                    else:
+                        raise  # Re-raise if it's not a parsing error
+                end_time = time.time()
+                print(f"Classifier time: {end_time - start_time} seconds")
+
+                if prediction is None or not hasattr(prediction, "temporal_relationships"):
+                    print(f"Warning: Failed to parse output from classifier: {prediction}")
+                    continue
+                parsed_results = self._parse_json_lines(prediction.temporal_relationships)          
+
+                # Process the parsed results
+                for (ent1, ent2) in batch_to_predict:
+                    string_key = f"({ent1.format_str()}, {ent2.format_str()})"
+                    relation = parsed_results.get(string_key)
+                    if relation:
+                        relations_map = RELATION_STRING_TO_ENUM if not self.start_point else RELATION_STRING_TO_ENUM_START_POINT
+                        if relation not in relations_map:
+                            print(f"Warning: Invalid relation found for {string_key}: {relation}")
                             break
-                        else:
-                            raise  # Re-raise if it's not a parsing error
-                    end_time = time.time()
-                    print(f"Classifier time: {end_time - start_time} seconds")
-
-                    if prediction is None or not hasattr(prediction, "temporal_relationships"):
-                        print(f"Warning: Failed to parse output from classifier: {prediction}")
-                        continue
-                    parsed_results = self._parse_json_lines(prediction.temporal_relationships)          
-
-                    # Process the parsed results
-                    for (ent1, ent2) in batch_to_predict:
-                        string_key = f"({ent1.format_str()}, {ent2.format_str()})"
-                        
-                        relation = parsed_results.get(string_key)
-                        if relation:
-                            if relation not in RELATION_STRING_TO_ENUM:
-                                print(f"Warning: Invalid relation found for {string_key}: {relation}")
-                                # relation = "UNKNOWN"
-                                break
-                            enum_relation = RELATION_STRING_TO_ENUM[relation]
-                            tlink = TLink(ent1, ent2, enum_relation)
-                            batch_predicted_tlinks.append(tlink)
-                            if verbose:
-                                print(f"Predicted: {tlink.format_str()}")
-                        else:
-                            print(f"Warning: No relation found for {string_key}")
-                            # tlink = TLink(ent1, ent2, Relations.UNKNOWN)
-                            # batch_predicted_tlinks.append(tlink)
-            
+                        enum_relation = relations_map[relation]
+                        tlink = TLink(ent1, ent2, enum_relation)
+                        batch_predicted_tlinks.append(tlink)
+                    else:
+                        print(f"Warning: No relation found for {string_key}")
+        
             full_llm_response = self._get_full_llm_response()
             for tlink in batch_predicted_tlinks:
                 predictions_responses[(tlink.source.format_str(), tlink.target.format_str())] = full_llm_response
-                direct_predictions[(tlink.source.format_str(), tlink.target.format_str())] = (tlink.source, tlink.target, tlink.relation)
-            run_record.add_batch_predicted_tlinks(batch_number, batch_predicted_tlinks)
-            if record_run:
-                run_record.save_run_record(doc_name=doc_name, path=record_path)
+                direct_predictions[(tlink.source.format_str(), tlink.target.format_str())] = (tlink.source, tlink.target, Relations(tlink.relation))
             tlinks_closure.reset_contradiction(mode="before")
             tlinks_closure.update_tlinks(batch_predicted_tlinks, mode="add", skip_contradiction=True)
             tlinks_closure.reset_contradiction(mode="after")
@@ -328,7 +344,6 @@ class IterativeTLinkExtractor(dspy.Module):
                     break
                 if contradiction_counter > 7 or seen_contradictions[frozenset(possibly_wrong_tlinks.keys())] >= 2:
                     corrected_tlinks = [TLink(tlink.source, tlink.target, Relations.UNKNOWN) for tlink in possibly_wrong_tlinks.keys()]
-                    # contradiction_counter = 0
                 elif auto_solve_counter < 2:
                     seen_contradictions[frozenset(possibly_wrong_tlinks.keys())] += 1
                     print(f"Contradiction counter: {contradiction_counter}") # debug
@@ -336,78 +351,24 @@ class IterativeTLinkExtractor(dspy.Module):
                     solve_contradiction_counter += 1
                     auto_solve_counter += 1
                     # Use the correction_method parameter instead of hardcoded method
-                    solve_record, corrected_tlinks = tlinks_closure.solve_contradictions(method=correction_method)
-                    run_record.add_auto_solve_info(batch_number, solve_contradiction_counter, solve_record)
-
-                if len(corrected_tlinks) == 0:
-                    auto_solve_counter = 0
-                    calling_contradictions_counter += 1
-                    corrected_tlinks = run_record.get_LLMs_corrected_tlinks(batch_number, calling_contradictions_counter)
-                    if not replay_run or corrected_tlinks is None:
-                        corrected_tlinks = []
-                        formatted_possibly_wrong_tlinks = self._format_batch_for_llm(possibly_wrong_tlinks, mode="contradictions")
-                        input_string = f"{marked_text}\n{formatted_possibly_wrong_tlinks}\n{guidelines}"
-                        contradictions_total_tokens = count_tokens(input_string)
-                        print(f"Contradictions input tokens: {contradictions_total_tokens}")
-                        start_time = time.time()
-                        try:
-                            prediction = self.contradictions_dealing(marked_text=marked_text, possibly_wrong_tlinks=formatted_possibly_wrong_tlinks, guidelines=guidelines)
-                        except Exception as e:
-                            print(f"Error in contradictions_dealing: {e}")
-                            if "AdapterParseError" in str(e) or "JSONDecodeError" in str(e):
-                                print("Detected parsing error, likely due to malformed LM response. Skipping this batch.")
-                                # Create fallback corrected_tlinks with UNKNOWN relations
-                                corrected_tlinks = [TLink(tlink.source, tlink.target, Relations.UNKNOWN) for tlink in possibly_wrong_tlinks]
-                                run_record.add_LLMs_corrected_tlinks(batch_number, calling_contradictions_counter, corrected_tlinks)
-                                break
-                            else:
-                                raise  # Re-raise if it's not a parsing error
-                        end_time = time.time()
-                        print(f"Contradictions time: {end_time - start_time} seconds")
-                        if prediction is None or not hasattr(prediction, "corrected_tlinks"):
-                            print(f"Warning: Failed to parse output from contradictions dealing: {prediction}")
-                            continue
-                        corrected_tlinks_parsed = self._parse_json_lines(prediction.corrected_tlinks)
-
-                        for (ent1, ent2, prev_relation) in [(tlink.source, tlink.target, tlink.relation) for tlink in possibly_wrong_tlinks]:
-                            string_key = f"({ent1.format_str()}, {ent2.format_str()})"
-                            
-                            relation = corrected_tlinks_parsed.get(string_key)
-
-                            if relation:
-                                enum_relation = RELATION_STRING_TO_ENUM[relation]
-                            else:
-                                print(f"Warning: No relation found for {string_key} using previous relation: {prev_relation}")
-                                enum_relation = prev_relation
-                            if enum_relation == prev_relation:
-                                continue
-                            tlink = TLink(ent1, ent2, enum_relation)
-                            corrected_tlinks.append(tlink)
-                            if verbose:
-                                print(f"Corrected: {tlink.format_str()}")
-                    run_record.add_LLMs_corrected_tlinks(batch_number, calling_contradictions_counter, corrected_tlinks)
-                    if record_run:
-                        run_record.save_run_record(doc_name=doc_name, path=record_path)
+                    _, corrected_tlinks = tlinks_closure.solve_contradictions(method="ilp")
                 tlinks_closure.reset_contradiction(mode="before")
                 tlinks_closure.update_tlinks(corrected_tlinks, mode="contradiction_correction", skip_contradiction=True)
                 tlinks_closure.reset_contradiction(mode="after", known_tlinks=corrected_tlinks)
                 for tlink in corrected_tlinks:
-                    all_corrected_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = (tlink.source, tlink.target, tlink.relation)
-            run_record.add_contradiction_counter(batch_number, contradiction_counter)
+                    all_corrected_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = (tlink.source, tlink.target, Relations(tlink.relation))
             overall_contradiction_counter += contradiction_counter
-            # tlinks_closure.lock_relations()
             batch_end_time = time.time()
             batch_time = batch_end_time - batch_start_time
-            run_record.add_batch_time(batch_number, batch_time)
             print(f"finished batch {batch_number} in {batch_time} seconds")
 
 
         
-        inferred_tlinks = []
         for tlink in tlinks_closure.all_tlinks.values():
             if (tlink.source.format_str(), tlink.target.format_str()) not in direct_predictions:
-                inferred_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = (tlink.source, tlink.target, tlink.relation)
+                inferred_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = (tlink.source, tlink.target, Relations(tlink.relation))
                
+        running_end_time = time.time()
 
         run_data ={
             "direct_predictions": direct_predictions,
@@ -416,10 +377,8 @@ class IterativeTLinkExtractor(dspy.Module):
             "predictions_responses": predictions_responses,
             "contradiction_counter": overall_contradiction_counter,
             "number_of_iterations": batch_number,
+            "running_time": running_end_time - running_start_time,
         }
-        running_end_time = time.time()
-        run_record.add_running_time(running_end_time - running_start_time)
-        run_record.save_run_record(doc_name=doc_name, path=record_path)
         
         return list(tlinks_closure.all_tlinks.values()), run_data
 
@@ -506,9 +465,11 @@ class BatchTLinkPredictor(dspy.Module):
     temporal relations without any iterative processing or contradiction resolution.
     """
     
-    def __init__(self):
+    def __init__(self, start_point: bool = False):
         super().__init__()
-        self.classifier = dspy.ChainOfThought(BatchTLinkClassificationSignature)
+        self.start_point = start_point
+        signature = BatchStartPointClassificationSignature if start_point else BatchTLinkClassificationSignature
+        self.classifier = dspy.ChainOfThought(signature)
     
     def forward(self, marked_text: str, entity_pairs: List[Tuple], guidelines: str):
         """
@@ -555,8 +516,8 @@ class BatchTLinkPredictor(dspy.Module):
                 parsed_results = self._parse_json_lines(prediction.temporal_relationships)
                 
                 # Convert to TLink objects
-
-                for (ent1, ent2) in pairs_to_predict:
+                copy_pairs_to_predict = pairs_to_predict.copy()
+                for (ent1, ent2) in copy_pairs_to_predict:
                     string_key = f"({ent1.format_str()}, {ent2.format_str()})"
                     if string_key in parsed_results:
                         relation_str = parsed_results[string_key]
@@ -567,15 +528,17 @@ class BatchTLinkPredictor(dspy.Module):
                         break
                     
                     # Validate relation
-                    if relation_str not in RELATION_STRING_TO_ENUM:
-                        print(f"Warning: Invalid relation '{relation_str}' for {string_key}, using UNKNOWN")
+                    relations_map = RELATION_STRING_TO_ENUM if not self.start_point else START_POINT_RELATION_STRING_TO_ENUM
+                    if relation_str not in relations_map:
+                        print(f"Warning: Invalid relation '{relation_str}' for {string_key}")
                         unpredicted_pairs.append((ent1, ent2))
                         # relation_str = "UNKNOWN"
                         break
                     
-                    relation = RELATION_STRING_TO_ENUM[relation_str]
+                    relation = relations_map[relation_str]
                     tlink = TLink(ent1, ent2, relation)
                     predicted_tlinks.append(tlink)
+                    pairs_to_predict.remove((ent1, ent2))
                     predictions_responses[(ent1.format_str(), ent2.format_str())] = self._get_full_llm_response()
                 
             

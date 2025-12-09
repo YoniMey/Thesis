@@ -34,7 +34,8 @@ class TemporalILP:
     def __init__(self, 
                  lookup_table: np.ndarray,
                  entity_to_idx: Dict[Entity, int],
-                 idx_to_entity: Dict[int, Entity]):
+                 idx_to_entity: Dict[int, Entity],
+                 start_point: bool = False):
         """
         Initialize the ILP solver.
         
@@ -58,16 +59,17 @@ class TemporalILP:
         
         # Relation to index mapping for distributions
         # Order: BEFORE, AFTER, INCLUDES, IS_INCLUDED, SIMULTANEOUS
-        self.relation_list = TemporalILP.get_relation_order()
+        self.relation_list = TemporalILP.get_relation_order(start_point)
         self.relation_to_idx = {rel: idx for idx, rel in enumerate(self.relation_list)}
         
         # Statistics
         self.constraints_counter = 0
         self.solve_time = 0
         self.status = None
+        self.start_point = start_point
     
     @staticmethod
-    def get_relation_order():
+    def get_relation_order(start_point: bool = False):
         """
         Get the canonical order of relations used by the ILP solver.
         
@@ -77,15 +79,23 @@ class TemporalILP:
         Returns:
             List of Relations in the order: [BEFORE, AFTER, INCLUDES, IS_INCLUDED, SIMULTANEOUS, UNKNOWN]
         """
-        return [
-            Relations.BEFORE,
-            Relations.AFTER,
-            Relations.INCLUDES,
-            Relations.IS_INCLUDED,
-            Relations.SIMULTANEOUS,
-            # Relations.UNKNOWN
-        ]
-        
+        if start_point:
+            return [
+                Relations.BEFORE,
+                Relations.AFTER,
+                Relations.SIMULTANEOUS,
+                # Relations.UNKNOWN
+            ]
+        else:
+            return [
+                Relations.BEFORE,
+                Relations.AFTER,
+                Relations.INCLUDES,
+                Relations.IS_INCLUDED,
+                Relations.SIMULTANEOUS,
+                # Relations.UNKNOWN
+            ]
+            
     def set_problem(self, 
                    current_matrix: np.ndarray,
                    possible_contradiction_tlinks_dict: Dict[Tuple[int, int], TLink]): # was pairs_distributions
@@ -274,7 +284,7 @@ class TemporalILP:
                         for r2 in self.relation_list:
                             # Get allowed r3 relations from lookup table
                             allowed_bitmap = self.lookup_table[r1.value, r2.value]
-                            allowed_r3_relations = get_separate_relations(Relations(allowed_bitmap))
+                            allowed_r3_relations = get_separate_relations(Relations(allowed_bitmap), exclude_unknown=True, start_point=self.start_point)
                             
                             if not allowed_r3_relations:
                                 # If no relations allowed, this combination is impossible
@@ -321,7 +331,7 @@ class TemporalILP:
                         for r2 in self.relation_list:
                             # Get allowed r3 relations from lookup table
                             allowed_bitmap = self.lookup_table[r1.value, r2.value]
-                            allowed_r3_relations = get_separate_relations(Relations(allowed_bitmap))
+                            allowed_r3_relations = get_separate_relations(Relations(allowed_bitmap), exclude_unknown=True, start_point=self.start_point)
                             
                             if not allowed_r3_relations:
                                 # If no relations allowed, this combination is impossible

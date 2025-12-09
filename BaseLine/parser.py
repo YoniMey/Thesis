@@ -131,6 +131,38 @@ def _parse_nt_format(doc_name: str, root) -> Tuple[str, str, set[Entity], set[TL
     
     return doc_name, full_text, all_entities, tlinks, "english"
 
+def _remove_duplicated_tail(text: str, tail: str) -> str:
+    """
+    Remove duplicated text from the beginning of tail if it matches the end of text.
+    Handles cases like <TIMEX>the night</TIMEX>night -> the night
+    """
+    if not text or not tail:
+        return tail
+        
+    # Check overlapping suffixes starting from the longest
+    # We enforce that the overlap must start at a word boundary in 'text'
+    # to avoid partial word matches (e.g., "panama" -> "ma")
+    
+    # Potential start positions for the suffix in 'text'
+    # 0 is always a valid start (full text repetition)
+    # Otherwise, any position after a whitespace
+    
+    start_indices = [0]
+    for i, char in enumerate(text[:-1]):
+        if char.isspace():
+            start_indices.append(i + 1)
+            
+    for start in start_indices:
+        suffix = text[start:]
+        if not suffix:
+            continue
+            
+        if tail.startswith(suffix):
+            # Found duplication, remove it
+            return tail[len(suffix):]
+            
+    return tail
+
 def _extract_text_and_offsets(root) -> Tuple[str, Dict[str, Tuple[int, int]]]:
     """
     Extract clean text from TimeML XML and calculate entity offsets.
@@ -165,6 +197,10 @@ def _extract_text_and_offsets(root) -> Tuple[str, Dict[str, Tuple[int, int]]]:
     
     # Process all child elements
     for elem in root:
+        # Check for duplication in tail (NT format bug fix)
+        if elem.text and elem.tail:
+            elem.tail = _remove_duplicated_tail(elem.text, elem.tail)
+
         # Record entity start offset before adding its text
         entity_id = elem.attrib.get('eid') or elem.attrib.get('tid')
         if entity_id and elem.text:

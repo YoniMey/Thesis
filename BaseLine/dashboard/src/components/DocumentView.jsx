@@ -25,6 +25,23 @@ export default function DocumentView({ doc, onBack }) {
     const [filterPred, setFilterPred] = useState('ALL');
     const [filterCorrectness, setFilterCorrectness] = useState('ALL');
 
+    // Resolve header metrics from base metrics
+    const m = doc.metrics || {};
+    const getM = (keys) => {
+        for (const k of keys) {
+            if (m[k] !== undefined) return m[k];
+        }
+        return 0;
+    };
+    
+    const accuracy = getM(['accuracy']);
+    const pMacro = getM(['precisionMacro', 'macro_precision']);
+    const rMacro = getM(['recallMacro', 'macro_recall']);
+    const f1Macro = getM(['f1Macro', 'macro_f1']);
+    const f1Micro = getM(['f1Micro', 'micro_f1']);
+    const pMicro = getM(['precisionMicro', 'micro_precision']);
+    const rMicro = getM(['recallMicro', 'micro_recall']);
+
     // 2. Handle Responses (New Optimized Format vs Old Format)
     const uniqueResponses = doc.run_data.unique_responses;
     const oldPredictionsResponses = useMemo(() => {
@@ -140,12 +157,14 @@ export default function DocumentView({ doc, onBack }) {
                 </button>
                 <div>
                     <h2 className="text-xl font-bold">{doc.name}</h2>
-                    <div className="flex gap-4 text-sm text-muted-foreground mt-1">
-                        <span className="flex items-center gap-1"><Check className="w-4 h-4 text-green-500" /> Acc: {(doc.metrics.accuracy * 100).toFixed(1)}%</span>
-                        <span className="flex items-center gap-1"><BarChart3 className="w-4 h-4 text-indigo-500" /> P: {(doc.metrics.precisionMacro * 100).toFixed(1)}%</span>
-                        <span className="flex items-center gap-1"><BarChart3 className="w-4 h-4 text-purple-500" /> R: {(doc.metrics.recallMacro * 100).toFixed(1)}%</span>
-                        <span className="flex items-center gap-1"><Database className="w-4 h-4 text-blue-500" /> F1 Mac: {(doc.metrics.f1Macro * 100).toFixed(1)}%</span>
-                        <span className="flex items-center gap-1"><Database className="w-4 h-4 text-cyan-500" /> F1 Mic: {(doc.metrics.f1Micro * 100).toFixed(1)}%</span>
+                    <div className="flex gap-4 text-sm text-muted-foreground mt-1 flex-wrap">
+                        <span className="flex items-center gap-1"><Check className="w-4 h-4 text-green-500" /> Acc: {(accuracy * 100).toFixed(1)}%</span>
+                        <span className="flex items-center gap-1"><BarChart3 className="w-4 h-4 text-indigo-500" /> P Mac: {(pMacro * 100).toFixed(1)}%</span>
+                        <span className="flex items-center gap-1"><BarChart3 className="w-4 h-4 text-purple-500" /> R Mac: {(rMacro * 100).toFixed(1)}%</span>
+                        <span className="flex items-center gap-1"><Database className="w-4 h-4 text-blue-500" /> F1 Mac: {(f1Macro * 100).toFixed(1)}%</span>
+                        <span className="flex items-center gap-1"><Database className="w-4 h-4 text-cyan-500" /> F1 Mic: {(f1Micro * 100).toFixed(1)}%</span>
+                        <span className="flex items-center gap-1"><BarChart3 className="w-4 h-4 text-pink-500" /> P Mic: {(pMicro * 100).toFixed(1)}%</span>
+                        <span className="flex items-center gap-1"><BarChart3 className="w-4 h-4 text-teal-500" /> R Mic: {(rMicro * 100).toFixed(1)}%</span>
                         {!isPairsMode && (
                             <>
                                 <span className="flex items-center gap-1"><AlertTriangle className="w-4 h-4 text-orange-500" /> Contra: {doc.run_data.contradiction_counter}</span>
@@ -389,17 +408,32 @@ function DocumentAnalyticsSection({ doc, activeTab }) {
     // Extract data from the view object
     // Note: Python backend sends 'confusionMatrix' and 'perClassMetrics'
     const matrix = viewData.confusionMatrix || [];
+    
+    // Resolve per-class metrics (base)
     const perClassData = viewData.perClassMetrics || {};
-    const labels = doc.relationLabels || []; // Use global labels from doc metadata
+
+    // Normalize metrics shape to avoid NaN/0 display issues
+    const normalizePerClass = (m = {}) => {
+        const precision = m.p ?? m.precision ?? 0;
+        const recall = m.r ?? m.recall ?? 0;
+        const f1 = m.f1 ?? m.F1 ?? 0;
+        const support = m.support ?? 0;
+        return { precision, recall, f1, support };
+    };
 
     // Convert perClassData object to array for the table
-    const perClassRows = Object.entries(perClassData).map(([relation, metrics]) => ({
-        relation,
-        precision: metrics.p,
-        recall: metrics.r,
-        f1: metrics.f1,
-        support: metrics.support
-    }));
+    const perClassRows = Object.entries(perClassData).map(([relation, metrics]) => {
+        const norm = normalizePerClass(metrics);
+        return {
+            relation,
+            precision: norm.precision,
+            recall: norm.recall,
+            f1: norm.f1,
+            support: norm.support
+        };
+    });
+    
+    const labels = doc.relationLabels || []; // Use global labels from doc metadata
 
     // Calculate max value for heatmap coloring
     const maxVal = matrix.length > 0 ? Math.max(...matrix.flat(), 1) : 1;

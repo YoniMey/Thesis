@@ -41,8 +41,18 @@ class Relations(enum.Flag):
         return self in [Relations.BEFORE, Relations.AFTER, Relations.INCLUDES, 
                        Relations.IS_INCLUDED, Relations.SIMULTANEOUS]
 
-def all_relations():
-    return [Relations.BEFORE, Relations.AFTER, Relations.INCLUDES, Relations.IS_INCLUDED, Relations.SIMULTANEOUS]#, Relations.UNKNOWN]
+def all_relations(include_unknown: bool = False, start_point: bool = False):
+    if include_unknown:
+        if start_point:
+            return [Relations.BEFORE, Relations.AFTER, Relations.SIMULTANEOUS, Relations.UNKNOWN]
+        else:
+            return [Relations.BEFORE, Relations.AFTER, Relations.INCLUDES, Relations.IS_INCLUDED, Relations.SIMULTANEOUS, Relations.UNKNOWN]
+
+    else:
+        if start_point:
+            return [Relations.BEFORE, Relations.AFTER, Relations.SIMULTANEOUS]
+        else:
+            return [Relations.BEFORE, Relations.AFTER, Relations.INCLUDES, Relations.IS_INCLUDED, Relations.SIMULTANEOUS]
 
 RELATION_STRING_TO_ENUM = {
     "BEFORE": Relations.BEFORE,
@@ -64,6 +74,12 @@ RELATION_STRING_TO_ENUM = {
     "UNKNOWN": Relations.UNKNOWN,
     "CONTRADICTION": Relations.CONTRADICTION,
     "OVERLAP": Relations.BEFORE,
+}
+RELATION_STRING_TO_ENUM_START_POINT = {
+    "BEFORE": Relations.BEFORE,
+    "AFTER": Relations.AFTER,
+    "SIMULTANEOUS": Relations.SIMULTANEOUS,
+    "UNKNOWN": Relations.UNKNOWN,
 }
 
 RELATION_ENUM_TO_STRING = {v: k for k, v in RELATION_STRING_TO_ENUM.items()}
@@ -104,10 +120,10 @@ def get_relations_names(val: Union[int, np.int8, Relations]) -> List[str]:
     else:
         raise ValueError(f"Invalid relation type: {type(val)}")
 
-def get_separate_relations(relation: Relations):
-    # if relation == Relations.UNKNOWN:
-    #     return [relation]
-    return [r for r in all_relations() if r in relation]
+def get_separate_relations(relation: Relations, exclude_unknown: bool = True, start_point: bool = False):
+    if relation == Relations.UNKNOWN and not exclude_unknown:
+        return [relation]
+    return [r for r in all_relations(start_point=start_point) if r in relation]
 
 def get_inverse_relation(relation: Relations):
     inverse_map = {

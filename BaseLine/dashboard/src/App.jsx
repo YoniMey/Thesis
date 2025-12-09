@@ -3,13 +3,14 @@ import ControlTower from './components/ControlTower';
 import GlobalMetrics from './components/GlobalMetrics';
 import DocumentList from './components/DocumentList';
 import DocumentView from './components/DocumentView';
+import ComparisonView from './components/ComparisonView';
 import { experiments as loadedExperiments } from './data'; // Load real data from index.js
 
 function App() {
   const [experiments, setExperiments] = useState([]);
   const [selectedExperimentId, setSelectedExperimentId] = useState(null);
   const [selectedDocId, setSelectedDocId] = useState(null);
-  const [view, setView] = useState('dashboard'); // 'dashboard' | 'document'
+  const [view, setView] = useState('dashboard'); // 'dashboard' | 'document' | 'comparison'
 
   // Load Data (simulating API fetch or just local load)
   useEffect(() => {
@@ -31,6 +32,13 @@ function App() {
     setSelectedDocId(null);
     setView('dashboard');
   };
+  
+  const handleViewChange = (newView) => {
+    setView(newView);
+    if (newView === 'dashboard') {
+        setSelectedDocId(null);
+    }
+  };
 
   if (!activeExperiment) return <div className="flex items-center justify-center h-screen">Loading...</div>;
 
@@ -42,10 +50,14 @@ function App() {
         experiments={experiments}
         selectedExperimentId={selectedExperimentId}
         onExperimentChange={setSelectedExperimentId}
+        view={view}
+        onViewChange={handleViewChange}
       />
 
       <main className="flex-1 p-6 max-w-[1600px] mx-auto w-full">
-        {view === 'dashboard' ? (
+        {view === 'comparison' ? (
+            <ComparisonView experiments={experiments} />
+        ) : view === 'dashboard' ? (
           <div className="space-y-8 animate-in fade-in duration-500">
             {/* Global Analytics Section */}
             <section>
@@ -76,4 +88,3 @@ function App() {
 }
 
 export default App;
-

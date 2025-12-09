@@ -17,7 +17,8 @@ class Document:
                  tieval_doc: tieval.base.Document=None, 
                  html_path: str = None,
                  create_closure: bool = True,
-                 ignore_event_instances: bool = False,
+                 ignore_event_instances: bool = True,
+                 start_point: bool = False,
                 ):
 
         # ====== handle html_path ======
@@ -74,7 +75,7 @@ class Document:
         if create_closure:  
             if ignore_event_instances:
                 self.ignore_event_instances()
-            self.tlink_closure = self.create_closure()
+            self.tlink_closure = self.create_closure(start_point=start_point)
         else:
             self.tlink_closure = None
     
@@ -125,8 +126,8 @@ class Document:
         return marked_text
     
 
-    def create_closure(self) -> TlinkClosure:
-        return TlinkClosure(entities=self.entities, tlinks=self.tlinks)
+    def create_closure(self, start_point: bool = False) -> TlinkClosure:
+        return TlinkClosure(entities=self.entities, tlinks=self.tlinks, start_point=start_point)
 
     def ignore_event_instances(self):
         for tlink in self.tlinks:

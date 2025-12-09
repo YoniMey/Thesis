@@ -176,7 +176,7 @@ class Trace:
 
 
 class TlinkClosure:
-    def __init__(self, entities: Iterable[Entity]=set(), tlinks: Iterable[TLink]=set()):
+    def __init__(self, entities: Iterable[Entity]=set(), tlinks: Iterable[TLink]=set(), start_point: bool = False):
         if not entities and not tlinks:
             raise ValueError("Either entities or tlinks must be provided")
         if entities:
@@ -195,12 +195,13 @@ class TlinkClosure:
         self.tlinks_matrices = self._set_initialize_matrix()
         self.traces = self._set_initialize_traces()
         self.contradiction = False
-        self.lookup_table = self._create_lookup_table()
+        self.lookup_table = self._create_lookup_table() if not start_point else self._create_start_point_lookup_table()
         self.possible_contradiction_tlinks = defaultdict(dict)
         self.cash_added_tlinks = defaultdict(list)
         
         # Initialize ILP solver as instance variable (lazy initialization approach)
         self.ilp_solver = None  # Will be created when first needed
+        self.start_point = start_point
 
         self.calculate_closure()
 
@@ -648,9 +649,10 @@ class TlinkClosure:
         if self.ilp_solver is None:
             from temporal_ilp import TemporalILP
             self.ilp_solver = TemporalILP(
-                lookup_table=self.lookup_table,
+                lookup_table=self.lookup_table, 
                 entity_to_idx=self.entity_to_idx,
-                idx_to_entity=self.idx_to_entity
+                idx_to_entity=self.idx_to_entity,
+                start_point=self.start_point
             )
     
     def _convert_counter_to_distribution(self, allowed_relations_counter: dict) -> np.ndarray:
@@ -1213,6 +1215,54 @@ class TlinkClosure:
                 traces[(i, j)].append(Trace(change_nature="initial", relation=relations_i_j))
         return traces
         
+    def _create_start_point_lookup_table(self):
+        """
+        Creates the 32x32 lookup table by first defining the logic in a readable
+        dictionary and then "compiling" it into the integer table.
+        """
+
+        transitive_rules = defaultdict(lambda: Relations.UNKNOWN)
+        b, a, s = temporal_relations.all_relations(start_point=True)
+
+        for rel in temporal_relations.all_relations(start_point=True):
+            transitive_rules[(rel, rel)] = rel
+            transitive_rules[(rel, s)] = rel
+            transitive_rules[(s, rel)] = rel
+        
+        # transitive_rules[(b, a)] = b | a | s
+
+    
+        copy_rules = transitive_rules.copy()
+        for (r1, r2), r3s in copy_rules.items():
+            r1_inv = temporal_relations.get_inverse_relation(r1)
+            r2_inv = temporal_relations.get_inverse_relation(r2)
+            if (r2_inv, r1_inv) not in transitive_rules:
+                inverse_r3s = temporal_relations.get_inverse_relation(r3s)
+                transitive_rules[(r2_inv, r1_inv)] = inverse_r3s
+
+        # --- Part 2: "Compile" the rules into the fast 32x32 integer table ---
+        num_bitmaps = Relations.UNKNOWN.value + 1
+        T_32 = np.zeros((num_bitmaps, num_bitmaps), dtype=np.int8)
+
+        for i in range(num_bitmaps):
+            for j in range(num_bitmaps):
+                bitmap1 = Relations(i)
+                bitmap2 = Relations(j)
+                
+                # Start with an empty set of relations (CONTRADICTION = 0)
+                result_flag = Relations.CONTRADICTION
+                
+                # OR the results for every possible combination of single relations
+                for r1 in temporal_relations.all_relations(start_point=True):
+                    if r1 in bitmap1:
+                        for r2 in temporal_relations.all_relations(start_point=True):
+                            if r2 in bitmap2:
+                                result_flag |= transitive_rules[(r1, r2)]
+                
+                T_32[i, j] = result_flag.value
+                
+        return T_32
+
     def _create_lookup_table(self):
         """
         Creates the 32x32 lookup table by first defining the logic in a readable
@@ -1271,6 +1321,7 @@ class TlinkClosure:
             for j in range(current_matrix.shape[1]):
                 current_relation = Relations(current_matrix[i, j])
                 if (i, j) in self.added_tlinks or ((current_relation != Relations.CONTRADICTION) and (current_relation.is_single_relation())):
+                # if ((current_relation != Relations.CONTRADICTION) and (current_relation.is_single_relation())):
                     self.all_tlinks[(i, j)] = TLink(self.idx_to_entity[i], self.idx_to_entity[j], current_relation)
                     if (i, j) in self.unlabeled_pairs:
                         self.unlabeled_pairs.remove((i, j))

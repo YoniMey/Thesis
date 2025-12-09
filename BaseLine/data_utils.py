@@ -3,14 +3,15 @@ from typing import Dict, List, Tuple
 import dspy
 import random
 from entities import EventInstance, TLink
+from collections import defaultdict
 
-def load_dataset():
+def load_dataset(path: str = "data/TimebankNT/timebankNT_docs.pkl"):
     """Load the timebank dataset and split into train/val/test."""
     print("\n" + "="*80)
     print("Loading Dataset")
     print("="*80)
     
-    with open("data/TimebankNT/timebankNT_docs.pkl", "rb") as f:
+    with open(path, "rb") as f:
         timebank_docs = pickle.load(f)
     
     print(f"Total documents: {len(timebank_docs)}")
@@ -19,7 +20,7 @@ def load_dataset():
    
     return timebank_docs
 
-def create_batch_examples(documents: Dict, batch_size: int = 20, max_batches_per_doc: int = float('inf')) -> List[dspy.Example]:
+def create_batch_examples(documents: Dict, batch_size: int = 20, max_batches_per_doc: int = float('inf')) -> Dict[str, List[dspy.Example]]:
     """
     Create batch-level training examples from documents.
     
@@ -31,7 +32,7 @@ def create_batch_examples(documents: Dict, batch_size: int = 20, max_batches_per
         max_batches_per_doc: Maximum number of batches to create per document
     
     Returns:
-        List of dspy.Example objects for training
+        Dictionary of document_name -> List of dspy.Example objects for training
     """
     print(f"Creating batch examples with batch_size={batch_size}, max_batches_per_doc={max_batches_per_doc}")
     
@@ -108,8 +109,8 @@ def create_batch_examples(documents: Dict, batch_size: int = 20, max_batches_per
         except Exception as e:
             print(f"Warning: Failed to process document {doc_name}: {e}")
             continue
-    
-    print(f"Created {len(batch_examples)} batch examples from {len(documents)} documents")
+    num_examples = sum(len(batch_examples) for batch_examples in batch_examples.values())
+    print(f"Created {num_examples} batch examples from {len(documents)} documents")
     return batch_examples
 
 

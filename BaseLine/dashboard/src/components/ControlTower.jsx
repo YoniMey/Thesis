@@ -4,7 +4,9 @@ import { ChevronDown } from 'lucide-react';
 export default function ControlTower({ 
   experiments, 
   selectedExperimentId, 
-  onExperimentChange 
+  onExperimentChange,
+  view,
+  onViewChange
 }) {
   const currentExp = experiments.find(e => e.id === selectedExperimentId) || experiments[0];
 
@@ -19,18 +21,39 @@ export default function ControlTower({
             value={selectedExperimentId}
             onChange={(e) => onExperimentChange(e.target.value)}
           >
-            {experiments.map(exp => (
-              <option key={exp.id} value={exp.id}>
-                {exp.modelName} ({exp.mode === 'pairs' ? 'Pairs' : 'Closure'}, BS: {exp.batchSize}, {exp.isOptimized ? 'Opt' : 'Unopt'})
-              </option>
-            ))}
+            {experiments.map(exp => {
+              const isStartPoint = exp.mode && exp.mode.includes('start_point');
+              const modeLabel = isStartPoint ? 'Starting Points' : (exp.mode === 'pairs' ? 'Pairs' : 'Closure');
+              
+              return (
+                <option key={exp.id} value={exp.id}>
+                  {exp.modelName} ({modeLabel}, BS: {exp.batchSize}, {exp.isOptimized ? 'Opt' : 'Unopt'})
+                </option>
+              );
+            })}
           </select>
           <ChevronDown className="absolute right-2 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
         </div>
       </div>
 
-      <div className="flex gap-4 text-sm text-muted-foreground">
-        <div className="flex flex-col items-end">
+      <div className="flex items-center gap-6">
+        {/* View Switcher */}
+        <div className="flex bg-secondary rounded-lg p-1 border border-border">
+              <button 
+                  onClick={() => onViewChange('dashboard')}
+                  className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${view === 'dashboard' || view === 'document' ? 'bg-white text-primary shadow-sm' : 'text-muted-foreground hover:text-foreground'}`}
+              >
+                  Single Experiment
+              </button>
+              <button 
+                  onClick={() => onViewChange('comparison')}
+                  className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${view === 'comparison' ? 'bg-white text-primary shadow-sm' : 'text-muted-foreground hover:text-foreground'}`}
+              >
+                  Comparison
+              </button>
+        </div>
+
+        <div className="flex flex-col items-end text-sm text-muted-foreground border-l pl-4">
            <span className="font-semibold text-foreground">{currentExp.modelName}</span>
            <span className="text-xs">ID: {currentExp.id}</span>
         </div>
@@ -38,4 +61,3 @@ export default function ControlTower({
     </div>
   );
 }
-

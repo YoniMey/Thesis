@@ -71,6 +71,15 @@
         "timeout": 200,
         "provider": {"order": ["atlas-cloud/fp8", "deepinfra/fp4"]}
     },
+    "DeepSeek V3.2": {
+        "model_name": "deepseek/deepseek-v3.2",
+        "api_key_name": "OPENROUTER_API_KEY",
+        "api_base_url": "https://openrouter.ai/api/v1",
+        "temperature": 0.3,
+        "max_tokens": 50000,
+        "timeout": 200,
+        "provider": {"order": ["baseten/fp4", "atlas-cloud/fp8"]}
+    },
     "GPT OSS 120B": {
         "model_name": "openai/gpt-oss-120b",
         "api_key_name": "OPENROUTER_API_KEY",
@@ -78,7 +87,7 @@
         "temperature": 0.3,
         "max_tokens": 50000,
         "timeout": 200,
-        "provider": {"order": ["cerebras", "baseten/fp4", "sambanova", "groq"]}
+        "provider": {"order": ["cerebras", "sambanova", "amazon-bedrock", "groq"]}
     },
     "GLM 4.5": {
         "model_name": "openrouter/z-ai/glm-4.5",
@@ -123,8 +132,18 @@
         "temperature": 0.3,
         "max_tokens": 50000,
         "timeout": 300,
-        "provider": {"order": ["moonshotai/int4"]}
+        "provider": {"order": ["fireworks", "baseten/fp4"]}
+    },
+    "Ministral 3 14B": {
+        "model_name": "mistralai/ministral-14b-2512",
+        "api_key_name": "OPENROUTER_API_KEY",
+        "api_base_url": "https://openrouter.ai/api/v1",
+        "temperature": 0.3,
+        "max_tokens": 50000,
+        "timeout": 200,
+        "provider": null
     }
+
 
 
 }

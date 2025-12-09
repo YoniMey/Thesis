@@ -31,7 +31,7 @@ export default function DocumentList({ documents, onSelectDoc, selectedDocs, onT
                             {doc.name}
                         </td>
                         <td className="p-3 text-center">{(doc.metrics.accuracy * 100).toFixed(1)}%</td>
-                        <td className="p-3 text-center">{(doc.metrics.f1 * 100).toFixed(1)}%</td>
+                        <td className="p-3 text-center">{(doc.metrics.f1Macro * 100).toFixed(1)}%</td>
                         {mode !== 'pairs' && <td className="p-3 text-center">{doc.run_data.contradiction_counter}</td>}
                         <td className="p-3 text-right">
                             <button 

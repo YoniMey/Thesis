@@ -7,6 +7,7 @@ from pathlib import Path
 # Configuration
 TLINKS_RESULTS_DIR = Path("C:/Studies/MS/research/NEED_TO_FIND_A_NAME/Experiments/BaseLine/results/tlinks_extraction_results")
 PAIRS_RESULTS_DIR = Path("C:/Studies/MS/research/NEED_TO_FIND_A_NAME/Experiments/BaseLine/results/pairs_classification_results")
+START_POINTS_TLINKS_RESULTS_DIR = Path("C:/Studies/MS/research/NEED_TO_FIND_A_NAME/Experiments/BaseLine/results/tlinks_extraction_results_start_points")
 DASHBOARD_DATA_DIR = Path("C:/Studies/MS/research/NEED_TO_FIND_A_NAME/Experiments/BaseLine/dashboard/src/data") # Where React needs them
 INDEX_FILE = DASHBOARD_DATA_DIR / "index.js"
 
@@ -20,7 +21,8 @@ def sync_results_to_dashboard():
     # Track files from each directory separately
     sources = [
         ("tlinks", TLINKS_RESULTS_DIR),
-        ("pairs", PAIRS_RESULTS_DIR)
+        ("pairs", PAIRS_RESULTS_DIR),
+        ("start_points_tlinks", START_POINTS_TLINKS_RESULTS_DIR)
     ]
     
     if not DASHBOARD_DATA_DIR.exists():
