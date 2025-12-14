@@ -8,34 +8,34 @@
     "variants": {
       "included": {
         "accuracy": 0.44517041627374376,
-        "f1_macro": 0.33738616191232895,
-        "precision_macro": 0.47352986561199395,
-        "recall_macro": 0.3721380630739065,
-        "f1_micro": 0.44517041627374376,
-        "precision_micro": 0.44517041627374376,
-        "recall_micro": 0.44517041627374376,
-        "per_relation": {
+        "f1Micro": 0.44517041627374376,
+        "f1Macro": 0.33738616191232895,
+        "precisionMacro": 0.47352986561199395,
+        "precisionMicro": 0.44517041627374376,
+        "recallMacro": 0.3721380630739065,
+        "recallMicro": 0.44517041627374376,
+        "perClassMetrics": {
           "BEFORE": {
-            "precision": 0.48102497567304575,
-            "recall": 0.534992784992785,
+            "p": 0.48102497567304575,
+            "r": 0.534992784992785,
             "f1": 0.5065755764304014,
             "support": 5544
           },
           "AFTER": {
-            "precision": 0.48508196721311475,
-            "recall": 0.5337301587301587,
+            "p": 0.48508196721311475,
+            "r": 0.5337301587301587,
             "f1": 0.5082445894881484,
             "support": 5544
           },
           "SIMULTANEOUS": {
-            "precision": 0.26134585289514867,
-            "recall": 0.4123456790123457,
+            "p": 0.26134585289514867,
+            "r": 0.4123456790123457,
             "f1": 0.31992337164750956,
             "support": 1620
           },
           "UNKNOWN": {
-            "precision": 0.6666666666666666,
-            "recall": 0.007483629560336763,
+            "p": 0.6666666666666666,
+            "r": 0.007483629560336763,
             "f1": 0.014801110083256245,
             "support": 2138
           }
@@ -43,28 +43,28 @@
       },
       "excluded": {
         "accuracy": 0.44517041627374376,
-        "f1_macro": 0.4449145125220198,
-        "precision_macro": 0.4091509319271031,
-        "recall_macro": 0.49368954091176315,
-        "f1_micro": 0.4789683981111515,
-        "precision_micro": 0.44481176629334773,
-        "recall_micro": 0.518807050676739,
-        "per_relation": {
+        "f1Micro": 0.4789683981111515,
+        "f1Macro": 0.4449145125220198,
+        "precisionMacro": 0.4091509319271031,
+        "precisionMicro": 0.44481176629334773,
+        "recallMacro": 0.49368954091176315,
+        "recallMicro": 0.518807050676739,
+        "perClassMetrics": {
           "BEFORE": {
-            "precision": 0.48102497567304575,
-            "recall": 0.534992784992785,
+            "p": 0.48102497567304575,
+            "r": 0.534992784992785,
             "f1": 0.5065755764304014,
             "support": 5544
           },
           "AFTER": {
-            "precision": 0.48508196721311475,
-            "recall": 0.5337301587301587,
+            "p": 0.48508196721311475,
+            "r": 0.5337301587301587,
             "f1": 0.5082445894881484,
             "support": 5544
           },
           "SIMULTANEOUS": {
-            "precision": 0.26134585289514867,
-            "recall": 0.4123456790123457,
+            "p": 0.26134585289514867,
+            "r": 0.4123456790123457,
             "f1": 0.31992337164750956,
             "support": 1620
           }
@@ -201,7 +201,7 @@
       ]
     },
     "distanceAnalysis": {
-      "pointBiserial": 0.06786061814774515,
+      "pointBiserial": 0.06786061814774516,
       "avgDistCorrect": 385.25283704039947,
       "avgDistIncorrect": 346.4701049748973
     },
@@ -17894,7 +17894,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 84.53640294075012
+        "runningTime": 84.53640294075012,
+        "numEvents": 24,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -45954,7 +45956,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 191.34398913383484
+        "runningTime": 191.34398913383484,
+        "numEvents": 28,
+        "numTimexes": 7
       },
       "view_data": {
         "all_pairs": {
@@ -50813,7 +50817,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 133.6104953289032
+        "runningTime": 133.6104953289032,
+        "numEvents": 11,
+        "numTimexes": 3
       },
       "view_data": {
         "all_pairs": {
@@ -64198,7 +64204,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 115.12504434585571
+        "runningTime": 115.12504434585571,
+        "numEvents": 19,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -97221,7 +97229,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 201.1897258758545
+        "runningTime": 201.1897258758545,
+        "numEvents": 32,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -120746,7 +120756,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 249.39594507217407
+        "runningTime": 249.39594507217407,
+        "numEvents": 28,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -141428,7 +141440,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 133.79313039779663
+        "runningTime": 133.79313039779663,
+        "numEvents": 21,
+        "numTimexes": 9
       },
       "view_data": {
         "all_pairs": {
@@ -166407,7 +166421,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 127.49028468132019
+        "runningTime": 127.49028468132019,
+        "numEvents": 29,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -178730,7 +178746,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 71.81590819358826
+        "runningTime": 71.81590819358826,
+        "numEvents": 18,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -194362,7 +194380,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 145.6334843635559
+        "runningTime": 145.6334843635559,
+        "numEvents": 19,
+        "numTimexes": 7
       },
       "view_data": {
         "all_pairs": {
@@ -200559,7 +200579,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 51.93236565589905
+        "runningTime": 51.93236565589905,
+        "numEvents": 12,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -228613,7 +228635,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 259.46172285079956
+        "runningTime": 259.46172285079956,
+        "numEvents": 31,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -259957,7 +259981,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 173.12945127487183
+        "runningTime": 173.12945127487183,
+        "numEvents": 32,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -274435,7 +274461,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 91.10097789764404
+        "runningTime": 91.10097789764404,
+        "numEvents": 19,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -288914,7 +288942,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 92.94171476364136
+        "runningTime": 92.94171476364136,
+        "numEvents": 23,
+        "numTimexes": 2
       },
       "view_data": {
         "all_pairs": {
@@ -301233,7 +301263,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 110.09075284004211
+        "runningTime": 110.09075284004211,
+        "numEvents": 17,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -320594,7 +320626,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 164.21826267242432
+        "runningTime": 164.21826267242432,
+        "numEvents": 26,
+        "numTimexes": 3
       },
       "view_data": {
         "all_pairs": {
@@ -336226,7 +336260,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 132.58600616455078
+        "runningTime": 132.58600616455078,
+        "numEvents": 24,
+        "numTimexes": 2
       },
       "view_data": {
         "all_pairs": {
@@ -354302,7 +354338,9 @@
         "model": "Ministral 3 14B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 106.62123799324036
+        "runningTime": 106.62123799324036,
+        "numEvents": 24,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {

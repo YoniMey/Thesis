@@ -6,7 +6,9 @@ export default function ControlTower({
   selectedExperimentId, 
   onExperimentChange,
   view,
-  onViewChange
+  onViewChange,
+  metricsVariant,
+  onMetricsVariantChange
 }) {
   const currentExp = experiments.find(e => e.id === selectedExperimentId) || experiments[0];
 
@@ -51,6 +53,19 @@ export default function ControlTower({
               >
                   Comparison
               </button>
+        </div>
+
+        {/* Metrics Variant Switcher */}
+        <div className="flex items-center gap-2 bg-secondary/50 rounded-lg p-1 px-2 border border-border">
+            <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Metrics:</span>
+            <select 
+                className="bg-transparent text-sm font-medium cursor-pointer focus:outline-none text-foreground"
+                value={metricsVariant}
+                onChange={(e) => onMetricsVariantChange(e.target.value)}
+            >
+                <option value="included">Included</option>
+                <option value="excluded">Excluded</option>
+            </select>
         </div>
 
         <div className="flex flex-col items-end text-sm text-muted-foreground border-l pl-4">

@@ -8,46 +8,46 @@
     "variants": {
       "included": {
         "accuracy": 0.5264044186986394,
-        "f1_macro": 0.3310754165532469,
-        "precision_macro": 0.3625561974835187,
-        "recall_macro": 0.35554814575106836,
-        "f1_micro": 0.5264044186986394,
-        "precision_micro": 0.5264044186986394,
-        "recall_micro": 0.5264044186986394,
-        "per_relation": {
+        "f1Micro": 0.5264044186986394,
+        "f1Macro": 0.3310754165532469,
+        "precisionMacro": 0.3625561974835187,
+        "precisionMicro": 0.5264044186986394,
+        "recallMacro": 0.35554814575106836,
+        "recallMicro": 0.5264044186986394,
+        "perClassMetrics": {
           "BEFORE": {
-            "precision": 0.6178388859509959,
-            "recall": 0.7118196588139724,
+            "p": 0.6178388859509959,
+            "r": 0.7118196588139724,
             "f1": 0.6615079739548929,
             "support": 4924
           },
           "AFTER": {
-            "precision": 0.6166049709148599,
-            "recall": 0.7130044843049327,
+            "p": 0.6166049709148599,
+            "r": 0.7130044843049327,
             "f1": 0.6613101427356083,
             "support": 4906
           },
           "INCLUDES": {
-            "precision": 0.22872340425531915,
-            "recall": 0.15070093457943926,
+            "p": 0.22872340425531915,
+            "r": 0.15070093457943926,
             "f1": 0.18169014084507043,
             "support": 856
           },
           "IS_INCLUDED": {
-            "precision": 0.22872340425531915,
-            "recall": 0.15070093457943926,
+            "p": 0.22872340425531915,
+            "r": 0.15070093457943926,
             "f1": 0.18169014084507043,
             "support": 856
           },
           "SIMULTANEOUS": {
-            "precision": 0.233446519524618,
-            "recall": 0.4050073637702504,
+            "p": 0.233446519524618,
+            "r": 0.4050073637702504,
             "f1": 0.29617662897145935,
             "support": 1358
           },
           "UNKNOWN": {
-            "precision": 0.25,
-            "recall": 0.0020554984583761563,
+            "p": 0.25,
+            "r": 0.0020554984583761563,
             "f1": 0.004077471967380225,
             "support": 1946
           }
@@ -55,40 +55,40 @@
       },
       "excluded": {
         "accuracy": 0.5264044186986394,
-        "f1_macro": 0.39647500547042025,
-        "precision_macro": 0.38506743698022244,
-        "recall_macro": 0.4262466752096068,
-        "f1_micro": 0.5633609808871258,
-        "precision_micro": 0.5267026298044505,
-        "recall_micro": 0.6055038759689922,
-        "per_relation": {
+        "f1Micro": 0.5633609808871258,
+        "f1Macro": 0.39647500547042025,
+        "precisionMacro": 0.38506743698022244,
+        "precisionMicro": 0.5267026298044505,
+        "recallMacro": 0.4262466752096068,
+        "recallMicro": 0.6055038759689922,
+        "perClassMetrics": {
           "BEFORE": {
-            "precision": 0.6178388859509959,
-            "recall": 0.7118196588139724,
+            "p": 0.6178388859509959,
+            "r": 0.7118196588139724,
             "f1": 0.6615079739548929,
             "support": 4924
           },
           "AFTER": {
-            "precision": 0.6166049709148599,
-            "recall": 0.7130044843049327,
+            "p": 0.6166049709148599,
+            "r": 0.7130044843049327,
             "f1": 0.6613101427356083,
             "support": 4906
           },
           "INCLUDES": {
-            "precision": 0.22872340425531915,
-            "recall": 0.15070093457943926,
+            "p": 0.22872340425531915,
+            "r": 0.15070093457943926,
             "f1": 0.18169014084507043,
             "support": 856
           },
           "IS_INCLUDED": {
-            "precision": 0.22872340425531915,
-            "recall": 0.15070093457943926,
+            "p": 0.22872340425531915,
+            "r": 0.15070093457943926,
             "f1": 0.18169014084507043,
             "support": 856
           },
           "SIMULTANEOUS": {
-            "precision": 0.233446519524618,
-            "recall": 0.4050073637702504,
+            "p": 0.233446519524618,
+            "r": 0.4050073637702504,
             "f1": 0.29617662897145935,
             "support": 1358
           }
@@ -299,7 +299,7 @@
       ]
     },
     "distanceAnalysis": {
-      "pointBiserial": 0.10804495667171703,
+      "pointBiserial": 0.10804495667171705,
       "avgDistCorrect": 393.2056301983365,
       "avgDistIncorrect": 332.0584810796507
     },
@@ -18059,7 +18059,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 122.95831894874573
+        "runningTime": 122.95831894874573,
+        "numEvents": 24,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -46433,7 +46435,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 200.54288148880005
+        "runningTime": 200.54288148880005,
+        "numEvents": 28,
+        "numTimexes": 7
       },
       "view_data": {
         "all_pairs": {
@@ -51587,7 +51591,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 32.58809304237366
+        "runningTime": 32.58809304237366,
+        "numEvents": 11,
+        "numTimexes": 3
       },
       "view_data": {
         "all_pairs": {
@@ -65077,7 +65083,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 71.52356147766113
+        "runningTime": 71.52356147766113,
+        "numEvents": 19,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -98406,7 +98414,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 156.11097955703735
+        "runningTime": 156.11097955703735,
+        "numEvents": 32,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -122209,7 +122219,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 107.74643278121948
+        "runningTime": 107.74643278121948,
+        "numEvents": 28,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -143190,7 +143202,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 103.41921544075012
+        "runningTime": 103.41921544075012,
+        "numEvents": 21,
+        "numTimexes": 9
       },
       "view_data": {
         "all_pairs": {
@@ -168458,7 +168472,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 97.38322734832764
+        "runningTime": 97.38322734832764,
+        "numEvents": 29,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -181072,7 +181088,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 67.66128158569336
+        "runningTime": 67.66128158569336,
+        "numEvents": 18,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -197004,7 +197022,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 103.01293921470642
+        "runningTime": 103.01293921470642,
+        "numEvents": 19,
+        "numTimexes": 7
       },
       "view_data": {
         "all_pairs": {
@@ -203494,7 +203514,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 36.15580916404724
+        "runningTime": 36.15580916404724,
+        "numEvents": 12,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -231854,7 +231876,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 208.32281255722046
+        "runningTime": 208.32281255722046,
+        "numEvents": 31,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -263469,7 +263493,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 284.35665249824524
+        "runningTime": 284.35665249824524,
+        "numEvents": 32,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -278254,7 +278280,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 114.6433732509613
+        "runningTime": 114.6433732509613,
+        "numEvents": 19,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -293021,7 +293049,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 25.02203130722046
+        "runningTime": 25.02203130722046,
+        "numEvents": 23,
+        "numTimexes": 2
       },
       "view_data": {
         "all_pairs": {
@@ -305442,7 +305472,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 50.62074565887451
+        "runningTime": 50.62074565887451,
+        "numEvents": 17,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -325101,7 +325133,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 73.08828639984131
+        "runningTime": 73.08828639984131,
+        "numEvents": 26,
+        "numTimexes": 3
       },
       "view_data": {
         "all_pairs": {
@@ -341022,7 +341056,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 77.10587358474731
+        "runningTime": 77.10587358474731,
+        "numEvents": 24,
+        "numTimexes": 2
       },
       "view_data": {
         "all_pairs": {
@@ -359398,7 +359434,9 @@
         "model": "GPT OSS 120B",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 119.42168641090393
+        "runningTime": 119.42168641090393,
+        "numEvents": 24,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {

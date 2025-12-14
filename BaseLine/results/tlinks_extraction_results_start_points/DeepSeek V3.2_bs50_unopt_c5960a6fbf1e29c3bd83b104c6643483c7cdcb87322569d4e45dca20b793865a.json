@@ -8,34 +8,34 @@
     "variants": {
       "included": {
         "accuracy": 0.6107368988279671,
-        "f1_macro": 0.4550286322543713,
-        "precision_macro": 0.47603595708295904,
-        "recall_macro": 0.4812309763334865,
-        "f1_micro": 0.6107368988279671,
-        "precision_micro": 0.6107368988279671,
-        "recall_micro": 0.6107368988279671,
-        "per_relation": {
+        "f1Micro": 0.6107368988279671,
+        "f1Macro": 0.4550286322543713,
+        "precisionMacro": 0.47603595708295904,
+        "precisionMicro": 0.6107368988279671,
+        "recallMacro": 0.4812309763334865,
+        "recallMicro": 0.6107368988279671,
+        "perClassMetrics": {
           "BEFORE": {
-            "precision": 0.626486325802616,
-            "recall": 0.7602813852813853,
+            "p": 0.626486325802616,
+            "r": 0.7602813852813853,
             "f1": 0.6869295958279009,
             "support": 5544
           },
           "AFTER": {
-            "precision": 0.6314518563235738,
-            "recall": 0.7546897546897547,
+            "p": 0.6314518563235738,
+            "r": 0.7546897546897547,
             "f1": 0.6875924404272802,
             "support": 5544
           },
           "SIMULTANEOUS": {
-            "precision": 0.46438746438746437,
-            "recall": 0.4024691358024691,
+            "p": 0.46438746438746437,
+            "r": 0.4024691358024691,
             "f1": 0.4312169312169312,
             "support": 1620
           },
           "UNKNOWN": {
-            "precision": 0.18181818181818182,
-            "recall": 0.007483629560336763,
+            "p": 0.18181818181818182,
+            "r": 0.007483629560336763,
             "f1": 0.014375561545372867,
             "support": 2138
           }
@@ -43,28 +43,28 @@
       },
       "excluded": {
         "accuracy": 0.6107368988279671,
-        "f1_macro": 0.6019129891573708,
-        "precision_macro": 0.5741085488378848,
-        "recall_macro": 0.6391467585912031,
-        "f1_micro": 0.6590693948882255,
-        "precision_micro": 0.6132944843474726,
-        "recall_micro": 0.7122285174693107,
-        "per_relation": {
+        "f1Micro": 0.6590693948882255,
+        "f1Macro": 0.6019129891573708,
+        "precisionMacro": 0.5741085488378848,
+        "precisionMicro": 0.6132944843474726,
+        "recallMacro": 0.6391467585912031,
+        "recallMicro": 0.7122285174693107,
+        "perClassMetrics": {
           "BEFORE": {
-            "precision": 0.626486325802616,
-            "recall": 0.7602813852813853,
+            "p": 0.626486325802616,
+            "r": 0.7602813852813853,
             "f1": 0.6869295958279009,
             "support": 5544
           },
           "AFTER": {
-            "precision": 0.6314518563235738,
-            "recall": 0.7546897546897547,
+            "p": 0.6314518563235738,
+            "r": 0.7546897546897547,
             "f1": 0.6875924404272802,
             "support": 5544
           },
           "SIMULTANEOUS": {
-            "precision": 0.46438746438746437,
-            "recall": 0.4024691358024691,
+            "p": 0.46438746438746437,
+            "r": 0.4024691358024691,
             "f1": 0.4312169312169312,
             "support": 1620
           }
@@ -17882,7 +17882,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 81.09927725791931
+        "runningTime": 81.09927725791931,
+        "numEvents": 24,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -45932,7 +45934,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 148.3096296787262
+        "runningTime": 148.3096296787262,
+        "numEvents": 28,
+        "numTimexes": 7
       },
       "view_data": {
         "all_pairs": {
@@ -50784,7 +50788,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 42.290711879730225
+        "runningTime": 42.290711879730225,
+        "numEvents": 11,
+        "numTimexes": 3
       },
       "view_data": {
         "all_pairs": {
@@ -64024,7 +64030,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 84.5698356628418
+        "runningTime": 84.5698356628418,
+        "numEvents": 19,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -97076,7 +97084,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 384.65420293807983
+        "runningTime": 384.65420293807983,
+        "numEvents": 32,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -120574,7 +120584,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 214.8092544078827
+        "runningTime": 214.8092544078827,
+        "numEvents": 28,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -141265,7 +141277,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 103.21748948097229
+        "runningTime": 103.21748948097229,
+        "numEvents": 21,
+        "numTimexes": 9
       },
       "view_data": {
         "all_pairs": {
@@ -166241,7 +166255,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 90.21015954017639
+        "runningTime": 90.21015954017639,
+        "numEvents": 29,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -178569,7 +178585,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 89.1168692111969
+        "runningTime": 89.1168692111969,
+        "numEvents": 18,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -194195,7 +194213,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 83.45964765548706
+        "runningTime": 83.45964765548706,
+        "numEvents": 19,
+        "numTimexes": 7
       },
       "view_data": {
         "all_pairs": {
@@ -200392,7 +200412,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 54.47976756095886
+        "runningTime": 54.47976756095886,
+        "numEvents": 12,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -228439,7 +228461,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 161.669105052948
+        "runningTime": 161.669105052948,
+        "numEvents": 31,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -259750,7 +259774,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 297.3882772922516
+        "runningTime": 297.3882772922516,
+        "numEvents": 32,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -274226,7 +274252,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 79.35957741737366
+        "runningTime": 79.35957741737366,
+        "numEvents": 19,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -288702,7 +288730,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 155.06787967681885
+        "runningTime": 155.06787967681885,
+        "numEvents": 23,
+        "numTimexes": 2
       },
       "view_data": {
         "all_pairs": {
@@ -301008,7 +301038,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 158.35971188545227
+        "runningTime": 158.35971188545227,
+        "numEvents": 17,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -320228,7 +320260,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 78.93971562385559
+        "runningTime": 78.93971562385559,
+        "numEvents": 26,
+        "numTimexes": 3
       },
       "view_data": {
         "all_pairs": {
@@ -335849,7 +335883,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 104.14381170272827
+        "runningTime": 104.14381170272827,
+        "numEvents": 24,
+        "numTimexes": 2
       },
       "view_data": {
         "all_pairs": {
@@ -353906,7 +353942,9 @@
         "model": "DeepSeek V3.2",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 72.61689043045044
+        "runningTime": 72.61689043045044,
+        "numEvents": 24,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {

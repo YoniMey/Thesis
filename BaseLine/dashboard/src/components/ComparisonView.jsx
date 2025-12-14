@@ -3,6 +3,7 @@ import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer 
 } from 'recharts';
 import { ArrowLeft, ChevronDown, ChevronRight } from 'lucide-react';
+import { getMetrics } from '../lib/metrics';
 
 // Helper to calculate consistency metrics for a set of experiments
 const computeConsistency = (experiments) => {
@@ -208,7 +209,7 @@ function DocumentGroup({ docName, pairs, experiments, totalDocPairs, textContent
     );
 }
 
-export default function ComparisonView({ experiments }) {
+export default function ComparisonView({ experiments, metricsVariant }) {
   // State for Deep Dive
   // We need to track which group (Standard/StartPoint) and which bucket (correct count) is selected
   const [drillDownState, setDrillDownState] = useState(null); // { type: 'standard'|'startPoint', count: number }
@@ -241,9 +242,9 @@ export default function ComparisonView({ experiments }) {
 
   // Prepare main table data (all combined)
   const data = useMemo(() => experiments.map(exp => {
-      const gm = exp.globalMetrics;
-      const topK = gm.topKMetrics || {};
-      const dist = gm.distanceAnalysis || {};
+      const gm = getMetrics(exp.globalMetrics, metricsVariant);
+      const topK = exp.globalMetrics.topKMetrics || {};
+      const dist = exp.globalMetrics.distanceAnalysis || {};
       return {
           id: exp.id,
           name: `${exp.modelName} (${exp.mode}, BS:${exp.batchSize}, ${exp.isOptimized ? 'Opt' : 'Unopt'})`,
@@ -257,12 +258,12 @@ export default function ComparisonView({ experiments }) {
           recallMacro: gm.recallMacro,
           accuracyAt2: topK.accuracy || 0,
           f1MacroAt2: topK.f1Macro || 0,
-          totalDocs: gm.totalDocs,
-          totalTime: gm.totalTime,
-          totalLLMCalls: gm.totalLLMCalls,
+          totalDocs: exp.globalMetrics.totalDocs,
+          totalTime: exp.globalMetrics.totalTime,
+          totalLLMCalls: exp.globalMetrics.totalLLMCalls,
           pointBiserial: dist.pointBiserial || 0,
       };
-  }).sort((a, b) => b.f1Macro - a.f1Macro), [experiments]);
+  }).sort((a, b) => b.f1Macro - a.f1Macro), [experiments, metricsVariant]);
 
 
   // --- Drill Down View ---

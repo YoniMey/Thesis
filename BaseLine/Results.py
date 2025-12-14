@@ -2,7 +2,7 @@ from typing import List, Tuple, Dict, Literal
 import hashlib
 from Document import Document, Entity, TLink
 import numpy as np
-from entities import TLink, EventInstance
+from entities import TLink, EventInstance, Event, Timex
 from temporal_relations import Relations, all_relations, get_separate_relations, RELATION_STRING_TO_ENUM
 import matplotlib.pyplot as plt
 import seaborn as sns
@@ -243,6 +243,16 @@ def aggregate_confusion_matrices(doc_results: list['DocumentResult'], top_k: int
 
     return aggregated
 
+def _format_per_relation_metrics(per_relation_metrics: Dict) -> Dict:
+    per_relation = {}
+    for rel, m in per_relation_metrics.items():
+        per_relation[rel.name] = {
+            "p": m['precision'],
+            "r": m['recall'],
+            "f1": m['f1'],
+            "support": m['support']
+        }
+    return per_relation
 class DocumentResult:
     def __init__(self, doc: Document, model: str, batch_size: int, optimized_path: str = None, save_dir_path: str = None, start_point: bool = False, metrics_mode: Literal["sklearn", "matrix"] = "sklearn"):
         self.id: str = f"{model}_bs{batch_size}_{'opt' if optimized_path else 'unopt'}_{doc.name}"
@@ -258,6 +268,10 @@ class DocumentResult:
         self.gold_tlinks: List[TLink] = doc.tlink_closure.get_tlinks(relation_mode="all")
         self.predicted_tlinks: List[TLink] = list()
         self.running_time: float = 0.0
+        
+        # Count entity types
+        self.num_events: int = sum(1 for e in self.all_entities if isinstance(e, Event))
+        self.num_timexes: int = sum(1 for e in self.all_entities if isinstance(e, Timex))
 
         self.confusion_matrix: Dict[str, Dict[str, int]] = dict() 
         self.accuracy: float = 0.0 
@@ -314,12 +328,30 @@ class DocumentResult:
             
             self.pair_response_map[pair] = response_to_idx[response]
 
-    def set_direct_predictions(self, direct_predictions: Dict[str, Tuple[Entity, Entity, Relations]]):
-        self.direct_predictions = [TLink(tlink[0], tlink[1], tlink[2]) for tlink in direct_predictions.values()]
-    def set_corrected_tlinks(self, corrected_tlinks: Dict[str, Tuple[Entity, Entity, Relations]]):
-        self.corrected_tlinks = [TLink(tlink[0], tlink[1], tlink[2]) for tlink in corrected_tlinks.values()]
-    def set_inferred_tlinks(self, inferred_tlinks: Dict[str, Tuple[Entity, Entity, Relations]]):
-        self.inferred_tlinks = [TLink(tlink[0], tlink[1], tlink[2]) for tlink in inferred_tlinks.values()]
+    def set_direct_predictions(self, direct_predictions: Dict[str, TLink]):
+        links = []
+        for tlink in direct_predictions.values():
+            if isinstance(tlink, TLink):
+                links.append(tlink)
+            elif isinstance(tlink, tuple) and len(tlink) >= 3:
+                links.append(TLink(*tlink[:3], explanation=tlink[3] if len(tlink) > 3 else None, confidence_score=tlink[4] if len(tlink) > 4 else None))
+        self.direct_predictions = links
+    def set_corrected_tlinks(self, corrected_tlinks: Dict[str, TLink]):
+        links = []
+        for tlink in corrected_tlinks.values():
+            if isinstance(tlink, TLink):
+                links.append(tlink)
+            elif isinstance(tlink, tuple) and len(tlink) >= 3:
+                links.append(TLink(*tlink[:3], explanation=tlink[3] if len(tlink) > 3 else None, confidence_score=tlink[4] if len(tlink) > 4 else None))
+        self.corrected_tlinks = links
+    def set_inferred_tlinks(self, inferred_tlinks: Dict[str, TLink]):
+        links = []
+        for tlink in inferred_tlinks.values():
+            if isinstance(tlink, TLink):
+                links.append(tlink)
+            elif isinstance(tlink, tuple) and len(tlink) >= 3:
+                links.append(TLink(*tlink[:3], explanation=tlink[3] if len(tlink) > 3 else None, confidence_score=tlink[4] if len(tlink) > 4 else None))
+        self.inferred_tlinks = links
 
 
     
@@ -370,17 +402,6 @@ class DocumentResult:
         self.recall_micro = metrics['recall_micro']
         self.per_relation_metrics = metrics['per_relation']
 
-    def _format_per_relation_metrics(self, per_relation_metrics: Dict) -> Dict:
-        per_relation = {}
-        for rel, m in per_relation_metrics.items():
-            per_relation[rel.name] = {
-                "p": m['precision'],
-                "r": m['recall'],
-                "f1": m['f1'],
-                "support": m['support']
-            }
-        return per_relation
-
     def _compute_subset_data(self, subset_tlinks: List[TLink]) -> Dict:
         subset_data = dict()
         subset_data['confusion_matrix'] = compute_confusion_matrix(subset_tlinks, self.gold_tlinks, subset=True, start_point=self.start_point)
@@ -410,7 +431,7 @@ class DocumentResult:
                     'precision_macro': metrics_included['precision_macro'],
                     'recall_macro': metrics_included['recall_macro']
                 },
-                'per_relation_metrics': self._format_per_relation_metrics(metrics_included.get('per_relation', {}))
+                'per_relation_metrics': _format_per_relation_metrics(metrics_included.get('per_relation', {}))
             },
             'excluded': {
                 'metrics': {
@@ -422,13 +443,13 @@ class DocumentResult:
                     'precision_macro': metrics_excluded['precision_macro'],
                     'recall_macro': metrics_excluded['recall_macro']
                 },
-                'per_relation_metrics': self._format_per_relation_metrics(metrics_excluded.get('per_relation', {}))
+                'per_relation_metrics': _format_per_relation_metrics(metrics_excluded.get('per_relation', {}))
             }
         }
         
         # Legacy structure for view_data logic (default to included)
         subset_data['metrics'] = metrics_included
-        subset_data['per_relation_metrics'] = self._format_per_relation_metrics(metrics_included.get('per_relation', {}))
+        subset_data['per_relation_metrics'] = _format_per_relation_metrics(metrics_included.get('per_relation', {}))
         
         return subset_data
 
@@ -442,6 +463,8 @@ class DocumentResult:
         self._compute_confusion_matrix()
         self._compute_metrics()
         self._compute_view_data()
+        self.num_events: int = sum(1 for e in self.all_entities if isinstance(e, Event))
+        self.num_timexes: int = sum(1 for e in self.all_entities if isinstance(e, Timex))
 
     def save_result_object(self):
         if self.save_dir_path is None:
@@ -457,7 +480,7 @@ class DocumentResult:
             for v_name, v_data in variants.items():
                 formatted[v_name] = {k: v for k, v in v_data.items() if k != "per_relation"}
                 per_rel = v_data.get("per_relation", {}) if isinstance(v_data, dict) else {}
-                formatted[v_name]["per_relation"] = self._format_per_relation_metrics(per_rel)
+                formatted[v_name]["per_relation"] = _format_per_relation_metrics(per_rel)
             return formatted
 
         # Helper to find relation
@@ -478,17 +501,34 @@ class DocumentResult:
                 groups.append("corrected_tlinks")
             return groups
 
+        # Create lookup maps for speed and access to full TLink objects
+        gold_map = {(tl.source, tl.target): tl for tl in self.gold_tlinks}
+        pred_map = {(tl.source, tl.target): tl for tl in self.predicted_tlinks}
+        corrected_map = {(tl.source, tl.target): tl for tl in self.corrected_tlinks} if self.corrected_tlinks else {}
+        direct_map = {(tl.source, tl.target): tl for tl in self.direct_predictions} if self.direct_predictions else {}
+
         # Construct unified pairs list
         pairs_data = []
         for i, (e1, e2) in enumerate(self.all_pairs):
-            gold_rel = find_relation(e1, e2, self.gold_tlinks)
-            pred_rel = find_relation(e1, e2, self.predicted_tlinks)
-            corrected_rel = find_relation(e1, e2, self.corrected_tlinks) if self.corrected_tlinks else None
-            direct_rel = find_relation(e1, e2, self.direct_predictions) if self.direct_predictions else None
+            gold_tlink = gold_map.get((e1, e2))
+            pred_tlink = pred_map.get((e1, e2))
+            corrected_tlink = corrected_map.get((e1, e2))
+            direct_tlink = direct_map.get((e1, e2))
+
+            gold_rel = gold_tlink.relation.name if gold_tlink else "NONE"
+            pred_rel = pred_tlink.relation.name if pred_tlink else "NONE"
+            corrected_rel = corrected_tlink.relation.name if corrected_tlink else None
+            direct_rel = direct_tlink.relation.name if direct_tlink else None
             
             if gold_rel == "NONE":
                 continue
-                
+            
+            # Extract explanation and confidence
+            # Prefer metadata from direct_predictions; fallback to predicted_tlinks
+            source_tlink_for_meta = direct_tlink if direct_tlink else pred_tlink
+            explanation = getattr(source_tlink_for_meta, 'explanation', None)
+            confidence = getattr(source_tlink_for_meta, 'confidence_score', None)
+
             pair_key = (e1.format_str(), e2.format_str())
             response_idx = self.pair_response_map.get(pair_key)
 
@@ -511,7 +551,9 @@ class DocumentResult:
                 "correctedRelation": corrected_rel,
                 "directRelation": direct_rel,
                 "sourceGroups": find_groups(e1, e2),
-                "responseIdx": response_idx
+                "responseIdx": response_idx,
+                "explanation": explanation,
+                "confidenceScore": confidence
             })
         
         all_relations = START_POINT_RELATIONS if self.start_point else ALL_RELATIONS
@@ -530,7 +572,7 @@ class DocumentResult:
             "precisionMicro": self.precision_micro,
             "recallMicro": self.recall_micro,
             "recallMacro": self.recall_macro,
-            "perClassMetrics": self._format_per_relation_metrics(self.per_relation_metrics)
+            "perClassMetrics": _format_per_relation_metrics(self.per_relation_metrics)
         }
 
         # Run Data
@@ -596,7 +638,9 @@ class DocumentResult:
                 "model": self.model,
                 "batchSize": self.batch_size,
                 "optimizedPath": self.optimized_path,
-                "runningTime": self.running_time
+                "runningTime": self.running_time,
+                "numEvents": self.num_events,
+                "numTimexes": self.num_timexes
             },
             "view_data": view_data_formatted,
         }
@@ -883,11 +927,23 @@ class ExperimentResults:
             """Convert per_relation keys from enum to string for JSON safety."""
             formatted = {}
             for v_name, v_data in (variants or {}).items():
-                formatted[v_name] = {k: v for k, v in v_data.items() if k != "per_relation"}
-                per_rel = v_data.get("per_relation", {}) if isinstance(v_data, dict) else {}
-                formatted[v_name]["per_relation"] = {
-                    rel.name: m for rel, m in per_rel.items()
+                format_variants = {
+                    "accuracy": v_data.get("accuracy", 0.0),
+                    "f1Micro": v_data.get("f1_micro", 0.0),
+                    "f1Macro": v_data.get("f1_macro", 0.0),
+                    "precisionMacro": v_data.get("precision_macro", 0.0),
+                    "precisionMicro": v_data.get("precision_micro", 0.0),
+                    "recallMacro": v_data.get("recall_macro", 0.0),
+                    "recallMicro": v_data.get("recall_micro", 0.0),
+                    "perClassMetrics": _format_per_relation_metrics(v_data.get("per_relation", {}))
                 }
+                formatted[v_name] = format_variants
+            
+                # formatted[v_name] = {k: v for k, v in v_data.items() if k != "per_relation"}
+                # per_rel = v_data.get("per_relation", {}) if isinstance(v_data, dict) else {}
+                # formatted[v_name]["per_relation"] = {
+                #     rel.name: m for rel, m in per_rel.items()
+                # }
             return formatted
 
         # Calculate total LLM calls with fallback logic

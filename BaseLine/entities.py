@@ -336,7 +336,9 @@ class TLink:
                  target = None, 
                  relation: Union[temporal_relations.Relations, str] = None, 
                  id: str=None, 
-                 tieval_tlink: tieval.links.TLink=None):
+                 tieval_tlink: tieval.links.TLink=None,
+                 explanation: str = None,
+                 confidence_score: float = None):
         
         # ====== handle tieval_tlink ======
         if tieval_tlink is not None:
@@ -359,6 +361,9 @@ class TLink:
                 self.id = TLink.get_id(source, target, relation)
             else:
                 self.id = id
+        
+        self.explanation = explanation
+        self.confidence_score = confidence_score
 
     def __hash__(self) -> int:
         """

@@ -11,6 +11,7 @@ function App() {
   const [selectedExperimentId, setSelectedExperimentId] = useState(null);
   const [selectedDocId, setSelectedDocId] = useState(null);
   const [view, setView] = useState('dashboard'); // 'dashboard' | 'document' | 'comparison'
+  const [metricsVariant, setMetricsVariant] = useState('included'); // 'included' | 'excluded'
 
   // Load Data (simulating API fetch or just local load)
   useEffect(() => {
@@ -52,17 +53,25 @@ function App() {
         onExperimentChange={setSelectedExperimentId}
         view={view}
         onViewChange={handleViewChange}
+        metricsVariant={metricsVariant}
+        onMetricsVariantChange={setMetricsVariant}
       />
 
       <main className="flex-1 p-6 max-w-[1600px] mx-auto w-full">
         {view === 'comparison' ? (
-            <ComparisonView experiments={experiments} />
+            <ComparisonView 
+              experiments={experiments} 
+              metricsVariant={metricsVariant}
+            />
         ) : view === 'dashboard' ? (
           <div className="space-y-8 animate-in fade-in duration-500">
             {/* Global Analytics Section */}
             <section>
                <h2 className="text-2xl font-bold mb-6 text-primary/80">Global Performance</h2>
-               <GlobalMetrics experiment={activeExperiment} />
+               <GlobalMetrics 
+                 experiment={activeExperiment} 
+                 metricsVariant={metricsVariant}
+               />
             </section>
 
             {/* Document List Section */}
@@ -71,6 +80,7 @@ function App() {
                   documents={activeExperiment.documents} 
                   onSelectDoc={handleSelectDoc}
                   mode={activeExperiment.mode}
+                  metricsVariant={metricsVariant}
                />
             </section>
           </div>
@@ -79,6 +89,7 @@ function App() {
              <DocumentView 
                 doc={activeExperiment.documents.find(d => d.id === selectedDocId)}
                 onBack={handleBackToDashboard}
+                metricsVariant={metricsVariant}
              />
           </div>
         )}

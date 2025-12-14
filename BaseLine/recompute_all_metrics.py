@@ -78,7 +78,7 @@ def process_pickle(pkl_path, mode):
                 doc_res.precision_micro = 0.0
             if not hasattr(doc_res, 'recall_micro'):
                 doc_res.recall_micro = 0.0
-            doc_res.compute_all()
+
             
             if not hasattr(doc_res, 'top_k_confusion_matrix'):
                 doc_res.top_k_confusion_matrix = {}
@@ -87,6 +87,9 @@ def process_pickle(pkl_path, mode):
             if not hasattr(doc_res, 'unique_responses'):
                 doc_res.unique_responses = []
                 doc_res.pair_response_map = {}
+
+            doc_res.compute_all()
+            
             
             # Migrate responses if we have predictions_responses but unique_responses is empty
             if not doc_res.unique_responses:
@@ -105,6 +108,7 @@ def process_pickle(pkl_path, mode):
             res.precision_micro = 0.0
         if not hasattr(res, 'recall_micro'):
             res.recall_micro = 0.0
+        
 
         # Initialize new correlation and distance metrics
         if not hasattr(res, 'point_biserial'):

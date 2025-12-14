@@ -108,7 +108,7 @@ class BatchStartPointClassificationSignature(dspy.Signature):
     )
     
     temporal_relationships: str = dspy.OutputField(
-        desc="""Step 2: Based on your timeline analysis, provide start-point relationships in JSON Lines format.
+        desc="""Step 2: Based on your timeline analysis, provide start-point relationships in JSON Lines format for each pair in the list add short explanation of why you chose this relationship and confidence score between 0 and 100.
         
         For each relationship, explain the reasoning strictly based on the starting time of the events.
 
@@ -116,13 +116,13 @@ class BatchStartPointClassificationSignature(dspy.Signature):
         - BEFORE (Source starts before Target starts)
         - AFTER (Source starts after Target starts)
         - SIMULTANEOUS (Source and Target start at the same time)
-        - UNKNOWN (It is impossible to determine the order of start points)
+        - UNKNOWN (It is impossible or not clear to determine the order of start points)
 
         Requirements:
         - Classify the start-point relationship for each pair in the list.
         - Use exact entity text and IDs from the provided pairs.
         - Use the following format:
-        {"source_entity": source_entity, "target_entity": target_entity, "explanation": explanation, "relationship_type": relationship_type}
+        {"source_entity": source_entity, "target_entity": target_entity, "explanation": explanation, "relationship_type": relationship_type, "confidence_score": confidence_score}
         ...
         """
     )
@@ -310,14 +310,18 @@ class IterativeTLinkExtractor(dspy.Module):
                 # Process the parsed results
                 for (ent1, ent2) in batch_to_predict:
                     string_key = f"({ent1.format_str()}, {ent2.format_str()})"
-                    relation = parsed_results.get(string_key)
-                    if relation:
+                    result_data = parsed_results.get(string_key)
+                    if result_data:
+                        relation = result_data.get('relationship_type')
+                        explanation = result_data.get('explanation')
+                        confidence_score = result_data.get('confidence_score')
+                        
                         relations_map = RELATION_STRING_TO_ENUM if not self.start_point else RELATION_STRING_TO_ENUM_START_POINT
                         if relation not in relations_map:
                             print(f"Warning: Invalid relation found for {string_key}: {relation}")
                             break
                         enum_relation = relations_map[relation]
-                        tlink = TLink(ent1, ent2, enum_relation)
+                        tlink = TLink(ent1, ent2, enum_relation, explanation=explanation, confidence_score=confidence_score)
                         batch_predicted_tlinks.append(tlink)
                     else:
                         print(f"Warning: No relation found for {string_key}")
@@ -325,7 +329,8 @@ class IterativeTLinkExtractor(dspy.Module):
             full_llm_response = self._get_full_llm_response()
             for tlink in batch_predicted_tlinks:
                 predictions_responses[(tlink.source.format_str(), tlink.target.format_str())] = full_llm_response
-                direct_predictions[(tlink.source.format_str(), tlink.target.format_str())] = (tlink.source, tlink.target, Relations(tlink.relation))
+                # store full TLink to preserve explanation/confidence metadata
+                direct_predictions[(tlink.source.format_str(), tlink.target.format_str())] = tlink
             tlinks_closure.reset_contradiction(mode="before")
             tlinks_closure.update_tlinks(batch_predicted_tlinks, mode="add", skip_contradiction=True)
             tlinks_closure.reset_contradiction(mode="after")
@@ -356,7 +361,7 @@ class IterativeTLinkExtractor(dspy.Module):
                 tlinks_closure.update_tlinks(corrected_tlinks, mode="contradiction_correction", skip_contradiction=True)
                 tlinks_closure.reset_contradiction(mode="after", known_tlinks=corrected_tlinks)
                 for tlink in corrected_tlinks:
-                    all_corrected_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = (tlink.source, tlink.target, Relations(tlink.relation))
+                    all_corrected_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = tlink
             overall_contradiction_counter += contradiction_counter
             batch_end_time = time.time()
             batch_time = batch_end_time - batch_start_time
@@ -366,7 +371,7 @@ class IterativeTLinkExtractor(dspy.Module):
         
         for tlink in tlinks_closure.all_tlinks.values():
             if (tlink.source.format_str(), tlink.target.format_str()) not in direct_predictions:
-                inferred_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = (tlink.source, tlink.target, Relations(tlink.relation))
+                inferred_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = tlink
                
         running_end_time = time.time()
 
@@ -447,7 +452,8 @@ class IterativeTLinkExtractor(dspy.Module):
         for obj in json_objects:
             try:
                 json_line = json.loads(obj)
-                parsed_results[f"({json_line['source_entity']}, {json_line['target_entity']})"] = json_line['relationship_type']
+                # Store the entire object, not just relationship_type
+                parsed_results[f"({json_line['source_entity']}, {json_line['target_entity']})"] = json_line
             except json.JSONDecodeError:
                 print(f"Warning: Failed to parse JSON object: {obj}")
                 continue
@@ -520,7 +526,10 @@ class BatchTLinkPredictor(dspy.Module):
                 for (ent1, ent2) in copy_pairs_to_predict:
                     string_key = f"({ent1.format_str()}, {ent2.format_str()})"
                     if string_key in parsed_results:
-                        relation_str = parsed_results[string_key]
+                        result_data = parsed_results[string_key]
+                        relation_str = result_data.get('relationship_type')
+                        explanation = result_data.get('explanation')
+                        confidence_score = result_data.get('confidence_score')
                     else:
                         print(f"Warning: No relation found for {string_key}")
                         unpredicted_pairs.append((ent1, ent2))
@@ -528,7 +537,7 @@ class BatchTLinkPredictor(dspy.Module):
                         break
                     
                     # Validate relation
-                    relations_map = RELATION_STRING_TO_ENUM if not self.start_point else START_POINT_RELATION_STRING_TO_ENUM
+                    relations_map = RELATION_STRING_TO_ENUM if not self.start_point else RELATION_STRING_TO_ENUM_START_POINT
                     if relation_str not in relations_map:
                         print(f"Warning: Invalid relation '{relation_str}' for {string_key}")
                         unpredicted_pairs.append((ent1, ent2))
@@ -536,7 +545,7 @@ class BatchTLinkPredictor(dspy.Module):
                         break
                     
                     relation = relations_map[relation_str]
-                    tlink = TLink(ent1, ent2, relation)
+                    tlink = TLink(ent1, ent2, relation, explanation=explanation, confidence_score=confidence_score)
                     predicted_tlinks.append(tlink)
                     pairs_to_predict.remove((ent1, ent2))
                     predictions_responses[(ent1.format_str(), ent2.format_str())] = self._get_full_llm_response()
@@ -581,7 +590,8 @@ class BatchTLinkPredictor(dspy.Module):
         for obj in json_objects:
             try:
                 json_line = json.loads(obj)
-                parsed_results[f"({json_line['source_entity']}, {json_line['target_entity']})"] = json_line['relationship_type']
+                # Store the entire object, not just relationship_type
+                parsed_results[f"({json_line['source_entity']}, {json_line['target_entity']})"] = json_line
             except json.JSONDecodeError:
                 print(f"Warning: Failed to parse JSON object: {obj}")
                 continue

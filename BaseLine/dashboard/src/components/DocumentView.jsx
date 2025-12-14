@@ -1,6 +1,7 @@
 import React, { useState, useMemo } from 'react';
-import { ArrowLeft, Check, X, AlertTriangle, RefreshCw, Database, BarChart3, Eye } from 'lucide-react';
+import { ArrowLeft, Check, X, AlertTriangle, RefreshCw, Database, BarChart3, Eye, HelpCircle } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { getMetrics } from '../lib/metrics';
 
 // Color map for entity highlighting
 const ENTITY_COLORS = {
@@ -14,19 +15,20 @@ const HIGHLIGHT_COLORS = {
     target: "bg-purple-200 border-purple-400"
 };
 
-export default function DocumentView({ doc, onBack }) {
+export default function DocumentView({ doc, onBack, metricsVariant }) {
     // 1. Identify mode
     const isPairsMode = doc.mode === 'pairs';
 
     const [activeTab, setActiveTab] = useState(isPairsMode ? 'all_pairs' : 'direct_predictions');
     const [selectedEntityIds, setSelectedEntityIds] = useState(null);
     const [responseModalContent, setResponseModalContent] = useState(null);
+    const [explanationModalContent, setExplanationModalContent] = useState(null);
     const [filterGold, setFilterGold] = useState('ALL');
     const [filterPred, setFilterPred] = useState('ALL');
     const [filterCorrectness, setFilterCorrectness] = useState('ALL');
 
     // Resolve header metrics from base metrics
-    const m = doc.metrics || {};
+    const m = getMetrics(doc.metrics, metricsVariant) || {};
     const getM = (keys) => {
         for (const k of keys) {
             if (m[k] !== undefined) return m[k];
@@ -41,6 +43,12 @@ export default function DocumentView({ doc, onBack }) {
     const f1Micro = getM(['f1Micro', 'micro_f1']);
     const pMicro = getM(['precisionMicro', 'micro_precision']);
     const rMicro = getM(['recallMicro', 'micro_recall']);
+
+    // Calculate Unknown stats
+    const pairs = doc.pairs || [];
+    const totalPairs = pairs.length;
+    const unknownPairs = pairs.filter(p => p.goldRelation === 'UNKNOWN').length;
+    const unknownPct = totalPairs > 0 ? (unknownPairs / totalPairs) * 100 : 0;
 
     // 2. Handle Responses (New Optimized Format vs Old Format)
     const uniqueResponses = doc.run_data.unique_responses;
@@ -165,6 +173,7 @@ export default function DocumentView({ doc, onBack }) {
                         <span className="flex items-center gap-1"><Database className="w-4 h-4 text-cyan-500" /> F1 Mic: {(f1Micro * 100).toFixed(1)}%</span>
                         <span className="flex items-center gap-1"><BarChart3 className="w-4 h-4 text-pink-500" /> P Mic: {(pMicro * 100).toFixed(1)}%</span>
                         <span className="flex items-center gap-1"><BarChart3 className="w-4 h-4 text-teal-500" /> R Mic: {(rMicro * 100).toFixed(1)}%</span>
+                        <span className="flex items-center gap-1" title={`${unknownPairs} / ${totalPairs} pairs`}><HelpCircle className="w-4 h-4 text-orange-500" /> Unk: {unknownPct.toFixed(1)}%</span>
                         {!isPairsMode && (
                             <>
                                 <span className="flex items-center gap-1"><AlertTriangle className="w-4 h-4 text-orange-500" /> Contra: {doc.run_data.contradiction_counter}</span>
@@ -269,6 +278,8 @@ export default function DocumentView({ doc, onBack }) {
                                                 <th className="p-2 text-left pl-4">Entity Pair</th>
                                                 <th className="p-2 text-left">Gold</th>
                                                 <th className="p-2 text-left">Pred</th>
+                                                <th className="p-2 text-left">Confidence</th>
+                                                <th className="p-2 text-left">Explanation</th>
                                                 <th className="p-2 text-center w-10"></th>
                                             </tr>
                                         </thead>
@@ -329,6 +340,29 @@ export default function DocumentView({ doc, onBack }) {
                                                                 {effectivePred}
                                                             </span>
                                                         </td>
+                                                    <td className="p-3">
+                                                        {pair.confidenceScore !== undefined && pair.confidenceScore !== null ? (
+                                                            <span className="text-xs">{Number(pair.confidenceScore).toFixed(1)}</span>
+                                                        ) : (
+                                                            <span className="text-xs text-muted-foreground">—</span>
+                                                        )}
+                                                    </td>
+                                                    <td className="p-3">
+                                                        {pair.explanation ? (
+                                                            <button
+                                                                onClick={(e) => {
+                                                                    e.stopPropagation();
+                                                                    setExplanationModalContent({ title: pairKey, content: pair.explanation });
+                                                                }}
+                                                                className="px-2 py-0.5 text-xs border rounded hover:bg-secondary"
+                                                                title="View explanation"
+                                                            >
+                                                                View
+                                                            </button>
+                                                        ) : (
+                                                            <span className="text-xs text-muted-foreground">—</span>
+                                                        )}
+                                                    </td>
                                                         <td className="p-3 text-center">
                                                             {hasResponse && (
                                                                 <button
@@ -354,7 +388,7 @@ export default function DocumentView({ doc, onBack }) {
                     </div>
 
                     {/* Document Analytics Section (Now at Bottom) */}
-                    <DocumentAnalyticsSection doc={doc} activeTab={activeTab} />
+                    <DocumentAnalyticsSection doc={doc} activeTab={activeTab} metricsVariant={metricsVariant} />
                 </div>
             </div>
 
@@ -368,6 +402,19 @@ export default function DocumentView({ doc, onBack }) {
                         </div>
                         <div className="flex-1 overflow-auto p-4 bg-slate-900 text-slate-200 font-mono text-xs">
                              <pre>{formatRawResponse(responseModalContent.content)}</pre>
+                        </div>
+                    </div>
+                </div>
+            )}
+            {explanationModalContent && (
+                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-8 backdrop-blur-sm" onClick={() => setExplanationModalContent(null)}>
+                    <div className="bg-white rounded-lg shadow-xl w-full max-w-3xl max-h-[70vh] flex flex-col overflow-hidden" onClick={e => e.stopPropagation()}>
+                        <div className="p-4 border-b flex justify-between items-center">
+                            <h3 className="font-bold">Explanation: {explanationModalContent.title}</h3>
+                            <button onClick={() => setExplanationModalContent(null)}><X className="w-5 h-5" /></button>
+                        </div>
+                        <div className="flex-1 overflow-auto p-4 bg-slate-50 text-slate-900 font-mono text-sm whitespace-pre-wrap">
+                            {explanationModalContent.content}
                         </div>
                     </div>
                 </div>
@@ -398,19 +445,21 @@ function formatRawResponse(data) {
 }
 
 // Document Analytics Section Component
-function DocumentAnalyticsSection({ doc, activeTab }) {
+function DocumentAnalyticsSection({ doc, activeTab, metricsVariant }) {
     // Simply retrieve the pre-calculated view data for the current tab
     // Fallback to 'all_pairs' or empty object if missing (safety check)
     const viewData = doc.view_data && doc.view_data[activeTab] 
         ? doc.view_data[activeTab] 
         : (doc.view_data?.['all_pairs'] || {});
 
+    const activeMetrics = getMetrics(viewData, metricsVariant);
+
     // Extract data from the view object
     // Note: Python backend sends 'confusionMatrix' and 'perClassMetrics'
-    const matrix = viewData.confusionMatrix || [];
+    const matrix = activeMetrics.confusionMatrix || viewData.confusionMatrix || [];
     
     // Resolve per-class metrics (base)
-    const perClassData = viewData.perClassMetrics || {};
+    const perClassData = activeMetrics.perClassMetrics || {};
 
     // Normalize metrics shape to avoid NaN/0 display issues
     const normalizePerClass = (m = {}) => {

@@ -1,8 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { 
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer,
   Cell
 } from 'recharts';
+import { getMetrics } from '../lib/metrics';
 
 const HEATMAP_COLORS = [
   '#f7fbff', '#deebf7', '#c6dbef', '#9ecae1', '#6baed6', '#4292c6', '#2171b5', '#08519c', '#08306b'
@@ -14,16 +15,25 @@ const getColor = (val, max) => {
   return HEATMAP_COLORS[index];
 };
 
-export default function GlobalMetrics({ experiment }) {
+export default function GlobalMetrics({ experiment, metricsVariant }) {
   if (!experiment) return null;
 
+  const [sortType, setSortType] = useState('f1'); // 'f1' | 'accuracy' | 'unknown_pct' | 'timex_pct'
+  const [visibleMetrics, setVisibleMetrics] = useState({
+      f1: true,
+      accuracy: true,
+      unknownPct: true,
+      timexPct: true
+  });
+
   const { globalMetrics, documents } = experiment;
+  const activeMetrics = getMetrics(globalMetrics, metricsVariant);
   
-  // Helper to safely get metric from globalMetrics
+  // Helper to safely get metric from activeMetrics
   const getMetric = (key, altKeys = []) => {
-    if (globalMetrics[key] !== undefined) return globalMetrics[key];
+    if (activeMetrics[key] !== undefined) return activeMetrics[key];
     for (const k of altKeys) {
-        if (globalMetrics[k] !== undefined) return globalMetrics[k];
+        if (activeMetrics[k] !== undefined) return activeMetrics[k];
     }
     return 0;
   };
@@ -48,7 +58,7 @@ export default function GlobalMetrics({ experiment }) {
     precisionMicro: getMetric('precisionMicro', ['micro_precision']),
     recallMicro: getMetric('recallMicro', ['micro_recall']),
     perClassMetrics: getMetric('perClassMetrics', ['per_relation']) || {},
-    confusionMatrix: globalMetrics.confusionMatrix || [] 
+    confusionMatrix: activeMetrics.confusionMatrix || globalMetrics.confusionMatrix || [] 
   };
   
   // @2 metrics (if available)
@@ -58,11 +68,39 @@ export default function GlobalMetrics({ experiment }) {
      (topKMetrics.perClassMetrics && Object.keys(topKMetrics.perClassMetrics).length > 0));
   
   // Prepare chart data (Doc-wise F1 and Acc)
-  const chartData = documents.map(doc => ({
-    name: doc.name.replace('.tml', ''),
-    accuracy: doc.metrics.accuracy,
-    f1: doc.metrics.f1Macro,
-  })).sort((a, b) => b.f1 - a.f1); // Sort by F1 descending
+  const chartData = documents.map(doc => {
+    const docM = getMetrics(doc.metrics, metricsVariant);
+    const pairs = doc.pairs || [];
+    const totalPairs = pairs.length;
+    
+    // Calculate UNKNOWN percentage based on gold labels
+    const unknownPairs = pairs.filter(p => p.goldRelation === 'UNKNOWN').length;
+    const unknownPct = totalPairs > 0 ? (unknownPairs / totalPairs) * 100 : 0;
+
+    // Calculate TIMEX percentage from entity counts (if available from metadata)
+    const numEvents = doc.metadata?.numEvents || 0;
+    const numTimexes = doc.metadata?.numTimexes || 0;
+    const totalEntities = numEvents + numTimexes;
+    const timexPct = totalEntities > 0 ? (numTimexes / totalEntities) * 100 : 0;
+
+    return {
+      name: doc.name.replace('.tml', ''),
+      accuracy: docM.accuracy,
+      f1: docM.f1Macro,
+      unknownPct: unknownPct,
+      unknownCount: unknownPairs,
+      timexPct: timexPct,
+      timexCount: numTimexes,
+      totalPairs: totalPairs,
+      totalEntities: totalEntities
+    };
+  }).sort((a, b) => {
+      if (sortType === 'f1') return b.f1 - a.f1;
+      if (sortType === 'accuracy') return b.accuracy - a.accuracy;
+      if (sortType === 'unknown_pct') return b.unknownPct - a.unknownPct;
+      if (sortType === 'timex_pct') return b.timexPct - a.timexPct;
+      return 0;
+  });
 
   // Normalize per-class metrics (handles both {p,r,f1} and {precision,recall,f1})
   const normalizePerClass = (m = {}) => {
@@ -116,6 +154,76 @@ export default function GlobalMetrics({ experiment }) {
       flatMatrix.push({ x: j, y: i, val });
     });
   });
+
+  // Confidence vs correctness (only pairs that have confidenceScore)
+  const confidenceBins = new Map();
+  const allPairs = documents.flatMap(doc => doc.pairs || []);
+  allPairs.forEach((pair, idx) => {
+    const conf = pair.confidenceScore;
+    if (conf === undefined || conf === null || Number.isNaN(conf)) return;
+    const score = Math.max(0, Math.min(100, Number(conf)));
+    const binStart = score === 100 ? 100 : Math.floor(score / 10) * 10;
+    const binEnd = binStart === 100 ? 100 : binStart + 9;
+    const binLabel = binStart === 100 ? '100' : `${binStart}-${binEnd}`;
+
+    const isUnknown = pair.goldRelation === 'UNKNOWN';
+    let status = 'wrong';
+    if (pair.predRelation === pair.goldRelation) {
+        status = 'correct';
+    } 
+    // If not correct, it defaults to 'wrong' (incorrect prediction)
+
+    if (!confidenceBins.has(binLabel)) {
+      confidenceBins.set(binLabel, { bin: binLabel, correct: 0, wrong: 0, correctUnknowns: 0, wrongUnknowns: 0 });
+    }
+    const bucket = confidenceBins.get(binLabel);
+    bucket[status] += 1;
+    
+    if (isUnknown) {
+        if (status === 'correct') {
+            bucket.correctUnknowns += 1;
+        } else {
+            bucket.wrongUnknowns += 1;
+        }
+    }
+  });
+
+  const confidenceData = Array.from(confidenceBins.values()).sort((a, b) => {
+    const aStart = a.bin === '100' ? 100 : parseInt(a.bin.split('-')[0], 10);
+    const bStart = b.bin === '100' ? 100 : parseInt(b.bin.split('-')[0], 10);
+    return aStart - bStart;
+  });
+
+  const CustomTooltip = ({ active, payload, label }) => {
+    if (active && payload && payload.length) {
+        // payload order matches the bars: Correct, Wrong
+        const correctData = payload.find(p => p.dataKey === 'correct');
+        const wrongData = payload.find(p => p.dataKey === 'wrong');
+        
+        const correctVal = correctData ? correctData.value : 0;
+        const wrongVal = wrongData ? wrongData.value : 0;
+        
+        // Find the original data object for extra fields
+        const dataItem = confidenceData.find(d => d.bin === label);
+        const correctUnknowns = dataItem ? dataItem.correctUnknowns : 0;
+        const wrongUnknowns = dataItem ? dataItem.wrongUnknowns : 0;
+
+        return (
+            <div className="bg-white p-3 border border-gray-200 shadow-md rounded text-sm">
+                <p className="font-bold mb-2">{`Confidence: ${label}%`}</p>
+                <div className="text-green-600 mb-1">
+                    <span className="font-semibold">Correct:</span> {correctVal}
+                    {correctUnknowns > 0 && <span className="text-xs text-gray-500 ml-1">({correctUnknowns} gold unknown)</span>}
+                </div>
+                <div className="text-red-600">
+                    <span className="font-semibold">Wrong:</span> {wrongVal}
+                    {wrongUnknowns > 0 && <span className="text-xs text-gray-500 ml-1">({wrongUnknowns} gold unknown)</span>}
+                </div>
+            </div>
+        );
+    }
+    return null;
+  };
 
   return (
     <div className="space-y-6">
@@ -205,20 +313,100 @@ export default function GlobalMetrics({ experiment }) {
         </div>
       )}
 
+      {/* Confidence vs correctness */}
+      {confidenceData.length > 0 && (
+        <div className="bg-white p-4 rounded-lg border border-border shadow-sm">
+          <h3 className="text-lg font-semibold mb-4">Confidence vs Outcomes</h3>
+          <div className="h-80">
+            <ResponsiveContainer width="100%" height="100%">
+              <BarChart data={confidenceData}>
+                <CartesianGrid strokeDasharray="3 3" vertical={false} />
+                <XAxis dataKey="bin" />
+                <YAxis allowDecimals={false} />
+                <Tooltip content={<CustomTooltip />} />
+                <Legend />
+                <Bar dataKey="correct" stackId="a" fill="#22c55e" name="Correct" />
+                <Bar dataKey="wrong" stackId="a" fill="#ef4444" name="Wrong" />
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+        </div>
+      )}
+
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         {/* Global Performance Chart */}
         <div className="bg-white p-4 rounded-lg border border-border shadow-sm">
-            <h3 className="text-lg font-semibold mb-4">Document Performance</h3>
+            <div className="flex justify-between items-center mb-4 flex-wrap gap-2">
+                <h3 className="text-lg font-semibold">Document Performance</h3>
+                <div className="flex items-center gap-4">
+                    {/* Checkboxes for visibility */}
+                    <div className="flex items-center gap-2 text-xs">
+                        <label className="flex items-center gap-1 cursor-pointer">
+                            <input 
+                                type="checkbox" 
+                                checked={visibleMetrics.f1} 
+                                onChange={(e) => setVisibleMetrics({...visibleMetrics, f1: e.target.checked})}
+                            /> F1
+                        </label>
+                        <label className="flex items-center gap-1 cursor-pointer">
+                            <input 
+                                type="checkbox" 
+                                checked={visibleMetrics.accuracy} 
+                                onChange={(e) => setVisibleMetrics({...visibleMetrics, accuracy: e.target.checked})}
+                            /> Acc
+                        </label>
+                        <label className="flex items-center gap-1 cursor-pointer">
+                            <input 
+                                type="checkbox" 
+                                checked={visibleMetrics.unknownPct} 
+                                onChange={(e) => setVisibleMetrics({...visibleMetrics, unknownPct: e.target.checked})}
+                            /> %UNK
+                        </label>
+                        <label className="flex items-center gap-1 cursor-pointer">
+                            <input 
+                                type="checkbox" 
+                                checked={visibleMetrics.timexPct} 
+                                onChange={(e) => setVisibleMetrics({...visibleMetrics, timexPct: e.target.checked})}
+                            /> %Timex
+                        </label>
+                    </div>
+
+                    <div className="flex items-center gap-2">
+                        <span className="text-xs text-muted-foreground">Sort by:</span>
+                        <select 
+                            value={sortType} 
+                            onChange={(e) => setSortType(e.target.value)}
+                            className="text-xs border rounded px-2 py-1 bg-white"
+                        >
+                            <option value="f1">F1 Score</option>
+                            <option value="accuracy">Accuracy</option>
+                            <option value="unknown_pct">% UNKNOWN</option>
+                            <option value="timex_pct">% Timex Entities</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
             <div className="h-80">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={chartData}>
                   <CartesianGrid strokeDasharray="3 3" vertical={false} />
                   <XAxis dataKey="name" hide />
-                  <YAxis />
-                  <Tooltip />
+                  <YAxis yAxisId="left" orientation="left" stroke="#8884d8" />
+                  <YAxis yAxisId="right" orientation="right" stroke="#ff7300" tickFormatter={v => `${v.toFixed(0)}%`} />
+                  <Tooltip 
+                    formatter={(value, name) => {
+                        if (name === '% UNKNOWN') return `${value.toFixed(1)}%`;
+                        if (name === '% Timex Entities') return `${value.toFixed(1)}%`;
+                        if (name === 'Accuracy' || name === 'F1 Score') return `${(value * 100).toFixed(1)}%`;
+                        return value;
+                    }}
+                    labelFormatter={(label) => `Doc: ${label}`}
+                  />
                   <Legend />
-                  <Bar dataKey="f1" fill="#8884d8" name="F1 Score" />
-                  <Bar dataKey="accuracy" fill="#82ca9d" name="Accuracy" />
+                  {visibleMetrics.f1 && <Bar yAxisId="left" dataKey="f1" fill="#8884d8" name="F1 Score" />}
+                  {visibleMetrics.accuracy && <Bar yAxisId="left" dataKey="accuracy" fill="#82ca9d" name="Accuracy" />}
+                  {visibleMetrics.unknownPct && <Bar yAxisId="right" dataKey="unknownPct" fill="#ff7300" name="% UNKNOWN" opacity={0.6} />}
+                  {visibleMetrics.timexPct && <Bar yAxisId="right" dataKey="timexPct" fill="#3b82f6" name="% Timex Entities" opacity={0.6} />}
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -329,11 +517,49 @@ export default function GlobalMetrics({ experiment }) {
                 </table>
               </div>
             )}
+            
+            {/* @2 Confusion Matrix */}
+            {topKMetrics.confusionMatrix && topKMetrics.confusionMatrix.length > 0 && (
+              <div className="bg-white p-6 rounded-lg border border-border shadow-sm">
+                <h3 className="text-lg font-semibold mb-4">Confusion Matrix @2 (Rows: Gold, Cols: Pred)</h3>
+                <div className="overflow-auto flex justify-center">
+                    <div className="grid gap-1" style={{ gridTemplateColumns: `auto repeat(${labels.length}, minmax(60px, 1fr))` }}>
+                        {/* Header Row */}
+                        <div className="font-bold"></div>
+                        {labels.map((l, i) => (
+                            <div key={i} className="text-xs font-bold text-center p-1 truncate" title={l}>{l.substring(0, 4)}</div>
+                        ))}
+                        
+                        {/* Rows */}
+                        {labels.map((goldLabel, i) => (
+                            <React.Fragment key={i}>
+                                <div className="text-xs font-bold flex items-center justify-end pr-2 truncate" title={goldLabel}>{goldLabel.substring(0, 7)}</div>
+                                {labels.map((predLabel, j) => {
+                                     // topKMetrics.confusionMatrix is a 2D array, accessing [i][j]
+                                     const val = topKMetrics.confusionMatrix[i] ? topKMetrics.confusionMatrix[i][j] : 0;
+                                     // Calculate max for @2 matrix coloring locally
+                                     const maxVal2 = Math.max(...(topKMetrics.confusionMatrix.flat()));
+                                     
+                                     return (
+                                        <div 
+                                            key={`${i}-${j}`} 
+                                            className="h-10 flex items-center justify-center text-xs border rounded"
+                                            style={{ backgroundColor: getColor(val, maxVal2), color: val > maxVal2/2 ? 'white' : 'black' }}
+                                            title={`Gold: ${goldLabel}, Pred: ${predLabel}, Count: ${val}`}
+                                        >
+                                            {val}
+                                        </div>
+                                     )
+                                })}
+                            </React.Fragment>
+                        ))}
+                    </div>
+                </div>
+              </div>
+            )}
           </>
         ) : (
-          <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 text-yellow-800">
-            <p>@2 metrics are not available yet. Run the migration script to compute them.</p>
-          </div>
+          <div className="text-muted-foreground italic">No Top-K metrics available for this experiment.</div>
         )}
       </div>
     </div>
@@ -342,11 +568,9 @@ export default function GlobalMetrics({ experiment }) {
 
 function KpiCard({ label, value, tooltip }) {
     return (
-        <div className="bg-white p-4 rounded-lg border border-border shadow-sm flex flex-col items-center justify-center text-center">
-            <span className="text-2xl font-bold text-primary">{value}</span>
-            <span className="text-xs text-muted-foreground uppercase tracking-wider mt-1">{label}</span>
-            {tooltip && <span className="text-xs text-muted-foreground mt-1">{tooltip}</span>}
+        <div className="bg-white p-4 rounded-lg border border-border shadow-sm" title={tooltip}>
+            <div className="text-sm text-muted-foreground">{label}</div>
+            <div className="text-2xl font-bold text-primary">{value}</div>
         </div>
-    )
+    );
 }
-

@@ -387,6 +387,8 @@ class TlinkClosure:
                         relation_k_j = M_relations[k, j] if M_relations[k, j] != Relations.CONTRADICTION.value else self._find_last_relation(k, j, traces=traces, return_depth=False)
         
                         allowed_relations = self.lookup_table[relation_i_k, relation_k_j] # was M_relations_prev[i, k], M_relations_prev[k, j]
+                        if allowed_relations == Relations.CONTRADICTION.value:
+                            print(f"Contradiction found in relation between: ({i}, {j})")
                         new_relations = M_relations[i, j] & allowed_relations
 
                         if new_relations != M_relations[i, j]:
@@ -403,6 +405,7 @@ class TlinkClosure:
                                 if not skip_contradiction:
                                     self.contradiction = True
                                     self._add_matrix(M_relations)
+                                    print(f"Contradiction found in relation between: ({i}, {j})")
                                     return
                                 # else:
                                 #     self._skip_contradiction(self.idx_to_entity[i], self.idx_to_entity[j], M_relations)

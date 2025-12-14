@@ -8,46 +8,46 @@
     "variants": {
       "included": {
         "accuracy": 0.5575912703758589,
-        "f1_macro": 0.37390473047680595,
-        "precision_macro": 0.3982579171236309,
-        "recall_macro": 0.4114305166751077,
-        "f1_micro": 0.5575912703758589,
-        "precision_micro": 0.5575912703758589,
-        "recall_micro": 0.5575912703758589,
-        "per_relation": {
+        "f1Micro": 0.5575912703758589,
+        "f1Macro": 0.37390473047680595,
+        "precisionMacro": 0.3982579171236309,
+        "precisionMicro": 0.5575912703758589,
+        "recallMacro": 0.4114305166751077,
+        "recallMicro": 0.5575912703758589,
+        "perClassMetrics": {
           "BEFORE": {
-            "precision": 0.7300650935720098,
-            "recall": 0.7288789601949635,
+            "p": 0.7300650935720098,
+            "r": 0.7288789601949635,
             "f1": 0.7294715447154472,
             "support": 4924
           },
           "AFTER": {
-            "precision": 0.7292514239218877,
-            "recall": 0.7307378719934774,
+            "p": 0.7292514239218877,
+            "r": 0.7307378719934774,
             "f1": 0.7299938912645082,
             "support": 4906
           },
           "INCLUDES": {
-            "precision": 0.20742753623188406,
-            "recall": 0.2675233644859813,
+            "p": 0.20742753623188406,
+            "r": 0.2675233644859813,
             "f1": 0.2336734693877551,
             "support": 856
           },
           "IS_INCLUDED": {
-            "precision": 0.20742753623188406,
-            "recall": 0.2675233644859813,
+            "p": 0.20742753623188406,
+            "r": 0.2675233644859813,
             "f1": 0.2336734693877551,
             "support": 856
           },
           "SIMULTANEOUS": {
-            "precision": 0.22966162706983442,
-            "recall": 0.4698085419734904,
+            "p": 0.22966162706983442,
+            "r": 0.4698085419734904,
             "f1": 0.30851063829787234,
             "support": 1358
           },
           "UNKNOWN": {
-            "precision": 0.2857142857142857,
-            "recall": 0.0041109969167523125,
+            "p": 0.2857142857142857,
+            "r": 0.0041109969167523125,
             "f1": 0.008105369807497468,
             "support": 1946
           }
@@ -55,40 +55,40 @@
       },
       "excluded": {
         "accuracy": 0.5575912703758589,
-        "f1_macro": 0.4470646026106676,
-        "precision_macro": 0.42076664340549996,
-        "recall_macro": 0.4928944206267788,
-        "f1_micro": 0.5967241503715996,
-        "precision_micro": 0.558105007423404,
-        "recall_micro": 0.6410852713178294,
-        "per_relation": {
+        "f1Micro": 0.5967241503715996,
+        "f1Macro": 0.4470646026106676,
+        "precisionMacro": 0.42076664340549996,
+        "precisionMicro": 0.558105007423404,
+        "recallMacro": 0.4928944206267788,
+        "recallMicro": 0.6410852713178294,
+        "perClassMetrics": {
           "BEFORE": {
-            "precision": 0.7300650935720098,
-            "recall": 0.7288789601949635,
+            "p": 0.7300650935720098,
+            "r": 0.7288789601949635,
             "f1": 0.7294715447154472,
             "support": 4924
           },
           "AFTER": {
-            "precision": 0.7292514239218877,
-            "recall": 0.7307378719934774,
+            "p": 0.7292514239218877,
+            "r": 0.7307378719934774,
             "f1": 0.7299938912645082,
             "support": 4906
           },
           "INCLUDES": {
-            "precision": 0.20742753623188406,
-            "recall": 0.2675233644859813,
+            "p": 0.20742753623188406,
+            "r": 0.2675233644859813,
             "f1": 0.2336734693877551,
             "support": 856
           },
           "IS_INCLUDED": {
-            "precision": 0.20742753623188406,
-            "recall": 0.2675233644859813,
+            "p": 0.20742753623188406,
+            "r": 0.2675233644859813,
             "f1": 0.2336734693877551,
             "support": 856
           },
           "SIMULTANEOUS": {
-            "precision": 0.22966162706983442,
-            "recall": 0.4698085419734904,
+            "p": 0.22966162706983442,
+            "r": 0.4698085419734904,
             "f1": 0.30851063829787234,
             "support": 1358
           }
@@ -299,7 +299,7 @@
       ]
     },
     "distanceAnalysis": {
-      "pointBiserial": 0.10747244897177442,
+      "pointBiserial": 0.10747244897177445,
       "avgDistCorrect": 391.2940323749698,
       "avgDistIncorrect": 330.2985200845666
     },
@@ -18043,7 +18043,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 420.54109954833984
+        "runningTime": 420.54109954833984,
+        "numEvents": 24,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -46409,7 +46411,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 257.2760455608368
+        "runningTime": 257.2760455608368,
+        "numEvents": 28,
+        "numTimexes": 7
       },
       "view_data": {
         "all_pairs": {
@@ -51562,7 +51566,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 38.86155295372009
+        "runningTime": 38.86155295372009,
+        "numEvents": 11,
+        "numTimexes": 3
       },
       "view_data": {
         "all_pairs": {
@@ -65044,7 +65050,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 132.90966415405273
+        "runningTime": 132.90966415405273,
+        "numEvents": 19,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -98374,7 +98382,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 360.7558641433716
+        "runningTime": 360.7558641433716,
+        "numEvents": 32,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -122179,7 +122189,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 188.63950514793396
+        "runningTime": 188.63950514793396,
+        "numEvents": 28,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -143169,7 +143181,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 357.00855112075806
+        "runningTime": 357.00855112075806,
+        "numEvents": 21,
+        "numTimexes": 9
       },
       "view_data": {
         "all_pairs": {
@@ -168435,7 +168449,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 181.22648406028748
+        "runningTime": 181.22648406028748,
+        "numEvents": 29,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -181052,7 +181068,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 102.370765209198
+        "runningTime": 102.370765209198,
+        "numEvents": 18,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -196975,7 +196993,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 532.7792134284973
+        "runningTime": 532.7792134284973,
+        "numEvents": 19,
+        "numTimexes": 7
       },
       "view_data": {
         "all_pairs": {
@@ -203468,7 +203488,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 147.307382106781
+        "runningTime": 147.307382106781,
+        "numEvents": 12,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -231843,7 +231865,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 417.8582293987274
+        "runningTime": 417.8582293987274,
+        "numEvents": 31,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
@@ -263461,7 +263485,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 266.0520062446594
+        "runningTime": 266.0520062446594,
+        "numEvents": 32,
+        "numTimexes": 5
       },
       "view_data": {
         "all_pairs": {
@@ -278256,7 +278282,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 240.74528098106384
+        "runningTime": 240.74528098106384,
+        "numEvents": 19,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -293030,7 +293058,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 110.5858404636383
+        "runningTime": 110.5858404636383,
+        "numEvents": 23,
+        "numTimexes": 2
       },
       "view_data": {
         "all_pairs": {
@@ -305638,7 +305668,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 82.82517981529236
+        "runningTime": 82.82517981529236,
+        "numEvents": 17,
+        "numTimexes": 6
       },
       "view_data": {
         "all_pairs": {
@@ -325285,7 +325317,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 146.01151704788208
+        "runningTime": 146.01151704788208,
+        "numEvents": 26,
+        "numTimexes": 3
       },
       "view_data": {
         "all_pairs": {
@@ -341220,7 +341254,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 199.63805079460144
+        "runningTime": 199.63805079460144,
+        "numEvents": 24,
+        "numTimexes": 2
       },
       "view_data": {
         "all_pairs": {
@@ -359602,7 +359638,9 @@
         "model": "Kimi K2 Thinking",
         "batchSize": 50,
         "optimizedPath": null,
-        "runningTime": 179.28164386749268
+        "runningTime": 179.28164386749268,
+        "numEvents": 24,
+        "numTimexes": 4
       },
       "view_data": {
         "all_pairs": {
