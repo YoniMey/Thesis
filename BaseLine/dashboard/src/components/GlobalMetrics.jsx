@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { 
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer,
-  Cell
+  Cell, ComposedChart, Line
 } from 'recharts';
 import { getMetrics } from '../lib/metrics';
 
@@ -155,50 +155,169 @@ export default function GlobalMetrics({ experiment, metricsVariant }) {
     });
   });
 
-  // Confidence vs correctness (only pairs that have confidenceScore)
-  const confidenceBins = new Map();
+  // Confidence vs correctness - process both raw and calibrated scores
+  const rawConfidenceBins = new Map();
+  const calibratedConfidenceBins = new Map();
   const allPairs = documents.flatMap(doc => doc.pairs || []);
+  
+  // Helper function to bin a score
+  const binScore = (score) => {
+    score = Math.max(0, Math.min(100, score));
+    const binStart = score === 100 ? 100 : Math.floor(score / 5) * 5;
+    const binEnd = binStart === 100 ? 100 : binStart + 4;
+    return binStart === 100 ? '100' : `${binStart}-${binEnd}`;
+  };
+  
   allPairs.forEach((pair, idx) => {
-    const conf = pair.confidenceScore;
-    if (conf === undefined || conf === null || Number.isNaN(conf)) return;
-    const score = Math.max(0, Math.min(100, Number(conf)));
-    const binStart = score === 100 ? 100 : Math.floor(score / 10) * 10;
-    const binEnd = binStart === 100 ? 100 : binStart + 9;
-    const binLabel = binStart === 100 ? '100' : `${binStart}-${binEnd}`;
-
     const isUnknown = pair.goldRelation === 'UNKNOWN';
     let status = 'wrong';
     if (pair.predRelation === pair.goldRelation) {
         status = 'correct';
-    } 
-    // If not correct, it defaults to 'wrong' (incorrect prediction)
-
-    if (!confidenceBins.has(binLabel)) {
-      confidenceBins.set(binLabel, { bin: binLabel, correct: 0, wrong: 0, correctUnknowns: 0, wrongUnknowns: 0 });
     }
-    const bucket = confidenceBins.get(binLabel);
-    bucket[status] += 1;
     
-    if (isUnknown) {
+    // Process raw confidence score
+    const rawConf = pair.confidenceScore;
+    if (rawConf !== undefined && rawConf !== null && !Number.isNaN(rawConf)) {
+      let rawScore = Number(rawConf);
+      // Convert 0-1 range to 0-100 for display
+      if (rawScore >= 0 && rawScore <= 1) {
+        rawScore = rawScore * 100;
+      }
+      const rawBinLabel = binScore(rawScore);
+      
+      if (!rawConfidenceBins.has(rawBinLabel)) {
+        rawConfidenceBins.set(rawBinLabel, { bin: rawBinLabel, correct: 0, wrong: 0, correctUnknowns: 0, wrongUnknowns: 0 });
+      }
+      const rawBucket = rawConfidenceBins.get(rawBinLabel);
+      rawBucket[status] += 1;
+      if (isUnknown) {
         if (status === 'correct') {
-            bucket.correctUnknowns += 1;
+          rawBucket.correctUnknowns += 1;
         } else {
-            bucket.wrongUnknowns += 1;
+          rawBucket.wrongUnknowns += 1;
         }
+      }
+    }
+    
+    // Process calibrated confidence score
+    const calibratedConf = pair.calibratedConfidenceScore;
+    if (calibratedConf !== undefined && calibratedConf !== null && !Number.isNaN(calibratedConf)) {
+      let calibratedScore = Number(calibratedConf);
+      // Calibrated scores are in 0-1 range, convert to 0-100
+      if (calibratedScore >= 0 && calibratedScore <= 1) {
+        calibratedScore = calibratedScore * 100;
+      }
+      const calibratedBinLabel = binScore(calibratedScore);
+      
+      if (!calibratedConfidenceBins.has(calibratedBinLabel)) {
+        calibratedConfidenceBins.set(calibratedBinLabel, { bin: calibratedBinLabel, correct: 0, wrong: 0, correctUnknowns: 0, wrongUnknowns: 0 });
+      }
+      const calibratedBucket = calibratedConfidenceBins.get(calibratedBinLabel);
+      calibratedBucket[status] += 1;
+      if (isUnknown) {
+        if (status === 'correct') {
+          calibratedBucket.correctUnknowns += 1;
+        } else {
+          calibratedBucket.wrongUnknowns += 1;
+        }
+      }
     }
   });
 
-  const confidenceData = Array.from(confidenceBins.values()).sort((a, b) => {
-    const aStart = a.bin === '100' ? 100 : parseInt(a.bin.split('-')[0], 10);
-    const bStart = b.bin === '100' ? 100 : parseInt(b.bin.split('-')[0], 10);
-    return aStart - bStart;
+  // Helper function to calculate ECE and enrich bin data
+  const calculateECEAndEnrich = (binsMap, allPairs, scoreKey) => {
+    const binsArray = Array.from(binsMap.values()).sort((a, b) => {
+      const aStart = a.bin === '100' ? 100 : parseInt(a.bin.split('-')[0], 10);
+      const bStart = b.bin === '100' ? 100 : parseInt(b.bin.split('-')[0], 10);
+      return aStart - bStart;
+    });
+    
+    // Calculate accuracy per bin and prepare for ECE
+    let totalSamples = 0;
+    const binStats = [];
+    
+    binsArray.forEach(bin => {
+      const total = bin.correct + bin.wrong;
+      const accuracy = total > 0 ? bin.correct / total : 0;
+      const binStart = bin.bin === '100' ? 100 : parseInt(bin.bin.split('-')[0], 10);
+      const binCenter = bin.bin === '100' ? 100 : binStart + 2.5; // Center of 5-point bin
+      const binConfidence = binCenter / 100; // Convert to 0-1 range
+      
+      bin.accuracy = accuracy;
+      bin.total = total;
+      bin.binCenter = binCenter;
+      bin.binConfidence = binConfidence;
+      
+      totalSamples += total;
+      binStats.push({ confidence: binConfidence, accuracy, weight: total });
+    });
+    
+    // Calculate ECE
+    let ece = 0;
+    if (totalSamples > 0) {
+      binStats.forEach(stat => {
+        const weight = stat.weight / totalSamples;
+        ece += weight * Math.abs(stat.accuracy - stat.confidence);
+      });
+    }
+    
+    return { data: binsArray, ece };
+  };
+  
+  // Calculate ECE and enrich data for raw and calibrated
+  const rawResult = calculateECEAndEnrich(rawConfidenceBins, allPairs, 'confidenceScore');
+  const calibratedResult = calculateECEAndEnrich(calibratedConfidenceBins, allPairs, 'calibratedConfidenceScore');
+  
+  const rawConfidenceData = rawResult.data;
+  const rawECE = rawResult.ece;
+  
+  const calibratedConfidenceData = calibratedResult.data;
+  const calibratedECE = calibratedResult.ece;
+  
+  // Create perfect calibration reference line data (accuracy = confidence)
+  // For perfect calibration, accuracy should equal confidence
+  const createPerfectCalibrationLine = (data) => {
+    if (data.length === 0) return [];
+    const maxCount = Math.max(...data.map(bin => bin.correct + bin.wrong));
+    // Perfect calibration: accuracy = confidence, so we need to scale it to match the count scale
+    // We'll create a line that represents the ideal relationship
+    return data.map(bin => ({
+      bin: bin.bin,
+      binCenter: bin.binCenter,
+      perfect: (bin.binCenter / 100) * maxCount // Scale confidence to count scale for reference
+    }));
+  };
+  
+  const rawPerfectLine = createPerfectCalibrationLine(rawConfidenceData);
+  const calibratedPerfectLine = createPerfectCalibrationLine(calibratedConfidenceData);
+  
+  // Add accuracy data and perfect calibration line data to bins for overlay
+  const rawMaxCount = rawConfidenceData.length > 0 ? Math.max(...rawConfidenceData.map(b => b.correct + b.wrong)) : 0;
+  rawConfidenceData.forEach(bin => {
+    bin.accuracyScaled = bin.total > 0 ? (bin.accuracy * rawMaxCount) : 0;
+    bin.perfect = (bin.binCenter / 100) * rawMaxCount; // Perfect calibration line (scaled to counts)
+    // For right axis: accuracy and perfect calibration in 0-1 range
+    bin.accuracyRight = bin.accuracy; // Already in 0-1 range
+    bin.perfectRight = bin.binCenter / 100; // Perfect calibration in 0-1 range
   });
+  
+  const calibratedMaxCount = calibratedConfidenceData.length > 0 ? Math.max(...calibratedConfidenceData.map(b => b.correct + b.wrong)) : 0;
+  calibratedConfidenceData.forEach(bin => {
+    bin.accuracyScaled = bin.total > 0 ? (bin.accuracy * calibratedMaxCount) : 0;
+    bin.perfect = (bin.binCenter / 100) * calibratedMaxCount; // Perfect calibration line (scaled to counts)
+    // For right axis: accuracy and perfect calibration in 0-1 range
+    bin.accuracyRight = bin.accuracy; // Already in 0-1 range
+    bin.perfectRight = bin.binCenter / 100; // Perfect calibration in 0-1 range
+  });
+  
+  // Use calibrated data if available, otherwise fall back to raw
+  const confidenceData = calibratedConfidenceData.length > 0 ? calibratedConfidenceData : rawConfidenceData;
 
   const CustomTooltip = ({ active, payload, label }) => {
     if (active && payload && payload.length) {
         // payload order matches the bars: Correct, Wrong
-        const correctData = payload.find(p => p.dataKey === 'correct');
-        const wrongData = payload.find(p => p.dataKey === 'wrong');
+        const correctData = payload.find(p => p.dataKey === 'correct' || p.dataKey === 'rawCorrect' || p.dataKey === 'calibratedCorrect');
+        const wrongData = payload.find(p => p.dataKey === 'wrong' || p.dataKey === 'rawWrong' || p.dataKey === 'calibratedWrong');
         
         const correctVal = correctData ? correctData.value : 0;
         const wrongVal = wrongData ? wrongData.value : 0;
@@ -313,23 +432,134 @@ export default function GlobalMetrics({ experiment, metricsVariant }) {
         </div>
       )}
 
-      {/* Confidence vs correctness */}
-      {confidenceData.length > 0 && (
-        <div className="bg-white p-4 rounded-lg border border-border shadow-sm">
-          <h3 className="text-lg font-semibold mb-4">Confidence vs Outcomes</h3>
-          <div className="h-80">
-            <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={confidenceData}>
-                <CartesianGrid strokeDasharray="3 3" vertical={false} />
-                <XAxis dataKey="bin" />
-                <YAxis allowDecimals={false} />
-                <Tooltip content={<CustomTooltip />} />
-                <Legend />
-                <Bar dataKey="correct" stackId="a" fill="#22c55e" name="Correct" />
-                <Bar dataKey="wrong" stackId="a" fill="#ef4444" name="Wrong" />
-              </BarChart>
-            </ResponsiveContainer>
-          </div>
+      {/* Confidence vs correctness - Raw and Calibrated */}
+      {(rawConfidenceData.length > 0 || calibratedConfidenceData.length > 0) && (
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          {/* Raw Confidence */}
+          {rawConfidenceData.length > 0 && (
+            <div className="bg-white p-4 rounded-lg border border-border shadow-sm">
+              <h3 className="text-lg font-semibold mb-2">
+                Raw Confidence vs Outcomes
+                <span className="text-sm font-normal text-gray-600 ml-2">ECE: {rawECE.toFixed(4)}</span>
+              </h3>
+              <div className="h-80">
+                <ResponsiveContainer width="100%" height="100%">
+                  <ComposedChart data={rawConfidenceData}>
+                    <CartesianGrid strokeDasharray="3 3" vertical={false} />
+                    <XAxis 
+                      dataKey="bin" 
+                      type="category"
+                    />
+                    <YAxis 
+                      yAxisId="left"
+                      allowDecimals={false}
+                      domain={[0, 'dataMax']}
+                      label={{ value: 'Count', angle: -90, position: 'insideLeft' }}
+                    />
+                    <YAxis 
+                      yAxisId="right"
+                      orientation="right"
+                      domain={[0, 1]}
+                      tickFormatter={(value) => `${(value * 100).toFixed(0)}%`}
+                      label={{ value: 'Accuracy', angle: 90, position: 'insideRight' }}
+                    />
+                    <Tooltip content={<CustomTooltip />} />
+                    <Legend />
+                    <Bar yAxisId="left" dataKey="correct" stackId="a" fill="#22c55e" name="Correct" />
+                    <Bar yAxisId="left" dataKey="wrong" stackId="a" fill="#ef4444" name="Wrong" />
+                    {/* Actual accuracy line */}
+                    <Line 
+                      yAxisId="right"
+                      type="monotone" 
+                      dataKey="accuracyRight" 
+                      stroke="#3b82f6" 
+                      strokeWidth={2}
+                      dot={{ fill: '#3b82f6', r: 3 }}
+                      name="Actual Accuracy"
+                      connectNulls={true}
+                      isAnimationActive={false}
+                    />
+                    {/* Perfect calibration reference line (diagonal: accuracy = confidence) */}
+                    <Line 
+                      yAxisId="right"
+                      type="monotone" 
+                      dataKey="perfectRight" 
+                      stroke="#888888" 
+                      strokeWidth={2}
+                      strokeDasharray="5 5"
+                      dot={false}
+                      name="Perfect Calibration"
+                      connectNulls={true}
+                      isAnimationActive={false}
+                    />
+                  </ComposedChart>
+                </ResponsiveContainer>
+              </div>
+            </div>
+          )}
+          
+          {/* Calibrated Confidence */}
+          {calibratedConfidenceData.length > 0 && (
+            <div className="bg-white p-4 rounded-lg border border-border shadow-sm">
+              <h3 className="text-lg font-semibold mb-2">
+                Calibrated Confidence vs Outcomes
+                <span className="text-sm font-normal text-gray-600 ml-2">ECE: {calibratedECE.toFixed(4)}</span>
+              </h3>
+              <div className="h-80">
+                <ResponsiveContainer width="100%" height="100%">
+                  <ComposedChart data={calibratedConfidenceData}>
+                    <CartesianGrid strokeDasharray="3 3" vertical={false} />
+                    <XAxis 
+                      dataKey="bin" 
+                      type="category"
+                    />
+                    <YAxis 
+                      yAxisId="left"
+                      allowDecimals={false}
+                      domain={[0, 'dataMax']}
+                      label={{ value: 'Count', angle: -90, position: 'insideLeft' }}
+                    />
+                    <YAxis 
+                      yAxisId="right"
+                      orientation="right"
+                      domain={[0, 1]}
+                      tickFormatter={(value) => `${(value * 100).toFixed(0)}%`}
+                      label={{ value: 'Accuracy', angle: 90, position: 'insideRight' }}
+                    />
+                    <Tooltip content={<CustomTooltip />} />
+                    <Legend />
+                    <Bar yAxisId="left" dataKey="correct" stackId="a" fill="#22c55e" name="Correct" />
+                    <Bar yAxisId="left" dataKey="wrong" stackId="a" fill="#ef4444" name="Wrong" />
+                    {/* Actual accuracy line */}
+                    <Line 
+                      yAxisId="right"
+                      type="monotone" 
+                      dataKey="accuracyRight" 
+                      stroke="#3b82f6" 
+                      strokeWidth={2}
+                      dot={{ fill: '#3b82f6', r: 3 }}
+                      name="Actual Accuracy"
+                      connectNulls={true}
+                      isAnimationActive={false}
+                    />
+                    {/* Perfect calibration reference line (diagonal: accuracy = confidence) */}
+                    <Line 
+                      yAxisId="right"
+                      type="monotone" 
+                      dataKey="perfectRight" 
+                      stroke="#888888" 
+                      strokeWidth={2}
+                      strokeDasharray="5 5"
+                      dot={false}
+                      name="Perfect Calibration"
+                      connectNulls={true}
+                      isAnimationActive={false}
+                    />
+                  </ComposedChart>
+                </ResponsiveContainer>
+              </div>
+            </div>
+          )}
         </div>
       )}
 

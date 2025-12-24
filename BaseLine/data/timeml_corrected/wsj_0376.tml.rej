@@ -1,0 +1,13 @@
+--- wsj_0376.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_0376.tml	2022-04-23 01:15:36.517618200 -0400
+@@ -40,8 +40,8 @@
+ <s>Though <ENAMEX TYPE="PERSON">Mr. Packer</ENAMEX> has <SIGNAL sid="s311">since</SIGNAL> <EVENT eid="e58" class="OCCURRENCE">sold</EVENT> his stake, <ENAMEX TYPE="ORGANIZATION">Courtaulds</ENAMEX> is <EVENT eid="e60" class="OCCURRENCE">moving</EVENT> to <EVENT eid="e62" class="ASPECTUAL">keep</EVENT> its institutional shareholders <EVENT eid="e110" class="STATE">happy</EVENT>.</s> 
+ <s>Even without a specific takeover <EVENT eid="e63" class="OCCURRENCE">threat</EVENT>, <ENAMEX TYPE="ORGANIZATION">Courtaulds</ENAMEX> is <EVENT eid="e64" class="OCCURRENCE">giving</EVENT> shareholders "<EVENT eid="e65" class="OCCURRENCE">choice</EVENT> and value," <EVENT eid="e66" class="REPORTING">said</EVENT> <ENAMEX TYPE="PERSON">Julia Blake</ENAMEX>, an analyst at <ENAMEX TYPE="LOCATION">London</ENAMEX> stockbrokers Barclays de Zoete Wedd.</s> 
+ 
+-   <s>In a statement, the company said: "Both parts can only realize their full potential and be appropriately valued by the market if they are separately quoted companies.</s> 
+-<s>The sharper definition and the autonomy which each will thereby gain will benefit shareholders, customers and employees."</s> 
++   <s>In a statement, the company <EVENT eid="e69" class="REPORTING">said</EVENT>: "Both parts can only realize their full potential and be appropriately <EVENT eid="e67" class="STATE">valued</EVENT> by the market if they are separately <EVENT eid="e68" class="STATE">quoted</EVENT> companies.</s> 
++<s>The sharper definition and the autonomy which each will thereby <EVENT eid="e70" class="OCCURRENCE">gain</EVENT> will benefit shareholders, customers and employees."</s> 
+ 
+    <s><ENAMEX TYPE="PERSON"><ENAMEX TYPE="ORGANIZATION">Courtaulds</ENAMEX> Chairman and Chief Executive Sir Christopher Hogg</ENAMEX> will <EVENT eid="e77" class="STATE">remain</EVENT> in both posts at the surviving chemical company <SIGNAL sid="s119">after</SIGNAL> the <EVENT eid="e118" class="OCCURRENCE">spinoff</EVENT>.</s> 
+ </TEXT>

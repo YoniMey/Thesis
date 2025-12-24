@@ -1,0 +1,11 @@
+--- wsj_0159.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_0159.tml	2022-04-23 00:16:41.001709300 -0400
+@@ -24,7 +24,7 @@
+ <s>The partners <EVENT eid="e23" class="REPORTING">said</EVENT> they <TIMEX3 tid="t51" type="TIME" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t39">already</TIMEX3> <EVENT eid="e24" class="STATE">hold</EVENT> <NUMEX TYPE="PERCENT">15%</NUMEX> of all shares outstanding.</s> 
+ 
+    <s>Dunkin' has <EVENT eid="e25" class="I_ACTION">set</EVENT> <TIMEX3 tid="t52" type="DATE" value="1989-11-10" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t39">Nov. 10</TIMEX3> as the deadline for the <EVENT eid="e26" class="OCCURRENCE">receipt</EVENT> of any competing bids.</s> 
+-<s><ENAMEX TYPE="ORGANIZATION">DD Acquisition</ENAMEX> <EVENT eid="e28" class="REPORTING">said</EVENT> the <EVENT eid="e29" class="OCCURRENCE">extension</EVENT> is to <EVENT eid="e206" class="I_ACTION">allow</EVENT> this process to be <EVENT eid="e34" class="ASPECTUAL">completed</EVENT>.</s> 
++<s><ENAMEX TYPE="ORGANIZATION">DD Acquisition</ENAMEX> <EVENT eid="e28" class="REPORTING">said</EVENT> the <EVENT eid="e29" class="OCCURRENCE">extension</EVENT> is to <EVENT eid="e206" class="I_ACTION">allow</EVENT> this <EVENT eid="e30" class="OCCURRENCE">process</EVENT> to be <EVENT eid="e34" class="ASPECTUAL">completed</EVENT>.</s> 
+ <s>Dunkin' is based in <ENAMEX TYPE="LOCATION">Randolph</ENAMEX>, <ENAMEX TYPE="LOCATION">Mass. 
+ Cara</ENAMEX>, a food services chain operator and <ENAMEX TYPE="ORGANIZATION">Unicorp</ENAMEX>, a holding company, are based in <ENAMEX TYPE="LOCATION">Toronto</ENAMEX>.</s> 
+ 

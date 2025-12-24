@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Difficulty Tournament</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #475569;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--text-main);
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 450px 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 0.75rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+            overflow: hidden;
+        }
+
+        /* Table Styles */
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.875rem;
+        }
+
+        th,
+        td {
+            text-align: left;
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        th {
+            background-color: #f1f5f9;
+            font-weight: 600;
+            color: var(--secondary);
+            position: sticky;
+            top: 0;
+            cursor: pointer;
+        }
+
+        tr:hover {
+            background-color: #f8fafc;
+            cursor: pointer;
+        }
+
+        tr.selected {
+            background-color: #e0f2fe;
+            border-left: 4px solid var(--primary);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.5rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        .badge-yes {
+            background-color: #dcfce7;
+            color: #166534;
+        }
+
+        .badge-no {
+            background-color: #fce7f3;
+            color: #9d174d;
+        }
+
+        /* Chart Area */
+        .chart-container {
+            position: relative;
+            height: 500px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .chart-header {
+            margin-bottom: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .stat-box {
+            background: #f8fafc;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            border: 1px solid #e2e8f0;
+        }
+
+        .stat-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .stat-value {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-top: 0.25rem;
+        }
+
+        #loading {
+            text-align: center;
+            padding: 2rem;
+            font-size: 1.2rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Document Difficulty Tournament</h1>
+
+        <div id="loading">Loading Results...</div>
+
+        <div class="dashboard-grid" id="dashboard" style="display: none;">
+
+            <!-- Sidebar: Standings Table -->
+            <div class="card">
+                <h2 style="margin-top: 0; font-size: 1.25rem; margin-bottom: 1rem;">Feature Standings</h2>
+                <div class="table-container" style="max-height: 80vh; overflow-y: auto;">
+                    <table id="standingsTable">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Feature</th>
+                                <th>Tau</th>
+                                <th>Sig</th>
+                            </tr>
+                        </thead>
+                        <tbody id="standingsBody">
+                            <!-- Rows injected here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Main Content: Visualization -->
+            <div class="card">
+                <div class="chart-container">
+                    <div class="chart-header">
+                        <h2 id="chartTitle" style="margin: 0;">Select a feature</h2>
+                    </div>
+
+                    <div class="stats-grid" id="featureStats">
+                        <div class="stat-box">
+                            <div class="stat-label">Kendall's Tau</div>
+                            <div class="stat-value" id="statTau">-</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-label">P-Value</div>
+                            <div class="stat-value" id="statPVal">-</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-label">Significant</div>
+                            <div class="stat-value" id="statSig">-</div>
+                        </div>
+                    </div>
+
+                    <div style="flex-grow: 1; position: relative;">
+                        <canvas id="correlationChart"></canvas>
+                    </div>
+                </div>
+
+                <div style="margin-top: 1rem; font-size: 0.875rem; color: var(--text-muted);">
+                    <p><strong>Y-Axis:</strong> Document Difficulty (Negative Average Z-Score). Higher = Harder.</p>
+                    <p><strong>X-Axis:</strong> Feature Value.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card" style="grid-column: 1 / -1; margin-top: 2rem;">
+            <h2 style="margin-top: 0; margin-bottom: 1rem;">Difficulty Regression Model</h2>
+            <div id="regressionSection">
+                <div
+                    style="background: #f1f5f9; padding: 1rem; border-radius: 0.5rem; margin-bottom: 1.5rem; font-family: monospace; font-size: 1.1rem; border: 1px solid #e2e8f0;">
+                    <strong style="color: var(--secondary);">Equation:</strong>
+                    <span id="regEquation" style="color: var(--primary);">Loading...</span>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-label">R-Squared</div>
+                        <div class="stat-value" id="regR2">-</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Adj. R-Squared</div>
+                        <div class="stat-value" id="regAdjR2">-</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Model P-Value</div>
+                        <div class="stat-value" id="regPVal">-</div>
+                    </div>
+                </div>
+
+                <h3 style="font-size: 1rem; margin-bottom: 0.5rem;">Coefficients</h3>
+                <div class="table-container">
+                    <table id="coeffsTable">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Coefficient</th>
+                                <th>P-Value</th>
+                                <th>Sig</th>
+                            </tr>
+                        </thead>
+                        <tbody id="coeffsBody">
+                            <!-- Injected via JS -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 style="font-size: 1rem; margin-bottom: 0.5rem; margin-top: 1.5rem;">Model Performance: Actual vs.
+                    Predicted</h3>
+                <div class="chart-container" style="height: 300px; position: relative;">
+                    <canvas id="perfChart"></canvas>
+                </div>
+            </div>
+            <div id="regressionError" style="display:none; color: var(--text-muted);">
+                Regression results not found. Please run regression_analysis.py.
+            </div>
+        </div>
+    </div>
+
+    <script src="tournament_results.js"></script>
+    <script src="regression_results.js"></script>
+    <script>
+        let rawData = [];
+        let standings = [];
+        let chartInstance = null;
+
+        function loadData() {
+            // Load Tournament Data
+            try {
+                if (typeof window.tournamentData === 'undefined') {
+                    throw new Error("window.tournamentData is undefined. Make sure tournament_results.js is loaded.");
+                }
+                const data = window.tournamentData;
+                standings = data.standings;
+                rawData = data.raw_data;
+
+                renderTable();
+                document.getElementById('loading').style.display = 'none';
+                document.getElementById('dashboard').style.display = 'grid';
+
+                if (standings.length > 0) {
+                    selectFeature(standings[0], 0);
+                }
+            } catch (e) {
+                document.getElementById('loading').textContent = "Error loading data: " + e.message;
+                console.error(e);
+            }
+
+            // Load Regression Data
+            try {
+                if (typeof window.regressionData !== 'undefined') {
+                    const reg = window.regressionData;
+                    document.getElementById('regEquation').textContent = reg.equation;
+                    document.getElementById('regR2').textContent = reg.r_squared.toFixed(3);
+                    document.getElementById('regAdjR2').textContent = reg.adj_r_squared.toFixed(3);
+                    document.getElementById('regPVal').textContent = reg.f_pvalue.toExponential(3);
+
+                    const tbody = document.getElementById('coeffsBody');
+                    tbody.innerHTML = '';
+
+                    for (const [key, val] of Object.entries(reg.coefficients)) {
+                        const row = document.createElement('tr');
+                        const sig = val.p_value < 0.05;
+                        const badge = sig
+                            ? '<span class="badge badge-yes">YES</span>'
+                            : '<span class="badge badge-no">NO</span>';
+
+                        row.innerHTML = `
+                        <td style="font-weight:500">${key}</td>
+                        <td style="${val.value < 0 ? 'color:#ef4444' : 'color:#16a34a'}">${val.value.toFixed(4)}</td>
+                        <td>${val.p_value.toExponential(3)}</td>
+                        <td>${badge}</td>
+                    `;
+                        tbody.appendChild(row);
+                    }
+
+                    // Render Performance Chart
+                    if (reg.scatter_data) {
+                        renderPerformanceChart(reg.scatter_data, reg.r_squared);
+                    }
+
+                } else {
+                    document.getElementById('regressionSection').style.display = 'none';
+                    document.getElementById('regressionError').style.display = 'block';
+                }
+            } catch (e) {
+                console.error("Error loading regression data", e);
+            }
+        }
+
+        function renderPerformanceChart(data, r2) {
+            const ctx = document.getElementById('perfChart').getContext('2d');
+            const points = data.map(d => ({ x: d.x, y: d.y, doc: d.doc }));
+
+            // Calculate min and max for reference line
+            const allVals = points.flatMap(p => [p.x, p.y]);
+            const minVal = Math.min(...allVals);
+            const maxVal = Math.max(...allVals);
+
+            new Chart(ctx, {
+                type: 'scatter',
+                data: {
+                    datasets: [
+                        {
+                            label: 'Data Points',
+                            data: points,
+                            backgroundColor: 'rgba(54, 162, 235, 0.7)', // Blue with transparency
+                            borderColor: 'rgba(54, 162, 235, 1)',
+                            borderWidth: 1
+                        },
+                        {
+                            label: 'Perfect Prediction',
+                            data: [{ x: minVal, y: minVal }, { x: maxVal, y: maxVal }],
+                            type: 'line',
+                            borderColor: 'rgba(255, 99, 132, 0.8)', // Red dashed line
+                            borderDash: [5, 5],
+                            borderWidth: 2,
+                            pointRadius: 0,
+                            fill: false
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        title: {
+                            display: true,
+                            text: `Model Performance: Actual vs. Predicted (R-Squared = ${r2.toFixed(2)})`,
+                            font: { size: 16 }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function (context) {
+                                    if (context.dataset.type === 'line') return null;
+                                    const p = context.raw;
+                                    return `${p.doc}: Act=${p.x.toFixed(3)}, Pred=${p.y.toFixed(3)}`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            title: { display: true, text: 'Actual Difficulty (Z-Score)' },
+                            grid: { display: true, color: '#f0f0f0' }
+                        },
+                        y: {
+                            title: { display: true, text: 'Predicted Difficulty' },
+                            grid: { display: true, color: '#f0f0f0' }
+                        }
+                    }
+                }
+            });
+        }
+
+        function renderTable() {
+            const tbody = document.getElementById('standingsBody');
+            tbody.innerHTML = '';
+
+            standings.forEach((item, index) => {
+                const row = document.createElement('tr');
+                row.onclick = () => selectFeature(item, index);
+                row.id = `row-${index}`;
+
+                const sigBadge = item.significant
+                    ? '<span class="badge badge-yes">YES</span>'
+                    : '<span class="badge badge-no">NO</span>';
+
+                row.innerHTML = `
+                <td>${item.rank}</td>
+                <td style="font-weight: 500;">${item.feature}</td>
+                <td>${item.tau.toFixed(3)}</td>
+                <td>${sigBadge}</td>
+            `;
+                tbody.appendChild(row);
+            });
+        }
+
+        function selectFeature(featureMeta, index) {
+            // Highlight row
+            document.querySelectorAll('tr').forEach(r => r.classList.remove('selected'));
+            const row = document.getElementById(`row-${index}`);
+            if (row) row.classList.add('selected');
+
+            // Update Stats
+            document.getElementById('chartTitle').textContent = featureMeta.feature;
+            document.getElementById('statTau').textContent = featureMeta.tau.toFixed(4);
+            document.getElementById('statPVal').textContent = featureMeta.p_value.toExponential(3);
+            document.getElementById('statSig').textContent = featureMeta.significant ? "YES" : "NO";
+            document.getElementById('statSig').style.color = featureMeta.significant ? "#166534" : "#9d174d";
+
+            // Prepare Chart Data
+            const featureKey = featureMeta.feature;
+            const scatterData = rawData.map(doc => ({
+                x: doc.x[featureKey],
+                y: doc.y,
+                docName: doc.doc_name
+            }));
+
+            renderChart(featureKey, scatterData);
+        }
+
+        function renderChart(featureName, data) {
+            const ctx = document.getElementById('correlationChart').getContext('2d');
+
+            if (chartInstance) {
+                chartInstance.destroy();
+            }
+
+            chartInstance = new Chart(ctx, {
+                type: 'scatter',
+                data: {
+                    datasets: [{
+                        label: featureName,
+                        data: data,
+                        backgroundColor: 'rgba(37, 99, 235, 0.6)',
+                        borderColor: 'rgba(37, 99, 235, 1)',
+                        borderWidth: 1,
+                        pointRadius: 5,
+                        pointHoverRadius: 7
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        tooltip: {
+                            callbacks: {
+                                label: function (context) {
+                                    const pt = context.raw;
+                                    return `${pt.docName}: (${pt.x.toFixed(2)}, ${pt.y.toFixed(2)})`;
+                                }
+                            }
+                        },
+                        legend: {
+                            display: false
+                        }
+                    },
+                    scales: {
+                        x: {
+                            title: {
+                                display: true,
+                                text: featureName,
+                                font: { weight: 'bold' }
+                            }
+                        },
+                        y: {
+                            title: {
+                                display: true,
+                                text: 'Difficulty (Negative Avg Z-Score)',
+                                font: { weight: 'bold' }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        // Init
+        loadData();
+
+    </script>
+
+</body>
+
+</html>

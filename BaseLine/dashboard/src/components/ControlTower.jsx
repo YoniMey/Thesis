@@ -26,10 +26,11 @@ export default function ControlTower({
             {experiments.map(exp => {
               const isStartPoint = exp.mode && exp.mode.includes('start_point');
               const modeLabel = isStartPoint ? 'Starting Points' : (exp.mode === 'pairs' ? 'Pairs' : 'Closure');
+              const tagLabel = exp.nameTag ? ` [${exp.nameTag}]` : '';
               
               return (
                 <option key={exp.id} value={exp.id}>
-                  {exp.modelName} ({modeLabel}, BS: {exp.batchSize}, {exp.isOptimized ? 'Opt' : 'Unopt'})
+                  {exp.modelName} ({modeLabel}, BS: {exp.batchSize}, {exp.isOptimized ? 'Opt' : 'Unopt'}){tagLabel}
                 </option>
               );
             })}
@@ -69,7 +70,10 @@ export default function ControlTower({
         </div>
 
         <div className="flex flex-col items-end text-sm text-muted-foreground border-l pl-4">
-           <span className="font-semibold text-foreground">{currentExp.modelName}</span>
+           <span className="font-semibold text-foreground">
+             {currentExp.modelName}
+             {currentExp.nameTag && <span className="ml-2 px-1.5 py-0.5 rounded-full bg-blue-100 text-blue-800 text-xs">{currentExp.nameTag}</span>}
+           </span>
            <span className="text-xs">ID: {currentExp.id}</span>
         </div>
       </div>

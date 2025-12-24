@@ -1,0 +1,25 @@
+{
+  "doc_name": "APW19980227.0476",
+  "difficulty_score": -0.9784559780276514,
+  "features": {
+    "token_count": 160,
+    "sentence_count": 5,
+    "event_count": 19,
+    "timex_count": 5,
+    "tlink_count": 552,
+    "count_type_date": 4,
+    "count_type_time": 1,
+    "count_type_duration": 0,
+    "count_unknown": 0,
+    "count_linear": 510,
+    "date_ratio": 0.8,
+    "time_ratio": 0.2,
+    "duration_ratio": 0.0,
+    "events_per_timex": 3.8,
+    "tlink_density": 3.45,
+    "avg_sentence_len": 32.0,
+    "entity_density_sent": 4.8,
+    "unknown_ratio": 0.0,
+    "linearity_score": 0.9239130434782609
+  }
+}

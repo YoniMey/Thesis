@@ -1,0 +1,25 @@
+{
+  "doc_name": "ABC19980304.1830.1636",
+  "difficulty_score": 0.6984385716105286,
+  "features": {
+    "token_count": 312,
+    "sentence_count": 19,
+    "event_count": 28,
+    "timex_count": 7,
+    "tlink_count": 1190,
+    "count_type_date": 6,
+    "count_type_time": 0,
+    "count_type_duration": 1,
+    "count_unknown": 326,
+    "count_linear": 776,
+    "date_ratio": 0.8571428571428571,
+    "time_ratio": 0.0,
+    "duration_ratio": 0.14285714285714285,
+    "events_per_timex": 4.0,
+    "tlink_density": 3.8141025641025643,
+    "avg_sentence_len": 16.42105263157895,
+    "entity_density_sent": 1.8421052631578947,
+    "unknown_ratio": 0.2739495798319328,
+    "linearity_score": 0.6521008403361345
+  }
+}

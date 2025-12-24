@@ -1,0 +1,11 @@
+--- PRI19980115.2000.0186.tml	2006-02-09 14:01:54.000000000 -0500
++++ PRI19980115.2000.0186.tml	2022-04-22 21:43:13.054962500 -0400
+@@ -30,7 +30,7 @@
+  <s><TIMEX3 tid="t32" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t28">Now</TIMEX3> the ninth <ENAMEX TYPE="LOCATION">US</ENAMEX> circuit court of appeals  has <EVENT eid="e17" class="I_ACTION">ruled</EVENT> that
+  the original <EVENT eid="e2007" class="OCCURRENCE">appeal</EVENT>  was <EVENT eid="e18" class="STATE">flawed</EVENT> since it <EVENT eid="e19" class="OCCURRENCE">brought</EVENT> up <EVENT eid="e2195" class="STATE">issues</EVENT> that
+  had not  been <EVENT eid="e20" class="OCCURRENCE">raised</EVENT> <SIGNAL sid="s2186">before</SIGNAL>.</s>
+- <s>That <EVENT eid="e22" class="I_STATE">means</EVENT> the <EVENT eid="e2009" class="STATE">convictions</EVENT> <EVENT eid="e23" class="ASPECTUAL">stand</EVENT>, a <EVENT eid="e2039" class="OCCURRENCE">ruling</EVENT> likely  to <EVENT eid="e24" class="OCCURRENCE">send</EVENT>
++ <s>That <EVENT eid="e22" class="I_STATE">means</EVENT> the <EVENT eid="e2009" class="STATE">convictions</EVENT> <EVENT eid="e23" class="STATE">stand</EVENT>, a <EVENT eid="e2039" class="OCCURRENCE">ruling</EVENT> likely  to <EVENT eid="e24" class="OCCURRENCE">send</EVENT>
+  <ENAMEX TYPE="PERSON">Keating</ENAMEX>'s lawyers back to state court where they must  <EVENT eid="e2010" class="ASPECTUAL">start</EVENT> over with a new <EVENT eid="e2011" class="I_ACTION">appeal</EVENT>.</s>
+  <s><ENAMEX TYPE="PERSON">Elaine Corey</ENAMEX>, <ENAMEX TYPE="ORGANIZATION">NPR</ENAMEX> news, <ENAMEX TYPE="LOCATION">San Francisco</ENAMEX>.</s>
+ </turn>

@@ -278,7 +278,7 @@ export default function DocumentView({ doc, onBack, metricsVariant }) {
                                                 <th className="p-2 text-left pl-4">Entity Pair</th>
                                                 <th className="p-2 text-left">Gold</th>
                                                 <th className="p-2 text-left">Pred</th>
-                                                <th className="p-2 text-left">Confidence</th>
+                                                <th className="p-2 text-left">Confidence<br/><span className="text-xs text-gray-500">Raw / Calibrated</span></th>
                                                 <th className="p-2 text-left">Explanation</th>
                                                 <th className="p-2 text-center w-10"></th>
                                             </tr>
@@ -341,11 +341,32 @@ export default function DocumentView({ doc, onBack, metricsVariant }) {
                                                             </span>
                                                         </td>
                                                     <td className="p-3">
-                                                        {pair.confidenceScore !== undefined && pair.confidenceScore !== null ? (
-                                                            <span className="text-xs">{Number(pair.confidenceScore).toFixed(1)}</span>
-                                                        ) : (
-                                                            <span className="text-xs text-muted-foreground">—</span>
-                                                        )}
+                                                        <div className="flex flex-col gap-1">
+                                                            {pair.confidenceScore !== undefined && pair.confidenceScore !== null ? (
+                                                                (() => {
+                                                                    // Convert 0-1 range to 0-100 for display
+                                                                    let rawScore = Number(pair.confidenceScore);
+                                                                    if (rawScore >= 0 && rawScore <= 1) {
+                                                                        rawScore = rawScore * 100; // Convert probability to percentage
+                                                                    }
+                                                                    return <span className="text-xs">Raw: {rawScore.toFixed(1)}</span>;
+                                                                })()
+                                                            ) : (
+                                                                <span className="text-xs text-muted-foreground">Raw: —</span>
+                                                            )}
+                                                            {pair.calibratedConfidenceScore !== undefined && pair.calibratedConfidenceScore !== null ? (
+                                                                (() => {
+                                                                    // Calibrated scores are in 0-1 range, convert to 0-100
+                                                                    let calibratedScore = Number(pair.calibratedConfidenceScore);
+                                                                    if (calibratedScore >= 0 && calibratedScore <= 1) {
+                                                                        calibratedScore = calibratedScore * 100;
+                                                                    }
+                                                                    return <span className="text-xs font-semibold text-blue-600">Cal: {calibratedScore.toFixed(1)}</span>;
+                                                                })()
+                                                            ) : (
+                                                                <span className="text-xs text-muted-foreground">Cal: —</span>
+                                                            )}
+                                                        </div>
                                                     </td>
                                                     <td className="p-3">
                                                         {pair.explanation ? (

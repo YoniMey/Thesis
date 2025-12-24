@@ -1,0 +1,11 @@
+--- wsj_0150.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_0150.tml	2022-04-22 22:10:45.917748000 -0400
+@@ -23,7 +23,7 @@
+ <s><ENAMEX TYPE="ORGANIZATION">Primerica</ENAMEX> <EVENT eid="e12" class="I_ACTION">closed</EVENT> at <NUMEX TYPE="MONEY">$28.25</NUMEX>, down <NUMEX TYPE="MONEY">50 cents</NUMEX>.</s> 
+ 
+    <s><ENAMEX TYPE="ORGANIZATION">Williams</ENAMEX>, <ENAMEX TYPE="LOCATION">Duluth</ENAMEX>, <ENAMEX TYPE="LOCATION">Ga.</ENAMEX>, is an insurance and financial-services holding company.</s> 
+-<s>Its subsidiaries' services  are marketed by closely held <ENAMEX TYPE="ORGANIZATION">A.L. Williams amp Associates</ENAMEX>.</s> 
++<s>Its subsidiaries' services  are <EVENT eid="e20" class="OCCURRENCE">marketed</EVENT> by closely held <ENAMEX TYPE="ORGANIZATION">A.L. Williams amp Associates</ENAMEX>.</s> 
+ <s><ENAMEX TYPE="ORGANIZATION">Primerica</ENAMEX>, as expected, also <EVENT eid="e27" class="OCCURRENCE">acquired</EVENT> certain assets of the agency and <EVENT eid="e17" class="OCCURRENCE">assumed</EVENT> certain of its liabilities.</s> 
+ <s>Terms were n't <EVENT eid="e18" class="REPORTING">disclosed</EVENT>.</s> 
+ </TEXT>

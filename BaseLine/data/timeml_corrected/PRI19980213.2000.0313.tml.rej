@@ -1,0 +1,11 @@
+--- PRI19980213.2000.0313.tml	2006-02-09 14:01:54.000000000 -0500
++++ PRI19980213.2000.0313.tml	2022-04-22 21:45:17.859686900 -0400
+@@ -20,7 +20,7 @@
+  officials <EVENT eid="e23" class="REPORTING">say</EVENT> a football field sized slab of hillside could  still <EVENT eid="e25" class="OCCURRENCE">break</EVENT> loose at
+  <TIMEX3 tid="t39" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t37">any time</TIMEX3> and <EVENT eid="e29" class="OCCURRENCE">destroy</EVENT> an entire neighborhood.</s> <s>And in <ENAMEX TYPE="LOCATION">San Francisco</ENAMEX>, a mansion
+  overlooking the <ENAMEX TYPE="LOCATION">Pacific Ocean</ENAMEX> and the Golden Gate Bridge  is <EVENT eid="e31" class="OCCURRENCE">slipping</EVENT> toward
+- the sea.</s> <s>Forecasters <EVENT eid="e32" class="REPORTING">say</EVENT> the picture  will <EVENT eid="e33" class="ASPECTUAL">get</EVENT> worse because more <EVENT eid="e47" class="STATE">rains</EVENT> are
++ the sea.</s> <s>Forecasters <EVENT eid="e32" class="REPORTING">say</EVENT> the picture  will <EVENT eid="e33" class="OCCURRENCE">get</EVENT> worse because more <EVENT eid="e47" class="STATE">rains</EVENT> are
+  on the way.</s> <s>For <ENAMEX TYPE="ORGANIZATION">NPR</ENAMEX> news, I'm Auncil Martinez <EVENT eid="e36" class="REPORTING">reporting</EVENT>.</s>
+ </turn>
+ </TEXT>

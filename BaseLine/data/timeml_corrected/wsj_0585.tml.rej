@@ -1,0 +1,22 @@
+--- wsj_0585.tml	2006-02-09 14:01:56.000000000 -0500
++++ wsj_0585.tml	2022-04-24 04:25:50.674850100 -0400
+@@ -58,8 +58,8 @@
+    <s>"It <EVENT eid="e329" class="I_STATE">makes</EVENT> no <EVENT eid="e140" class="I_STATE">sense</EVENT> for us to <EVENT eid="e142" class="OCCURRENCE">put</EVENT> money at risk <SIGNAL sid="s146">when</SIGNAL> you <EVENT eid="e147" class="I_STATE">know</EVENT> you're going to lose," <EVENT eid="e151" class="REPORTING">says</EVENT> <ENAMEX TYPE="PERSON">Mr. Antolini</ENAMEX>, of <ENAMEX TYPE="ORGANIZATION">Donaldson Lufkin</ENAMEX>.</s> 
+ 
+    <s>But this <EVENT eid="e330" class="STATE">skittishness</EVENT>, <ENAMEX TYPE="PERSON">Mr. Antolini</ENAMEX> <EVENT eid="e152" class="REPORTING">says</EVENT>, is <EVENT eid="e153" class="OCCURRENCE">creating</EVENT> liquidity <EVENT eid="e331" class="STATE">problems</EVENT> in <ENAMEX TYPE="LOCATION">certain OTC</ENAMEX> stocks.</s> 
+-<s>"It's harder to sell stocks when the sell programs come in because some market makers do n't want to { take the orders}.</s> 
+-<s>No one has big positions and no one wants to take big risks."</s> 
++<s>"It's <EVENT eid="e332" class="STATE">harder</EVENT> to <EVENT eid="e335" class="OCCURRENCE">sell</EVENT> stocks when the sell programs <EVENT eid="e336" class="OCCURRENCE">come</EVENT> in because some market makers do n't <EVENT eid="e337" class="I_STATE">want</EVENT> to { <EVENT eid="e338" class="OCCURRENCE">take</EVENT> the orders}.</s> 
++<s>No one has big positions and no one <EVENT eid="e339" class="I_STATE">want</EVENT> to <EVENT eid="e340" class="OCCURRENCE">take</EVENT> big risks."</s> 
+ 
+    <s><ENAMEX TYPE="PERSON">Joseph Hardiman, president of the <ENAMEX TYPE="ORGANIZATION">National Association of Securities Dealers</ENAMEX></ENAMEX>, which oversees trading on <ENAMEX TYPE="ORGANIZATION">Nasdaq</ENAMEX>, <EVENT eid="e171" class="I_ACTION">agrees</EVENT> that program trading is <EVENT eid="e173" class="OCCURRENCE">hurting</EVENT> the market's <EVENT eid="e175" class="I_ACTION">efforts</EVENT> to <EVENT eid="e177" class="OCCURRENCE">bring</EVENT> back small investors.</s> 
+ <s>But, he <EVENT eid="e178" class="REPORTING">observes</EVENT>, while makers <EVENT eid="e180" class="I_STATE">suffer</EVENT> <EVENT eid="e333" class="OCCURRENCE">losses</EVENT> <SIGNAL sid="s181">when</SIGNAL> program trading <EVENT eid="e184" class="OCCURRENCE">drags</EVENT> the market down, they also <EVENT eid="e185" class="OCCURRENCE">make</EVENT> money <SIGNAL sid="s187">when</SIGNAL> program trading <EVENT eid="e190" class="OCCURRENCE">pushes</EVENT> the prices higher.</s> 
+@@ -76,7 +76,7 @@
+ <s><TIMEX3 tid="t341" type="DURATION" value="P3D" temporalFunction="false" functionInDocument="NONE" endPoint="t340">Three days</TIMEX3> <SIGNAL sid="s342">later</SIGNAL>, as of <TIMEX3 tid="t340" type="DATE" value="1989-10-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t294">Friday</TIMEX3>'s <EVENT eid="e211" class="OCCURRENCE">close</EVENT>, the <ENAMEX TYPE="ORGANIZATION">Nasdaq Composite</ENAMEX> was <EVENT eid="e343" class="STATE">down</EVENT> <NUMEX TYPE="PERCENT">6%</NUMEX>, compared with <NUMEX TYPE="PERCENT">5.9%</NUMEX> for the industrial average, <NUMEX TYPE="PERCENT">5.7%</NUMEX> for the <ENAMEX TYPE="ORGANIZATION">SampP</ENAMEX> <CARDINAL>500</CARDINAL> and <NUMEX TYPE="PERCENT">5.8%</NUMEX> for the <ENAMEX TYPE="ORGANIZATION">Big Board Composite</ENAMEX>.</s> 
+ 
+    <s>The main reason for this <EVENT eid="e214" class="OCCURRENCE">lag</EVENT> is that individual investors <EVENT eid="e345" class="STATE">own</EVENT> <NUMEX TYPE="PERCENT">65%</NUMEX> of the OTC market's capitalization, <EVENT eid="e346" class="REPORTING">according</EVENT> to <ENAMEX TYPE="PERSON">Mr. Hardiman</ENAMEX>, much more than on the <ENAMEX TYPE="ORGANIZATION">Big Board</ENAMEX>.</s> 
+-<s>Such investors tend to be more cautious than institutional investors are about re-entering the market after massive selloffs, market makers say.</s> 
++<s>Such investors <EVENT eid="e215" class="OCCURRENCE">tend</EVENT> to be more <EVENT eid="e216" class="STATE">cautious</EVENT> than institutional investors are about re-entering the market after massive selloffs, market makers say.</s> 
+ 
+    <s>---
+ 

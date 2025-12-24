@@ -1,0 +1,11 @@
+--- APW19980306.1001.tml	2006-02-09 14:01:54.000000000 -0500
++++ APW19980306.1001.tml	2022-04-22 01:08:41.133588200 -0400
+@@ -30,7 +30,7 @@
+ <s>``All sites were <EVENT eid="e10" class="OCCURRENCE">inspected</EVENT> to the satisfaction of the inspection
+ team and with full <EVENT eid="e11" class="OCCURRENCE">cooperation</EVENT> of Iraqi authorities,'' <ENAMEX TYPE="PERSON">Dacey</ENAMEX> <EVENT eid="e12" class="REPORTING">said</EVENT>.</s>
+ <s><CARDINAL>At least one</CARDINAL> of the sensitive sites was a barracks of the elite
+-<ENAMEX TYPE="ORGANIZATION">Republican Guard</ENAMEX>, a well-placed source told The <ENAMEX TYPE="ORGANIZATION">Associated Press</ENAMEX>.</s>
++<ENAMEX TYPE="ORGANIZATION">Republican Guard</ENAMEX>, a well-placed source <EVENT eid="e111" class="REPORTING">told</EVENT> The <ENAMEX TYPE="ORGANIZATION">Associated Press</ENAMEX>.</s>
+ <s><TIMEX3 tid="t1191" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t137">Previously</TIMEX3> the Iraqis have <EVENT eid="e14" class="I_ACTION">resisted</EVENT> <EVENT eid="e15" class="I_ACTION">attempts</EVENT> to <EVENT eid="e17" class="OCCURRENCE">inspect</EVENT> such
+ quarters.</s>
+ <s>The <ENAMEX TYPE="ORGANIZATION">U.N. Security Council</ENAMEX> has <EVENT eid="e18" class="I_ACTION">charged</EVENT> the inspectors with

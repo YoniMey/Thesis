@@ -1,0 +1,11 @@
+--- wsj_0662.tml	2006-02-09 14:01:56.000000000 -0500
++++ wsj_0662.tml	2022-04-23 17:55:47.993079500 -0400
+@@ -17,7 +17,7 @@
+    <s><ENAMEX TYPE="ORGANIZATION">Jayark Corp.</ENAMEX> <EVENT eid="e1" class="I_STATE">agreed</EVENT> to <EVENT eid="e3" class="OCCURRENCE">pay</EVENT> <NUMEX TYPE="MONEY">$4 million</NUMEX> in cash, <NUMEX TYPE="MONEY">$2 million</NUMEX> of <NUMEX TYPE="PERCENT">12%</NUMEX> convertible debentures, and <CARDINAL>1.6 million</CARDINAL> common shares to <EVENT eid="e7" class="OCCURRENCE">acquire</EVENT> closely held <ENAMEX TYPE="ORGANIZATION">Kofcoh Imports Inc.</ENAMEX> 
+ 
+    In over-the-counter <EVENT eid="e9" class="OCCURRENCE">trading</EVENT> <TIMEX3 tid="t32" type="DATE" value="1989-10-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t31">Friday</TIMEX3>, <ENAMEX TYPE="ORGANIZATION">Jayark</ENAMEX> was <EVENT eid="e10" class="OCCURRENCE">quoted</EVENT> at <NUMEX TYPE="MONEY">87.5 cents</NUMEX> bid , down <NUMEX TYPE="MONEY">15.625 cents</NUMEX>.</s> 
+-<s>At the market price, the transaction has a total indicated value of <NUMEX TYPE="MONEY">$7.4 million</NUMEX>.</s> 
++<s>At the market price, the <EVENT eid="e11" class="OCCURRENCE">transaction</EVENT> has a total indicated value of <NUMEX TYPE="MONEY">$7.4 million</NUMEX>.</s> 
+ 
+    <s><ENAMEX TYPE="ORGANIZATION">Kofcoh</ENAMEX> is a <ENAMEX TYPE="LOCATION">New York</ENAMEX> holding company for <ENAMEX TYPE="ORGANIZATION">Rosalco Inc.</ENAMEX>, which imports furniture and other items.</s> 
+ <s><ENAMEX TYPE="PERSON">David L. Koffman, president and chief executive officer of <ENAMEX TYPE="ORGANIZATION">Jayark</ENAMEX></ENAMEX>, <EVENT eid="e33" class="STATE">holds</EVENT> about <NUMEX TYPE="PERCENT">40%</NUMEX> of <ENAMEX TYPE="ORGANIZATION">Kofcoh</ENAMEX>, <ENAMEX TYPE="ORGANIZATION">Jayark</ENAMEX> <EVENT eid="e16" class="REPORTING">said</EVENT>.</s> 

@@ -1,0 +1,11 @@
+--- wsj_0173.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_0173.tml	2022-04-24 16:08:28.566595800 -0400
+@@ -14,7 +14,7 @@
+ <CO> CLO </CO>
+ <IN> BANKRUPTCIES (BCY) </IN>
+ <TEXT>
+-   <s><ENAMEX TYPE="ORGANIZATION">Coleco Industries Inc.</ENAMEX>, a <TIMEX3 tid="t30" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t24">once</TIMEX3> <EVENT eid="e1988" class="STATE">high-flying</EVENT> toy maker whose stock <EVENT eid="e1" class="OCCURRENCE">peaked</EVENT> at <NUMEX TYPE="MONEY">$65</NUMEX> a share <SIGNAL sid="s1986">in</SIGNAL> <TIMEX3 tid="t26" type="DATE" value="198" mod="START" temporalFunction="false" functionInDocument="NONE">the early 1980s</TIMEX3>, <EVENT eid="e2" class="OCCURRENCE">filed</EVENT> a Chapter <CARDINAL>11</CARDINAL> reorganization plan that <EVENT eid="e3" class="OCCURRENCE">provides</EVENT> just <NUMEX TYPE="MONEY">1.125 cents</NUMEX> a share for common stockholders.</s> 
++   <s><ENAMEX TYPE="ORGANIZATION">Coleco Industries Inc.</ENAMEX>, a <TIMEX3 tid="t30" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t24">once</TIMEX3> <EVENT eid="e1988" class="STATE">high-flying</EVENT> toy maker whose stock <EVENT eid="e1" class="OCCURRENCE">peaked</EVENT> at <NUMEX TYPE="MONEY">$65</NUMEX> a share <SIGNAL sid="s1986">in</SIGNAL> <TIMEX3 tid="t26" type="DATE" value="198X" mod="START" temporalFunction="false" functionInDocument="NONE">the early 1980s</TIMEX3>, <EVENT eid="e2" class="OCCURRENCE">filed</EVENT> a Chapter <CARDINAL>11</CARDINAL> reorganization plan that <EVENT eid="e3" class="OCCURRENCE">provides</EVENT> just <NUMEX TYPE="MONEY">1.125 cents</NUMEX> a share for common stockholders.</s> 
+ 
+    <s>Under the plan, unsecured creditors, who  are <EVENT eid="e4" class="STATE">owed</EVENT> about <NUMEX TYPE="MONEY">$430 million</NUMEX>, would <EVENT eid="e5" class="OCCURRENCE">receive</EVENT> about <NUMEX TYPE="MONEY">$92 million</NUMEX>, or <NUMEX TYPE="MONEY">21 cents</NUMEX> for each dollar they  are <EVENT eid="e7" class="STATE">owed</EVENT>.</s> 
+ <s>In addition, they  will <EVENT eid="e8" class="OCCURRENCE">receive</EVENT> stock in the reorganized company, which  will  be <EVENT eid="e9" class="OCCURRENCE">named</EVENT> <ENAMEX TYPE="ORGANIZATION">Ranger Industries Inc.</ENAMEX> 

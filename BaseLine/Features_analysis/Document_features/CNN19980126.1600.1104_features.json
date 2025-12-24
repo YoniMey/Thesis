@@ -1,0 +1,25 @@
+{
+  "doc_name": "CNN19980126.1600.1104",
+  "difficulty_score": 0.7363644186734788,
+  "features": {
+    "token_count": 233,
+    "sentence_count": 13,
+    "event_count": 29,
+    "timex_count": 4,
+    "tlink_count": 1056,
+    "count_type_date": 3,
+    "count_type_time": 0,
+    "count_type_duration": 1,
+    "count_unknown": 210,
+    "count_linear": 588,
+    "date_ratio": 0.75,
+    "time_ratio": 0.0,
+    "duration_ratio": 0.25,
+    "events_per_timex": 7.25,
+    "tlink_density": 4.532188841201717,
+    "avg_sentence_len": 17.923076923076923,
+    "entity_density_sent": 2.5384615384615383,
+    "unknown_ratio": 0.19886363636363635,
+    "linearity_score": 0.5568181818181818
+  }
+}

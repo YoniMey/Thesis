@@ -1,0 +1,11 @@
+--- APW19980213.1310.tml	2006-02-09 14:01:54.000000000 -0500
++++ APW19980213.1310.tml	2022-04-21 17:36:06.053884900 -0400
+@@ -80,7 +80,7 @@
+ <EVENT eid="e98" class="OCCURRENCE">welcomed</EVENT> the <EVENT eid="e99" class="OCCURRENCE">result</EVENT>.</s>
+ <s>``This is an important step along the path towards <ENAMEX TYPE="LOCATION">Australia</ENAMEX>
+ claiming its full sovereignty, and due recognition that the
+-monarchy can no longer serve us appropriately,'' <ENAMEX TYPE="PERSON">Keating</ENAMEX> said.</s>
++monarchy can no longer serve us appropriately,'' <ENAMEX TYPE="PERSON">Keating</ENAMEX> <EVENT eid="e500" class="REPORTING">said</EVENT>.</s>
+ </TEXT>
+ (PROFILE
+ (WS SL:BC-Australia-Republic, 4th Ld-Writethru; CT:i;

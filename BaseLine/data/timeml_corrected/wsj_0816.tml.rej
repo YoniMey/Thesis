@@ -1,0 +1,11 @@
+--- wsj_0816.tml	2006-02-09 14:01:56.000000000 -0500
++++ wsj_0816.tml	2022-04-23 20:11:14.720319900 -0400
+@@ -57,7 +57,7 @@
+ <s>Declining issues on the <ENAMEX TYPE="ORGANIZATION">Big Board</ENAMEX> <EVENT eid="e75" class="OCCURRENCE">outstripped</EVENT> gainers <CARDINAL>1,141</CARDINAL> to <CARDINAL>406</CARDINAL>.</s> 
+ 
+    <s>Bond prices were barely <EVENT eid="e124" class="STATE">higher</EVENT>.</s> 
+-<s>The <ENAMEX TYPE="ORGANIZATION">Treasury</ENAMEX>'s benchmark 30-year <EVENT eid="e76" class="OCCURRENCE">rose</EVENT> fractionally.</s> 
++<s>The <ENAMEX TYPE="ORGANIZATION">Treasury</ENAMEX>'s benchmark <TIMEX3 tid="t125" type="DURATION" value="P30Y" temporalFunction="false" functionInDocument="NONE">30-year</TIMEX3> <EVENT eid="e76" class="OCCURRENCE">rose</EVENT> fractionally.</s> 
+ <s>Yield on the issue was <NUMEX TYPE="PERCENT">7.88%</NUMEX>.</s> 
+ 
+    <s>The dollar <EVENT eid="e80" class="OCCURRENCE">rose</EVENT> modestly against most major currencies.</s> 

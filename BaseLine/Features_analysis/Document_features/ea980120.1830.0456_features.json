@@ -1,0 +1,25 @@
+{
+  "doc_name": "ea980120.1830.0456",
+  "difficulty_score": 0.990417243997378,
+  "features": {
+    "token_count": 102,
+    "sentence_count": 5,
+    "event_count": 12,
+    "timex_count": 4,
+    "tlink_count": 240,
+    "count_type_date": 3,
+    "count_type_time": 1,
+    "count_type_duration": 0,
+    "count_unknown": 84,
+    "count_linear": 146,
+    "date_ratio": 0.75,
+    "time_ratio": 0.25,
+    "duration_ratio": 0.0,
+    "events_per_timex": 3.0,
+    "tlink_density": 2.3529411764705883,
+    "avg_sentence_len": 20.4,
+    "entity_density_sent": 3.2,
+    "unknown_ratio": 0.35,
+    "linearity_score": 0.6083333333333333
+  }
+}

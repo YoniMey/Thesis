@@ -116,7 +116,7 @@ class BatchStartPointClassificationSignature(dspy.Signature):
         - BEFORE (Source starts before Target starts)
         - AFTER (Source starts after Target starts)
         - SIMULTANEOUS (Source and Target start at the same time)
-        - UNKNOWN (It is impossible or not clear to determine the order of start points)
+        - VAGUE (It is impossible or not clear to determine the order of start points)
 
         Requirements:
         - Classify the start-point relationship for each pair in the list.
@@ -274,8 +274,8 @@ class IterativeTLinkExtractor(dspy.Module):
             batch_to_predict = tlinks_closure.get_next_batch(batch_size=batch_size)
             batch_repeat_indicator = prev_batch is not None and batch_to_predict == prev_batch
             if batch_repeat_indicator:
-                batch_predicted_tlinks = [TLink(pair[0], pair[1], Relations.UNKNOWN) for pair in batch_to_predict]
-                print("Auto batch prediction")
+                # batch_predicted_tlinks = [TLink(pair[0], pair[1], Relations.UNKNOWN) for pair in batch_to_predict]
+                # print("Auto batch prediction")
                 prev_batch = None
             else:
                 prev_batch = batch_to_predict
@@ -516,7 +516,7 @@ class BatchTLinkPredictor(dspy.Module):
                 if not hasattr(prediction, "temporal_relationships"):
                     print(f"Warning: No temporal_relationships in prediction: {prediction}")
                     # return self._create_unknown_tlinks(entity_pairs)
-                    break
+                    continue
                 
                 # Parse the JSON Lines output
                 parsed_results = self._parse_json_lines(prediction.temporal_relationships)
@@ -534,7 +534,7 @@ class BatchTLinkPredictor(dspy.Module):
                         print(f"Warning: No relation found for {string_key}")
                         unpredicted_pairs.append((ent1, ent2))
                         # relation_str = "UNKNOWN"
-                        break
+                        continue
                     
                     # Validate relation
                     relations_map = RELATION_STRING_TO_ENUM if not self.start_point else RELATION_STRING_TO_ENUM_START_POINT
@@ -542,7 +542,7 @@ class BatchTLinkPredictor(dspy.Module):
                         print(f"Warning: Invalid relation '{relation_str}' for {string_key}")
                         unpredicted_pairs.append((ent1, ent2))
                         # relation_str = "UNKNOWN"
-                        break
+                        continue
                     
                     relation = relations_map[relation_str]
                     tlink = TLink(ent1, ent2, relation, explanation=explanation, confidence_score=confidence_score)

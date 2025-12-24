@@ -112,19 +112,22 @@ class Timex(Entity):
                  tieval_timex: tieval.entities.Timex=None, dict_format: dict=None):
         if tieval_timex is not None:
             super().__init__(tieval_entity=tieval_timex)
-            self.type = tieval_timex.type
+            # Preserve the TIMEX3 temporal type (DATE/TIME/DURATION/SET) separately.
+            self.timex_type = tieval_timex.type
             self.value = tieval_timex.value
             self.is_dct = tieval_timex.is_dct
             self.type = "Timex"
         elif dict_format is not None:
             super().__init__(dict_format.get('id', None), dict_format.get('text', None), dict_format.get('offsets', None))
-            self.type = dict_format.get('type', None)
+            # dict_format may contain either 'timex_type' (preferred) or legacy 'type'
+            self.timex_type = dict_format.get('timex_type', None) or dict_format.get('type', None)
             self.value = dict_format.get('value', None)
             self.is_dct = dict_format.get('is_dct', False)
             self.type = "Timex"
         else:
             super().__init__(id, text, offsets)
-            self.type = type
+            # `type` parameter is the TIMEX3 temporal type.
+            self.timex_type = type
             self.value = value
             self.is_dct = is_dct
             self.type = "Timex"
@@ -135,17 +138,20 @@ class Timex(Entity):
     
     def __repr__(self) -> str:
         """Detailed representation for debugging and development."""
-        return f'Timex(id="{self.id}", text="{self.text}", offsets={self.offsets}, type="{self.type}", value="{self.value}")'
+        return (
+            f'Timex(id="{self.id}", text="{self.text}", offsets={self.offsets}, '
+            f'timex_type="{getattr(self, "timex_type", None)}", value="{self.value}")'
+        )
     
     def to_dict(self) -> dict:
         return {
             'id': self.id,
             'text': self.text,
             'offsets': self.offsets,
-            'type': self.type,
+            'timex_type': getattr(self, 'timex_type', None),
             'value': self.value,
             'is_dct': self.is_dct,
-            'type': self.type
+            'type': self.type  # entity kind ("Timex") for backward compatibility
         }
 
 
@@ -338,7 +344,8 @@ class TLink:
                  id: str=None, 
                  tieval_tlink: tieval.links.TLink=None,
                  explanation: str = None,
-                 confidence_score: float = None):
+                 confidence_score: float = None,
+                 calibrated_confidence_score: float = None):
         
         # ====== handle tieval_tlink ======
         if tieval_tlink is not None:
@@ -364,6 +371,7 @@ class TLink:
         
         self.explanation = explanation
         self.confidence_score = confidence_score
+        self.calibrated_confidence_score = calibrated_confidence_score
 
     def __hash__(self) -> int:
         """

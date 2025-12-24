@@ -1,0 +1,25 @@
+{
+  "doc_name": "CNN19980223.1130.0960",
+  "difficulty_score": -0.1383057522428361,
+  "features": {
+    "token_count": 176,
+    "sentence_count": 8,
+    "event_count": 19,
+    "timex_count": 7,
+    "tlink_count": 650,
+    "count_type_date": 6,
+    "count_type_time": 0,
+    "count_type_duration": 1,
+    "count_unknown": 230,
+    "count_linear": 384,
+    "date_ratio": 0.8571428571428571,
+    "time_ratio": 0.0,
+    "duration_ratio": 0.14285714285714285,
+    "events_per_timex": 2.7142857142857144,
+    "tlink_density": 3.6931818181818183,
+    "avg_sentence_len": 22.0,
+    "entity_density_sent": 3.25,
+    "unknown_ratio": 0.35384615384615387,
+    "linearity_score": 0.5907692307692308
+  }
+}

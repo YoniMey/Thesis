@@ -1,0 +1,25 @@
+{
+  "doc_name": "NYT19980212.0019",
+  "difficulty_score": -0.3178889190329239,
+  "features": {
+    "token_count": 248,
+    "sentence_count": 9,
+    "event_count": 31,
+    "timex_count": 4,
+    "tlink_count": 1190,
+    "count_type_date": 1,
+    "count_type_time": 3,
+    "count_type_duration": 0,
+    "count_unknown": 134,
+    "count_linear": 938,
+    "date_ratio": 0.25,
+    "time_ratio": 0.75,
+    "duration_ratio": 0.0,
+    "events_per_timex": 7.75,
+    "tlink_density": 4.798387096774194,
+    "avg_sentence_len": 27.555555555555557,
+    "entity_density_sent": 3.888888888888889,
+    "unknown_ratio": 0.11260504201680673,
+    "linearity_score": 0.788235294117647
+  }
+}

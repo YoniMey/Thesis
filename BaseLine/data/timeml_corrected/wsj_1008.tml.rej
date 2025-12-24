@@ -1,0 +1,11 @@
+--- wsj_1008.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_1008.tml	2022-04-23 20:50:17.373682800 -0400
+@@ -20,7 +20,7 @@
+ 
+    <s>By <EVENT eid="e13" class="OCCURRENCE" stem="acquire">acquiring</EVENT> the shares, <ENAMEX TYPE="ORGANIZATION">Lawrence Group</ENAMEX> <EVENT eid="e14" class="OCCURRENCE" stem="increase">increased</EVENT> its stake in <ENAMEX TYPE="ORGANIZATION">Lawrence Insurance</ENAMEX> to <EVENT eid="e26" class="STATE" stem="93.2%"><NUMEX TYPE="PERCENT">93.2%</NUMEX></EVENT> from <EVENT eid="e27" class="STATE" stem="91.2%"><NUMEX TYPE="PERCENT">91.2%</NUMEX></EVENT>.</s> 
+ <s><ENAMEX TYPE="ORGANIZATION">Lawrence Insurance</ENAMEX> <EVENT eid="e16" class="OCCURRENCE" stem="underwrite">underwrites</EVENT> mostly primary insurance, a company spokesman <EVENT eid="e18" class="REPORTING" stem="say">said</EVENT>.</s> 
+-<s>A reinsurance company effectively insures insurance companies that wish to spread the risk of a particular policy.</s> 
++<s>A reinsurance company effectively insures insurance companies that <EVENT eid="e17" class="I_STATE">wish</EVENT> to <EVENT eid="e19" class="OCCURRENCE">spread</EVENT> the risk of a particular policy.</s> 
+ 
+    <s><ENAMEX TYPE="ORGANIZATION">Lawrence Group</ENAMEX> also <EVENT eid="e24" class="OCCURRENCE" stem="own">owns</EVENT> <ENAMEX TYPE="ORGANIZATION">Lawrence Agency Corp.</ENAMEX>, <ENAMEX TYPE="LOCATION">Schenectady</ENAMEX>, <ENAMEX TYPE="LOCATION">N.Y.</ENAMEX>, an insurance agency and brokerage.</s> 
+ 

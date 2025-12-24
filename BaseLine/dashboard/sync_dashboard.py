@@ -25,8 +25,8 @@ def sync_results_to_dashboard():
     sources = [
         # ("tlinks", TLINKS_RESULTS_DIR),
         # ("pairs", PAIRS_RESULTS_DIR),
-        # ("start_points_tlinks", START_POINTS_TLINKS_RESULTS_DIR),
-        ("confidence_tlinks", CONFIDENCE_TLINKS_RESULTS_DIR),
+        ("start_points_tlinks", START_POINTS_TLINKS_RESULTS_DIR),
+        # ("confidence_tlinks", CONFIDENCE_TLINKS_RESULTS_DIR),
         ("start_points_confidence_tlinks", START_POINTS_CONFIDENCE_TLINKS_RESULTS_DIR)
     ]
     

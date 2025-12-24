@@ -1,0 +1,25 @@
+--- wsj_0675.tml	2006-02-09 14:01:56.000000000 -0500
++++ wsj_0675.tml	2022-04-24 15:24:27.041678200 -0400
+@@ -25,7 +25,7 @@
+ <s>Meanwhile, personal income <EVENT eid="e36" class="OCCURRENCE">edged</EVENT> up <NUMEX TYPE="PERCENT">0.3%</NUMEX>.</s> 
+ 
+    <s>Factory owners are <EVENT eid="e37" class="OCCURRENCE">buying</EVENT> new machinery at a healthy rate <TIMEX3 tid="t259" type="DATE" value="1989-FA" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138">this fall</TIMEX3>, machine-tool makers <EVENT eid="e39" class="REPORTING">say</EVENT>.</s> 
+-<s>But weak car sales <EVENT eid="e40" class="ASPECTUAL">raise</EVENT> <EVENT eid="e41" class="I_ACTION">questions</EVENT> about <TIMEX3 tid="t301" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138">future</TIMEX3> <EVENT eid="e42" class="OCCURRENCE">demand</EVENT> from the auto sector.</s> 
++<s>But weak car sales <EVENT eid="e40" class="OCCURRENCE">raise</EVENT> <EVENT eid="e41" class="I_ACTION">questions</EVENT> about <TIMEX3 tid="t301" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138">future</TIMEX3> <EVENT eid="e42" class="OCCURRENCE">demand</EVENT> from the auto sector.</s> 
+ 
+    <s>---<ENAMEX TYPE="ORGANIZATION">
+ 
+@@ -35,11 +35,11 @@
+    <s>---<ENAMEX TYPE="ORGANIZATION">
+ 
+    LIN Broadcasting</ENAMEX> and <ENAMEX TYPE="ORGANIZATION">BellSouth</ENAMEX> <EVENT eid="e54" class="I_ACTION">sweetened</EVENT> their <EVENT eid="e371" class="I_ACTION">plan</EVENT> to <EVENT eid="e56" class="OCCURRENCE">merge</EVENT> cellular phone operations, <EVENT eid="e396" class="I_ACTION">offering</EVENT> <ENAMEX TYPE="ORGANIZATION">LIN</ENAMEX> holders a special $42-a-share <EVENT eid="e372" class="OCCURRENCE">payout</EVENT>.</s> 
+-<s>But the new <EVENT eid="e59" class="OCCURRENCE">pact</EVENT> will <EVENT eid="e60" class="ASPECTUAL">force</EVENT> huge <EVENT eid="e417" class="STATE">debt</EVENT> on the new firm and could still <EVENT eid="e62" class="I_ACTION">fail</EVENT> to <EVENT eid="e65" class="OCCURRENCE">thwart</EVENT> rival suitor McCaw Cellular.</s> 
++<s>But the new <EVENT eid="e59" class="OCCURRENCE">pact</EVENT> will <EVENT eid="e60" class="OCCURRENCE">force</EVENT> huge <EVENT eid="e417" class="STATE">debt</EVENT> on the new firm and could still <EVENT eid="e62" class="I_ACTION">fail</EVENT> to <EVENT eid="e65" class="OCCURRENCE">thwart</EVENT> rival suitor McCaw Cellular.</s> 
+ 
+    <s>---<ENAMEX TYPE="ORGANIZATION">
+ 
+-   Unisys</ENAMEX> <EVENT eid="e66" class="REPORTING">posted</EVENT> a <NUMEX TYPE="MONEY">$648.2 million</NUMEX> <EVENT eid="e67" class="OCCURRENCE">loss</EVENT> <SIGNAL sid="s456">for</SIGNAL> <TIMEX3 tid="t457" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138">the third quarter</TIMEX3> <SIGNAL sid="s464">as</SIGNAL> it <EVENT eid="e68" class="OCCURRENCE">moved</EVENT> quickly to <EVENT eid="e69" class="ASPECTUAL">take</EVENT> <EVENT eid="e70" class="OCCURRENCE">write-offs</EVENT> for various problems and <EVENT eid="e71" class="OCCURRENCE">prepare</EVENT> for a <EVENT eid="e490" class="OCCURRENCE">turnaround</EVENT>.</s> 
++   Unisys</ENAMEX> <EVENT eid="e66" class="REPORTING">posted</EVENT> a <NUMEX TYPE="MONEY">$648.2 million</NUMEX> <EVENT eid="e67" class="OCCURRENCE">loss</EVENT> <SIGNAL sid="s456">for</SIGNAL> <TIMEX3 tid="t457" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138">the third quarter</TIMEX3> <SIGNAL sid="s464">as</SIGNAL> it <EVENT eid="e68" class="OCCURRENCE">moved</EVENT> quickly to <EVENT eid="e69" class="OCCURRENCE">take</EVENT> <EVENT eid="e70" class="OCCURRENCE">write-offs</EVENT> for various problems and <EVENT eid="e71" class="OCCURRENCE">prepare</EVENT> for a <EVENT eid="e490" class="OCCURRENCE">turnaround</EVENT>.</s> 
+ <s>But some analysts <EVENT eid="e72" class="I_STATE">wonder</EVENT> how <EVENT eid="e689" class="STATE">strong</EVENT> the <EVENT eid="e73" class="OCCURRENCE">recovery</EVENT> will be.</s> 
+ 
+    <s>---<ENAMEX TYPE="ORGANIZATION">

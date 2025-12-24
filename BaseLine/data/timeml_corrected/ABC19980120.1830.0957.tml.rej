@@ -1,0 +1,20 @@
+--- ABC19980120.1830.0957.tml	2006-02-09 14:01:54.000000000 -0500
++++ ABC19980120.1830.0957.tml	2022-04-21 02:09:05.381207200 -0400
+@@ -43,7 +43,7 @@
+  and very different ideologies will, in all likelihood, be <EVENT eid="e53" class="STATE">disappointed</EVENT>.</s>
+ </turn>
+ <turn endTime="1064.200" speaker="unknown" spkrType="unknown" startTime="1051.155">
+- <s><ENAMEX TYPE="PERSON">Castro</ENAMEX> has said that you can be a Communist and still be a
++ <s><ENAMEX TYPE="PERSON">Castro</ENAMEX> has <EVENT eid="e70" class="REPORTING">said</EVENT> that you can be a Communist and still be a
+  Christian.</s> <s>He <EVENT eid="e56" class="REPORTING">says</EVENT> he and the <ENAMEX TYPE="LOCATION">Pope</ENAMEX> both <EVENT eid="e57" class="I_STATE">want</EVENT> to <EVENT eid="e59" class="ASPECTUAL">end</EVENT> the <EVENT eid="e60" class="OCCURRENCE">exploitation</EVENT> of
+  man by man.</s> <s>The question is who will Cubans <EVENT eid="e378" class="STATE">believe</EVENT>?</s>
+ </turn>
+@@ -55,7 +55,7 @@
+  risk.</s>
+ </turn>
+ <turn endTime="1094.00" speaker="unknown" spkrType="unknown" startTime="1085.323">
+- <s>At the end of the broadcast this evening, one more trip around <ENAMEX TYPE="LOCATION">Havana</ENAMEX> to see
++ <s>At the end of the <EVENT eid="e71" class="OCCURRENCE">broadcast</EVENT> this evening, one more trip around <ENAMEX TYPE="LOCATION">Havana</ENAMEX> to see
+  what it's been like since the last time.</s> <s>And in just a <ENAMEX TYPE="PERSON">moment Diane Sawyer</ENAMEX> will have some other news.</s>
+ </turn>
+ </TEXT>

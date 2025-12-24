@@ -1,0 +1,22 @@
+--- APW19980322.0749.tml	2006-02-09 14:01:54.000000000 -0500
++++ APW19980322.0749.tml	2022-04-22 01:20:22.811351000 -0400
+@@ -44,7 +44,7 @@
+ <s>The British and Irish governments, which <EVENT eid="e38" class="OCCURRENCE">cosponsor</EVENT> the
+ multi-party talks that are <EVENT eid="e40" class="I_STATE">supposed</EVENT> to <EVENT eid="e42" class="OCCURRENCE">conclude</EVENT> <SIGNAL sid="s150">by</SIGNAL> <TIMEX3 tid="t131" type="DATE" value="1998-05" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t125">May</TIMEX3>, <EVENT eid="e43" class="I_ACTION">invited</EVENT>
+ <ENAMEX TYPE="ORGANIZATION">Sinn Fein</ENAMEX> to <EVENT eid="e45" class="OCCURRENCE">rejoin</EVENT> <TIMEX3 tid="t2023" type="DATE" value="1998-03-08" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t125">two weeks ago</TIMEX3>.</s>
+-<s>But <ENAMEX TYPE="PERSON"><ENAMEX TYPE="ORGANIZATION">Sinn Fein</ENAMEX> leader Gerry Adams</ENAMEX> <EVENT eid="e46" class="ASPECTUAL">kept</EVENT> his party out pending
++<s>But <ENAMEX TYPE="PERSON"><ENAMEX TYPE="ORGANIZATION">Sinn Fein</ENAMEX> leader Gerry Adams</ENAMEX> <EVENT eid="e46" class="ASPECTUAL">kept</EVENT> his party <EVENT eid="e461" class="STATE">out</EVENT> pending
+ <EVENT eid="e49" class="OCCURRENCE">meetings</EVENT> with <ENAMEX TYPE="PERSON">British Prime Minister Tony Blair</ENAMEX> <TIMEX3 tid="t132" type="DATE" value="1998-03-12" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t125">10 days ago</TIMEX3> and
+ <ENAMEX TYPE="PERSON">President Clinton</ENAMEX> <TIMEX3 tid="t134" type="DATE" value="1998-W12" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t125">last week</TIMEX3>.</s>
+ <s>``We were unjustly <EVENT eid="e50" class="OCCURRENCE">pushed</EVENT> out of the <EVENT eid="e51" class="OCCURRENCE">talks</EVENT> in <TIMEX3 tid="t135" type="DATE" value="1998-02" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t125">February</TIMEX3> but we
+@@ -69,8 +69,8 @@
+ <s><EVENT eid="e80" class="OCCURRENCE">Confrontations</EVENT> among <ENAMEX TYPE="LOCATION">Catholic</ENAMEX> protesters, Protestant marchers
+ and the police have <EVENT eid="e81" class="OCCURRENCE">provoked</EVENT> widespread <EVENT eid="e82" class="OCCURRENCE">violence</EVENT> in <ENAMEX TYPE="LOCATION">Northern
+ Ireland</ENAMEX> <SIGNAL sid="s155">for</SIGNAL> <TIMEX3 tid="t154" type="SET" value="XXXX-SU" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t125" freq="3Y">the <COMMENT NOTE="not sure how to capture this so annotated it as 3 years">past <CARDINAL>three</CARDINAL> summers</COMMENT></TIMEX3>.</s> <s>The crucible is <ENAMEX TYPE="LOCATION">Portadown</ENAMEX>, <CARDINAL>30</CARDINAL>
+-miles (<CARDINAL>50</CARDINAL> kms) southwest of <ENAMEX TYPE="LOCATION">Belfast</ENAMEX>, where Orangemen march each
+-July from their rural church back downtown _ through the town's
++miles (<CARDINAL>50</CARDINAL> kms) southwest of <ENAMEX TYPE="LOCATION">Belfast</ENAMEX>, where Orangemen <EVENT eid="e800" class="OCCURRENCE">march</EVENT> <TIMEX3 tid="t147" type="SET" value="XXXX-07" mod="START" temporalFunction="true" functionInDocument="NONE">each July</TIMEX3>
++from their rural church back downtown _ through the town's
+ main Catholic area.</s>
+ <s>Protesters from several <ENAMEX TYPE="LOCATION">Catholic</ENAMEX> communities <EVENT eid="e83" class="OCCURRENCE">crowded</EVENT> into
+ <ENAMEX TYPE="LOCATION">Portadown</ENAMEX>'s <ENAMEX TYPE="LOCATION">Catholic Garvaghy Road</ENAMEX> to <EVENT eid="e85" class="PERCEPTION">hear</EVENT> speakers <EVENT eid="e86" class="I_ACTION">demand</EVENT>

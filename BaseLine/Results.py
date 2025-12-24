@@ -1,4 +1,4 @@
-from typing import List, Tuple, Dict, Literal
+from typing import List, Tuple, Dict, Literal, Optional
 import hashlib
 from Document import Document, Entity, TLink
 import numpy as np
@@ -39,7 +39,7 @@ def calculate_metrics_with_sklearn(y_gold: List[str], y_pred: List[str], labels:
         }
 
     # Accuracy
-    acc = accuracy_score(y_gold, y_pred)
+    global_accuracy = accuracy_score(y_gold, y_pred)
     
     # Macro Average
     p_macro, r_macro, f1_macro, _ = precision_recall_fscore_support(y_gold, y_pred, labels=labels, average='macro', zero_division=0)
@@ -48,17 +48,29 @@ def calculate_metrics_with_sklearn(y_gold: List[str], y_pred: List[str], labels:
     # Per-class metrics
     p_class, r_class, f1_class, support_class = precision_recall_fscore_support(y_gold, y_pred, labels=labels, average=None, zero_division=0)
     
+    # Confusion Matrix for per-class accuracy
+    cm = sklearn_confusion_matrix(y_gold, y_pred, labels=labels)
+    total_samples = len(y_gold)
+
     per_relation = {}
     for i, label in enumerate(labels):
-        per_relation[RELATION_STRING_TO_ENUM[label]] = {
+        # Calculate per-class accuracy (One-vs-Rest)
+        tp = cm[i, i]
+        # tn = total_samples - (sum(cm[i, :]) + sum(cm[:, i]) - tp)
+        tn = total_samples - (cm[i, :].sum() + cm[:, i].sum() - tp)
+        
+        class_accuracy = (tp + tn) / total_samples if total_samples > 0 else 0.0
+
+        per_relation[label] = {
             "precision": float(p_class[i]),
             "recall": float(r_class[i]),
             "f1": float(f1_class[i]),
+            "accuracy": float(class_accuracy),
             "support": int(support_class[i])
         }
         
     return {
-        "accuracy": float(acc),
+        "accuracy": float(global_accuracy),
         "f1_macro": float(f1_macro),
         "precision_macro": float(p_macro),
         "recall_macro": float(r_macro),
@@ -197,10 +209,18 @@ def compute_metrics_from_matrix(confusion_matrix: Dict[Tuple[str, str], int], st
         p = _safe_divide(tp, tp + fp)
         r = _safe_divide(tp, tp + fn)
         f1 = _safe_divide(2 * p * r, p + r)
+        
+        # Accuracy per relation = (TP + TN) / Total
+        # Total samples for this matrix
+        total_samples_matrix = sum(sum(row.values()) for row in confusion_matrix.values())
+        tn = total_samples_matrix - (tp + fp + fn)
+        acc = _safe_divide(tp + tn, total_samples_matrix)
+
         per_relation_metrics[relation] = {
             'precision': p,
             'recall': r,
             'f1': f1,
+            'accuracy': acc,
             'support': sum(confusion_matrix.get(relation, {}).values())
         }
         precision_macro_total += p
@@ -246,10 +266,11 @@ def aggregate_confusion_matrices(doc_results: list['DocumentResult'], top_k: int
 def _format_per_relation_metrics(per_relation_metrics: Dict) -> Dict:
     per_relation = {}
     for rel, m in per_relation_metrics.items():
-        per_relation[rel.name] = {
+        per_relation[rel] = {
             "p": m['precision'],
             "r": m['recall'],
             "f1": m['f1'],
+            "accuracy": m.get('accuracy', 0.0),
             "support": m['support']
         }
     return per_relation
@@ -294,6 +315,7 @@ class DocumentResult:
         self.metrics_variants: Dict[str, Dict] = {} # Store included/excluded metrics
         self.y_gold: List[str] = []
         self.y_pred: List[str] = []
+        self.z_score: float = 0.0
 
         # Optimized response storage
         self.unique_responses: List[str] = []
@@ -353,6 +375,78 @@ class DocumentResult:
                 links.append(TLink(*tlink[:3], explanation=tlink[3] if len(tlink) > 3 else None, confidence_score=tlink[4] if len(tlink) > 4 else None))
         self.inferred_tlinks = links
 
+    def apply_calibration(self, calibrator_path: Optional[str] = None, calibrator_dir: str = "BaseLine/calibrations") -> bool:
+        """
+        Apply isotonic calibration to all confidence scores in this document result.
+        
+        Args:
+            calibrator_path: Full path to the calibrator pickle file. If None, will construct from model name.
+            calibrator_dir: Directory where calibrators are stored (default: "BaseLine")
+        
+        Returns:
+            True if calibration was applied, False if calibrator not found or no confidence scores to calibrate
+        """
+        try:
+            from isotonic_calibration import load_calibrator, _to_probability
+        except ImportError:
+            print(f"Warning: Could not import isotonic_calibration. Skipping calibration for {self.doc_name}")
+            return False
+        
+        # Determine calibrator path
+        if calibrator_path is None:
+            calibrator_path = os.path.join(calibrator_dir, f"isotonic_calibrator_{self.model}.pkl")
+        
+        # Check if calibrator exists
+        if not os.path.exists(calibrator_path):
+            print(f"Warning: Calibrator not found at {calibrator_path}. Skipping calibration for {self.doc_name}")
+            return False
+        
+        try:
+            # Load calibrator
+            reg = load_calibrator(calibrator_path)
+            
+            # Apply calibration to all TLink lists
+            calibrated_count = 0
+            skipped_count = 0
+            for tlink_list in [self.predicted_tlinks, self.direct_predictions, self.inferred_tlinks, self.corrected_tlinks]:
+                for tlink in tlink_list:
+                    if hasattr(tlink, 'confidence_score') and tlink.confidence_score is not None:
+                        # Skip if already calibrated
+                        if hasattr(tlink, 'calibrated_confidence_score') and tlink.calibrated_confidence_score is not None:
+                            skipped_count += 1
+                            continue
+                        
+                        raw_score = tlink.confidence_score
+                        # Only calibrate if score is > 1.0 (raw score in 0-100 range)
+                        # If score is <= 1.0, it's already in probability form (possibly from old calibration), skip
+                        if raw_score > 1.0:
+                            # Convert to probability if needed
+                            raw_prob = _to_probability(raw_score)
+                            if raw_prob is not None:
+                                # Apply calibration
+                                calibrated_prob = float(reg.predict([raw_prob])[0])
+                                # Store calibrated score in new field, keep raw score in confidence_score
+                                tlink.calibrated_confidence_score = calibrated_prob
+                                calibrated_count += 1
+                        else:
+                            # Score is already in 0-1 range, skip calibration
+                            skipped_count += 1
+            
+            if calibrated_count > 0:
+                print(f"  Applied calibration to {calibrated_count} confidence scores in {self.doc_name}")
+                if skipped_count > 0:
+                    print(f"  Skipped {skipped_count} scores that were already calibrated (0-1 range)")
+                return True
+            else:
+                if skipped_count > 0:
+                    print(f"  All {skipped_count} confidence scores were already calibrated (0-1 range)")
+                else:
+                    print(f"  No confidence scores found to calibrate in {self.doc_name}")
+                return False
+                
+        except Exception as e:
+            print(f"  Error applying calibration to {self.doc_name}: {e}")
+            return False
 
     
     def _compute_confusion_matrix(self):
@@ -484,11 +578,15 @@ class DocumentResult:
             return formatted
 
         # Helper to find relation
-        def find_relation(e1, e2, tlinks):
+        def find_tlink_obj(e1, e2, tlinks):
             for tlink in tlinks:
                 if tlink.source == e1 and tlink.target == e2:
-                    return tlink.relation.name
-            return "NONE"
+                    return tlink
+            return None
+
+        def find_relation(e1, e2, tlinks):
+            tlink = find_tlink_obj(e1, e2, tlinks)
+            return tlink.relation.name if tlink else "NONE"
             
         # Helper to find groups
         def find_groups(e1, e2):
@@ -528,6 +626,7 @@ class DocumentResult:
             source_tlink_for_meta = direct_tlink if direct_tlink else pred_tlink
             explanation = getattr(source_tlink_for_meta, 'explanation', None)
             confidence = getattr(source_tlink_for_meta, 'confidence_score', None)
+            calibrated_confidence = getattr(source_tlink_for_meta, 'calibrated_confidence_score', None)
 
             pair_key = (e1.format_str(), e2.format_str())
             response_idx = self.pair_response_map.get(pair_key)
@@ -553,7 +652,8 @@ class DocumentResult:
                 "sourceGroups": find_groups(e1, e2),
                 "responseIdx": response_idx,
                 "explanation": explanation,
-                "confidenceScore": confidence
+                "confidenceScore": confidence,
+                "calibratedConfidenceScore": calibrated_confidence
             })
         
         all_relations = START_POINT_RELATIONS if self.start_point else ALL_RELATIONS
@@ -626,6 +726,7 @@ class DocumentResult:
         json_data = {
             "id": self.id,
             "mode": mode,
+            "z_score": self.z_score,
             "name": self.doc_name,
             "text_content": self.text_content,
             "marked_text": self.marked_text,
@@ -649,15 +750,20 @@ class DocumentResult:
             if self.save_dir_path is None:
                 raise ValueError("save_dir_path is not set")
             os.makedirs(self.save_dir_path, exist_ok=True)
-            save_path = os.path.join(self.save_dir_path, f"{self.id}.json")
-            with open(save_path, 'w') as f:
+            
+            base_name = os.path.join(self.save_dir_path, self.id)
+            final_path = f"{base_name}.json"
+            
+            with open(final_path, 'w') as f:
                 json.dump(json_data, f, indent=2)
         return json_data
 
 class ExperimentResults:
-    def __init__(self, model: str, batch_size: int, optimized_path: str, save_dir_path: str, docs: List[Document], start_point: bool = False, metrics_mode: Literal["sklearn", "matrix"] = "sklearn"):
+    def __init__(self, model: str, batch_size: int, optimized_path: str, save_dir_path: str, docs: List[Document], start_point: bool = False, metrics_mode: Literal["sklearn", "matrix"] = "sklearn", name_tag: str = None):
         docs_hash: str = hashlib.sha256(str(docs).encode()).hexdigest()
         self.id: str = f"{model}_bs{batch_size}_{'opt' if optimized_path else 'unopt'}_{docs_hash}"
+        if name_tag:
+            self.id += f"_{name_tag}"
         self.model: str = model
         self.batch_size: int = batch_size
         self.optimized_path: str = optimized_path
@@ -677,6 +783,9 @@ class ExperimentResults:
         self.iterations_per_100_tlinks = 0.0
         self.start_point: bool = start_point
         self.metrics_mode = metrics_mode
+        self.name_tag = name_tag
+        self.mean_score: float = 0.0
+        self.std_score: float = 0.0
 
         self.top_k_confusion_matrix: Dict[str, Dict[str, int]] = dict()
         self.top_k_metrics: Dict[str, Dict[str, float]] = dict()
@@ -694,6 +803,23 @@ class ExperimentResults:
 
     def add_doc_result(self, doc_result: DocumentResult):
         self.doc_results[doc_result.doc_name] = doc_result
+
+    def apply_calibration(self, calibrator_path: Optional[str] = None, calibrator_dir: str = "BaseLine/calibrations") -> int:
+        """
+        Apply isotonic calibration to all document results.
+        
+        Args:
+            calibrator_path: Full path to the calibrator pickle file. If None, will construct from model name.
+            calibrator_dir: Directory where calibrators are stored (default: "calibrations")
+        
+        Returns:
+            Number of documents that were successfully calibrated
+        """
+        calibrated_count = 0
+        for doc_result in self.doc_results.values():
+            if doc_result.apply_calibration(calibrator_path=calibrator_path, calibrator_dir=calibrator_dir):
+                calibrated_count += 1
+        return calibrated_count
 
     def _compute_running_time(self):
         self.running_time = sum(doc_result.running_time for doc_result in self.doc_results.values())
@@ -909,13 +1035,17 @@ class ExperimentResults:
         self._compute_iterations_per_100_tlinks()
         self._compute_point_biserial_correlation()
         self._compute_correlation_histograms()
+        self.apply_calibration()
 
     def save_result_object(self):
         if self.save_dir_path is None:
             raise ValueError("save_dir_path is not set")
         os.makedirs(self.save_dir_path, exist_ok=True)
-        save_path = os.path.join(self.save_dir_path, f"{self.id}.pkl")
-        with open(save_path, 'wb') as f:
+        
+        base_name = os.path.join(self.save_dir_path, self.id)
+        final_path = f"{base_name}.pkl"
+        
+        with open(final_path, 'wb') as f:
             pickle.dump(self, f)
     def to_json(self, save: bool = True, mode: Literal["closure", "pairs", "start_point_closure", "start_point_pairs"] = "closure") -> Dict:
         # Aggregate global metrics
@@ -965,7 +1095,9 @@ class ExperimentResults:
              if rel and rel in self.confusion_matrix:
                  support = sum(self.confusion_matrix[rel].values())
              
-             per_class[rel.name] = {
+             if isinstance(rel, Relations):
+                 rel = rel.name
+             per_class[rel] = {
                  "p": m['precision'],
                  "r": m['recall'],
                  "f1": m['f1'],
@@ -990,7 +1122,9 @@ class ExperimentResults:
              # Extract per-class
              for rel, m in self.top_k_metrics.get('per_relation', {}).items():
                  support = sum(self.top_k_confusion_matrix.get(rel, {}).values()) if rel in self.top_k_confusion_matrix else 0
-                 per_class_top_k[rel.name] = {
+                 if isinstance(rel, Relations):
+                    rel = rel.name
+                 per_class_top_k[rel] = {
                      "p": m['precision'],
                      "r": m['recall'],
                      "f1": m['f1'],
@@ -1008,6 +1142,7 @@ class ExperimentResults:
             "modelName": self.model,
             "batchSize": self.batch_size,
             "isOptimized": bool(self.optimized_path),
+            "nameTag": self.name_tag,
             "globalMetrics": {
                 "variants": _format_metrics_variants(self.metrics_variants), # Added variants
                 "accuracy": self.accuracy,
@@ -1041,8 +1176,42 @@ class ExperimentResults:
             if self.save_dir_path is None:
                 raise ValueError("save_dir_path is not set")
             os.makedirs(self.save_dir_path, exist_ok=True)
-            save_path = os.path.join(self.save_dir_path, f"{self.id}.json")
-            with open(save_path, 'w') as f:
+            
+            base_name = os.path.join(self.save_dir_path, self.id)
+            final_path = f"{base_name}.json"
+            
+            with open(final_path, 'w') as f:
                 json.dump(json_data, f, indent=2)
         
         return json_data
+
+def calculate_documents_difficulty(experiment_result: ExperimentResults):
+    """
+    Calculate Z-Score for each document based on F1 Macro score.
+    Z = (Score - Mean) / Std
+    """
+    f1_scores = []
+    
+    # Step A: Collect F1 scores
+    for doc_res in experiment_result.doc_results.values():
+        f1_scores.append(doc_res.f1_macro)
+        
+    if not f1_scores:
+        print("No documents found to calculate difficulty.")
+        return
+
+    # Calculate Mean and Std
+    mu = np.mean(f1_scores)
+    sigma = np.std(f1_scores)
+    
+    experiment_result.mean_score = mu
+    experiment_result.std_score = sigma
+    
+    print(f"  Calculating Difficulty: Mean F1={mu:.4f}, Std={sigma:.4f}")
+
+    # Step B: Calculate Z-Score for each document
+    for doc_res in experiment_result.doc_results.values():
+        if sigma != 0:
+            doc_res.z_score = (doc_res.f1_macro - mu) / sigma
+        else:
+            doc_res.z_score = 0.0 # Default if no variance

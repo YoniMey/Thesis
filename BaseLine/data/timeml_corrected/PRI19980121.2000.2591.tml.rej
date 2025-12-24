@@ -1,0 +1,11 @@
+--- PRI19980121.2000.2591.tml	2006-02-09 14:01:54.000000000 -0500
++++ PRI19980121.2000.2591.tml	2022-04-22 21:44:57.169474400 -0400
+@@ -10,7 +10,7 @@
+ <section endTime="2655.51" startTime="2591.95" type="report">
+ <TEXT>
+ <turn endTime="2594.429" speaker="unknown" spkrType="unknown" startTime="2591.95">
+- <s>Now for <TIMEX3 tid="t33" type="DATE" value="1998-01-21" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t32">today</TIMEX3>'s geography <EVENT eid="e1985" class="OCCURRENCE">quiz</EVENT>.</s>
++ <s><TIMEX3 tid="t31" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t32">Now</TIMEX3> for <TIMEX3 tid="t33" type="DATE" value="1998-01-21" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t32">today</TIMEX3>'s geography <EVENT eid="e1985" class="OCCURRENCE">quiz</EVENT>.</s>
+ </turn>
+ <turn endTime="2603.828" speaker="unknown" spkrType="unknown" startTime="2601.005">
+  <s>We're <EVENT eid="e1980" class="I_ACTION">off</EVENT> in <EVENT eid="e2" class="OCCURRENCE">search</EVENT> of an ancient and exotic city.</s>

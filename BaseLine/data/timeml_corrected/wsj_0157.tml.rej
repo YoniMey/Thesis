@@ -1,0 +1,11 @@
+--- wsj_0157.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_0157.tml	2022-04-22 22:16:18.298720800 -0400
+@@ -22,7 +22,7 @@
+    <s>The El Paso, <ENAMEX TYPE="LOCATION">Texas</ENAMEX>, maker of Western boots and leather accessories <EVENT eid="e10" class="REPORTING">said</EVENT> the preferred stock would <EVENT eid="e11" class="OCCURRENCE">accrue</EVENT> dividends at a <NUMEX TYPE="PERCENT">12%</NUMEX> rate, but would n't  be <EVENT eid="e14" class="OCCURRENCE">paid</EVENT> for <TIMEX3 tid="t28" type="DURATION" value="P2Y" temporalFunction="true" functionInDocument="NONE" beginPoint="t26">the first <CARDINAL>two</CARDINAL> years</TIMEX3>.</s> 
+ <s>The stock would  be <EVENT eid="e17" class="OCCURRENCE">redeemed</EVENT> <SIGNAL sid="s2105">in</SIGNAL> <TIMEX3 tid="t29" type="DATE" value="1994" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t26"><CARDINAL>five</CARDINAL> years</TIMEX3>, subject to terms of the surviving company's debt.</s> 
+ 
+-   <s>Neither <ENAMEX TYPE="ORGANIZATION">Equus</ENAMEX> nor <ENAMEX TYPE="ORGANIZATION">Tony Lama</ENAMEX> <EVENT eid="e19" class="REPORTING">gave</EVENT> a reason for the <EVENT eid="e2031" class="ASPECTUAL">changed</EVENT> <EVENT eid="e2000" class="I_ACTION">offer</EVENT> and <ENAMEX TYPE="ORGANIZATION">Tony Lama</ENAMEX> could n't  be reached for <EVENT eid="e2001" class="REPORTING">comment</EVENT>.</s> 
++   <s>Neither <ENAMEX TYPE="ORGANIZATION">Equus</ENAMEX> nor <ENAMEX TYPE="ORGANIZATION">Tony Lama</ENAMEX> <EVENT eid="e19" class="REPORTING">gave</EVENT> a reason for the <EVENT eid="e2031" class="OCCURRENCE">changed</EVENT> <EVENT eid="e2000" class="I_ACTION">offer</EVENT> and <ENAMEX TYPE="ORGANIZATION">Tony Lama</ENAMEX> could n't  be reached for <EVENT eid="e2001" class="REPORTING">comment</EVENT>.</s> 
+ <s>However, <ENAMEX TYPE="ORGANIZATION">Tony Lama</ENAMEX> <EVENT eid="e23" class="REPORTING">said</EVENT> it would  promptly <EVENT eid="e24" class="OCCURRENCE">submit</EVENT> the <EVENT eid="e2002" class="I_ACTION">offer</EVENT> to a special committee of the company's board.</s> 
+ </TEXT>
+ 

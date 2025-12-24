@@ -1,0 +1,11 @@
+--- wsj_0973.tml	2006-02-09 14:01:56.000000000 -0500
++++ wsj_0973.tml	2022-04-24 15:51:52.273551200 -0400
+@@ -24,7 +24,7 @@
+ <TEXT>
+    <s><ENAMEX TYPE="ORGANIZATION">Westinghouse Electric Corp.</ENAMEX>, <EVENT eid="e1" class="OCCURRENCE">capitalizing</EVENT> on a major restructuring program, <EVENT eid="e3" class="I_STATE">expects</EVENT> operating margins of more than <NUMEX TYPE="PERCENT">10%</NUMEX> and double-digit per-share earnings <EVENT eid="e117" class="OCCURRENCE">growth</EVENT> <TIMEX3 tid="t119" type="DATE" value="1990" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t118">next year</TIMEX3>, top officers <EVENT eid="e4" class="REPORTING">told</EVENT> securities analysts here.</s> 
+ 
+-   <s><ENAMEX TYPE="PERSON">John C. Marous, chairman and chief executive officer</ENAMEX>, also <EVENT eid="e6" class="REPORTING">said</EVENT> the company <EVENT eid="e7" class="I_STATE">expects</EVENT> sales from continuing businesses to <EVENT eid="e12" class="OCCURRENCE">rise</EVENT> <NUMEX TYPE="PERCENT">8.5%</NUMEX> <COMMENT NOTE="how to annotate that?">annually</COMMENT> <SIGNAL sid="s120">through</SIGNAL> <TIMEX3 tid="t121" type="DURATION" value="P3Y" temporalFunction="true" functionInDocument="NONE" beginPoint="t118">the next three years</TIMEX3>.</s> 
++   <s><ENAMEX TYPE="PERSON">John C. Marous, chairman and chief executive officer</ENAMEX>, also <EVENT eid="e6" class="REPORTING">said</EVENT> the company <EVENT eid="e7" class="I_STATE">expects</EVENT> sales from continuing businesses to <EVENT eid="e12" class="OCCURRENCE">rise</EVENT> <NUMEX TYPE="PERCENT">8.5%</NUMEX> <TIMEX3 tid="t120" type="SET" value="P1Y" temporalFunction="false" functionInDocument="NONE">annually</TIMEX3> <SIGNAL sid="s120">through</SIGNAL> <TIMEX3 tid="t121" type="DURATION" value="P3Y" temporalFunction="true" functionInDocument="NONE" beginPoint="t118">the next three years</TIMEX3>.</s> 
+ 
+    <s><SIGNAL sid="s123">In</SIGNAL> <TIMEX3 tid="t122" type="DATE" value="1988" temporalFunction="false" functionInDocument="NONE">1988</TIMEX3>, the company <EVENT eid="e13" class="OCCURRENCE">earned</EVENT> <NUMEX TYPE="MONEY">$822.8 million</NUMEX>, or <NUMEX TYPE="MONEY">$5.66</NUMEX> a share, on sales of <NUMEX TYPE="MONEY">$12.49 billion</NUMEX>.</s> 
+ 

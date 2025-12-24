@@ -80,6 +80,7 @@ RELATION_STRING_TO_ENUM_START_POINT = {
     "AFTER": Relations.AFTER,
     "SIMULTANEOUS": Relations.SIMULTANEOUS,
     "UNKNOWN": Relations.UNKNOWN,
+    "VAGUE": Relations.UNKNOWN,
 }
 
 RELATION_ENUM_TO_STRING = {v: k for k, v in RELATION_STRING_TO_ENUM.items()}

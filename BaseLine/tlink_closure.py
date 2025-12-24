@@ -389,9 +389,13 @@ class TlinkClosure:
                         allowed_relations = self.lookup_table[relation_i_k, relation_k_j] # was M_relations_prev[i, k], M_relations_prev[k, j]
                         if allowed_relations == Relations.CONTRADICTION.value:
                             print(f"Contradiction found in relation between: ({i}, {j})")
+                        
                         new_relations = M_relations[i, j] & allowed_relations
 
+
                         if new_relations != M_relations[i, j]:
+                            if M_relations[i, j] == Relations.UNKNOWN.value and (i, j) in self.added_tlinks.keys():
+                                print("unknown relation changed")
                             chain = Chain(self.idx_to_entity[i], self.idx_to_entity[k], self.idx_to_entity[j], relation_i_k, relation_k_j, allowed_relations) # was M_relations_prev[i, k], M_relations_prev[k, j]
                             i_k_depth = len(traces[(i, k)]) - 1
                             k_j_depth = len(traces[(k, j)]) - 1

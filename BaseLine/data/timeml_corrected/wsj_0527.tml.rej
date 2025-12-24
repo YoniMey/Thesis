@@ -1,0 +1,11 @@
+--- wsj_0527.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_0527.tml	2022-04-23 01:24:30.529606100 -0400
+@@ -41,7 +41,7 @@
+ 
+    <s><ENAMEX TYPE="ORGANIZATION">Standard amp Poor's Corp.</ENAMEX> <EVENT eid="e58" class="OCCURRENCE">lowered</EVENT> the rating on <ENAMEX TYPE="ORGANIZATION">Crossland</ENAMEX>'s preferred stock to double-C from single-B-minus and <EVENT eid="e60" class="OCCURRENCE">placed</EVENT> it on CreditWatch for possible further downgrade.</s> 
+ <s>It also <EVENT eid="e61" class="OCCURRENCE">placed</EVENT> on CreditWatch for possible downgrade other securities, including the double-B-minus/B rating of <ENAMEX TYPE="ORGANIZATION">Crossland</ENAMEX>'s certificates of deposit and the single-B rating of its senior subordinated capital notes.</s> 
+-<s>About <NUMEX TYPE="MONEY">$518 million</NUMEX> of debt is affected.</s> 
++<s>About <NUMEX TYPE="MONEY">$518 million</NUMEX> of debt is <EVENT eid="e62" class="OCCURRENCE">affected</EVENT>.</s> 
+ 
+ </TEXT>
+ 

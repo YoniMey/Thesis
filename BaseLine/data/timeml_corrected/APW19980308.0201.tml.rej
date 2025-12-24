@@ -1,0 +1,11 @@
+--- APW19980308.0201.tml	2006-02-09 14:01:54.000000000 -0500
++++ APW19980308.0201.tml	2022-04-22 01:11:49.619823100 -0400
+@@ -34,7 +34,7 @@
+ the pro-independence <ENAMEX TYPE="ORGANIZATION">Kosovo Liberation Army</ENAMEX> and <EVENT eid="e27" class="ASPECTUAL">restore</EVENT> <EVENT eid="e28" class="STATE">order</EVENT>.</s>
+ <s><CARDINAL>At least 51</CARDINAL> people were <EVENT eid="e29" class="REPORTING">reported</EVENT> <EVENT eid="e30" class="OCCURRENCE">killed</EVENT> <SIGNAL sid="s32">in</SIGNAL> <EVENT eid="e31" class="OCCURRENCE">clashes</EVENT> between Serb
+ police and ethnic Albanians in the troubled region in <TIMEX3 tid="t71" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t68">recent days</TIMEX3>.</s>
+-<s><ENAMEX TYPE="LOCATION">Turkey</ENAMEX>, <EVENT eid="e34" class="I_STATE">worried</EVENT> about civil <EVENT eid="e35" class="OCCURRENCE">war</EVENT> in <ENAMEX TYPE="LOCATION">Kosovo</ENAMEX> <EVENT eid="e72" class="ASPECTUAL">spilling</EVENT> to the whole
++<s><ENAMEX TYPE="LOCATION">Turkey</ENAMEX>, <EVENT eid="e34" class="I_STATE">worried</EVENT> about civil <EVENT eid="e35" class="OCCURRENCE">war</EVENT> in <ENAMEX TYPE="LOCATION">Kosovo</ENAMEX> <EVENT eid="e72" class="OCCURRENCE">spilling</EVENT> to the whole
+ <ENAMEX TYPE="LOCATION">Balkans</ENAMEX>, <EVENT eid="e36" class="I_ACTION">urged</EVENT> all Balkan states to <EVENT eid="e38" class="OCCURRENCE">sign</EVENT> a joint <EVENT eid="e39" class="OCCURRENCE">declaration</EVENT> that
+ the <ENAMEX TYPE="LOCATION">Kosovo</ENAMEX> crisis be <EVENT eid="e40" class="OCCURRENCE">solved</EVENT> peacefully and without any <EVENT eid="e41" class="OCCURRENCE">change</EVENT> of
+ borders.</s>

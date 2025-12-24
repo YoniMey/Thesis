@@ -1,5 +1,6 @@
 import time
 import traceback
+import os
 from datetime import datetime
 from typing import Dict, Literal, Any, List
 from Results import compute_confusion_matrix, compute_metrics_from_matrix, aggregate_confusion_matrices, ALL_RELATIONS, DocumentResult, ExperimentResults
@@ -13,6 +14,8 @@ from temporal_relations import Relations
 from Document import Document
 from data_utils import create_batch_examples
 from collections import defaultdict
+from isotonic_calibration import calibrate_isotonic_from_train_test
+from entities import EventInstance
 
 def get_predictor(mode: Literal["closure", "pairs"] = "closure", optimized_path: str = None, start_point: bool = False):
     if mode == "closure":
@@ -307,6 +310,7 @@ def run_tlinks_extraction(
     optimized_path: str = None,
     save_dir_path: str = "results/tlinks_extraction_results",
     start_point: bool = False,
+    name_tag: str = None,
 ) -> Dict:
     """
     Run tlinks extraction for a given model and configuration.
@@ -347,7 +351,7 @@ def run_tlinks_extraction(
     
     if start_point:
         guidelines = ""
-    experiment_results = ExperimentResults(model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path, docs=docs, start_point=start_point)
+    experiment_results = ExperimentResults(model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path, docs=docs, start_point=start_point, name_tag=name_tag)
     for doc in docs:
         doc_result = DocumentResult(doc=doc, model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path, start_point=start_point)
         doc_name = doc.name
@@ -403,6 +407,7 @@ def run_pairs_classification(
     optimized_path: str = None,
     save_dir_path: str = "results/pairs_classification_results",
     start_point: bool = False,
+    name_tag: str = None,
 ) -> Dict:
     """
     Run pairs classification for a given model and configuration.
@@ -420,7 +425,7 @@ def run_pairs_classification(
     docs_dict = {doc.name: doc for doc in docs}
     batch_examples = create_batch_examples(docs_dict, batch_size=batch_size)
     num_examples = sum(len(batch_examples) for batch_examples in batch_examples.values())
-    experiment_results = ExperimentResults(model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path, docs=docs)
+    experiment_results = ExperimentResults(model=model, batch_size=batch_size, optimized_path=optimized_path, save_dir_path=save_dir_path, docs=docs, name_tag=name_tag)
     print(f"Total examples: {num_examples} across {len(docs)} documents")
     for doc_name in batch_examples.keys():
         print(f"Processing {doc_name}")
@@ -459,3 +464,351 @@ def run_pairs_classification(
     mode = "start_point_pairs" if start_point else "pairs"
     experiment_results.to_json(save=True, mode=mode)
     return experiment_results
+
+def run_isotonic_calibration(
+    train_docs: List[Document],
+    test_docs: List[Document],
+    model: str = "GPT OSS 120B",
+    batch_size: int = 50,
+    save_dir: str = "BaseLine",
+    start_point: bool = False,
+    n_bins: int = 10,
+    ignore_gold_unknown: bool = False,
+    dashboard: bool = True,
+) -> Dict[str, Any]:
+    """
+    Run BatchTLinkPredictor on train/test sets and train an Isotonic Regression calibrator.
+    
+    This function:
+    1. Runs BatchTLinkPredictor on train and test document sets
+    2. Creates DocumentResult objects with predictions and confidence scores
+    3. Trains an Isotonic Regression calibrator on the train set
+    4. Evaluates calibration on the test set with ECE metrics
+    5. Optionally serves a web dashboard for visualization
+    
+    Args:
+        train_docs: List of Document objects for training
+        test_docs: List of Document objects for testing
+        model: Model identifier (default: "GPT OSS 120B")
+        batch_size: Batch size for entity pairs (default: 50)
+        save_dir: Directory to save the calibrator model (default: "BaseLine")
+        start_point: Whether to use start-point mode (default: False)
+        n_bins: Number of bins for ECE calculation (default: 10)
+        ignore_gold_unknown: If True, exclude gold UNKNOWN examples (default: False)
+        dashboard: If True, serve web dashboard (default: True)
+    
+    Returns:
+        Dictionary containing:
+            - train_doc_results: List of DocumentResult objects for train set
+            - test_doc_results: List of DocumentResult objects for test set
+            - calibration_metrics: Dict with ECE metrics (ece_raw, ece_calibrated)
+            - calibrator_path: Path to saved calibrator model
+    """
+    print("\n" + "="*80)
+    print(f"Running Isotonic Calibration: {model} | BS={batch_size} | Train={len(train_docs)} | Test={len(test_docs)}")
+    print("="*80)
+    
+    # Configure DSPy LLM
+    success = configure_dspy_llm(model_label=model, openrouter_client=True)
+    if not success:
+        raise Exception(f"Failed to configure model: {model}")
+    
+    # Initialize predictor
+    predictor = BatchTLinkPredictor(start_point=start_point)
+    
+    # Load guidelines
+    with open("tlinks_guidelines.txt", "r") as f:
+        guidelines = f.read()
+    
+    if start_point:
+        guidelines = ""
+    
+    # Process TRAIN set
+    train_doc_results = []
+    print("\n" + "="*80)
+    print("Processing TRAIN set")
+    print("="*80)
+    
+    train_docs_dict = {doc.name: doc for doc in train_docs}
+    train_batch_examples = create_batch_examples(train_docs_dict, batch_size=batch_size)
+    
+    for doc_name in train_batch_examples.keys():
+        print(f"\n--- Processing {doc_name} ---")
+        doc = train_docs_dict[doc_name]
+        doc_result = DocumentResult(
+            doc=doc,
+            model=model,
+            batch_size=batch_size,
+            optimized_path=None,
+            save_dir_path=None,
+            start_point=start_point
+        )
+        
+        try:
+            doc_data = doc.to_dspy_format(task="tlink", guidelines=guidelines)
+            marked_text = doc_data.marked_text
+            
+            doc_predicted_tlinks = []
+            doc_predictions_responses = {}
+            doc_running_time = 0.0
+            batch_number = 0
+            
+            # Track unpredicted pairs across batches
+            unpredicted_pairs_accumulated = []
+            
+            for batch_example in train_batch_examples[doc_name]:
+                batch_number += 1
+                print(f"Batch {batch_number}/{len(train_batch_examples[doc_name])}")
+                batch_start = time.time()
+                
+                batch_pairs = list(batch_example.entity_pairs)
+                
+                try:
+                    pred_tlinks, run_data = predictor(
+                        marked_text=marked_text,
+                        entity_pairs=batch_pairs,
+                        guidelines=guidelines
+                    )
+                    
+                    doc_predicted_tlinks.extend(pred_tlinks)
+                    doc_predictions_responses.update(run_data.get("predictions_responses", {}))
+                    
+                    # Track unpredicted pairs for processing after all batches
+                    unpredicted_from_batch = run_data.get("unpredicted_pairs", [])
+                    if unpredicted_from_batch:
+                        # Add to accumulated unpredicted pairs (avoid duplicates)
+                        for pair in unpredicted_from_batch:
+                            if pair not in unpredicted_pairs_accumulated:
+                                unpredicted_pairs_accumulated.append(pair)
+                    
+                    batch_time = time.time() - batch_start
+                    doc_running_time += batch_time
+                    print(f"  Batch {batch_number}/{len(train_batch_examples[doc_name])}: {len(pred_tlinks)} predicted, {len(unpredicted_from_batch)} unpredicted, time: {batch_time:.2f}s")
+                    
+                except Exception as e:
+                    print(f"  ❌ Error processing batch {batch_number}: {e}")
+                    # Add all pairs from this batch to unpredicted for retry
+                    for pair in batch_pairs:
+                        if pair not in unpredicted_pairs_accumulated:
+                            unpredicted_pairs_accumulated.append(pair)
+                    continue
+            
+            # Process remaining unpredicted pairs in additional batches
+            print(f"  Processing {len(unpredicted_pairs_accumulated)} remaining unpredicted pairs...")
+            while unpredicted_pairs_accumulated:
+                batch_number += 1
+                batch_start = time.time()
+                # Take up to batch_size unpredicted pairs and remove them from the list
+                batch_pairs = unpredicted_pairs_accumulated[:batch_size]
+                unpredicted_pairs_accumulated = unpredicted_pairs_accumulated[batch_size:]
+                
+                try:
+                    pred_tlinks, run_data = predictor(
+                        marked_text=marked_text,
+                        entity_pairs=batch_pairs,
+                        guidelines=guidelines
+                    )
+                    
+                    doc_predicted_tlinks.extend(pred_tlinks)
+                    doc_predictions_responses.update(run_data.get("predictions_responses", {}))
+                    
+                    # Only add back pairs that were actually unpredicted
+                    unpredicted_from_batch = run_data.get("unpredicted_pairs", [])
+                    if unpredicted_from_batch:
+                        for pair in unpredicted_from_batch:
+                            if pair not in unpredicted_pairs_accumulated:
+                                unpredicted_pairs_accumulated.append(pair)
+                    
+                    batch_time = time.time() - batch_start
+                    doc_running_time += batch_time
+                    print(f"  Retry batch {batch_number}: {len(pred_tlinks)} predicted, {len(unpredicted_from_batch)} unpredicted, time: {batch_time:.2f}s")
+                    
+                except Exception as e:
+                    print(f"  ❌ Error processing retry batch: {e}")
+                    # Add back the pairs that failed due to exception
+                    for pair in batch_pairs:
+                        if pair not in unpredicted_pairs_accumulated:
+                            unpredicted_pairs_accumulated.append(pair)
+                    # Stop retrying if we keep failing
+                    break
+            
+            # Store results
+            doc_result.set_predicted_tlinks(doc_predicted_tlinks)
+            doc_result.set_direct_predictions({(tl.source.format_str(), tl.target.format_str()): tl for tl in doc_predicted_tlinks})
+            doc_result.set_predictions_responses(doc_predictions_responses)
+            doc_result.set_running_time(doc_running_time)
+            doc_result.set_num_iterations(batch_number)
+            doc_result.compute_all()
+            
+            train_doc_results.append(doc_result)
+            print(f"  ✅ Accuracy: {doc_result.accuracy:.3f} | F1: {doc_result.f1_macro:.3f} | Time: {doc_running_time:.2f}s")
+            print(f"  Predicted {len(doc_predicted_tlinks)} tlinks with confidence scores")
+            
+        except Exception as e:
+            print(f"❌ Error processing {doc_name}: {e}")
+            traceback.print_exc()
+            continue
+    
+    print(f"\n✅ Completed TRAIN set: {len(train_doc_results)}/{len(train_docs)} documents")
+    
+    # Process TEST set
+    test_doc_results = []
+    print("\n" + "="*80)
+    print("Processing TEST set")
+    print("="*80)
+    
+    test_docs_dict = {doc.name: doc for doc in test_docs}
+    test_batch_examples = create_batch_examples(test_docs_dict, batch_size=batch_size)
+    
+    for doc_name in test_batch_examples.keys():
+        print(f"\n--- Processing {doc_name} ---")
+        doc = test_docs_dict[doc_name]
+        doc_result = DocumentResult(
+            doc=doc,
+            model=model,
+            batch_size=batch_size,
+            optimized_path=None,
+            save_dir_path=None,
+            start_point=start_point
+        )
+        
+        try:
+            doc_data = doc.to_dspy_format(task="tlink", guidelines=guidelines)
+            marked_text = doc_data.marked_text
+            
+            doc_predicted_tlinks = []
+            doc_predictions_responses = {}
+            doc_running_time = 0.0
+            batch_number = 0
+            
+            # Track unpredicted pairs across batches
+            unpredicted_pairs_accumulated = []
+            
+            for batch_example in test_batch_examples[doc_name]:
+                batch_number += 1
+                batch_start = time.time()
+                
+                batch_pairs = list(batch_example.entity_pairs)
+                
+                try:
+                    pred_tlinks, run_data = predictor(
+                        marked_text=marked_text,
+                        entity_pairs=batch_pairs,
+                        guidelines=guidelines
+                    )
+                    
+                    doc_predicted_tlinks.extend(pred_tlinks)
+                    doc_predictions_responses.update(run_data.get("predictions_responses", {}))
+                    
+                    # Track unpredicted pairs for processing after all batches
+                    unpredicted_from_batch = run_data.get("unpredicted_pairs", [])
+                    if unpredicted_from_batch:
+                        # Add to accumulated unpredicted pairs (avoid duplicates)
+                        for pair in unpredicted_from_batch:
+                            if pair not in unpredicted_pairs_accumulated:
+                                unpredicted_pairs_accumulated.append(pair)
+                    
+                    batch_time = time.time() - batch_start
+                    doc_running_time += batch_time
+                    print(f"  Batch {batch_number}/{len(test_batch_examples[doc_name])}: {len(pred_tlinks)} predicted, {len(unpredicted_from_batch)} unpredicted, time: {batch_time:.2f}s")
+                    
+                except Exception as e:
+                    print(f"  ❌ Error processing batch {batch_number}: {e}")
+                    # Add all pairs from this batch to unpredicted for retry
+                    for pair in batch_pairs:
+                        if pair not in unpredicted_pairs_accumulated:
+                            unpredicted_pairs_accumulated.append(pair)
+                    continue
+            
+            # Process remaining unpredicted pairs in additional batches
+            print(f"  Processing {len(unpredicted_pairs_accumulated)} remaining unpredicted pairs...")
+            while unpredicted_pairs_accumulated:
+                batch_number += 1
+                batch_start = time.time()
+                # Take up to batch_size unpredicted pairs and remove them from the list
+                batch_pairs = unpredicted_pairs_accumulated[:batch_size]
+                unpredicted_pairs_accumulated = unpredicted_pairs_accumulated[batch_size:]
+                
+                try:
+                    pred_tlinks, run_data = predictor(
+                        marked_text=marked_text,
+                        entity_pairs=batch_pairs,
+                        guidelines=guidelines
+                    )
+                    
+                    doc_predicted_tlinks.extend(pred_tlinks)
+                    doc_predictions_responses.update(run_data.get("predictions_responses", {}))
+                    
+                    # Only add back pairs that were actually unpredicted
+                    unpredicted_from_batch = run_data.get("unpredicted_pairs", [])
+                    if unpredicted_from_batch:
+                        for pair in unpredicted_from_batch:
+                            if pair not in unpredicted_pairs_accumulated:
+                                unpredicted_pairs_accumulated.append(pair)
+                    
+                    batch_time = time.time() - batch_start
+                    doc_running_time += batch_time
+                    print(f"  Retry batch {batch_number}: {len(pred_tlinks)} predicted, {len(unpredicted_from_batch)} unpredicted, time: {batch_time:.2f}s")
+                    
+                except Exception as e:
+                    print(f"  ❌ Error processing retry batch: {e}")
+                    # Add back the pairs that failed due to exception
+                    for pair in batch_pairs:
+                        if pair not in unpredicted_pairs_accumulated:
+                            unpredicted_pairs_accumulated.append(pair)
+                    # Stop retrying if we keep failing
+                    break
+            
+            # Store results
+            doc_result.set_predicted_tlinks(doc_predicted_tlinks)
+            doc_result.set_direct_predictions({(tl.source.format_str(), tl.target.format_str()): tl for tl in doc_predicted_tlinks})
+            doc_result.set_predictions_responses(doc_predictions_responses)
+            doc_result.set_running_time(doc_running_time)
+            doc_result.set_num_iterations(batch_number)
+            doc_result.compute_all()
+            
+            test_doc_results.append(doc_result)
+            print(f"  ✅ Accuracy: {doc_result.accuracy:.3f} | F1: {doc_result.f1_macro:.3f} | Time: {doc_running_time:.2f}s")
+            print(f"  Predicted {len(doc_predicted_tlinks)} tlinks with confidence scores")
+            
+        except Exception as e:
+            print(f"❌ Error processing {doc_name}: {e}")
+            traceback.print_exc()
+            continue
+    
+    print(f"\n✅ Completed TEST set: {len(test_doc_results)}/{len(test_docs)} documents")
+    
+    # Train calibrator
+    print("\n" + "="*80)
+    print("Training Isotonic Regression Calibrator")
+    print("="*80)
+    
+    calibrator_path = os.path.join(save_dir, f"isotonic_calibrator_{model}.pkl")
+    dashboard_path = os.path.join(save_dir, f"calibration_dashboard_{model}.html")
+    os.makedirs(save_dir, exist_ok=True)
+    
+    calibration_metrics = calibrate_isotonic_from_train_test(
+        train=train_doc_results,
+        test=test_doc_results,
+        n_bins=n_bins,
+        ignore_gold_unknown=ignore_gold_unknown,
+        save_model_path=calibrator_path,
+        dashboard=dashboard,
+        dashboard_path=dashboard_path if dashboard else None,
+    )
+    
+    print(f"\n✅ Calibration complete!")
+    print(f"   ECE improvement: {calibration_metrics['ece_raw']:.6f} -> {calibration_metrics['ece_calibrated']:.6f}")
+    
+    result = {
+        "train_doc_results": train_doc_results,
+        "test_doc_results": test_doc_results,
+        "calibration_metrics": calibration_metrics,
+        "calibrator_path": calibrator_path,
+    }
+    
+    # Add dashboard path if it was created
+    if dashboard and "dashboard_path" in calibration_metrics:
+        result["dashboard_path"] = calibration_metrics["dashboard_path"]
+    
+    return result

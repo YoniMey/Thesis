@@ -1,0 +1,25 @@
+{
+  "doc_name": "PRI19980121.2000.2591",
+  "difficulty_score": -0.7109871599736737,
+  "features": {
+    "token_count": 184,
+    "sentence_count": 11,
+    "event_count": 19,
+    "timex_count": 6,
+    "tlink_count": 600,
+    "count_type_date": 3,
+    "count_type_time": 0,
+    "count_type_duration": 3,
+    "count_unknown": 0,
+    "count_linear": 532,
+    "date_ratio": 0.5,
+    "time_ratio": 0.0,
+    "duration_ratio": 0.5,
+    "events_per_timex": 3.1666666666666665,
+    "tlink_density": 3.260869565217391,
+    "avg_sentence_len": 16.727272727272727,
+    "entity_density_sent": 2.272727272727273,
+    "unknown_ratio": 0.0,
+    "linearity_score": 0.8866666666666667
+  }
+}
