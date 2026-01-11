@@ -1,0 +1,11 @@
+--- VOA19980501.1800.0355.tml	2006-02-09 14:01:54.000000000 -0500
++++ VOA19980501.1800.0355.tml	2022-04-24 03:52:35.402389200 -0400
+@@ -21,7 +21,7 @@
+ </turn>
+ <turn endTime="392.493" speaker="unknown" spkrType="unknown" startTime="382.752">
+  <s><SIGNAL sid="s153">If</SIGNAL> <ENAMEX TYPE="LOCATION">Israel</ENAMEX>  is <EVENT eid="e9" class="I_ACTION" stem="ask">asked</EVENT> to uh <EVENT eid="e10" class="OCCURRENCE" stem="stretch">stretch</EVENT> itself on matters that are vital to its
+- security concerns, then we must <EVENT eid="e12" class="PERCEPTION" stem="see">see</EVENT> an equal effort on the other side.</s>
++ security concerns, then we must <EVENT eid="e12" class="PERCEPTION" stem="see">see</EVENT> an equal <EVENT eid="e30" class="OCCURRENCE" stem="effort">effort</EVENT> on the other side.</s>
+ </turn>
+ <turn endTime="397.02" speaker="unknown" spkrType="unknown" startTime="392.493">
+  <s><ENAMEX TYPE="PERSON">Mr. Gore</ENAMEX> <EVENT eid="e15" class="I_ACTION" stem="call">called</EVENT> on <ENAMEX TYPE="LOCATION">Israel</ENAMEX>  to <EVENT eid="e16" class="ASPECTUAL" stem="continue">continue</EVENT> <EVENT eid="e17" class="OCCURRENCE" stem="take">taking</EVENT> <EVENT eid="e29" class="OCCURRENCE" stem="risk">risks</EVENT> for peace.</s>

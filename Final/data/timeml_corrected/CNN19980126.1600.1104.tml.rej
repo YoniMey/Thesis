@@ -1,0 +1,11 @@
+--- CNN19980126.1600.1104.tml	2006-02-09 14:01:54.000000000 -0500
++++ CNN19980126.1600.1104.tml	2022-04-22 21:26:55.163830600 -0400
+@@ -13,7 +13,7 @@
+  <s>Major job <EVENT eid="e35" class="OCCURRENCE">cuts</EVENT> at AT and T.
+  The long distance giant <EVENT eid="e1" class="OCCURRENCE">slashing</EVENT> up  to eighteen thousand jobs, <EVENT eid="e38" class="OCCURRENCE">freezing</EVENT> executive
+  salaries and <EVENT eid="e3" class="OCCURRENCE">shaking</EVENT> up management.</s>
+- <s>The <EVENT eid="e39" class="ASPECTUAL">changes</EVENT> are part of a one point <NUMEX TYPE="MONEY">six
++ <s>The <EVENT eid="e39" class="OCCURRENCE">changes</EVENT> are part of a one point <NUMEX TYPE="MONEY">six
+  billion dollar</NUMEX> cost <EVENT eid="e41" class="OCCURRENCE">cutting</EVENT> <EVENT eid="e40" class="I_ACTION">initiative</EVENT>  to <EVENT eid="e4" class="OCCURRENCE">revitalize</EVENT> its position in the telecommunications business.</s>
+  <s>Earlier AT and T also <EVENT eid="e7" class="REPORTING">announced</EVENT> an eighteen percent <EVENT eid="e42" class="OCCURRENCE">drop</EVENT> in <EVENT eid="e43" class="STATE">profits</EVENT> <SIGNAL sid="s54">for</SIGNAL> <TIMEX3 tid="t32" type="DURATION" value="1997-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t31">the fourth quarter</TIMEX3>.</s>
+  <s>The company's sales force <EVENT eid="e9" class="I_ACTION">applauded</EVENT> the <EVENT eid="e205" class="OCCURRENCE">shake</EVENT> up.</s>

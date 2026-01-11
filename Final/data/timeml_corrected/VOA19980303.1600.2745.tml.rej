@@ -1,0 +1,20 @@
+--- VOA19980303.1600.2745.tml	2006-02-09 14:01:54.000000000 -0500
++++ VOA19980303.1600.2745.tml	2022-04-25 13:39:24.730000000 -0400
+@@ -29,7 +29,7 @@
+  prosperity.</s>
+ </turn>
+ <turn endTime="2819.997" speaker="unknown" spkrType="unknown" startTime="2811.068">
+- <s>We in fact have <EVENT eid="e34" class="PERCEPTION">seen</EVENT> hate group numbers <EVENT eid="e37" class="OCCURRENCE">dropping</EVENT> <SIGNAL sid="s114">through</SIGNAL> <TIMEX3 tid="t115" type="DATE" value="199" temporalFunction="false" functionInDocument="NONE">the nineties</TIMEX3>, uh but
++ <s>We in fact have <EVENT eid="e34" class="PERCEPTION">seen</EVENT> hate group numbers <EVENT eid="e37" class="OCCURRENCE">dropping</EVENT> <SIGNAL sid="s114">through</SIGNAL> <TIMEX3 tid="t115" type="DATE" value="199X" temporalFunction="false" functionInDocument="NONE">the nineties</TIMEX3>, uh but
+  <TIMEX3 tid="t116" type="DATE" value="1998" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t111">this year</TIMEX3> they <EVENT eid="e38" class="OCCURRENCE">jumped</EVENT> up uh <NUMEX TYPE="PERCENT">twenty percent</NUMEX>, quite a dramatic <EVENT eid="e39" class="OCCURRENCE">rise</EVENT>.</s>
+ </turn>
+ <turn endTime="2833.715" speaker="unknown" spkrType="unknown" startTime="2819.997">
+@@ -41,7 +41,7 @@
+  they are part of a larger community, even if uh they are essentially uh, you
+  know, angry people sitting in their bedrooms uh all alone.</s>
+  <s>Uh, in addition, white power racist music has <EVENT eid="e60" class="I_STATE">become</EVENT> uh quite
+- popular in certain sectors.</s> <s>Uh, there are over <CARDINAL>fifty thousand</CARDINAL> CDs <TIMEX3 tid="t120" type="SET" value="P1Y" temporalFunction="false" functionInDocument="NONE">a year</TIMEX3>
++ popular in certain sectors.</s> <s>Uh, there are over <CARDINAL>fifty thousand</CARDINAL> CDs <TIMEX3 tid="t120" type="SET" value="P1Y" temporalFunction="false" functionInDocument="NONE" freq="7D">a year</TIMEX3>
+  <EVENT eid="e61" class="OCCURRENCE">sold</EVENT> with uh lyrics that are quite uh unbelievable.</s>
+ </turn>
+ <turn endTime="2882.812" speaker="unknown" spkrType="unknown" startTime="2864.387">

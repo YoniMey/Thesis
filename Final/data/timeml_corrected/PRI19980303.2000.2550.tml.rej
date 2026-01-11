@@ -1,0 +1,29 @@
+--- PRI19980303.2000.2550.tml	2006-02-09 14:01:54.000000000 -0500
++++ PRI19980303.2000.2550.tml	2022-04-22 21:51:05.934196400 -0400
+@@ -23,7 +23,7 @@
+ </turn>
+ <turn endTime="2640.489" speaker="unknown" spkrType="unknown" startTime="2584.420">
+  <s>Inside the Islamic Saudi academy in <ENAMEX TYPE="LOCATION">Mount Vernon</ENAMEX>, <ENAMEX TYPE="LOCATION">Virginia</ENAMEX>, many of the
+- girls wear head scarves and some of the neatly dressed children are in uniforms.</s>
++ girls <EVENT eid="e22" class="OCCURRENCE">wear</EVENT> head scarves and some of the neatly dressed children are in uniforms.</s>
+  <s>The instruction is in English for most classes, in <ENAMEX TYPE="LOCATION">Arabic</ENAMEX> for language and
+  religious studies.</s> <s>The school <EVENT eid="e23" class="REPORTING">says</EVENT> it <EVENT eid="e24" class="OCCURRENCE">teaches</EVENT> the children to be good
+  Muslims and good students.</s> <s>They're <EVENT eid="e26" class="OCCURRENCE">learning</EVENT> a civics lesson from the residents of
+@@ -42,7 +42,7 @@
+ </turn>
+ <turn endTime="2674.165" speaker="unknown" spkrType="unknown" startTime="2650.153">
+  <s>Many local residents <EVENT eid="e50" class="I_ACTION">denounced</EVENT> the <EVENT eid="e150" class="STATE">bigotry</EVENT>, but <EVENT eid="e51" class="OCCURRENCE">opposition</EVENT> to the school
+- then <EVENT eid="e52" class="ASPECTUAL">shifted</EVENT>.</s> <s><TIMEX3 tid="t346" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t133">Now</TIMEX3> critics of the academy are <EVENT eid="e53" class="OCCURRENCE">targeting</EVENT> its owner, the Saudi
++ then <EVENT eid="e52" class="OCCURRENCE">shifted</EVENT>.</s> <s><TIMEX3 tid="t346" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t133">Now</TIMEX3> critics of the academy are <EVENT eid="e53" class="OCCURRENCE">targeting</EVENT> its owner, the Saudi
+  government.</s> <s>Pastor <ENAMEX TYPE="PERSON">James Allmen</ENAMEX> of the fellowship church and school in
+  <ENAMEX TYPE="LOCATION">Ashburn</ENAMEX> has <EVENT eid="e54" class="OCCURRENCE">led</EVENT> the anti-Saudi <EVENT eid="e55" class="OCCURRENCE">campaign</EVENT>.</s> <s><ENAMEX TYPE="PERSON">James Allmen</ENAMEX> <EVENT eid="e56" class="REPORTING">says</EVENT> he <EVENT eid="e57" class="STATE">has</EVENT> no problem with a
+  privately funded academy, but he <EVENT eid="e59" class="STATE">has</EVENT> a big problem with a Saudi funded school.</s>
+@@ -87,7 +87,7 @@
+  <EVENT eid="e110" class="OCCURRENCE">objections</EVENT>, some <EVENT eid="e111" class="REPORTING">say</EVENT>, is <ENAMEX TYPE="LOCATION">Loudon</ENAMEX> county's <EVENT eid="e112" class="OCCURRENCE">collision</EVENT> with a new reality in
+  <ENAMEX TYPE="LOCATION">America</ENAMEX> that the country is <EVENT eid="e160" class="OCCURRENCE">changing</EVENT> religiously as surely as it is racially and ethnically.</s> <s><EVENT eid="e161" class="I_STATE">According</EVENT> to the Arab American institute, Islam will <TIMEX3 tid="t163" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t133">one
+  day</TIMEX3> be the second largest <EVENT eid="e162" class="STATE">religion</EVENT> in the country.</s> <s>For an indication of the
+- problems that could face Muslims as they integrate into American life, one
++ problems that could <EVENT eid="e163" class="OCCURRENCE">face</EVENT> Muslims as they <EVENT eid="e164" class="OCCURRENCE">integrate</EVENT> into American life, one
+  need look no farther than <ENAMEX TYPE="LOCATION">Loudon</ENAMEX> county, <ENAMEX TYPE="LOCATION">Virginia</ENAMEX>.</s> <s>For The World, I'm
+  <ENAMEX TYPE="PERSON">Nancy Marshalll</ENAMEX>.</s>
+ </turn>

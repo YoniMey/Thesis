@@ -1,0 +1,11 @@
+--- wsj_1038.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_1038.tml	2022-04-23 21:21:12.964312900 -0400
+@@ -23,7 +23,7 @@
+    <s>The company <EVENT eid="e17" class="REPORTING" stem="say">said</EVENT> the restructuring's initial phase will <EVENT eid="e18" class="OCCURRENCE" stem="feature">feature</EVENT> a gradual reduction in assets and staff positions.</s> 
+ <s>The <EVENT eid="e131" class="I_ACTION" stem="plan">plan</EVENT> may <EVENT eid="e20" class="OCCURRENCE" stem="include">include</EVENT> <EVENT eid="e22" class="OCCURRENCE" stem="sell">selling</EVENT> branches, <EVENT eid="e23" class="OCCURRENCE" stem="consolidate">consolidating</EVENT> or <EVENT eid="e24" class="OCCURRENCE" stem="eliminate">eliminating</EVENT> departments, and <EVENT eid="e25" class="OCCURRENCE" stem="wind">winding</EVENT> down or <EVENT eid="e26" class="OCCURRENCE" stem="dispose">disposing</EVENT> of unprofitable units <TIMEX3 tid="t140" type="DURATION" value="P18M" mod="EQUAL_OR_LESS" temporalFunction="true" functionInDocument="NONE" beginPoint="t45">within <CARDINAL>18</CARDINAL> months</TIMEX3>.</s> 
+ 
+-   <s>Initially, the company <EVENT eid="e27" class="REPORTING" stem="say">said</EVENT> it will <EVENT eid="e28" class="OCCURRENCE" stem="close">close</EVENT> its commercial real-estate lending division, and <EVENT eid="e29" class="ASPECTUAL" stem="stop">stop</EVENT> <EVENT eid="e30" class="ASPECTUAL" stem="originate">originating</EVENT> new leases at its commercial lease subsidiary.</s> 
++   <s>Initially, the company <EVENT eid="e27" class="REPORTING" stem="say">said</EVENT> it will <EVENT eid="e28" class="OCCURRENCE" stem="close">close</EVENT> its commercial real-estate lending division, and <EVENT eid="e29" class="ASPECTUAL" stem="stop">stop</EVENT> <EVENT eid="e30" class="OCCURRENCE" stem="originate">originating</EVENT> new leases at its commercial lease subsidiary.</s> 
+ 
+    <s>Details of the restructuring wo n't be <EVENT eid="e31" class="OCCURRENCE" stem="make">made</EVENT> final <SIGNAL sid="s33">until</SIGNAL> regulators <EVENT eid="e34" class="OCCURRENCE" stem="approve">approve</EVENT> the regulations <EVENT eid="e36" class="OCCURRENCE" stem="mandate">mandated</EVENT> by the new federal act, the company <EVENT eid="e38" class="REPORTING" stem="say">said</EVENT>.</s> 
+ 

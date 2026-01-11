@@ -1,0 +1,23 @@
+--- APW19980501.0480.tml	2006-02-09 14:01:54.000000000 -0500
++++ APW19980501.0480.tml	2022-04-22 21:25:40.302120900 -0400
+@@ -29,9 +29,9 @@
+ <s>MALAYSIA'S aggressive <EVENT eid="e1" class="OCCURRENCE">move</EVENT> into the information age could not <EVENT eid="e3" class="OCCURRENCE">come</EVENT> in a more opportune <TIMEX3 tid="t138" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t136">time</TIMEX3>.</s>
+ <s>With the <EVENT eid="e8" class="OCCURRENCE">convergence</EVENT> of communications and information
+ technologies (IT) coupled with the <EVENT eid="e139" class="OCCURRENCE">coming</EVENT> of age for the Internet
+-and its related technologies, the stage is <EVENT eid="e13" class="OCCURRENCE">set</EVENT> for Malaysians to <EVENT eid="e15" class="OCCURRENCE">seize</EVENT> the chance to <EVENT eid="e17" class="OCCURRENCE">transform</EVENT> into a knowledge society and <EVENT eid="e18" class="ASPECTUAL">become</EVENT>
++and its related technologies, the stage is <EVENT eid="e13" class="OCCURRENCE">set</EVENT> for Malaysians to <EVENT eid="e15" class="OCCURRENCE">seize</EVENT> the chance to <EVENT eid="e17" class="OCCURRENCE">transform</EVENT> into a knowledge society and <EVENT eid="e18" class="I_STATE">become</EVENT>
+ worthy opponents/players in the global market space.</s>
+-<s>The Internet, the global network of computers, is now far <EVENT eid="e20" class="OCCURRENCE">reaching</EVENT> into the country - <EVENT eid="e21" class="OCCURRENCE">extending</EVENT> its embrace to <EVENT eid="e24" class="OCCURRENCE">include</EVENT> every
++<s>The Internet, the global network of computers, is <TIMEX3 tid="t137" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t136">now</TIMEX3> far <EVENT eid="e20" class="OCCURRENCE">reaching</EVENT> into the country - <EVENT eid="e21" class="OCCURRENCE">extending</EVENT> its embrace to <EVENT eid="e24" class="OCCURRENCE">include</EVENT> every
+ nook and cranny of the nation - <EVENT eid="e154" class="OCCURRENCE">opening</EVENT> doors to not only a diverse
+ range of information sources but also an exhaustive list of
+ possibilities to <EVENT eid="e28" class="OCCURRENCE">create</EVENT> new applications which <EVENT eid="e30" class="OCCURRENCE">add</EVENT> value to
+@@ -52,7 +52,7 @@
+ <s>For e-commerce to <EVENT eid="e157" class="OCCURRENCE">flourish</EVENT> with full-blown end-to-end business
+ <EVENT eid="e155" class="OCCURRENCE">transactions</EVENT>, strategic <EVENT eid="e156" class="OCCURRENCE">planning</EVENT> which incorporates both business
+ and technology plans that are complementary is <EVENT eid="e158" class="I_STATE">necessary</EVENT> for an
+-organisation to <EVENT eid="e159" class="PERCEPTION">see</EVENT> feasible returns on investment.</s>
++organisation to <EVENT eid="e159" class="PERCEPTION">see</EVENT> feasible <EVENT eid="e160" class="OCCURRENCE">returns</EVENT> on investment.</s>
+ <s>Intranets, through the use of Internet technology, are <EVENT eid="e142" class="STATE">positioned</EVENT> as a platform for companies to <EVENT eid="e143" class="OCCURRENCE">optimise</EVENT>, <EVENT eid="e144" class="OCCURRENCE">expand</EVENT> and
+ <EVENT eid="e145" class="OCCURRENCE">transform</EVENT> new channels of business.</s>
+ <s>When strategically <EVENT eid="e146" class="OCCURRENCE">implemented</EVENT>, an intranet solution will <EVENT eid="e147" class="OCCURRENCE">provide</EVENT> the ability to <EVENT eid="e149" class="OCCURRENCE">mediate</EVENT> mission-critical, decision support

@@ -1,0 +1,11 @@
+--- ABC19980304.1830.1636.tml	2006-02-09 14:01:54.000000000 -0500
++++ ABC19980304.1830.1636.tml	2022-04-21 02:58:23.842252300 -0400
+@@ -31,7 +31,7 @@
+  <s><EVENT eid="e256" class="OCCURRENCE">That</EVENT> was <ENAMEX TYPE="PERSON">Eileen Collins</ENAMEX>, after she <EVENT eid="e10" class="OCCURRENCE">flew</EVENT> as the first ever co-pilot.</s> <s>Being
+  commander is different.</s> <s>It means supervising the rest of the crew in
+  training and leading them in flight.</s> <s>It is, in short, the kind of
+- management job many American women say they've had to fight for.</s> <s>In space,
++ management job many American women <EVENT eid="e257" class="REPORTING">say</EVENT> they've had to <EVENT eid="e258" class="OCCURRENCE">fight</EVENT> for.</s> <s>In space,
+  some say female pilots  were <EVENT eid="e20" class="OCCURRENCE">held</EVENT> up <SIGNAL sid="s71">until</SIGNAL> <TIMEX3 tid="t36" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35">now</TIMEX3> by the <EVENT eid="e51" class="STATE">lack</EVENT> of piloting
+  opportunities for them in the military.</s>
+ </turn>

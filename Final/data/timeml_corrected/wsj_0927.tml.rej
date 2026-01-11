@@ -1,0 +1,11 @@
+--- wsj_0927.tml	2006-02-09 14:01:56.000000000 -0500
++++ wsj_0927.tml	2022-04-23 20:18:31.834724100 -0400
+@@ -47,7 +47,7 @@
+ <s><ENAMEX TYPE="PERSON">Mr. Schwarz</ENAMEX>'s father was a <ENAMEX TYPE="ORGANIZATION">U.S. Trust</ENAMEX> <EVENT eid="e2371" class="STATE">trustee</EVENT> until <TIMEX3 tid="t127" type="DATE" value="1974" temporalFunction="false" functionInDocument="NONE">1974</TIMEX3>.</s> 
+ 
+    <s><ENAMEX TYPE="ORGANIZATION">U.S. Trust</ENAMEX> also <EVENT eid="e65" class="I_ACTION">created</EVENT> a four-member office of the chairman, effective <TIMEX3 tid="t131" type="DATE" value="1990-02-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t88">Feb. 1</TIMEX3>.</s> 
+-<s>It  will include <ENAMEX TYPE="PERSON">Messrs. 
++<s>It  will <EVENT eid="e66" class="OCCURRENCE">include</EVENT> <ENAMEX TYPE="PERSON">Messrs. 
+ Schwarz</ENAMEX> and <ENAMEX TYPE="PERSON">Maurer</ENAMEX>.</s> 
+ <s><ENAMEX TYPE="PERSON">Donald M. Roberts, <CARDINAL>54</CARDINAL></ENAMEX>, treasurer, and <ENAMEX TYPE="PERSON">Frederick S. Wonham, <CARDINAL>58</CARDINAL></ENAMEX>, who takes responsibility for the funds-service group, were <EVENT eid="e69" class="I_ACTION">named</EVENT> vice chairmen and will <EVENT eid="e71" class="OCCURRENCE">serve</EVENT> in the office of the chairman.</s> 
+ <s><ENAMEX TYPE="PERSON">Mr. Roberts</ENAMEX> <EVENT eid="e72" class="ASPECTUAL">continues</EVENT> as <EVENT eid="e132" class="STATE">treasurer</EVENT>, and <ENAMEX TYPE="PERSON">Mr. Wonham</ENAMEX> <EVENT eid="e73" class="ASPECTUAL">remains</EVENT> <EVENT eid="e133" class="STATE">responsible</EVENT> for the offices of comptroller, planning, marketing and general services.</s> 

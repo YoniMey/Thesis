@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(openspec:proposal)",
+      "Skill(openspec:proposal:*)",
+      "Bash(openspec list:*)"
+    ]
+  }
+}

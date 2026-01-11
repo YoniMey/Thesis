@@ -1,0 +1,11 @@
+--- ed980111.1130.0089.tml	2006-02-09 14:01:54.000000000 -0500
++++ ed980111.1130.0089.tml	2022-04-22 21:34:32.925963000 -0400
+@@ -14,7 +14,7 @@
+ <turn sec="99.933">
+  <s>A powerful ice storm <EVENT eid="e2" class="ASPECTUAL">continues</EVENT>  to <EVENT eid="e3" class="STATE">maintain</EVENT> its <EVENT eid="e27" class="STATE">grip</EVENT>.</s>
+ <turn sec="103.294">
+- <s><TIMEX3 tid="t16" type="DATE" value="1998-01-10" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t14">Yesterday</TIMEX3> <ENAMEX TYPE="PERSON"><ENAMEX TYPE="LOCATION">New York</ENAMEX> governor George Pataki</ENAMEX> <EVENT eid="e4" class="OCCURRENCE">toured</EVENT> <CARDINAL>five</CARDINAL> counties that  have  been <EVENT eid="e5" class="I_ACTION">declared</EVENT> under a <EVENT eid="e34" class="STATE">state</EVENT> of emergency.</s> <s>He <EVENT eid="e6" class="ASPECTUAL">added</EVENT> one more <TIMEX3 tid="t17" type="DATE" value="1998-01-11" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t14">today</TIMEX3>.</s>
++ <s><TIMEX3 tid="t16" type="DATE" value="1998-01-10" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t14">Yesterday</TIMEX3> <ENAMEX TYPE="PERSON"><ENAMEX TYPE="LOCATION">New York</ENAMEX> governor George Pataki</ENAMEX> <EVENT eid="e4" class="OCCURRENCE">toured</EVENT> <CARDINAL>five</CARDINAL> counties that  have  been <EVENT eid="e5" class="I_ACTION">declared</EVENT> under a <EVENT eid="e34" class="STATE">state</EVENT> of emergency.</s> <s>He <EVENT eid="e6" class="OCCURRENCE">added</EVENT> one more <TIMEX3 tid="t17" type="DATE" value="1998-01-11" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t14">today</TIMEX3>.</s>
+ <turn sec="111.361">
+  <s>Helicopters  are <EVENT eid="e7" class="OCCURRENCE">flying</EVENT> over <ENAMEX TYPE="LOCATION">northern New York</ENAMEX> <TIMEX3 tid="t18" type="DATE" value="1998-01-11" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t14">today</TIMEX3> <EVENT eid="e8" class="I_ACTION">trying</EVENT>  to <EVENT eid="e9" class="OCCURRENCE">locate</EVENT> people <EVENT eid="e10" class="OCCURRENCE">stranded</EVENT> without food, heat or medicine.</s>
+ <turn sec="118.286">

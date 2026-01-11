@@ -1,0 +1,11 @@
+--- AP900816-0139.tml	2006-02-09 14:01:54.000000000 -0500
++++ AP900816-0139.tml	2022-04-21 03:47:35.411534400 -0400
+@@ -53,7 +53,7 @@
+ likely in <ENAMEX TYPE="LOCATION">Iraq</ENAMEX>,'' <ENAMEX TYPE="PERSON">Waldegrave</ENAMEX> <EVENT eid="e49" class="REPORTING">said</EVENT>.</s>
+    <s>A total of <CARDINAL>about 3,000</CARDINAL> Americans, <CARDINAL>3,000</CARDINAL> Britons and <CARDINAL>more than
+ 450</CARDINAL> Japanese are <EVENT eid="e229" class="STATE">in <ENAMEX TYPE="LOCATION">Iraq</ENAMEX> and <ENAMEX TYPE="LOCATION">Kuwait</ENAMEX></EVENT>.</s> <s>Overall, <CARDINAL>more than 2 million</CARDINAL>
+-foreigners are <EVENT eid="e1505" class="STATE">in</EVENT> both countries.</s> <s><ENAMEX TYPE="LOCATION">Iraq</ENAMEX>  has called them
++foreigners are <EVENT eid="e1505" class="STATE">in</EVENT> both countries.</s> <s><ENAMEX TYPE="LOCATION">Iraq</ENAMEX>  has <EVENT eid="e400" class="I_ACTION">called</EVENT> them
+ ``restrictees.''</s>
+    <s>In addition to the estimated <CARDINAL>45,000</CARDINAL> <ENAMEX TYPE="ORGANIZATION">Marines</ENAMEX> to ultimately be
+ part of Operation Desert Shield, Stealth fighter planes and the

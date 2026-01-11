@@ -1,0 +1,461 @@
+{
+  "id": "timebankNT_docs_clean",
+  "name": "Timebanknt Docs Clean",
+  "documents": [
+    {
+      "id": "0",
+      "name": "doc_0",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "1",
+      "name": "doc_1",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "2",
+      "name": "doc_2",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "3",
+      "name": "doc_3",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "4",
+      "name": "doc_4",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "5",
+      "name": "doc_5",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "6",
+      "name": "doc_6",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "7",
+      "name": "doc_7",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "8",
+      "name": "doc_8",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "9",
+      "name": "doc_9",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "10",
+      "name": "doc_10",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "11",
+      "name": "doc_11",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "12",
+      "name": "doc_12",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "13",
+      "name": "doc_13",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "14",
+      "name": "doc_14",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "15",
+      "name": "doc_15",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "16",
+      "name": "doc_16",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "17",
+      "name": "doc_17",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "18",
+      "name": "doc_18",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "19",
+      "name": "doc_19",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "20",
+      "name": "doc_20",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "21",
+      "name": "doc_21",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "22",
+      "name": "doc_22",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "23",
+      "name": "doc_23",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "24",
+      "name": "doc_24",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "25",
+      "name": "doc_25",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "26",
+      "name": "doc_26",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "27",
+      "name": "doc_27",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "28",
+      "name": "doc_28",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "29",
+      "name": "doc_29",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "30",
+      "name": "doc_30",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "31",
+      "name": "doc_31",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "32",
+      "name": "doc_32",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "33",
+      "name": "doc_33",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    },
+    {
+      "id": "34",
+      "name": "doc_34",
+      "text": "",
+      "metadata": {
+        "numEvents": 0,
+        "numTimexes": 0,
+        "numTlinks": 0
+      },
+      "events": [],
+      "timexes": [],
+      "tlinks": []
+    }
+  ]
+}

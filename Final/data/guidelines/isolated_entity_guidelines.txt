@@ -1,0 +1,8 @@
+Task: Identify Isolated Entities
+An "isolated entity" is an event or time expression that is temporally disconnected from the main narrative flow or most other entities in the text.
+Key indicators of isolation:
+1. The entity does not have clear "BEFORE", "AFTER", "SIMULTANEOUS", "INCLUDES", or "IS_INCLUDED" relations with other major events.
+2. The relationship with other entities is best described as "UNKNOWN" or "VAGUE".
+
+Your goal is to determine if the given entity is isolated based on these criteria.
+Focus on whether the start time of the entity can be reliably ordered relative to others.

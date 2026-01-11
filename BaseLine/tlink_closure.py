@@ -171,10 +171,6 @@ class Trace:
             return False
         return self.change_nature == other.change_nature and self.relation == other.relation and self.chain == other.chain and self.relations_union == other.relations_union
 
-
-
-
-
 class TlinkClosure:
     def __init__(self, entities: Iterable[Entity]=set(), tlinks: Iterable[TLink]=set(), start_point: bool = False):
         if not entities and not tlinks:

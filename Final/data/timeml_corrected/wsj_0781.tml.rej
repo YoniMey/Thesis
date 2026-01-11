@@ -1,0 +1,44 @@
+--- wsj_0781.tml	2006-02-09 14:01:56.000000000 -0500
++++ wsj_0781.tml	2022-04-24 04:34:12.713328100 -0400
+@@ -53,8 +53,8 @@
+    <s><ENAMEX TYPE="ORGANIZATION">Sun</ENAMEX>, <ENAMEX TYPE="ORGANIZATION">Hewlett-Packard</ENAMEX> and others <EVENT eid="e102" class="REPORTING">say</EVENT> <ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX> isn't wholly to blame for the snafu.</s> 
+ <s>The real culprits, they <EVENT eid="e105" class="REPORTING">said</EVENT>, are computer makers such as <ENAMEX TYPE="ORGANIZATION">IBM</ENAMEX> that have <EVENT eid="e106" class="OCCURRENCE">jumped</EVENT> the gun to <EVENT eid="e108" class="OCCURRENCE">unveil</EVENT> <CARDINAL>486</CARDINAL>-based products.</s> 
+ <s>"The reason this is getting so much visibility is that some <EVENT eid="e111" class="ASPECTUAL">started</EVENT> <EVENT eid="e112" class="OCCURRENCE">shipping</EVENT> and <EVENT eid="e113" class="I_ACTION">announced</EVENT> early <EVENT eid="e254" class="STATE">availability</EVENT>," <EVENT eid="e114" class="REPORTING">said</EVENT> <ENAMEX TYPE="PERSON"><ENAMEX TYPE="ORGANIZATION">Hewlett-Packard</ENAMEX>'s Mr. Archuleta</ENAMEX>.</s> 
+-<s>"You can do that but you're taking a risk.</s> 
+-<s>Those companies are paying the price for taking the risk."</s> 
++<s>"You can <EVENT eid="e109" class="OCCURRENCE">do</EVENT> that but you're <EVENT eid="e110" class="OCCURRENCE">taking</EVENT> a risk.</s> 
++<s>Those companies are <EVENT eid="e120" class="OCCURRENCE">paying</EVENT> the price for <EVENT eid="e121" class="OCCURRENCE">taking</EVENT> the risk."</s> 
+ 
+    <s><SIGNAL sid="s255">In</SIGNAL> <TIMEX3 tid="t287" type="DATE" value="1989-09" mod="END" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t277">late September</TIMEX3>, <ENAMEX TYPE="ORGANIZATION">IBM</ENAMEX> <EVENT eid="e122" class="ASPECTUAL">began</EVENT> <EVENT eid="e123" class="OCCURRENCE">shipping</EVENT> a plug-in card that converts its PS/2 model 70-A21 from a <CARDINAL>80386</CARDINAL> machine to an <CARDINAL>80486</CARDINAL> machine.</s> 
+ <s>An <ENAMEX TYPE="ORGANIZATION">IBM</ENAMEX> spokeswoman <EVENT eid="e126" class="REPORTING">said</EVENT> the company <EVENT eid="e127" class="REPORTING">told</EVENT> customers <TIMEX3 tid="t288" type="DATE" value="1989-10-23" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t277">Monday</TIMEX3> about the <EVENT eid="e258" class="STATE">bugs</EVENT> and temporarily <EVENT eid="e128" class="ASPECTUAL">stopped</EVENT> <EVENT eid="e129" class="OCCURRENCE">shipping</EVENT> the product.</s> 
+@@ -67,25 +67,25 @@
+ <s>That's a break from <ENAMEX TYPE="ORGANIZATION">Compaq</ENAMEX> tradition, because the company does n't announce products until they're actually at the dealers.</s> 
+ 
+    <s>The problem is being <EVENT eid="e154" class="OCCURRENCE">ballyhooed</EVENT>, experts <EVENT eid="e155" class="REPORTING">say</EVENT>, because the <CARDINAL>486</CARDINAL> is <ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX>'s future flagship.</s> 
+-<s><ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX>'s microprocessors are the chips of choice in many of today's personal computers and the <CARDINAL>80486</CARDINAL> microprocessor is the spearhead of the company's bid to guard that spot in the next generation of machines.</s> 
++<s><ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX>'s microprocessors are the chips of choice in many of today's personal computers and the <CARDINAL>80486</CARDINAL> microprocessor is the spearhead of the company's <EVENT eid="e160" class="OCCURRENCE">bid</EVENT> to <EVENT eid="e161" class="I_ACTION">guard</EVENT> that spot in the next generation of machines.</s> 
+ 
+    <s>"Although these sorts of bugs are not  at all <EVENT eid="e263" class="STATE">uncommon</EVENT>, the <CARDINAL>486</CARDINAL> is an extremely high-profile product," <EVENT eid="e163" class="REPORTING">said</EVENT> <ENAMEX TYPE="PERSON">Mr. Slater</ENAMEX>, the newsletter editor.</s> 
+ 
+-   <s><ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX>'s <CARDINAL>80486</CARDINAL> chip is the <ENAMEX TYPE="PERSON">Corvette of <ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX></ENAMEX>'s microprocessors, a super-fast, super-expensive chip that only the most power-hungry computer users are likely to buy for at least several years.</s> 
++   <s><ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX>'s <CARDINAL>80486</CARDINAL> chip is the <ENAMEX TYPE="PERSON">Corvette of <ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX></ENAMEX>'s microprocessors, a super-fast, super-expensive chip that only the most power-hungry computer users are <EVENT eid="e169" class="STATE">likely</EVENT> to <EVENT eid="e170" class="OCCURRENCE">buy</EVENT> for at least several years.</s> 
+ 
+    <s><EVENT eid="e168" class="OCCURRENCE">Unveiled</EVENT> <TIMEX3 tid="t291" type="DATE" value="1989-04" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t277">last April</TIMEX3>, the chip crams <CARDINAL>1.2 million</CARDINAL> transistors on a sliver of silicon, <CARDINAL>more than four</CARDINAL> times as many as on <ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX>'s earlier model, <CARDINAL>80386</CARDINAL>.</s> 
+-<s><ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX> clocks the chip's speed at <CARDINAL>15 million</CARDINAL> instructions per second, or MIPs.</s> 
++<s><ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX> <EVENT eid="e180" class="OCCURRENCE">clocks</EVENT> the chip's speed at <CARDINAL>15 million</CARDINAL> instructions per second, or MIPs.</s> 
+ <s>That's <CARDINAL>four</CARDINAL> times as fast as the <CARDINAL>386</CARDINAL>.</s> 
+ 
+    <s>Machines <EVENT eid="e171" class="OCCURRENCE">using</EVENT> the <CARDINAL>486</CARDINAL> are <EVENT eid="e172" class="I_STATE">expected</EVENT> to <EVENT eid="e174" class="OCCURRENCE">challenge</EVENT> higher-priced work stations and minicomputers in applications such as so-called servers, which connect groups of computers together, and in computer-aided design.</s> 
+ 
+-   <s>But while the chip's speed in processing power is dazzling, it's real strength lies in its software inheritance.</s> 
++   <s>But while the chip's speed in processing power is <EVENT eid="e181" class="OCCURRENCE">dazzling</EVENT>, it's real strength <EVENT eid="e182" class="OCCURRENCE">lies</EVENT> in its software inheritance.</s> 
+ <s>The <CARDINAL>486</CARDINAL> is the descendant of a long series of <ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX> chips that <EVENT eid="e185" class="ASPECTUAL">began</EVENT> <EVENT eid="e186" class="OCCURRENCE">dominating</EVENT> the market ever <SIGNAL sid="s268">since</SIGNAL> <ENAMEX TYPE="ORGANIZATION">IBM</ENAMEX> <EVENT eid="e188" class="OCCURRENCE">picked</EVENT> the 16-bit <CARDINAL>8088</CARDINAL> chip for its first personal computer.</s> <s>(A 16-bit microprocessor processes <CARDINAL>16</CARDINAL> pieces of data at a time and is slower than newer, 32-bit chips.)</s> <s><SIGNAL sid="s269">Since then</SIGNAL>, <ENAMEX TYPE="ORGANIZATION">Intel</ENAMEX> has <EVENT eid="e192" class="OCCURRENCE">cornered</EVENT> a large part of the market with successive generations of 16-bit and 32-bit chips, all of which can run software written for previous models.</s> 
+ 
+    <s>That's what will <EVENT eid="e198" class="ASPECTUAL">keep</EVENT> computer makers <EVENT eid="e199" class="OCCURRENCE">coming</EVENT> in spite of the irritation of bugs.</s> 
+ <s>Big personal computer makers and many makers of engineering workstations are <EVENT eid="e200" class="OCCURRENCE">developing</EVENT> <CARDINAL>486</CARDINAL>-based machines, which are <EVENT eid="e201" class="I_STATE">expected</EVENT> to <EVENT eid="e203" class="OCCURRENCE">reach</EVENT> the market <TIMEX3 tid="t292" type="DATE" value="1990" mod="START" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t277">early next year</TIMEX3>.</s> 
+ 
+-   <s>Of the big computer makers, only <ENAMEX TYPE="ORGANIZATION">Apple Computer Co.</ENAMEX> bases its machines on Motorola chips instead.</s> 
++   <s>Of the big computer makers, only <ENAMEX TYPE="ORGANIZATION">Apple Computer Co.</ENAMEX> <EVENT eid="e183" class="OCCURRENCE">bases</EVENT> its machines on Motorola chips instead.</s> 
+ <s>"The <CARDINAL>486</CARDINAL> is going to <EVENT eid="e210" class="OCCURRENCE">have</EVENT> a big <EVENT eid="e273" class="OCCURRENCE">impact</EVENT> on the industry," <EVENT eid="e213" class="REPORTING">said</EVENT> <ENAMEX TYPE="PERSON"><ENAMEX TYPE="ORGANIZATION">Hewlett-Packard</ENAMEX>'s Mr. Archuleta</ENAMEX>.</s> 
+ <s>"It's going to be the leading edge <EVENT eid="e216" class="STATE">technology</EVENT> in personal computers <SIGNAL sid="s275">for</SIGNAL> <TIMEX3 tid="t293" type="DURATION" value="PXY" temporalFunction="true" functionInDocument="NONE" beginPoint="t277">the next few years</TIMEX3>.</s> 
+ <s>This bug is not going to <EVENT eid="e220" class="STATE">have</EVENT> any affect on that at all."</s> 

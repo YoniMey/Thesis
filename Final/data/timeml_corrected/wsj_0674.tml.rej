@@ -1,0 +1,11 @@
+--- wsj_0674.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_0674.tml	2022-04-24 04:31:32.620237000 -0400
+@@ -29,7 +29,7 @@
+ <s>"I'm <EVENT eid="e63" class="I_STATE">happy</EVENT> that he <EVENT eid="e64" class="STATE">feels</EVENT> positively about our company," he <EVENT eid="e28" class="REPORTING">said</EVENT>.</s> 
+ <s><ENAMEX TYPE="PERSON">Mr. Fabi</ENAMEX> wouldn't <EVENT eid="e29" class="REPORTING">say</EVENT> directly whether Mr. <ENAMEX TYPE="ORGANIZATION">Pattison</ENAMEX> has <EVENT eid="e30" class="REPORTING">disclosed</EVENT> potential terms for his <EVENT eid="e68" class="I_STATE">planned</EVENT> <EVENT eid="e31" class="OCCURRENCE">bid</EVENT> for control.</s> 
+ 
+-   <s>Among other things, <ENAMEX TYPE="ORGANIZATION">Innopac</ENAMEX> is involved in recycling polystyrene foam products that are often used by fast food chains, such as <ENAMEX TYPE="ORGANIZATION">McDonald's Corp.</ENAMEX>, for food packaging.</s> 
++   <s>Among other things, <ENAMEX TYPE="ORGANIZATION">Innopac</ENAMEX> is <EVENT eid="e32" class="OCCURRENCE">involved</EVENT> in recycling polystyrene foam products that are often used by fast food chains, such as <ENAMEX TYPE="ORGANIZATION">McDonald's Corp.</ENAMEX>, for food packaging.</s> 
+ <s>A joint venture involving units of <ENAMEX TYPE="ORGANIZATION">Innopac</ENAMEX> and <ENAMEX TYPE="ORGANIZATION">Mobil Corp.</ENAMEX> <TIMEX3 tid="t69" type="DATE" value="1989" mod="START" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41">earlier this year</TIMEX3> <EVENT eid="e37" class="OCCURRENCE">opened</EVENT> the first <ENAMEX TYPE="LOCATION">U.S.</ENAMEX> polystyrene recycling plant, in <ENAMEX TYPE="LOCATION">Leominster</ENAMEX>, <ENAMEX TYPE="LOCATION">Mass.</ENAMEX></s> 
+ 
+ </TEXT>

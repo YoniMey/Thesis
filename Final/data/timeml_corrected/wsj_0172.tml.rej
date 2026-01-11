@@ -1,0 +1,11 @@
+--- wsj_0172.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_0172.tml	2022-04-23 00:24:42.454625400 -0400
+@@ -23,7 +23,7 @@
+ 
+    <s><ENAMEX TYPE="LOCATION">Kalamazoo</ENAMEX>, <ENAMEX TYPE="LOCATION">Mich.</ENAMEX>-based <ENAMEX TYPE="ORGANIZATION">First</ENAMEX> of <ENAMEX TYPE="LOCATION">America</ENAMEX> <EVENT eid="e17" class="REPORTING" stem="say">said</EVENT> it will <EVENT eid="e18" class="OCCURRENCE" stem="eliminate">eliminate</EVENT> the <CARDINAL>13</CARDINAL> management positions of the former <ENAMEX TYPE="ORGANIZATION">Midwest Financial</ENAMEX> parent company.</s> 
+ <s><ENAMEX TYPE="ORGANIZATION">First</ENAMEX> of <ENAMEX TYPE="LOCATION">America</ENAMEX> <EVENT eid="e19" class="REPORTING" stem="say">said</EVENT> some of the managers will <EVENT eid="e20" class="OCCURRENCE" stem="take">take</EVENT> other jobs with <ENAMEX TYPE="ORGANIZATION">First</ENAMEX> of <ENAMEX TYPE="LOCATION">America</ENAMEX>.</s> 
+-<s>But it <EVENT eid="e22" class="REPORTING" stem="say">said</EVENT> that <EVENT eid="e124" class="OCCURRENCE" stem="severance">severance</EVENT> <EVENT eid="e23" class="OCCURRENCE" stem="payment">payments</EVENT> to those executives not <EVENT eid="e24" class="OCCURRENCE" stem="stay">staying</EVENT> with the company will <EVENT eid="e25" class="OCCURRENCE" stem="reduce">reduce</EVENT> <ENAMEX TYPE="ORGANIZATION">First</ENAMEX> of <ENAMEX TYPE="LOCATION">America</ENAMEX>'s operating results for 1989 by <NUMEX TYPE="MONEY">$3 million to $4 million</NUMEX>, or <NUMEX TYPE="MONEY">15 cents to 20 cents</NUMEX> a share.</s> 
++<s>But it <EVENT eid="e22" class="REPORTING" stem="say">said</EVENT> that <EVENT eid="e124" class="OCCURRENCE" stem="severance">severance</EVENT> <EVENT eid="e23" class="OCCURRENCE" stem="payment">payments</EVENT> to those executives not <EVENT eid="e24" class="OCCURRENCE" stem="stay">staying</EVENT> with the company will <EVENT eid="e25" class="OCCURRENCE" stem="reduce">reduce</EVENT> <ENAMEX TYPE="ORGANIZATION">First</ENAMEX> of <ENAMEX TYPE="LOCATION">America</ENAMEX>'s operating results for <TIMEX3 tid="t29" type="DATE" value="1989" temporalFunction="false" functionInDocument="NONE">1989</TIMEX3> by <NUMEX TYPE="MONEY">$3 million to $4 million</NUMEX>, or <NUMEX TYPE="MONEY">15 cents to 20 cents</NUMEX> a share.</s> 
+ 
+ </TEXT>
+ 

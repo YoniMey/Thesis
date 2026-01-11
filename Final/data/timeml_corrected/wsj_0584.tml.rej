@@ -1,0 +1,29 @@
+--- wsj_0584.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_0584.tml	2022-04-24 16:09:23.091201700 -0400
+@@ -63,14 +63,14 @@
+ 
+    <s>"We're very <EVENT eid="e329" class="STATE">pleased</EVENT> with the new <EVENT eid="e153" class="OCCURRENCE">deal</EVENT>.</s> 
+ <s>We did n't <EVENT eid="e154" class="I_STATE">expect</EVENT> <ENAMEX TYPE="ORGANIZATION">BellSouth</ENAMEX> to be so <EVENT eid="e330" class="STATE">responsive</EVENT>," <EVENT eid="e157" class="REPORTING">said</EVENT> <ENAMEX TYPE="PERSON">Frederick A. Moran, president of <ENAMEX TYPE="ORGANIZATION">Moran Asset Management Inc.</ENAMEX></ENAMEX>, which holds <CARDINAL>500,000</CARDINAL> <ENAMEX TYPE="ORGANIZATION">LIN</ENAMEX> shares.</s> 
+-<s><ENAMEX TYPE="ORGANIZATION">BellSouth</ENAMEX>'s "back-end protection was flawed previously.</s> 
++<s><ENAMEX TYPE="ORGANIZATION">BellSouth</ENAMEX>'s "back-end protection was <EVENT eid="e160" class="OCCURRENCE">flawed</EVENT> previously.</s> 
+ <s>We <EVENT eid="e161" class="I_STATE">think</EVENT> this is a superior <EVENT eid="e162" class="OCCURRENCE">deal</EVENT> to <ENAMEX TYPE="ORGANIZATION">McCaw</ENAMEX>'s.</s> 
+ <s>We're surprised.</s> 
+ <s>We did n't <EVENT eid="e164" class="I_STATE">think</EVENT> a sleeping {<ENAMEX TYPE="LOCATION">Bell</ENAMEX>} mentality would be <EVENT eid="e332" class="I_STATE">willing</EVENT> to <EVENT eid="e168" class="OCCURRENCE">take</EVENT> on dilution."</s> 
+ 
+    <s>But <ENAMEX TYPE="PERSON">Kenneth Leon</ENAMEX>, a telecommunications analyst with <ENAMEX TYPE="ORGANIZATION">Bear, Stearns amp Co.</ENAMEX>, <EVENT eid="e170" class="I_STATE">finds</EVENT> the <ENAMEX TYPE="ORGANIZATION">BellSouth</ENAMEX> proposal still <EVENT eid="e171" class="STATE">flawed</EVENT> because the company does n't have to <EVENT eid="e2025" class="STATE">wait</EVENT> <CARDINAL>five</CARDINAL> years to begin buying more <ENAMEX TYPE="ORGANIZATION">LIN</ENAMEX> shares.</s> 
+-<s>"How many shares will be around in 1995?" he asked.</s> 
+-<s>"There's nothing preventing <ENAMEX TYPE="ORGANIZATION">BellSouth</ENAMEX> from buying up shares in the meanwhile."</s> 
++<s>"How many shares will be around in <TIMEX3 tid="t290" type="DURATION" value="P1Y" temporalFunction="false" functionInDocument="NONE">1995</TIMEX3>?" he <EVENT eid="e172" class="REPORTING">asked</EVENT>.</s> 
++<s>"There's nothing <EVENT eid="e174" class="OCCURRENCE">preventing</EVENT> <ENAMEX TYPE="ORGANIZATION">BellSouth</ENAMEX> from <EVENT eid="e173" class="OCCURRENCE">buying</EVENT> up shares in the meanwhile."</s> 
+ 
+    <s><ENAMEX TYPE="ORGANIZATION">BellSouth</ENAMEX>'s revised <EVENT eid="e183" class="OCCURRENCE">proposal</EVENT> <EVENT eid="e184" class="OCCURRENCE">surprised</EVENT> many industry analysts, especially because of the company's <EVENT eid="e348" class="I_STATE">willingness</EVENT> to <EVENT eid="e187" class="I_ACTION">accept</EVENT> some <EVENT eid="e188" class="OCCURRENCE">dilution</EVENT> of future earnings.</s> 
+ <s><ENAMEX TYPE="PERSON">William O. McCoy</ENAMEX>, president of the company's <ENAMEX TYPE="ORGANIZATION">BellSouth Enterprises Inc.</ENAMEX> unit, <EVENT eid="e189" class="REPORTING">said</EVENT> the revised <EVENT eid="e190" class="OCCURRENCE">agreement</EVENT> with <ENAMEX TYPE="ORGANIZATION">LIN</ENAMEX> would <EVENT eid="e191" class="OCCURRENCE">dilute</EVENT> <ENAMEX TYPE="ORGANIZATION">BellSouth</ENAMEX> earnings by about <NUMEX TYPE="PERCENT">9%</NUMEX> <SIGNAL sid="s350">in</SIGNAL> both <TIMEX3 tid="t351" type="DATE" value="1990" temporalFunction="false" functionInDocument="NONE">1990</TIMEX3> and <TIMEX3 tid="t352" type="DATE" value="1991" temporalFunction="false" functionInDocument="NONE">1991</TIMEX3> and by significantly less thereafter.</s> 
+@@ -88,7 +88,7 @@
+    <s><ENAMEX TYPE="PERSON">Mr. Leon of <ENAMEX TYPE="ORGANIZATION">Bear Stearns</ENAMEX></ENAMEX> <EVENT eid="e211" class="I_STATE">speculated</EVENT> that <ENAMEX TYPE="ORGANIZATION">McCaw</ENAMEX>, in an <EVENT eid="e212" class="I_STATE">attempt</EVENT> to <EVENT eid="e215" class="OCCURRENCE">buy</EVENT> time, might <EVENT eid="e217" class="I_STATE">consider</EVENT> <EVENT eid="e219" class="OCCURRENCE">filing</EVENT> an antitrust suit against <ENAMEX TYPE="ORGANIZATION">BellSouth</ENAMEX> with the <ENAMEX TYPE="ORGANIZATION">Justice Department</ENAMEX> and <ENAMEX TYPE="PERSON"><ENAMEX TYPE="ORGANIZATION">U.S. District</ENAMEX> Judge Harold Greene</ENAMEX>, who oversees enforcement of the consent decree that <EVENT eid="e224" class="OCCURRENCE">broke</EVENT> up the Bell system <SIGNAL sid="s369">in</SIGNAL> <TIMEX3 tid="t370" type="DATE" value="1984" temporalFunction="false" functionInDocument="NONE">1984</TIMEX3>.</s> 
+ 
+    <s>Indeed, <ENAMEX TYPE="ORGANIZATION">McCaw</ENAMEX> <EVENT eid="e225" class="I_STATE">seemed</EVENT> to <EVENT eid="e227" class="OCCURRENCE">hint</EVENT> at that option in a brief <EVENT eid="e230" class="OCCURRENCE">statement</EVENT>.</s> 
+-<s>Urging <ENAMEX TYPE="ORGANIZATION">LIN</ENAMEX> directors to conduct "a fair auction on a level playing field," <ENAMEX TYPE="ORGANIZATION">McCaw</ENAMEX> asked how well the public interest would be served "with the Bell operating companies controlling over <NUMEX TYPE="PERCENT">94%</NUMEX> of all cellular {potential customers} in the nation's top <CARDINAL>10</CARDINAL> markets."</s> 
++<s>Urging <ENAMEX TYPE="ORGANIZATION">LIN</ENAMEX> directors to conduct "a fair auction on a level playing field," <ENAMEX TYPE="ORGANIZATION">McCaw</ENAMEX> <EVENT eid="e228" class="REPORTING">asked</EVENT> how well the public interest would be <EVENT eid="e229" class="OCCURRENCE">served</EVENT> "with the Bell operating companies controlling over <NUMEX TYPE="PERCENT">94%</NUMEX> of all cellular {potential customers} in the nation's top <CARDINAL>10</CARDINAL> markets."</s> 
+ 
+ </TEXT>
+ 

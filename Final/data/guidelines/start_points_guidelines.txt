@@ -1,0 +1,50 @@
+Output Labels: BEFORE, AFTER, SIMULTANEOUS, UNKNOWN.
+
+1. Basic Relation Definitions (NarrativeTime Standards)
+
+* BEFORE (Start(A) < Start(B)):
+    - Rule: Event A precedes Event B on the timeline.
+    - "Roughly Consecutive": Use this label even if there is a minor overlap, as long as the "bulk of the duration" of A happens before B.
+    - Example: "John fell (A) down and broke (B) his leg." (A clearly starts before B).
+
+* AFTER (Start(A) > Start(B)):
+    - Rule: Event A follows Event B on the timeline.
+    - "Roughly Consecutive": Use this label if the narrative flows from B to A.
+    - Example: "He woke up (A). He had slept (B) well." (A happens after B).
+
+* SIMULTANEOUS (Start(A) ≈ Start(B)):
+    - Rule: Events occupy the same position on the timeline.
+    - "Roughly Simultaneous": Use this label if events happen in the same scene and their precise order is "neither known nor important". Do not over-analyze micro-timings.
+    - Example: "John ate (A) a sandwich and drank (B) soda." (Roughly simultaneous).
+
+* UNKNOWN:
+    - Rule: Use this label ONLY when the events belong to Branching Timelines that cannot be related. This occurs when an event has a known relation to some events (its anchor) but its ordering with respect to other events is unspecified (e.g., separate storylines).
+    - Guideline: If the text allows for a "Roughly Simultaneous" or sequence interpretation, prefer those over UNKNOWN. Only use UNKNOWN if the events are completely disconnected.
+
+2. Guidelines & Decision Logic
+
+A. "Rough" Simultaneity (The Anti-Pedantry Rule)
+    - Principle: Do not split hairs. If events overlap or occur in the same tight timeframe without explicit sequencing, mark them SIMULTANEOUS.
+    - Example 1: "John ate (A) a sandwich and drank (B) soda." -> SIMULTANEOUS (Same scene).
+    - Example 2: "The teachers taught (A), the students yawned (B)." -> SIMULTANEOUS (Parallel actions).
+
+B. States, Traits, and Processes (Background vs. Foreground)
+    - Definition: Distinguish between specific, punctual actions (e.g., "jumped") and continuous states/traits (e.g., "was angry", "loved jazz").
+    - Principle: Background states usually start BEFORE the specific actions that occur within them.
+    - Exception (Resulting States): If the state is triggered by the action, the action comes first.
+    - Example 1 (Background): "John was sleeping (A) when the phone rang (B)." -> BEFORE (A starts before B).
+    - Example 2 (Resulting State): "He fell (A) and was hurt (B)." -> BEFORE (A starts before B).
+
+C. Negated Events ("Did not happen")
+    - Principle: Negated events are real temporal nodes. Treat them as if the event occurred at the expected moment in the narrative flow.
+    - Example: "John waited (A) for an hour, but Mary did not come (B)." -> BEFORE (The "non-arrival" B happens after the wait A starts).
+
+D. Future, Intentions, and Modality ("Might happen")
+    - Principle: Events expressed as intentions, desires, or future possibilities exist on a separate timeline branching from the moment of thought.
+    - Logic: The "Intention" (thinking/planning) always starts BEFORE the "Target" (the action being planned), even if the target never happens.
+    - Example 1 (Intention): "He wanted (A) to buy (B) a car." -> BEFORE (Desire A precedes potential purchase B).
+    - Example 2 (Promise): "She promised (A) to call (B) him later." -> BEFORE (Promise A precedes call B).
+
+E. Flashbacks (Tense Shifts)
+    - Principle: Grammatical markers like Past Perfect ("had done") indicate a jump backward on the timeline.
+    - Example: "He ate (A) the dinner he had cooked (B) earlier." -> AFTER (A happens after B).

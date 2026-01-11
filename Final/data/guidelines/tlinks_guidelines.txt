@@ -1,0 +1,6 @@
+BEFORE - e1 starts before e2 and ends before e2
+AFTER - e1 ends after e2 and starts after e2
+INCLUDES - e1 starts before e2 and ends after e2
+IS_INCLUDED - e1 starts after e2 and ends before e2
+SIMULTANEOUS - e1 starts and ends exactly at the same time as e2
+UNKNOWN - if it is not clear from the text or there are several possible correct answers, choose UNKNOWN

@@ -1,0 +1,11 @@
+--- wsj_0340.tml	2006-02-09 14:01:54.000000000 -0500
++++ wsj_0340.tml	2022-04-23 00:32:27.187835200 -0400
+@@ -20,7 +20,7 @@
+ 
+    <s><TIMEX3 tid="t23" type="DATE" value="1989-10-31" mod="START" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t22">Earlier yesterday</TIMEX3>, the Societe de Bourses Francaises was <EVENT eid="e6" class="REPORTING">told</EVENT> that a unit of <ENAMEX TYPE="ORGANIZATION">Framatome S.A.</ENAMEX> also <EVENT eid="e7" class="OCCURRENCE">bought</EVENT> <ENAMEX TYPE="ORGANIZATION">Navigation Mixte</ENAMEX> shares, this <EVENT eid="e8" class="OCCURRENCE">purchase</EVENT> covering <CARDINAL>more than 160,000</CARDINAL> shares.</s> 
+ 
+-   <s>Both companies are allies of <ENAMEX TYPE="ORGANIZATION">Navigation Mixte</ENAMEX> in its <EVENT eid="e24" class="STATE">fight</EVENT> against a hostile takeover bid <EVENT eid="e13" class="ASPECTUAL">launched</EVENT> <TIMEX3 tid="t61" type="DATE" value="1989-WXX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t22">last week</TIMEX3> by <ENAMEX TYPE="ORGANIZATION">Cie. 
++   <s>Both companies are allies of <ENAMEX TYPE="ORGANIZATION">Navigation Mixte</ENAMEX> in its <EVENT eid="e24" class="STATE">fight</EVENT> against a hostile takeover <EVENT eid="e12" class="OCCURRENCE" stem="bid">bid</EVENT> <EVENT eid="e13" class="ASPECTUAL">launched</EVENT> <TIMEX3 tid="t61" type="DATE" value="1989-WXX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t22">last week</TIMEX3> by <ENAMEX TYPE="ORGANIZATION">Cie. 
+ Financiere de Paribas</ENAMEX> at <NUMEX TYPE="MONEY">1,850 French francs</NUMEX> (<NUMEX TYPE="MONEY">$297</NUMEX>) a share.</s> 
+ <s><ENAMEX TYPE="ORGANIZATION">Navigation Mixte</ENAMEX>'s chairman had <EVENT eid="e14" class="I_STATE">suggested</EVENT> that friendly institutions were likely to <EVENT eid="e16" class="OCCURRENCE">buy</EVENT> its stock <SIGNAL sid="s92">as soon as</SIGNAL> <EVENT eid="e17" class="OCCURRENCE">trading</EVENT> <EVENT eid="e18" class="ASPECTUAL">opened</EVENT> <TIMEX3 tid="t26" type="DATE" value="1989-11-06" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t22">Monday</TIMEX3>.</s> 
+ 

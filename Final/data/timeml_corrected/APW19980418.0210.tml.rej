@@ -1,0 +1,11 @@
+--- APW19980418.0210.tml	2006-02-09 14:01:54.000000000 -0500
++++ APW19980418.0210.tml	2022-04-22 21:06:31.817018700 -0400
+@@ -34,7 +34,7 @@
+ seven-member crew aboard the Orbiter Challenger in <TIMEX3 tid="t35" type="DATE" value="1984-10" temporalFunction="false" functionInDocument="NONE">October 1984</TIMEX3> and
+ <SIGNAL sid="s2001">later</SIGNAL> <EVENT eid="e15" class="I_ACTION">served</EVENT> as assistant administrator for congressional relations
+ for <ENAMEX TYPE="ORGANIZATION">NASA</ENAMEX>.</s>
+-<s><ENAMEX TYPE="PERSON">Farkas</ENAMEX> <EVENT eid="e16" class="I_ACTION">expressed</EVENT> the <EVENT eid="e2003" class="I_STATE">hope</EVENT> he  <TIMEX3 tid="t36" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t28">one day</TIMEX3> <EVENT eid="e17" class="ASPECTUAL">follow</EVENT> in the
++<s><ENAMEX TYPE="PERSON">Farkas</ENAMEX> <EVENT eid="e16" class="I_ACTION">expressed</EVENT> the <EVENT eid="e2003" class="I_STATE">hope</EVENT> he  <TIMEX3 tid="t36" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t28">one day</TIMEX3> <EVENT eid="e17" class="OCCURRENCE">follow</EVENT> in the
+ footsteps of fellow <ENAMEX TYPE="PERSON">astronaut John Glenn</ENAMEX>, who at <CARDINAL>77</CARDINAL> is about  to <EVENT eid="e21" class="OCCURRENCE">go</EVENT>
+ into space again.</s>
+ <s>On <TIMEX3 tid="t37" type="DATE" value="1995-05-22" temporalFunction="false" functionInDocument="NONE">May 22, 1995</TIMEX3>, <ENAMEX TYPE="PERSON">Farkas</ENAMEX>  was <EVENT eid="e22" class="I_ACTION">made</EVENT> a brigadier general, and <TIMEX3 tid="t38" type="DATE" value="1996" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t37">the

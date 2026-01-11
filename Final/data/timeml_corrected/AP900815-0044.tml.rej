@@ -1,0 +1,11 @@
+--- AP900815-0044.tml	2006-02-09 14:01:54.000000000 -0500
++++ AP900815-0044.tml	2022-04-21 03:42:17.330030100 -0400
+@@ -118,7 +118,7 @@
+ <EVENT eid="e217" class="OCCURRENCE">carrying</EVENT></VG-INF>.</s> <s><PG>In</PG> <NG>an <EVENT eid="e218" class="OCCURRENCE"><HEAD>interview</HEAD></EVENT></NG> <PG>from</PG> <NG><HEAD><ENAMEX TYPE="LOCATION">Jordan</ENAMEX></HEAD></NG> <PG>on</PG> <NG><HEAD><ENAMEX TYPE="ORGANIZATION">ABC</ENAMEX></HEAD></NG>, <NG>he</NG> <EVENT eid="e219" class="I_ACTION"><VG>declined</VG></EVENT> <VG-INF>to
+ <EVENT eid="e220" class="OCCURRENCE">discuss</EVENT></VG-INF> <NG><HEAD>details</HEAD></NG>, but <EVENT eid="e221" class="REPORTING"><VG>said</VG></EVENT>: ``<NG>I</NG> <VG>don't <EVENT eid="e223" class="I_STATE">think</EVENT></VG> that <NG>his <HEAD>majesty</HEAD></NG> <VG>would
+ be <EVENT eid="e225" class="OCCURRENCE">traveling</EVENT></VG> <PG>at</PG> <TIMEX3 tid="t1192" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t215"><NG>this crucial <HEAD>moment</HEAD></NG></TIMEX3> <PG>if</PG> <NG>the Iraqi <HEAD>leadership</HEAD></NG> <VG>did not
+-have</VG> <NG>a rational <HEAD>approach</HEAD></NG> <PG>to</PG> <NG>the future</NG>.''</s>
++<EVENT eid="e300" class="OCCURRENCE">have</EVENT></VG> <NG>a rational <HEAD>approach</HEAD></NG> <PG>to</PG> <NG>the future</NG>.''</s>
+    <s><NG>A <ENAMEX TYPE="ORGANIZATION">CBS News</ENAMEX> <EVENT eid="e229" class="OCCURRENCE"><HEAD>report</HEAD></EVENT></NG> <EVENT eid="e230" class="REPORTING"><VG-VBG>citing</VG-VBG></EVENT> <NG>unidentified Jordanian <HEAD>sources</HEAD></NG> <EVENT eid="e231" class="REPORTING"><VG>said</VG></EVENT>
+ that <NG><HEAD><ENAMEX TYPE="PERSON">Saddam</ENAMEX></HEAD></NG>'s <NG><HEAD>message</HEAD></NG> <EVENT eid="e232" class="OCCURRENCE"><VG>called</VG></EVENT> <PG>for</PG> <NG>an international <EVENT eid="e233" class="OCCURRENCE"><HEAD>conference</HEAD></EVENT></NG> <VG-INF>to be
+ <EVENT eid="e234" class="OCCURRENCE">convened</EVENT></VG-INF> <VG-INF>to <EVENT eid="e235" class="OCCURRENCE">discuss</EVENT></VG-INF> <NG>an Iraqi <EVENT eid="e236" class="OCCURRENCE"><HEAD>withdrawal</HEAD></EVENT></NG> <PG>from</PG> <NG><HEAD><ENAMEX TYPE="LOCATION">Kuwait</ENAMEX></HEAD></NG>.</s> <s><PG>In</PG> <EVENT eid="e237" class="OCCURRENCE"><NG><HEAD>exchange</HEAD></NG></EVENT>,

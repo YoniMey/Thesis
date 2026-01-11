@@ -1,0 +1,20 @@
+--- APW19980219.0476.tml	2006-02-09 14:01:54.000000000 -0500
++++ APW19980219.0476.tml	2022-04-24 16:04:40.899817500 -0400
+@@ -60,7 +60,7 @@
+ then the guerrilla group's leader.</s> <s>Pol Pot is <EVENT eid="e89" class="I_STATE">considered</EVENT>
+ <EVENT eid="e164" class="STATE">responsible</EVENT> for the radical <EVENT eid="e2396" class="OCCURRENCE">policies</EVENT> that <EVENT eid="e90" class="OCCURRENCE">led</EVENT> to the <EVENT eid="e91" class="OCCURRENCE">deaths</EVENT> of as
+ many as <CARDINAL>1.7 million</CARDINAL> Cambodians <SIGNAL sid="s92">when</SIGNAL> the communist group <EVENT eid="e93" class="STATE">held</EVENT> power
+-<SIGNAL sid="s165">in</SIGNAL> <TIMEX3 tid="t142" type="DATE" value="197" mod="END" temporalFunction="false" functionInDocument="NONE">the late 1970s</TIMEX3>.</s>
++<SIGNAL sid="s165">in</SIGNAL> <TIMEX3 tid="t142" type="DATE" value="197X" mod="END" temporalFunction="false" functionInDocument="NONE">the late 1970s</TIMEX3>.</s>
+ 	   <s>At the <ENAMEX TYPE="PERSON">time Howes</ENAMEX> was <EVENT eid="e94" class="OCCURRENCE">captured</EVENT>, the Khmer Rouge were a more or
+ less united guerrilla force with <CARDINAL>more than 10,000</CARDINAL> men under arms.</s>
+ <s>But the group <EVENT eid="e95" class="ASPECTUAL">began</EVENT> to <EVENT eid="e166" class="OCCURRENCE">fall</EVENT> apart <SIGNAL sid="s167">in</SIGNAL> <TIMEX3 tid="t143" type="DATE" value="1996" mod="MID" temporalFunction="false" functionInDocument="NONE">mid-1996</TIMEX3> <SIGNAL sid="s97">after</SIGNAL> the <EVENT eid="e96" class="OCCURRENCE">defection</EVENT>
+@@ -77,7 +77,7 @@
+ loyalists, including <ENAMEX TYPE="PERSON">Nhek Bunchhay</ENAMEX>, his top military commander,
+ <EVENT eid="e106" class="OCCURRENCE">went</EVENT> into hiding or <EVENT eid="e109" class="OCCURRENCE">fled</EVENT> the capital.</s>
+ 	   <s><ENAMEX TYPE="PERSON">Nhek Bunchhay</ENAMEX>, <EVENT eid="e110" class="OCCURRENCE">evading</EVENT> an intensive <EVENT eid="e111" class="OCCURRENCE">manhunt</EVENT>, <EVENT eid="e112" class="OCCURRENCE">made</EVENT> his way to
+-<ENAMEX TYPE="LOCATION">O'Smach</ENAMEX>, the last major outpost held by <ENAMEX TYPE="PERSON">Ranariddh</ENAMEX>'s forces.</s> <s>His men
++<ENAMEX TYPE="LOCATION">O'Smach</ENAMEX>, the last major outpost <EVENT eid="e119" class="OCCURRENCE">held</EVENT> by <ENAMEX TYPE="PERSON">Ranariddh</ENAMEX>'s forces.</s> <s>His men
+ have held the stronghold _ which is on the border just opposite the
+ Thai province of <ENAMEX TYPE="LOCATION">Surin</ENAMEX> _ against repeated intense <EVENT eid="e116" class="OCCURRENCE">attacks</EVENT> by <ENAMEX TYPE="ORGANIZATION">Hun</ENAMEX>
+ Sen's troops.</s> <s>They have been <EVENT eid="e117" class="OCCURRENCE">aided</EVENT> by Khmer Rouge guerrillas from
