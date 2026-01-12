@@ -4,23 +4,24 @@ import dspy
 
 from tre.domain.entities import Timex, Event, TLink, Entity, Signal, EventInstance
 from tre.domain import parser
-from tre.extraction.tlink_closure import TlinkClosure
+from tre.domain.tlink_closure import TlinkClosure
 from tre.domain.temporal_relations import Relations, all_relations
 
 class Document:
 
-    def __init__(self, 
-                 name: str = None, 
-                 text: str = None, 
-                 entities: set[Entity] = None, 
-                 tlinks: Iterable[TLink] = None, 
-                 language: str = "english", 
-                 tieval_doc: tieval.base.Document=None, 
+    def __init__(self,
+                 name: str = None,
+                 text: str = None,
+                 entities: set[Entity] = None,
+                 tlinks: Iterable[TLink] = None,
+                 language: str = "english",
+                 tieval_doc: tieval.base.Document=None,
                  html_path: str = None,
                  create_closure: bool = True,
                  ignore_event_instances: bool = True,
                  start_point: bool = False,
                  isolation_threshold: float = 1.0,
+                 nt_annotations: dict = None,
                 ):
 
         # ====== handle html_path ======
@@ -80,6 +81,10 @@ class Document:
         
         self.isolation_threshold = isolation_threshold
         self.isolated_entities = []
+
+        # NarrativeTime annotations: dict mapping entity IDs to NT metadata
+        # Each entry: {nt_type: str, branch: str, time: str, factuality: str}
+        self.nt_annotations = nt_annotations if nt_annotations is not None else {}
 
         if create_closure:  
             self.tlink_closure = self.create_closure()
@@ -201,6 +206,45 @@ class Document:
         
         self.isolated_entities = isolated_entities
 
+    def get_nt_annotation(self, entity_id: str) -> Optional[dict]:
+        """
+        Get NarrativeTime annotation for an entity by ID.
+
+        Args:
+            entity_id: The entity ID (e.g., 'e1', 't0')
+
+        Returns:
+            Dict with NT metadata (nt_type, branch, time, factuality) or None if not found
+        """
+        return self.nt_annotations.get(entity_id)
+
+    def set_nt_annotation(self, entity_id: str, nt_type: str = None, branch: str = None,
+                          time: str = None, factuality: str = None):
+        """
+        Set NarrativeTime annotation for an entity by ID.
+
+        Args:
+            entity_id: The entity ID (e.g., 'e1', 't0')
+            nt_type: NT event type (e.g., 'bounded', 'unbounded')
+            branch: Branch information for the entity
+            time: Time value
+            factuality: Factuality value
+        """
+        self.nt_annotations[entity_id] = {
+            'nt_type': nt_type,
+            'branch': branch,
+            'time': time,
+            'factuality': factuality
+        }
+
+    def set_nt_annotations_bulk(self, annotations: dict):
+        """
+        Set multiple NarrativeTime annotations at once.
+
+        Args:
+            annotations: Dict mapping entity IDs to their NT metadata dicts
+        """
+        self.nt_annotations.update(annotations)
 
     def ignore_event_instances(self):
         for tlink in self.tlinks:
@@ -269,3 +313,23 @@ class Document:
             return tlink_example
         else:
             raise ValueError(f"Invalid task: {task}, task must be one of timex, event, or tlink")
+
+    def to_dict(self) -> dict:
+        """
+        Convert document to a dictionary representation.
+
+        Returns:
+            Dictionary containing document data including NT annotations if present
+        """
+        result = {
+            'name': self.name,
+            'text': self.text,
+            'language': self.language,
+            'entities': [ent.to_dict() for ent in self.entities],
+            'tlinks': [tlink.to_dict() for tlink in self.tlinks],
+            'start_point': self.start_point,
+            'isolation_threshold': self.isolation_threshold,
+        }
+        if self.nt_annotations:
+            result['nt_annotations'] = self.nt_annotations
+        return result

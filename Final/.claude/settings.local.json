@@ -3,7 +3,8 @@
     "allow": [
       "Skill(openspec:proposal)",
       "Skill(openspec:proposal:*)",
-      "Bash(openspec list:*)"
+      "Bash(openspec list:*)",
+      "Bash(../.venv/Scripts/python:*)"
     ]
   }
 }

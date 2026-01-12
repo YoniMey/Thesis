@@ -8,7 +8,7 @@ from tre.domain.temporal_relations import Relations, RELATION_STRING_TO_ENUM, RE
 import re
 import pickle
 from tre.domain import temporal_relations
-from tre.extraction.tlink_closure import TlinkClosure
+from tre.domain.tlink_closure import TlinkClosure
 import tiktoken
 import time
 from tre.utils.openrouter_client import OpenRouterClient
@@ -316,7 +316,7 @@ class IterativeTLinkExtractor(dspy.Module):
                     break
                 print(f"Contradiction counter: {contradiction_counter}") # debug
                 print("="*100)
-                _, corrected_tlinks = tlinks_closure.solve_contradictions_ilp()
+                corrected_tlinks = tlinks_closure.solve_contradictions_ilp()
                 tlinks_closure.reset_contradiction(mode="before")
                 tlinks_closure.update_tlinks(corrected_tlinks, mode="contradiction_correction", skip_contradiction=True)
                 tlinks_closure.reset_contradiction(mode="after", known_tlinks=corrected_tlinks)
@@ -536,7 +536,7 @@ class BatchTLinkPredictor(dspy.Module):
             possibly_wrong_tlinks = tlinks_closure.possible_contradiction_tlinks
             if len(possibly_wrong_tlinks) == 0: 
                 return tlinks
-            _, corrected_tlinks = tlinks_closure.solve_contradictions_ilp()
+            corrected_tlinks = tlinks_closure.solve_contradictions_ilp()
             tlinks_closure.reset_contradiction(mode="before")
             tlinks_closure.update_tlinks(corrected_tlinks, mode="contradiction_correction", skip_contradiction=True)
             tlinks_closure.reset_contradiction(mode="after", known_tlinks=corrected_tlinks)

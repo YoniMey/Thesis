@@ -11,6 +11,65 @@ const ENTITY_COLORS = {
   TIMEX3: "bg-green-100 border-green-300 text-green-800"
 };
 
+// NT Type badge styles - bounded vs unbounded
+const NT_TYPE_STYLES = {
+  bounded: "bg-purple-100 text-purple-700 border-purple-300",
+  unbounded: "bg-orange-100 text-orange-700 border-orange-300",
+  unknown: "bg-gray-100 text-gray-500 border-gray-300"
+};
+
+/**
+ * Parse NT type string to determine if bounded or unbounded
+ * Bounded: [B], {B], [B}, {B}
+ * Unbounded: [U], {U], [U}, {U}
+ */
+function parseNtType(ntType) {
+  if (!ntType) return null;
+  const upper = ntType.toUpperCase();
+  if (upper.includes('B')) return 'bounded';
+  if (upper.includes('U')) return 'unbounded';
+  return 'unknown';
+}
+
+/**
+ * NtTypeBadge - Visual indicator for bounded/unbounded events
+ */
+function NtTypeBadge({ ntType }) {
+  const parsed = parseNtType(ntType);
+  if (!parsed) return null;
+
+  const label = parsed === 'bounded' ? 'B' : parsed === 'unbounded' ? 'U' : '?';
+  const title = parsed === 'bounded' ? 'Bounded event' : parsed === 'unbounded' ? 'Unbounded event' : 'Unknown type';
+
+  return (
+    <span
+      className={cn(
+        "inline-flex items-center justify-center w-5 h-5 text-xs font-bold rounded border",
+        NT_TYPE_STYLES[parsed]
+      )}
+      title={`${title} (${ntType})`}
+    >
+      {label}
+    </span>
+  );
+}
+
+/**
+ * NtBranchBadge - Shows branch information when present
+ */
+function NtBranchBadge({ branch }) {
+  if (!branch || branch.trim() === '') return null;
+
+  return (
+    <span
+      className="inline-flex items-center px-1.5 py-0.5 text-xs font-mono bg-amber-50 text-amber-700 border border-amber-200 rounded"
+      title={`Branch: ${branch}`}
+    >
+      ⑂ {branch}
+    </span>
+  );
+}
+
 export default function DatasetDeepDive() {
   const { docId } = useParams();
   const navigate = useNavigate();
@@ -83,6 +142,15 @@ export default function DatasetDeepDive() {
       };
     });
   }, [doc.tlinks, entities]);
+
+  // Compute NT annotation statistics
+  const ntStats = useMemo(() => {
+    const bounded = events.filter(e => parseNtType(e.ntType) === 'bounded').length;
+    const unbounded = events.filter(e => parseNtType(e.ntType) === 'unbounded').length;
+    const withBranch = events.filter(e => e.ntBranch && e.ntBranch.trim() !== '').length;
+    const withNtAnnotation = events.filter(e => e.ntType).length;
+    return { bounded, unbounded, withBranch, withNtAnnotation };
+  }, [events]);
 
   // Render document text with entity highlights
   const renderText = () => {
@@ -194,31 +262,50 @@ export default function DatasetDeepDive() {
       </div>
 
       {/* Controls */}
-      <div className="flex items-center gap-4 text-sm">
-        <label className="flex items-center gap-2 cursor-pointer">
-          <input
-            type="checkbox"
-            checked={markAllEvents}
-            onChange={(e) => setMarkAllEvents(e.target.checked)}
-          />
-          Mark All Events
-        </label>
-        <label className="flex items-center gap-2 cursor-pointer">
-          <input
-            type="checkbox"
-            checked={markAllTimexes}
-            onChange={(e) => setMarkAllTimexes(e.target.checked)}
-          />
-          Mark All Timexes
-        </label>
-        {selectedEntityId && (
-          <button
-            onClick={() => setSelectedEntityId(null)}
-            className="text-xs text-muted-foreground hover:text-foreground"
-          >
-            Clear Selection
-          </button>
-        )}
+      <div className="flex items-center justify-between text-sm">
+        <div className="flex items-center gap-4">
+          <label className="flex items-center gap-2 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={markAllEvents}
+              onChange={(e) => setMarkAllEvents(e.target.checked)}
+            />
+            Mark All Events
+          </label>
+          <label className="flex items-center gap-2 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={markAllTimexes}
+              onChange={(e) => setMarkAllTimexes(e.target.checked)}
+            />
+            Mark All Timexes
+          </label>
+          {selectedEntityId && (
+            <button
+              onClick={() => setSelectedEntityId(null)}
+              className="text-xs text-muted-foreground hover:text-foreground"
+            >
+              Clear Selection
+            </button>
+          )}
+        </div>
+
+        {/* NT Legend */}
+        <div className="flex items-center gap-3 text-xs text-muted-foreground">
+          <span className="font-medium">NT:</span>
+          <span className="flex items-center gap-1">
+            <span className={cn("inline-flex items-center justify-center w-5 h-5 font-bold rounded border", NT_TYPE_STYLES.bounded)}>B</span>
+            Bounded
+          </span>
+          <span className="flex items-center gap-1">
+            <span className={cn("inline-flex items-center justify-center w-5 h-5 font-bold rounded border", NT_TYPE_STYLES.unbounded)}>U</span>
+            Unbounded
+          </span>
+          <span className="flex items-center gap-1">
+            <span className="inline-flex items-center px-1.5 py-0.5 font-mono bg-amber-50 text-amber-700 border border-amber-200 rounded">⑂</span>
+            Branch
+          </span>
+        </div>
       </div>
 
       {/* Main Content */}
@@ -249,11 +336,16 @@ export default function DatasetDeepDive() {
                     )}
                     onClick={() => setSelectedEntityId(event.id === selectedEntityId ? null : event.id)}
                   >
-                    <span className="font-medium">{event.text}</span>
-                    <span className="text-xs text-muted-foreground ml-2">
+                    <div className="flex items-center gap-2">
+                      <NtTypeBadge ntType={event.ntType} />
+                      <span className="font-medium">{event.text}</span>
+                      <NtBranchBadge branch={event.ntBranch} />
+                    </div>
+                    <div className="text-xs text-muted-foreground mt-0.5 ml-7">
                       {event.tense && `Tense: ${event.tense}`}
                       {event.aspect && ` | Aspect: ${event.aspect}`}
-                    </span>
+                      {event.ntTime && ` | NT Time: ${event.ntTime}`}
+                    </div>
                   </div>
                 ))}
               </div>
@@ -274,11 +366,16 @@ export default function DatasetDeepDive() {
                     )}
                     onClick={() => setSelectedEntityId(timex.id === selectedEntityId ? null : timex.id)}
                   >
-                    <span className="font-medium">{timex.text}</span>
-                    <span className="text-xs text-muted-foreground ml-2">
+                    <div className="flex items-center gap-2">
+                      {timex.ntType && <NtTypeBadge ntType={timex.ntType} />}
+                      <span className="font-medium">{timex.text}</span>
+                      <NtBranchBadge branch={timex.ntBranch} />
+                    </div>
+                    <div className="text-xs text-muted-foreground mt-0.5">
                       {timex.type && `Type: ${timex.type}`}
                       {timex.value && ` | Value: ${timex.value}`}
-                    </span>
+                      {timex.ntTime && ` | NT Time: ${timex.ntTime}`}
+                    </div>
                   </div>
                 ))}
               </div>
@@ -319,6 +416,33 @@ export default function DatasetDeepDive() {
               <div className="text-2xl font-bold">{doc.tlinks?.length || 0}</div>
             </div>
           </div>
+
+          {/* NT Statistics - only show if document has NT annotations */}
+          {ntStats.withNtAnnotation > 0 && (
+            <div className="mt-4">
+              <h4 className="text-sm font-semibold mb-2 text-muted-foreground">NarrativeTime Annotations</h4>
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div className="bg-purple-50 p-4 rounded-lg border border-purple-200">
+                  <div className="text-sm text-purple-600">Bounded Events</div>
+                  <div className="text-2xl font-bold text-purple-700">{ntStats.bounded}</div>
+                </div>
+                <div className="bg-orange-50 p-4 rounded-lg border border-orange-200">
+                  <div className="text-sm text-orange-600">Unbounded Events</div>
+                  <div className="text-2xl font-bold text-orange-700">{ntStats.unbounded}</div>
+                </div>
+                <div className="bg-amber-50 p-4 rounded-lg border border-amber-200">
+                  <div className="text-sm text-amber-600">With Branch</div>
+                  <div className="text-2xl font-bold text-amber-700">{ntStats.withBranch}</div>
+                </div>
+                <div className="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                  <div className="text-sm text-gray-600">NT Coverage</div>
+                  <div className="text-2xl font-bold text-gray-700">
+                    {events.length > 0 ? Math.round((ntStats.withNtAnnotation / events.length) * 100) : 0}%
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </div>

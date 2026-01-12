@@ -1,6 +1,7 @@
 """Extraction layer - TLink extraction and result handling."""
 
-from tre.extraction.tlink_closure import (
+# Re-export from domain layer for backwards compatibility
+from tre.domain.tlink_closure import (
     TlinkClosure,
     Chain,
     Trace,

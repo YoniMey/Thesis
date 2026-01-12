@@ -8,6 +8,47 @@ import RelationMatrix from '../components/ui/RelationMatrix';
 import PerClassMetricsTable from '../components/ui/PerClassMetricsTable';
 import ConfusionMatrix from '../components/ui/ConfusionMatrix';
 
+// NT Type badge styles - bounded vs unbounded
+const NT_TYPE_STYLES = {
+  bounded: "bg-purple-100 text-purple-700 border-purple-300",
+  unbounded: "bg-orange-100 text-orange-700 border-orange-300",
+  unknown: "bg-gray-100 text-gray-500 border-gray-300"
+};
+
+/**
+ * Parse NT type string to determine if bounded or unbounded
+ */
+function parseNtType(ntType) {
+  if (!ntType) return null;
+  const upper = ntType.toUpperCase();
+  if (upper.includes('B')) return 'bounded';
+  if (upper.includes('U')) return 'unbounded';
+  return 'unknown';
+}
+
+/**
+ * NtTypeBadge - Visual indicator for bounded/unbounded events
+ */
+function NtTypeBadge({ ntType }) {
+  const parsed = parseNtType(ntType);
+  if (!parsed) return null;
+
+  const label = parsed === 'bounded' ? 'B' : parsed === 'unbounded' ? 'U' : '?';
+  const title = parsed === 'bounded' ? 'Bounded event' : parsed === 'unbounded' ? 'Unbounded event' : 'Unknown type';
+
+  return (
+    <span
+      className={cn(
+        "inline-flex items-center justify-center w-4 h-4 text-[10px] font-bold rounded border",
+        NT_TYPE_STYLES[parsed]
+      )}
+      title={`${title} (${ntType})`}
+    >
+      {label}
+    </span>
+  );
+}
+
 const HIGHLIGHT_COLORS = {
   source: "bg-yellow-200 border-yellow-400",
   target: "bg-purple-200 border-purple-400",
@@ -28,7 +69,7 @@ const STATUS_COLORS = {
 export default function DocumentDeepDive() {
   const { mode, docId } = useParams();
   const navigate = useNavigate();
-  const { activeExperiment, metricsVariant, dataSourceFilter, setDataSourceFilter } = useAppContext();
+  const { activeExperiment, metricsVariant, dataSourceFilter, setDataSourceFilter, datasets } = useAppContext();
 
   // Check if this is isolated mode
   const isIsolatedMode = mode === 'isolated';
@@ -70,6 +111,71 @@ export default function DocumentDeepDive() {
     const docs = experiment.documents || experiment.docs || [];
     return docs.find(d => d.id === docId);
   }, [experiment, docId]);
+
+  // Build NT annotations lookup from dataset
+  // Uses doc.name to find matching document in dataset (since experiment doc IDs have prefixes)
+  // Maps entityId (or eiid) -> { ntType, ntBranch, ntTime }
+  const ntAnnotationsMap = useMemo(() => {
+    const map = new Map();
+    if (!doc) return map;
+
+    // The doc.name contains the clean document ID (e.g., "CNN19980126.1600.1104")
+    const docName = doc.name || doc.id;
+
+    // Find the matching document in datasets
+    for (const dataset of (datasets || [])) {
+      // Try to match by name or id - also handle if docId ends with the dataset doc id
+      const datasetDoc = dataset.documents?.find(d =>
+        d.id === docName ||
+        d.name === docName ||
+        d.id === docId ||
+        docId?.endsWith(d.id) ||
+        docId?.endsWith(d.name)
+      );
+      if (datasetDoc) {
+        // Index events by id and eiid (as strings for consistent matching)
+        for (const event of (datasetDoc.events || [])) {
+          if (event.ntType) {
+            // Store with string keys for consistent lookup
+            map.set(String(event.id), { ntType: event.ntType, ntBranch: event.ntBranch, ntTime: event.ntTime });
+            if (event.eiid) {
+              map.set(String(event.eiid), { ntType: event.ntType, ntBranch: event.ntBranch, ntTime: event.ntTime });
+            }
+          }
+        }
+        // Index timexes as well
+        for (const timex of (datasetDoc.timexes || [])) {
+          if (timex.ntType) {
+            map.set(String(timex.id), { ntType: timex.ntType, ntBranch: timex.ntBranch, ntTime: timex.ntTime });
+          }
+        }
+        break;
+      }
+    }
+    return map;
+  }, [datasets, doc, docId]);
+
+  // Helper to get NT type for an entity
+  // Handles different entity ID formats:
+  // - Direct numeric IDs: "0", "1", "15"
+  // - Isolated mode format: "released(0)", "went(10)" -> extracts "0", "10"
+  const getNtType = (entityId) => {
+    if (!entityId) return null;
+    const idStr = String(entityId);
+
+    // First try direct lookup
+    let result = ntAnnotationsMap.get(idStr)?.ntType;
+    if (result) return result;
+
+    // For isolated mode: extract numeric ID from "text(number)" format
+    const match = idStr.match(/\((\d+)\)$/);
+    if (match) {
+      result = ntAnnotationsMap.get(match[1])?.ntType;
+      if (result) return result;
+    }
+
+    return null;
+  };
 
   if (!doc) {
     return (
@@ -411,13 +517,16 @@ export default function DocumentDeepDive() {
                               )}
                             >
                               <td className="p-2 font-medium max-w-[120px] truncate" title={entity.entity_text}>
-                                {entity.entity_text}
+                                <span className="inline-flex items-center gap-1">
+                                  <NtTypeBadge ntType={entity.nt_type || getNtType(entity.id || entity.entity_id)} />
+                                  {entity.entity_text}
+                                </span>
                               </td>
                               <td className="p-2 text-muted-foreground">
                                 {entity.entity_type}
                               </td>
                               <td className="p-2 text-muted-foreground font-mono text-center">
-                                {entity.nt_type || '-'}
+                                {entity.nt_type || getNtType(entity.id || entity.entity_id) || '-'}
                               </td>
                               <td className="p-2 text-center">
                                 <span className={cn(
@@ -630,12 +739,18 @@ export default function DocumentDeepDive() {
                               )}
                             >
                               <td className="p-2">
-                                <span className="px-1 py-0.5 bg-yellow-100 text-yellow-800 rounded text-xs truncate max-w-[60px] inline-block" title={pair.entity1?.text}>
-                                  {pair.entity1?.text?.substring(0, 8)}
+                                <span className="inline-flex items-center gap-0.5">
+                                  <NtTypeBadge ntType={getNtType(pair.entity1?.id)} />
+                                  <span className="px-1 py-0.5 bg-yellow-100 text-yellow-800 rounded text-xs truncate max-w-[60px] inline-block" title={pair.entity1?.text}>
+                                    {pair.entity1?.text?.substring(0, 8)}
+                                  </span>
                                 </span>
                                 <span className="mx-1">→</span>
-                                <span className="px-1 py-0.5 bg-purple-100 text-purple-800 rounded text-xs truncate max-w-[60px] inline-block" title={pair.entity2?.text}>
-                                  {pair.entity2?.text?.substring(0, 8)}
+                                <span className="inline-flex items-center gap-0.5">
+                                  <NtTypeBadge ntType={getNtType(pair.entity2?.id)} />
+                                  <span className="px-1 py-0.5 bg-purple-100 text-purple-800 rounded text-xs truncate max-w-[60px] inline-block" title={pair.entity2?.text}>
+                                    {pair.entity2?.text?.substring(0, 8)}
+                                  </span>
                                 </span>
                               </td>
                               <td className="p-2">

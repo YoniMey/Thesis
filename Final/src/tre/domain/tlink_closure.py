@@ -641,12 +641,8 @@ class TlinkClosure:
             verbose: Print detailed solver information
             
         Returns:
-            Tuple of (SolveRecord, List[TLink]) containing:
-            - SolveRecord: Statistics about the solving process
-            - List[TLink]: Corrected relations for problematic pairs
+            List[TLink]: Corrected relations for problematic pairs, or empty list on failure
         """
-        solve_record = SolveRecord()
-        start_time = time.time()
         
         # Step 1: Prepare probability distributions for all problematic pairs
         possible_contradiction_tlinks_dict = {
@@ -666,8 +662,7 @@ class TlinkClosure:
             
             if not success:
                 print("[ILP] Failed to find optimal solution")
-                solve_record.solve_contradictions_time = time.time() - start_time
-                return solve_record, []
+                return []
             
             # Step 5: Extract corrected TLinks
             corrected_tlinks = self.ilp_solver.get_corrected_tlinks()
@@ -682,20 +677,13 @@ class TlinkClosure:
                     changed_pairs[pair] = relation
             
             print(f"Number of changed pairs: {len(changed_pairs)} / {len(possible_contradiction_tlinks_dict)}")
-            # Step 6: Build comprehensive solve record
-            stats = self.ilp_solver.get_stats()
-            solve_record.solve_contradictions_time = time.time() - start_time
-            solve_record.number_of_iterations = 1  # ILP is single-shot optimization
-            solve_record.corrected_tlinks = corrected_tlinks
-            solve_record.average_time_per_iteration = stats['solve_time']
-            return solve_record, corrected_tlinks
+            return corrected_tlinks
             
         except Exception as e:
             print(f"[ILP] Error during solving: {e}")
             import traceback
             traceback.print_exc()
-            solve_record.solve_contradictions_time = time.time() - start_time
-            return solve_record, []
+            return []
     
 
 

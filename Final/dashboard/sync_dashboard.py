@@ -22,10 +22,11 @@ import shutil
 from pathlib import Path
 from datetime import datetime
 
-# Add parent directory to path so we can import Document module
+# Add parent directory and src to path so we can import Document module
 SCRIPT_DIR = Path(__file__).parent
 PARENT_DIR = SCRIPT_DIR.parent
 sys.path.insert(0, str(PARENT_DIR))
+sys.path.insert(0, str(PARENT_DIR / "src"))
 
 # Configuration
 BASE_DIR = Path(__file__).parent.parent  # Final/ directory
@@ -40,6 +41,7 @@ RESULTS_DIRS = {
 # Dataset directories
 DATASET_DIRS = {
     "timebankNT": BASE_DIR / "data" / "TimebankNT",
+    "withNT": BASE_DIR / "data",  # Contains a1_documents_with_nt.pkl
 }
 
 # Output directory
@@ -84,9 +86,14 @@ def load_pickle_dataset(pkl_path: Path) -> dict:
             events = getattr(doc, 'events', []) or []
             timexes = getattr(doc, 'timexs', []) or getattr(doc, 'timexes', []) or []
 
-            doc_dict["events"] = [
-                {
-                    "id": str(getattr(e, 'id', None) or getattr(e, 'eid', f"e{i}")),
+            # Get NT annotations dict if available
+            nt_annotations = getattr(doc, 'nt_annotations', {}) or {}
+
+            doc_dict["events"] = []
+            for i, e in enumerate(events):
+                entity_id = str(getattr(e, 'id', None) or getattr(e, 'eid', f"e{i}"))
+                event_data = {
+                    "id": entity_id,
                     "text": str(getattr(e, 'text', "")),
                     "start": int(getattr(e, 'start', -1) or -1),
                     "end": int(getattr(e, 'end', -1) or -1),
@@ -94,20 +101,49 @@ def load_pickle_dataset(pkl_path: Path) -> dict:
                     "aspect": getattr(e, 'aspect', None),
                     "polarity": getattr(e, 'polarity', None),
                 }
-                for i, e in enumerate(events)
-            ]
+                # Try to get NT annotations using event instance ID (eiid)
+                # NT annotations use eiid format (e.g., 'ei392') not eid format (e.g., 'e32')
+                instances = getattr(e, 'instances', []) or []
+                nt_found = False
+                for inst in instances:
+                    eiid = getattr(inst, 'eiid', None)
+                    if eiid and eiid in nt_annotations:
+                        nt = nt_annotations[eiid]
+                        event_data["ntType"] = nt.get("nt_type", None)
+                        event_data["ntBranch"] = nt.get("branch", None)
+                        event_data["ntTime"] = nt.get("time", None)
+                        event_data["ntFactuality"] = nt.get("factuality", None)
+                        event_data["eiid"] = eiid  # Include the instance ID for reference
+                        nt_found = True
+                        break
+                # Fallback: try entity_id directly (in case some datasets use eid)
+                if not nt_found and entity_id in nt_annotations:
+                    nt = nt_annotations[entity_id]
+                    event_data["ntType"] = nt.get("nt_type", None)
+                    event_data["ntBranch"] = nt.get("branch", None)
+                    event_data["ntTime"] = nt.get("time", None)
+                    event_data["ntFactuality"] = nt.get("factuality", None)
+                doc_dict["events"].append(event_data)
 
-            doc_dict["timexes"] = [
-                {
-                    "id": str(getattr(t, 'id', None) or getattr(t, 'tid', f"t{i}")),
+            doc_dict["timexes"] = []
+            for i, t in enumerate(timexes):
+                entity_id = str(getattr(t, 'id', None) or getattr(t, 'tid', f"t{i}"))
+                timex_data = {
+                    "id": entity_id,
                     "text": str(getattr(t, 'text', "")),
                     "start": int(getattr(t, 'start', -1) or -1),
                     "end": int(getattr(t, 'end', -1) or -1),
                     "type": getattr(t, 'type', None),
                     "value": getattr(t, 'value', None),
                 }
-                for i, t in enumerate(timexes)
-            ]
+                # Add NT annotations if available for this entity
+                if entity_id in nt_annotations:
+                    nt = nt_annotations[entity_id]
+                    timex_data["ntType"] = nt.get("nt_type", None)
+                    timex_data["ntBranch"] = nt.get("branch", None)
+                    timex_data["ntTime"] = nt.get("time", None)
+                    timex_data["ntFactuality"] = nt.get("factuality", None)
+                doc_dict["timexes"].append(timex_data)
 
             # Extract tlinks
             tlinks = getattr(doc, 'tlinks', []) or []

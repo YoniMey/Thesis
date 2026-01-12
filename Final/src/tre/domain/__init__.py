@@ -9,6 +9,13 @@ from tre.domain.entities import (
     TLink,
 )
 
+from tre.domain.tlink_closure import (
+    TlinkClosure,
+    Chain,
+    Trace,
+    Relations_union,
+)
+
 from tre.domain.document import Document
 
 from tre.domain.temporal_relations import (
@@ -35,6 +42,11 @@ __all__ = [
     "Timex",
     "Signal",
     "TLink",
+    # TLink Closure
+    "TlinkClosure",
+    "Chain",
+    "Trace",
+    "Relations_union",
     # Document
     "Document",
     # Temporal relations
