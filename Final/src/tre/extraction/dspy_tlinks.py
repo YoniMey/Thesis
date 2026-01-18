@@ -185,7 +185,7 @@ class BatchIsolationClassificationSignature(dspy.Signature):
     )
 
 class IterativeTLinkExtractor(dspy.Module):
-    def __init__(self, start_point: bool = False, confidence_mode: bool = False, confidence_calibrator = None, confidence_threshold: float = 0.0):
+    def __init__(self, start_point: bool = False, confidence_mode: bool = False, confidence_calibrator = None, confidence_threshold: float = 0.0, batch_mode: Literal["connectivity", "proximity"] = "connectivity"):
         super().__init__()
         self.confidence_mode = confidence_mode
         signature = BatchStartPointClassificationSignature if start_point else BatchTLinkClassificationSignature
@@ -193,6 +193,7 @@ class IterativeTLinkExtractor(dspy.Module):
         self.start_point = start_point
         self.confidence_calibrator = confidence_calibrator
         self.confidence_threshold = confidence_threshold
+        self.batch_mode = batch_mode
 
     def forward(self, 
                 marked_text: str, 
@@ -243,7 +244,7 @@ class IterativeTLinkExtractor(dspy.Module):
             print("="*100)
             batch_predicted_tlinks = []
 
-            batch_to_predict = tlinks_closure.get_next_batch(batch_size=batch_size)
+            batch_to_predict = tlinks_closure.get_next_batch(batch_size=batch_size, mode=self.batch_mode)
             formatted_batch_str = self._format_batch_for_llm(batch_to_predict, mode="classifier")
 
 

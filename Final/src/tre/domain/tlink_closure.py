@@ -1,6 +1,6 @@
 from tre.domain.entities import Entity, TLink, EventInstance
 from typing import Iterable, Literal
-from tre.domain.temporal_relations import Relations, is_sub_relation
+from tre.domain.temporal_relations import Relations, is_sub_relation, get_separate_relations
 import numpy as np
 from tre.domain import temporal_relations
 import time
@@ -525,6 +525,46 @@ class TlinkClosure:
     def get_unlabeled_pairs(self, n: int = -1):
         return [(self.idx_to_entity[pair[0]], self.idx_to_entity[pair[1]]) for pair in self.unlabeled_pairs][:n]
 
+    def _get_text_position(self, entity: Entity) -> int:
+        """
+        Extract the start character offset for an entity.
+
+        Handles both Entity objects (which have offsets directly) and
+        EventInstance objects (which reference a parent Event with offsets).
+
+        Args:
+            entity: An Entity or EventInstance object
+
+        Returns:
+            The start character offset (first element of offsets tuple)
+        """
+        if isinstance(entity, EventInstance):
+            return entity.event.offsets[0]
+        return entity.offsets[0]
+
+    def _normalize_pair_order(self, i: int, j: int) -> tuple[int, int]:
+        """
+        Normalize a pair to text order (earlier entity first).
+
+        Given two entity indices, returns them ordered so that the entity
+        appearing earlier in the text (lower start offset) comes first.
+
+        Args:
+            i: First entity index
+            j: Second entity index
+
+        Returns:
+            Tuple (earlier_idx, later_idx) based on text position
+        """
+        entity_i = self.idx_to_entity[i]
+        entity_j = self.idx_to_entity[j]
+        offset_i = self._get_text_position(entity_i)
+        offset_j = self._get_text_position(entity_j)
+
+        if offset_i <= offset_j:
+            return (i, j)
+        return (j, i)
+
     def get_allowed_relations(self, source_idx: int, target_idx: int):
         relations_to_return = Relations.UNKNOWN if self.start_point else Relations.UNKNOWN_START_POINT
         allowed_relations_counter = defaultdict(int)
@@ -559,44 +599,102 @@ class TlinkClosure:
         return relations_to_return, allowed_relations_counter
 
 
-    def get_next_batch(self, matrix: np.ndarray=None, batch_size: int=50):
-        unlabeled_pairs = set(self.unlabeled_pairs.copy())
-        if matrix is None:
-            matrix = self.tlinks_matrices[-1]
-        G = nx.DiGraph()
-        num_nodes = len(self.entities)
-        G.add_nodes_from(range(num_nodes))
+    def get_next_batch(self, matrix: np.ndarray=None, batch_size: int=50, mode: Literal["connectivity", "proximity"] = "connectivity"):
+        """
+        Select the next batch of entity pairs to predict relations for.
 
-        for i in range(num_nodes):
-            for j in range(i+1, num_nodes):
-                if matrix[i, j] != Relations.CONTRADICTION.value and matrix[i, j] != self.unknown_relation.value:
-                    G.add_edge(i, j)
-        G_simulated = G.copy()
+        Supports two selection modes:
+        - "connectivity": Prioritizes pairs where entities have high graph connectivity
+          (sum of node degrees). This maximizes the information gain for transitive
+          closure by selecting well-connected nodes first.
+        - "proximity": Prioritizes pairs where entities are closest in the text
+          (smallest character offset distance). This follows the intuition that
+          temporally related events often appear close together in narrative text.
+
+        In both modes, pairs are normalized to text order: the entity appearing
+        earlier in the document is always the source, and the later entity is
+        the target. Both (i, j) and (j, i) are removed from unlabeled pairs when
+        a pair is selected.
+
+        Args:
+            matrix: Optional relation matrix to use. Defaults to the current matrix.
+            batch_size: Maximum number of pairs to return.
+            mode: Selection strategy - "connectivity" (default) or "proximity".
+
+        Returns:
+            List of (source_entity, target_entity) tuples in text order.
+        """
+        unlabeled_pairs = set(self.unlabeled_pairs.copy())
         batch = []
 
-        while len(batch) < batch_size and len(unlabeled_pairs) > 0:
-            best_pair = None
-            best_score = -1
+        if mode == "connectivity":
+            if matrix is None:
+                matrix = self.tlinks_matrices[-1]
 
-            for (i, j) in unlabeled_pairs:
-                score = G_simulated.degree(i) + G_simulated.degree(j)
-                if score > best_score:
-                    best_score = score
-                    best_pair = (i, j)
+            # Build graph for connectivity mode
+            G = nx.DiGraph()
+            num_nodes = len(self.entities)
+            G.add_nodes_from(range(num_nodes))
 
-            if best_pair is None:
-                best_pair = unlabeled_pairs.pop()
-                unlabeled_pairs.discard((best_pair[1], best_pair[0]))
-            else:
-                unlabeled_pairs.discard(best_pair)
-                unlabeled_pairs.discard((best_pair[1], best_pair[0]))
-                
-            batch.append(best_pair)
-            
+            for i in range(num_nodes):
+                for j in range(i+1, num_nodes):
+                    if matrix[i, j] != Relations.CONTRADICTION.value and matrix[i, j] != self.unknown_relation.value:
+                        G.add_edge(i, j)
+            G_simulated = G.copy()
 
-            i, j = best_pair
-            G_simulated.add_edge(i, j)
-            G_simulated.add_edge(j, i)
+            while len(batch) < batch_size and len(unlabeled_pairs) > 0:
+                best_pair = None
+                best_score = -1
+
+                for (i, j) in unlabeled_pairs:
+                    score = G_simulated.degree(i) + G_simulated.degree(j)
+                    if score > best_score:
+                        best_score = score
+                        best_pair = (i, j)
+
+                if best_pair is None:
+                    best_pair = unlabeled_pairs.pop()
+                    unlabeled_pairs.discard((best_pair[1], best_pair[0]))
+                else:
+                    unlabeled_pairs.discard(best_pair)
+                    unlabeled_pairs.discard((best_pair[1], best_pair[0]))
+
+                # Normalize pair to text order (earlier entity first)
+                normalized_pair = self._normalize_pair_order(best_pair[0], best_pair[1])
+                batch.append(normalized_pair)
+
+                # Update simulated graph
+                i, j = best_pair
+                G_simulated.add_edge(i, j)
+                G_simulated.add_edge(j, i)
+
+        else:  # mode == "proximity"
+            while len(batch) < batch_size and len(unlabeled_pairs) > 0:
+                best_pair = None
+                best_score = float('-inf')
+
+                for (i, j) in unlabeled_pairs:
+                    entity_i = self.idx_to_entity[i]
+                    entity_j = self.idx_to_entity[j]
+                    offset_i = self._get_text_position(entity_i)
+                    offset_j = self._get_text_position(entity_j)
+                    # Negative distance so smaller distance = higher score
+                    score = -abs(offset_i - offset_j)
+
+                    if score > best_score:
+                        best_score = score
+                        best_pair = (i, j)
+
+                if best_pair is None:
+                    best_pair = unlabeled_pairs.pop()
+                    unlabeled_pairs.discard((best_pair[1], best_pair[0]))
+                else:
+                    unlabeled_pairs.discard(best_pair)
+                    unlabeled_pairs.discard((best_pair[1], best_pair[0]))
+
+                # Normalize pair to text order (earlier entity first)
+                normalized_pair = self._normalize_pair_order(best_pair[0], best_pair[1])
+                batch.append(normalized_pair)
 
         entities_batch = [(self.idx_to_entity[i], self.idx_to_entity[j]) for i, j in batch]
         return entities_batch
@@ -611,7 +709,7 @@ class TlinkClosure:
         but keeps the solver instance reusable across multiple solve calls.
         """
         if self.ilp_solver is None:
-            from temporal_ilp import TemporalILP
+            from tre.domain.temporal_ilp import TemporalILP
             self.ilp_solver = TemporalILP(
                 lookup_table=self.lookup_table, 
                 entity_to_idx=self.entity_to_idx,

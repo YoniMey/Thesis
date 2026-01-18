@@ -5,6 +5,7 @@ import { cn } from '@/lib/utils';
 import { useAppContext } from '../App';
 import { getMetrics } from '@/lib/metrics';
 import RelationMatrix from '../components/ui/RelationMatrix';
+import IsolatedEntitiesMatrix from '../components/ui/IsolatedEntitiesMatrix';
 import PerClassMetricsTable from '../components/ui/PerClassMetricsTable';
 import ConfusionMatrix from '../components/ui/ConfusionMatrix';
 
@@ -45,6 +46,22 @@ function NtTypeBadge({ ntType }) {
       title={`${title} (${ntType})`}
     >
       {label}
+    </span>
+  );
+}
+
+/**
+ * NtBranchBadge - Shows branch information when present
+ */
+function NtBranchBadge({ branch }) {
+  if (!branch || branch.trim() === '') return <span className="text-muted-foreground">-</span>;
+
+  return (
+    <span
+      className="inline-flex items-center px-1 py-0.5 text-[10px] font-mono bg-amber-50 text-amber-700 border border-amber-200 rounded"
+      title={`Branch: ${branch}`}
+    >
+      ⑂{branch}
     </span>
   );
 }
@@ -155,6 +172,31 @@ export default function DocumentDeepDive() {
     return map;
   }, [datasets, doc, docId]);
 
+  // Extract tlinks, events, and timexes for the current document from dataset (for isolated mode matrix)
+  const { documentTlinks, documentEvents, documentTimexes } = useMemo(() => {
+    if (!doc || !isIsolatedMode) return { documentTlinks: [], documentEvents: [], documentTimexes: [] };
+
+    const docName = doc.name || doc.id;
+
+    for (const dataset of (datasets || [])) {
+      const datasetDoc = dataset.documents?.find(d =>
+        d.id === docName ||
+        d.name === docName ||
+        d.id === docId ||
+        docId?.endsWith(d.id) ||
+        docId?.endsWith(d.name)
+      );
+      if (datasetDoc) {
+        return {
+          documentTlinks: datasetDoc.tlinks || [],
+          documentEvents: datasetDoc.events || [],
+          documentTimexes: datasetDoc.timexes || []
+        };
+      }
+    }
+    return { documentTlinks: [], documentEvents: [], documentTimexes: [] };
+  }, [datasets, doc, docId, isIsolatedMode]);
+
   // Helper to get NT type for an entity
   // Handles different entity ID formats:
   // - Direct numeric IDs: "0", "1", "15"
@@ -171,6 +213,26 @@ export default function DocumentDeepDive() {
     const match = idStr.match(/\((\d+)\)$/);
     if (match) {
       result = ntAnnotationsMap.get(match[1])?.ntType;
+      if (result) return result;
+    }
+
+    return null;
+  };
+
+  // Helper to get NT branch for an entity
+  // Same logic as getNtType but retrieves ntBranch field
+  const getNtBranch = (entityId) => {
+    if (!entityId) return null;
+    const idStr = String(entityId);
+
+    // First try direct lookup
+    let result = ntAnnotationsMap.get(idStr)?.ntBranch;
+    if (result) return result;
+
+    // For isolated mode: extract numeric ID from "text(number)" format
+    const match = idStr.match(/\((\d+)\)$/);
+    if (match) {
+      result = ntAnnotationsMap.get(match[1])?.ntBranch;
       if (result) return result;
     }
 
@@ -494,6 +556,7 @@ export default function DocumentDeepDive() {
                           <th className="p-2 text-left">Entity</th>
                           <th className="p-2 text-left">Type</th>
                           <th className="p-2 text-left">NT Type</th>
+                          <th className="p-2 text-left">NT Branch</th>
                           <th className="p-2 text-center">GT</th>
                           <th className="p-2 text-center">Pred</th>
                           <th className="p-2 text-center">Status</th>
@@ -527,6 +590,9 @@ export default function DocumentDeepDive() {
                               </td>
                               <td className="p-2 text-muted-foreground font-mono text-center">
                                 {entity.nt_type || getNtType(entity.id || entity.entity_id) || '-'}
+                              </td>
+                              <td className="p-2 text-center">
+                                <NtBranchBadge branch={entity.nt_branch || getNtBranch(entity.id || entity.entity_id)} />
                               </td>
                               <td className="p-2 text-center">
                                 <span className={cn(
@@ -582,7 +648,24 @@ export default function DocumentDeepDive() {
               </div>
             </div>
 
-            {/* Row 2: Isolation Analytics */}
+            {/* Row 2: Entity Relations Matrix */}
+            <div className="mb-6">
+              <IsolatedEntitiesMatrix
+                entityPredictions={entityPredictions}
+                tlinks={documentTlinks}
+                events={documentEvents}
+                timexes={documentTimexes}
+                selectedEntityId={selectedEntityId}
+                onEntityClick={(id) => setSelectedEntityId(id === selectedEntityId ? null : id)}
+                onCellClick={(e1Id, e2Id, cell) => {
+                  // Could show pair details in a modal or highlight both entities
+                  setSelectedEntityId(e1Id);
+                }}
+                fullWidth={true}
+              />
+            </div>
+
+            {/* Row 3: Isolation Analytics */}
             <div className="border-t pt-6">
               <h3 className="text-lg font-bold mb-4">Isolation Analytics</h3>
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
