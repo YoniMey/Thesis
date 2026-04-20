@@ -142,7 +142,10 @@ def extract_calibration_dataset(
             if ignore_gold_unknown and gold_rel == Relations.UNKNOWN:
                 continue
 
-            prob = _to_probability(getattr(tl, "confidence_score", None))
+            raw_conf = getattr(tl, "confidence_score", None)
+            if raw_conf is None:
+                raw_conf = getattr(tl, "calibrated_confidence_score", None)
+            prob = _to_probability(raw_conf)
             if prob is None:
                 continue
 
@@ -569,7 +572,7 @@ def serve_dashboard(
 
 def load_experiment_results(pkl_path: str) -> ExperimentResults:
     """Load an `ExperimentResults` object saved by the baseline experiment runner."""
-    from Results import ExperimentResults
+    from tre.extraction.results import ExperimentResults
     with open(pkl_path, "rb") as f:
         obj = pickle.load(f)
     if not isinstance(obj, ExperimentResults):
@@ -586,10 +589,11 @@ def calibrate_isotonic_from_train_test(
     save_model_path: str = "BaseLine/isotonic_calibrator.pkl",
     dashboard: bool = True,
     dashboard_path: Optional[str] = None,
+    subset: Literal["direct_predictions", "predicted_tlinks", "all_with_confidence"] = "direct_predictions",
 ) -> Dict[str, float]:
     """
     End-to-end calibration routine:
-    - extract calibration data from train/test sets (direct_predictions only)
+    - extract calibration data from train/test sets
     - fit isotonic regressor on train
     - compute and print ECE before/after on test
     - optionally save dashboard HTML file for test set
@@ -601,19 +605,21 @@ def calibrate_isotonic_from_train_test(
         save_model_path: where to persist the calibrator for later inference.
         dashboard: if True, save the dashboard HTML file.
         dashboard_path: Path to save the dashboard HTML file. If None, uses a default name based on save_model_path.
+        subset: which predictions to use for calibration (default: "direct_predictions").
+            Use "predicted_tlinks" for closure mode to include inferred predictions.
 
     Returns:
         Dict with ECE metrics on the test set.
     """
-    from Results import ExperimentResults
+    from tre.extraction.results import ExperimentResults
     train_docs = list(train.doc_results.values()) if isinstance(train, ExperimentResults) else list(train)
     test_docs = list(test.doc_results.values()) if isinstance(test, ExperimentResults) else list(test)
 
     train_ds = extract_calibration_dataset(
-        train_docs, subset="direct_predictions", ignore_gold_unknown=ignore_gold_unknown
+        train_docs, subset=subset, ignore_gold_unknown=ignore_gold_unknown
     )
     test_ds = extract_calibration_dataset(
-        test_docs, subset="direct_predictions", ignore_gold_unknown=ignore_gold_unknown
+        test_docs, subset=subset, ignore_gold_unknown=ignore_gold_unknown
     )
 
     if train_ds.raw_scores.size == 0:

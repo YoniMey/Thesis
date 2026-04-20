@@ -95,20 +95,23 @@ class TemporalILP:
                 # Relations.UNKNOWN
             ]
             
-    def set_problem(self, 
+    def set_problem(self,
                    current_matrix: np.ndarray,
-                   possible_contradiction_tlinks_dict: Dict[Tuple[int, int], TLink]): # was pairs_distributions
+                   possible_contradiction_tlinks_dict: Dict[Tuple[int, int], TLink],
+                   confidence_weights: Dict[Tuple[int, int], float] = {}): # was pairs_distributions
         """
         Set up the ILP problem with current state and distributions.
-        
+
         Args:
             current_matrix: Current relation matrix (n x n) with Relations flag values
-            pairs_distributions: Dict mapping (source_idx, target_idx) to probability
-                               distribution array of length 6 over [BEFORE, AFTER, 
-                               INCLUDES, IS_INCLUDED, SIMULTANEOUS, UNKNOWN]
+            possible_contradiction_tlinks_dict: Dict mapping (source_idx, target_idx) to TLink
+            confidence_weights: Optional dict mapping (source_idx, target_idx) to calibrated
+                              confidence score. When empty, all pairs get uniform weight (0.5).
+                              When provided, high-confidence predictions are harder to override.
         """
         self.current_matrix = current_matrix
         self.possible_contradiction_tlinks_dict = possible_contradiction_tlinks_dict
+        self.confidence_weights = confidence_weights
         self.problematic_pairs = set(possible_contradiction_tlinks_dict.keys())
         
         # Initialize the ILP model
@@ -171,9 +174,10 @@ class TemporalILP:
         objective_terms = []
         problematic_pairs_relations_weights = defaultdict(float)
         for pair, tlink in self.possible_contradiction_tlinks_dict.items():
+            weight = self.confidence_weights.get(pair, 0.5)
             relations = tlink.relation
             for relation in get_separate_relations(relations):
-                problematic_pairs_relations_weights[(pair[0], pair[1], relation)] += 1
+                problematic_pairs_relations_weights[(pair[0], pair[1], relation)] += weight
         
         for pair, tlink in self.possible_contradiction_tlinks_dict.items():
             for relation in self.relation_list:

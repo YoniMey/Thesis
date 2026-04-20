@@ -45,9 +45,41 @@ class Document:
             self.events = {ent for ent in self.entities if isinstance(ent, Event)}
             self.signals = set()  # tieval doesn't have signals, so empty set
             self.tlinks = set()
+
+            def _entity_key(entity):
+                if isinstance(entity, Timex) or isinstance(entity, tieval.entities.Timex):
+                    return ("timex", entity.id)
+                return ("event", entity.id)
+
+            canonical_entities = {_entity_key(entity): entity for entity in self.entities}
+
             for tlink in tieval_doc.tlinks:
                 try:
-                    self.tlinks.add(TLink(tieval_tlink=tlink))
+                    source_key = _entity_key(tlink.source)
+                    target_key = _entity_key(tlink.target)
+
+                    source_entity = canonical_entities.get(source_key)
+                    target_entity = canonical_entities.get(target_key)
+
+                    if source_entity is None:
+                        source_entity = Timex(tieval_timex=tlink.source) if isinstance(tlink.source, tieval.entities.Timex) else Event(tieval_event=tlink.source)
+                        canonical_entities[source_key] = source_entity
+                        self.entities.add(source_entity)
+                        if isinstance(source_entity, Timex):
+                            self.timexs.add(source_entity)
+                        else:
+                            self.events.add(source_entity)
+
+                    if target_entity is None:
+                        target_entity = Timex(tieval_timex=tlink.target) if isinstance(tlink.target, tieval.entities.Timex) else Event(tieval_event=tlink.target)
+                        canonical_entities[target_key] = target_entity
+                        self.entities.add(target_entity)
+                        if isinstance(target_entity, Timex):
+                            self.timexs.add(target_entity)
+                        else:
+                            self.events.add(target_entity)
+
+                    self.tlinks.add(TLink(source=source_entity, target=target_entity, relation=str(tlink.relation)))
                 except Exception as e:
                     print(e)
                     continue
@@ -74,8 +106,22 @@ class Document:
                 self.dct = None
             self.language = language
 
-        
-        self.start_point = start_point  
+        # If DCT exists but has no offsets (e.g. TempEval3 format where DCT is
+        # outside <TEXT>), prepend it to the text so it appears in marked_text
+        # and has valid offsets for the prediction pipeline and closure ordering.
+        if self.dct is not None and self.dct.offsets is None and self.text is not None:
+            prefix = f"Document Creation Time: {self.dct.text}\n"
+            prefix_len = len(prefix)
+            # Shift all existing entity offsets forward
+            for entity in self.entities:
+                if entity.offsets is not None:
+                    entity.offsets = (entity.offsets[0] + prefix_len, entity.offsets[1] + prefix_len)
+            # Set DCT offsets to the span of the date text within the prefix
+            dct_start = len("Document Creation Time: ")
+            self.dct.offsets = (dct_start, dct_start + len(self.dct.text))
+            self.text = prefix + self.text
+
+        self.start_point = start_point
         self.tlinks = self._modify_tlinks()
         self.marked_text = self._get_marked_text() if self.text is not None else None
         

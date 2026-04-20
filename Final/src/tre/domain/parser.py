@@ -299,7 +299,7 @@ def _parse_events(root, data_format: Literal["nt", "timebank"], entity_offsets: 
                     offsets = (start, end)
                 except ValueError:
                     pass  # Invalid offset format, use None
-            else:
+            elif entity_offsets is not None:
                 offsets = entity_offsets.get(event_id)
 
             events[event_id] = Event(
@@ -345,7 +345,7 @@ def _parse_timexs(root, data_format: Literal["nt", "timebank"], entity_offsets: 
                     offsets = (start, end)
                 except ValueError:
                     pass  # Invalid offset format, use None
-            else:
+            elif entity_offsets is not None:
                 offsets = entity_offsets.get(timex_id)
             
             is_dct = function_in_doc == "CREATION_TIME"

@@ -370,7 +370,7 @@ class TLink:
             else:
                 self.relation = temporal_relations.get_relation(relation)
             if id is None:
-                self.id = TLink.get_id(source, target, relation)
+                self.id = TLink.get_id(source, target, self.relation)
             else:
                 self.id = id
         

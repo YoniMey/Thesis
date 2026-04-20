@@ -1,18 +1,114 @@
 import pickle
-from typing import Dict, List, Tuple
+from typing import Dict, List, Tuple, Optional
+from pathlib import Path
 import dspy
 import random
 from tre.domain.entities import EventInstance, TLink
+from tre.domain.document import Document
+from tre.domain.temporal_relations import Relations
 from collections import defaultdict
 
-def load_dataset(path: str = "data/TimebankNT/timebankNT_docs.pkl"):
+
+def align_tlinks_across_documents(
+    docs: Dict[str, Document],
+) -> Dict[tuple, Dict[str, TLink]]:
+    """
+    Given the same document from multiple datasets, align TLinks by entity identity.
+
+    Different datasets assign different IDs, offsets, and surrounding text to the
+    same entities (due to different source files and parsers). This function uses
+    (normalized_text, rank) as a dataset-agnostic canonical entity key, where rank
+    is the 0-based position among all entities sharing the same normalized text,
+    sorted by character offset within the document.
+
+    This approach is valid because all 4 datasets derive their entity annotations
+    from the same underlying TimeBank 1.2 source: each dataset's entity set is a
+    subset of the others (verified empirically), so rank ordering is consistent.
+
+    Args:
+        docs: {"dataset_name": Document} — same article from different datasets
+
+    Returns:
+        Dict mapping canonical_pair_key -> {"dataset_name": TLink}
+        canonical_pair_key = ((src_norm_text, src_rank), (tgt_norm_text, tgt_rank))
+        Only datasets that annotated a given pair appear in the inner dict.
+    """
+
+    def _norm(text: Optional[str]) -> str:
+        return " ".join(text.split()) if text else ""
+
+    def _build_entity_rank_map(doc: Document) -> Dict:
+        """Map each entity object -> (norm_text, rank) sorted by offset."""
+        # Sort entities by offset; entities without offsets go last
+        sorted_entities = sorted(
+            doc.entities,
+            key=lambda e: e.offsets[0] if e.offsets else float("inf"),
+        )
+        counts: Dict[str, int] = defaultdict(int)
+        rank_map = {}
+        for entity in sorted_entities:
+            nt = _norm(entity.text)
+            rank_map[id(entity)] = (nt, counts[nt])
+            counts[nt] += 1
+        return rank_map
+
+    mapping: Dict[tuple, Dict[str, TLink]] = defaultdict(dict)
+
+    for dataset_name, doc in docs.items():
+        rank_map = _build_entity_rank_map(doc)
+
+        for tlink in doc.tlinks:
+            src = tlink.source.event if isinstance(tlink.source, EventInstance) else tlink.source
+            tgt = tlink.target.event if isinstance(tlink.target, EventInstance) else tlink.target
+
+            src_key = rank_map.get(id(src))
+            tgt_key = rank_map.get(id(tgt))
+
+            if src_key is None or tgt_key is None:
+                continue
+
+            pair_key = (src_key, tgt_key)
+            mapping[pair_key][dataset_name] = tlink
+
+    return dict(mapping)
+
+
+class LegacyUnpickler(pickle.Unpickler):
+    """Custom unpickler that redirects old module names to tre.domain package.
+
+    This handles pickle files created before the project restructuring,
+    where classes like Document, Entity, TLink etc. were in top-level modules.
+    """
+
+    # Map old module names to new locations
+    MODULE_MAPPING = {
+        'Document': 'tre.domain.document',
+        'entities': 'tre.domain.entities',
+        'temporal_relations': 'tre.domain.temporal_relations',
+        'tlink_closure': 'tre.domain.tlink_closure',
+        'parser': 'tre.domain.parser',
+    }
+
+    def find_class(self, module: str, name: str):
+        # Check if module needs remapping
+        if module in self.MODULE_MAPPING:
+            module = self.MODULE_MAPPING[module]
+        return super().find_class(module, name)
+
+
+def load_dataset(path: str = "data/datasets/timebankNT_start_point.pkl"):
     """Load the timebank dataset and split into train/val/test."""
     print("\n" + "="*80)
     print("Loading Dataset")
     print("="*80)
-    
-    with open(path, "rb") as f:
-        timebank_docs = pickle.load(f)
+
+    dataset_path = Path(path)
+    if not dataset_path.is_absolute():
+        project_root = Path(__file__).resolve().parents[3]
+        dataset_path = project_root / dataset_path
+
+    with open(dataset_path, "rb") as f:
+        timebank_docs = LegacyUnpickler(f).load()
     
     print(f"Total documents: {len(timebank_docs)}")
     # timebank_docs_dict = {doc.name: doc for doc in timebank_docs}
@@ -20,28 +116,104 @@ def load_dataset(path: str = "data/TimebankNT/timebankNT_docs.pkl"):
    
     return timebank_docs
 
-def create_batch_examples(documents: Dict, batch_size: int = 20, max_batches_per_doc: int = float('inf')) -> Dict[str, List[dspy.Example]]:
+def split_dataset(
+    docs,
+    val_size: int = 10,
+    seed: int = 42,
+    max_tlinks: int = 50000,
+    excluded_names: List[str] = None,
+    small_threshold: int = 1500,
+) -> Dict[str, List]:
+    """
+    Split documents into val / big_test / small_test sets.
+
+    - Excludes docs with >max_tlinks or whose name is in excluded_names
+    - Not-small docs (>small_threshold TLinks): randomly pick val_size -> val, rest -> big_test
+    - Small docs (<=small_threshold): all -> small_test
+
+    Args:
+        docs: dict (name->doc) or list of Document objects
+        val_size: number of not-small docs to put in val set
+        seed: random seed for reproducible splits
+        max_tlinks: docs exceeding this are excluded
+        excluded_names: list of doc names to always exclude
+        small_threshold: TLink count boundary between small and not-small
+
+    Returns:
+        dict with keys "val", "big_test", "small_test", "excluded" (each a list of Documents)
+    """
+    if excluded_names is None:
+        excluded_names = ["ed980111.1130.0089"]
+
+    doc_list = list(docs.values()) if isinstance(docs, dict) else list(docs)
+
+    excluded = []
+    small = []
+    not_small = []
+
+    for doc in doc_list:
+        if doc.name in excluded_names or len(doc.tlinks) > max_tlinks:
+            excluded.append(doc)
+        elif len(doc.tlinks) <= small_threshold:
+            small.append(doc)
+        else:
+            not_small.append(doc)
+
+    # Sort not-small by name for deterministic ordering before shuffle
+    not_small.sort(key=lambda d: d.name)
+    rng = random.Random(seed)
+    rng.shuffle(not_small)
+
+    if val_size > len(not_small):
+        print(f"Warning: val_size={val_size} exceeds not-small pool ({len(not_small)}), using all")
+        val_size = len(not_small)
+
+    val = not_small[:val_size]
+    big_test = not_small[val_size:]
+
+    print(f"Dataset split (seed={seed}, small_threshold={small_threshold}, max_tlinks={max_tlinks}):")
+    print(f"  Val set:        {len(val)} docs ({sum(len(d.tlinks) for d in val)} TLinks)")
+    print(f"  Big test set:   {len(big_test)} docs ({sum(len(d.tlinks) for d in big_test)} TLinks)")
+    print(f"  Small test set: {len(small)} docs ({sum(len(d.tlinks) for d in small)} TLinks)")
+    print(f"  Excluded:       {len(excluded)} docs")
+    print(f"  Total:          {len(val) + len(big_test) + len(small) + len(excluded)} docs")
+
+    return {
+        "val": val,
+        "big_test": big_test,
+        "small_test": small,
+        "excluded": excluded,
+    }
+
+
+def create_batch_examples(documents: Dict, batch_size: int = 20, max_batches_per_doc: int = float('inf'), only_known_pairs: bool = False) -> Dict[str, List[dspy.Example]]:
     """
     Create batch-level training examples from documents.
-    
+
     Each example contains a batch of entity pairs with their marked text and gold relations.
-    
+
     Args:
         documents: Dictionary of document_name -> Document objects
         batch_size: Number of entity pairs per batch
         max_batches_per_doc: Maximum number of batches to create per document
-    
+        only_known_pairs: If True, skip pairs whose gold relation is UNKNOWN/UNKNOWN_START_POINT.
+            Useful for datasets like MATRES where ~95% of pairs are unlabeled.
+            Filtering happens before batching so batch_size applies to known pairs.
+
     Returns:
         Dictionary of document_name -> List of dspy.Example objects for training
     """
-    print(f"Creating batch examples with batch_size={batch_size}, max_batches_per_doc={max_batches_per_doc}")
+    print(f"Creating batch examples with batch_size={batch_size}, max_batches_per_doc={max_batches_per_doc}, only_known_pairs={only_known_pairs}")
     
-    # Load guidelines
+    # Load guidelines (resolve relative to project root, not CWD)
+    from pathlib import Path
+    project_root = Path(__file__).resolve().parents[3]
+    guidelines_path = project_root / "data" / "guidelines" / "tlinks_guidelines.txt"
     try:
-        with open("data/guidelines/tlinks_guidelines.txt", "r") as f:
+        with open(guidelines_path, "r") as f:
             guidelines = f.read()
     except FileNotFoundError:
-        print("Warning: data/guidelines/tlinks_guidelines.txt not found, using default guidelines")
+        print(f"Warning: {guidelines_path} not found, using default guidelines")
         guidelines = "Classify temporal relations between events and time expressions."
     
     batch_examples = defaultdict(list)
@@ -66,9 +238,22 @@ def create_batch_examples(documents: Dict, batch_size: int = 20, max_batches_per
                 target = tlink.target.event if isinstance(tlink.target, EventInstance) else tlink.target
                 gold_tlinks_dict[(source, target)] = tlink.relation
             
+            # Filter pairs before batching so batch_size applies to the kept set.
+            unknown_relations = {Relations.UNKNOWN, Relations.UNKNOWN_START_POINT}
+            if only_known_pairs:
+                filtered_pairs = [
+                    pair for pair in all_pairs
+                    if pair in gold_tlinks_dict and gold_tlinks_dict[pair] not in unknown_relations
+                ]
+            else:
+                filtered_pairs = [pair for pair in all_pairs if pair in gold_tlinks_dict]
+
+            if not filtered_pairs:
+                continue
+
             # Create multiple batches from this document
             random.seed(42)  # For reproducible batches
-            shuffled_pairs = list(all_pairs)
+            shuffled_pairs = list(filtered_pairs)
             random.shuffle(shuffled_pairs)
             
             batches_created = 0
@@ -84,11 +269,10 @@ def create_batch_examples(documents: Dict, batch_size: int = 20, max_batches_per
                 valid_batch_pairs = []
                 
                 for pair in batch_pairs:
-                    if pair in gold_tlinks_dict:
-                        gold_relation = gold_tlinks_dict[pair]
-                        gold_tlink = TLink(pair[0], pair[1], gold_relation)
-                        batch_gold_tlinks.append(gold_tlink)
-                        valid_batch_pairs.append(pair)
+                    gold_relation = gold_tlinks_dict[pair]
+                    gold_tlink = TLink(pair[0], pair[1], gold_relation)
+                    batch_gold_tlinks.append(gold_tlink)
+                    valid_batch_pairs.append(pair)
                 
                 if not valid_batch_pairs:
                     continue

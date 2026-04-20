@@ -41,6 +41,17 @@ from tre.utils import (
     OpenRouterClient,
 )
 
+from tre.difficulty import (
+    DocumentDifficultyAnalyzer,
+    compute_document_difficulty_scores,
+    compute_document_difficulty_from_runs,
+    run_feature_correlation_analysis,
+    train_document_difficulty_model,
+    evaluate_document_difficulty_model,
+    DocumentFeatures,
+    extract_all_document_features,
+)
+
 __all__ = [
     # Version
     "__version__",
@@ -67,4 +78,14 @@ __all__ = [
     # Utils
     "load_dataset",
     "OpenRouterClient",
+    # Difficulty - Analysis
+    "DocumentDifficultyAnalyzer",
+    "compute_document_difficulty_scores",
+    "compute_document_difficulty_from_runs",
+    "run_feature_correlation_analysis",
+    "train_document_difficulty_model",
+    "evaluate_document_difficulty_model",
+    # Difficulty - Document features
+    "DocumentFeatures",
+    "extract_all_document_features",
 ]

@@ -2,6 +2,7 @@
 import dspy
 import json
 import os
+from pathlib import Path
 from typing import List, Literal, Tuple
 from tre.domain.entities import TLink, EventInstance
 from tre.domain.temporal_relations import Relations, RELATION_STRING_TO_ENUM, RELATION_STRING_TO_ENUM_START_POINT
@@ -13,6 +14,9 @@ import tiktoken
 import time
 from tre.utils.openrouter_client import OpenRouterClient
 from collections import defaultdict
+
+# Project root directory (3 levels up from src/tre/extraction/)
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent
 
 def configure_dspy_llm(model_label=None, stream=False, openrouter_client=False) -> bool:
     """
@@ -37,7 +41,8 @@ def configure_dspy_llm(model_label=None, stream=False, openrouter_client=False) 
     load_dotenv()
     try:
         if model_label:
-            with open("config/models_settings.json", "r") as f:
+            config_path = PROJECT_ROOT / "config" / "models_settings.json"
+            with open(config_path, "r") as f:
                 models_settings = json.load(f)
             models_setting = models_settings[model_label]
             model_name = models_setting["model_name"]
@@ -50,31 +55,30 @@ def configure_dspy_llm(model_label=None, stream=False, openrouter_client=False) 
         # Handle None/null base_url for models that don't need a custom base URL
         if base_url is None or base_url == "None":
             base_url = None
-        
 
         if openrouter_client:
-            lm = OpenRouterClient(model=model_name, 
+            lm = OpenRouterClient(model=model_name,
                                   temperature=temperature,
-                                  max_tokens=max_tokens, 
-                                  api_key=api_key, 
-                                  base_url=base_url, 
-                                  stream=stream, 
+                                  max_tokens=max_tokens,
+                                  api_key=api_key,
+                                  base_url=base_url,
+                                  stream=stream,
                                   extra_body=extra_body_config,
                                   provider=provider)
         else:
-            lm = dspy.LM(model=model_name, 
+            lm = dspy.LM(model=model_name,
                         temperature=temperature,
-                        max_tokens=max_tokens, 
-                        api_key=api_key, 
-                        base_url=base_url, 
-                        stream=stream, 
+                        max_tokens=max_tokens,
+                        api_key=api_key,
+                        base_url=base_url,
+                        stream=stream,
                         extra_body=extra_body_config)
         dspy.settings.configure(lm=lm, cache_turn_on=False, history_track_on=True)
         dspy.configure_cache(enable_disk_cache=False, enable_memory_cache=False)
         print(f"DSPy configured with model: {model_name}")
         return True
     except Exception as e:
-        print(f"Warning: Could not configure {model_name}. Error: {e}")
+        print(f"Warning: Could not configure {model_label}. Error: {e}")
         print("Ensure API_KEY environment variable is set.")
         return False
 
@@ -185,22 +189,25 @@ class BatchIsolationClassificationSignature(dspy.Signature):
     )
 
 class IterativeTLinkExtractor(dspy.Module):
-    def __init__(self, start_point: bool = False, confidence_mode: bool = False, confidence_calibrator = None, confidence_threshold: float = 0.0, batch_mode: Literal["connectivity", "proximity"] = "connectivity"):
+    def __init__(self, start_point: bool = False, conflict_resolution: Literal["accumulate", "confidence"] = "accumulate", confidence_calibrator = None, confidence_threshold: float = 0.0, batch_mode: Literal["connectivity", "proximity", "difficulty", "random"] = "connectivity", difficulty_scorer_factory=None, contradiction_solver: Literal["ilp", "ilp_confidence", "naive"] = "ilp"):
         super().__init__()
-        self.confidence_mode = confidence_mode
+        self.conflict_resolution = conflict_resolution
+        self.contradiction_solver = contradiction_solver
         signature = BatchStartPointClassificationSignature if start_point else BatchTLinkClassificationSignature
         self.classifier = dspy.ChainOfThought(signature)
         self.start_point = start_point
         self.confidence_calibrator = confidence_calibrator
         self.confidence_threshold = confidence_threshold
         self.batch_mode = batch_mode
+        self.difficulty_scorer_factory = difficulty_scorer_factory
 
-    def forward(self, 
-                marked_text: str, 
-                entities_pairs: List[tuple], 
-                guidelines: str = None, 
+    def forward(self,
+                marked_text: str,
+                entities_pairs: List[tuple],
+                guidelines: str = None,
                 batch_size: int = 100,
                 initial_tlinks: List[TLink] = set(),
+                document=None,
                 ):
         if guidelines is None:
             if self.start_point:
@@ -211,13 +218,21 @@ class IterativeTLinkExtractor(dspy.Module):
                     guidelines = f.read()
             
         print("Starting IterativeTLinkExtractor")
+        print("-" * 100)
+        print("Closure Run Config")
+        print(f"  conflict_resolution: {self.conflict_resolution}")
+        print(f"  contradiction_solver: {self.contradiction_solver}")
+        print(f"  batch_ordering: {self.batch_mode}")
+        print(f"  confidence_threshold: {self.confidence_threshold}")
+        print(f"  using_calibration: {self.confidence_calibrator is not None}")
+        print("-" * 100)
 
             
         all_entities = set()
         for pair in entities_pairs:
             all_entities.add(pair[0])
             all_entities.add(pair[1])
-        tlinks_closure = TlinkClosure(entities=all_entities, tlinks=initial_tlinks, start_point=self.start_point, confidence_mode=self.confidence_mode, confidence_threshold=self.confidence_threshold)
+        tlinks_closure = TlinkClosure(entities=all_entities, tlinks=initial_tlinks, start_point=self.start_point, conflict_resolution=self.conflict_resolution, confidence_threshold=self.confidence_threshold)
         
         # Set calibrator if available
         if self.confidence_calibrator:
@@ -225,7 +240,7 @@ class IterativeTLinkExtractor(dspy.Module):
             tlinks_closure.set_confidence_calibrator(self.confidence_calibrator)
             
         batch_number = 0
-        overall_contradiction_counter = 0
+        overall_solver_iterations = 0
         predictions_responses = dict()
         direct_predictions = dict()
         all_corrected_tlinks = dict()
@@ -233,8 +248,18 @@ class IterativeTLinkExtractor(dspy.Module):
         input_tokens = 0
         output_tokens = 0
 
+        # Set difficulty scorer if using difficulty batch mode
+        if self.batch_mode == "difficulty":
+            if self.difficulty_scorer_factory is None:
+                raise ValueError("difficulty_scorer_factory must be provided when batch_mode='difficulty'")
+            doc_name = document.name if document is not None else None
+            scorer = self.difficulty_scorer_factory(doc_name, document)
+            tlinks_closure.set_difficulty_scorer(scorer)
 
         running_start_time = time.time()
+        prev_unlabeled_count = len(tlinks_closure.unlabeled_pairs)
+        stale_iterations = 0
+        MAX_STALE_ITERATIONS = 5
         while len(tlinks_closure.unlabeled_pairs) > 0:
             batch_start_time = time.time()
             batch_number += 1
@@ -244,7 +269,15 @@ class IterativeTLinkExtractor(dspy.Module):
             print("="*100)
             batch_predicted_tlinks = []
 
+            print(f"Batch ordering method: {self.batch_mode}")
             batch_to_predict = tlinks_closure.get_next_batch(batch_size=batch_size, mode=self.batch_mode)
+            if len(batch_to_predict) == 0 and len(tlinks_closure.unlabeled_pairs) > 0:
+                print(f"Warning: get_next_batch returned empty batch in mode='{self.batch_mode}' with {len(tlinks_closure.unlabeled_pairs)} unlabeled pairs. Falling back to random mode.")
+                print("Batch ordering method: random (fallback)")
+                batch_to_predict = tlinks_closure.get_next_batch(batch_size=batch_size, mode="random")
+            if len(batch_to_predict) == 0:
+                print("Warning: No pairs available to predict; stopping iterative extraction to avoid infinite loop.")
+                break
             formatted_batch_str = self._format_batch_for_llm(batch_to_predict, mode="classifier")
 
 
@@ -282,6 +315,7 @@ class IterativeTLinkExtractor(dspy.Module):
                     relation = result_data.get('relationship_type')
                     explanation = result_data.get('explanation')
                     confidence_score = result_data.get('confidence_score')
+                    calibrated_confidence_score = None
                     if self.confidence_calibrator:
                         calibrated_confidence_score = tlinks_closure._calibrate_confidence(confidence_score)
                         if calibrated_confidence_score < self.confidence_threshold:
@@ -308,32 +342,52 @@ class IterativeTLinkExtractor(dspy.Module):
             tlinks_closure.update_tlinks(batch_predicted_tlinks, mode="add", skip_contradiction=True)
             tlinks_closure.reset_contradiction(mode="after")
 
-            contradiction_counter = 0
-            while tlinks_closure.contradiction:
-                contradiction_counter += 1
-                corrected_tlinks = []
-                possibly_wrong_tlinks = tlinks_closure.possible_contradiction_tlinks
-                if len(possibly_wrong_tlinks) == 0: 
-                    break
-                print(f"Contradiction counter: {contradiction_counter}") # debug
-                print("="*100)
-                corrected_tlinks = tlinks_closure.solve_contradictions_ilp()
-                tlinks_closure.reset_contradiction(mode="before")
-                tlinks_closure.update_tlinks(corrected_tlinks, mode="contradiction_correction", skip_contradiction=True)
-                tlinks_closure.reset_contradiction(mode="after", known_tlinks=corrected_tlinks)
-                for tlink in corrected_tlinks:
-                    all_corrected_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = tlink
-            overall_contradiction_counter += contradiction_counter
+            if self.contradiction_solver != "naive":
+                solver_iteration_counter = 0
+                while tlinks_closure.contradiction:
+                    solver_iteration_counter += 1
+                    corrected_tlinks = []
+                    possibly_wrong_tlinks = tlinks_closure.possible_contradiction_tlinks
+                    if len(possibly_wrong_tlinks) == 0:
+                        break
+                    print(f"Applying contradiction solver: {self.contradiction_solver}")
+                    print(f"Solver iteration: {solver_iteration_counter}") # debug
+                    print("="*100)
+                    corrected_tlinks = tlinks_closure.solve_contradictions(method=self.contradiction_solver)
+                    tlinks_closure.reset_contradiction(mode="before")
+                    tlinks_closure.update_tlinks(corrected_tlinks, mode="contradiction_correction", skip_contradiction=True)
+                    tlinks_closure.reset_contradiction(mode="after", known_tlinks=corrected_tlinks)
+                    for tlink in corrected_tlinks:
+                        all_corrected_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = tlink
+                overall_solver_iterations += solver_iteration_counter
+
             batch_end_time = time.time()
             batch_time = batch_end_time - batch_start_time
             print(f"finished batch {batch_number} in {batch_time} seconds")
 
-        # tlinks_closure.calibrate_all_tlinks()
-        
+            # Defensive stale-iteration detection: if unlabeled_pairs does not
+            # decrease for several consecutive iterations, the LLM is stuck on
+            # the same pair(s) (e.g. always returns UNKNOWN/VAGUE, or omits the
+            # pair from its JSON output). Break to avoid an infinite loop.
+            current_unlabeled_count = len(tlinks_closure.unlabeled_pairs)
+            if current_unlabeled_count >= prev_unlabeled_count:
+                stale_iterations += 1
+                if stale_iterations >= MAX_STALE_ITERATIONS:
+                    print(f"Warning: unlabeled_pairs did not decrease for {MAX_STALE_ITERATIONS} consecutive iterations ({current_unlabeled_count} pairs remain). Breaking to avoid infinite loop.")
+                    break
+            else:
+                stale_iterations = 0
+            prev_unlabeled_count = current_unlabeled_count
+
+        # Final contradiction count: run closure on the final matrix and count contradiction pairs
+        final_matrix, final_traces = tlinks_closure.calculate_closure(skip_contradiction=True, set_changes=False)
+        _, final_contradiction_pairs = tlinks_closure._update_contradictions(matrix=final_matrix, set_changes=False, traces=final_traces)
+        num_contradiction_pairs = len(final_contradiction_pairs)
+
         for tlink in tlinks_closure.all_tlinks.values():
             if (tlink.source.format_str(), tlink.target.format_str()) not in direct_predictions:
                 inferred_tlinks[(tlink.source.format_str(), tlink.target.format_str())] = tlink
-               
+
         running_end_time = time.time()
 
         run_data ={
@@ -341,7 +395,8 @@ class IterativeTLinkExtractor(dspy.Module):
             "inferred_tlinks": inferred_tlinks,
             "all_corrected_tlinks": all_corrected_tlinks,
             "predictions_responses": predictions_responses,
-            "contradiction_counter": overall_contradiction_counter,
+            "contradiction_counter": num_contradiction_pairs,
+            "solver_iterations": overall_solver_iterations,
             "number_of_iterations": batch_number,
             "running_time": running_end_time - running_start_time,
             "input_tokens": input_tokens,
@@ -427,14 +482,15 @@ class BatchTLinkPredictor(dspy.Module):
     temporal relations without any iterative processing or contradiction resolution.
     """
     
-    def __init__(self, start_point: bool = False, confidence_mode: bool = False, confidence_calibrator = None, apply_closure: bool = False):
+    def __init__(self, start_point: bool = False, conflict_resolution: Literal["accumulate", "confidence"] = "accumulate", confidence_calibrator = None, apply_closure: bool = False, contradiction_solver: Literal["ilp", "ilp_confidence", "naive"] = "ilp"):
         super().__init__()
         self.start_point = start_point
         signature = BatchStartPointClassificationSignature if start_point else BatchTLinkClassificationSignature
         self.classifier = dspy.ChainOfThought(signature)
-        self.confidence_mode = confidence_mode
+        self.conflict_resolution = conflict_resolution
         self.confidence_calibrator = confidence_calibrator
-        self.apply_closure = apply_closure    
+        self.apply_closure = apply_closure
+        self.contradiction_solver = contradiction_solver    
     
 
     def _format_batch_for_llm(self, batch: List[Tuple]) -> str:
@@ -460,30 +516,42 @@ class BatchTLinkPredictor(dspy.Module):
         unpredicted_pairs = []
         pairs_to_predict = entity_pairs
         predictions_responses = dict()
+        input_tokens = 0
+        output_tokens = 0
         if guidelines is None:
             with open("data/guidelines/tlinks_guidelines.txt", "r") as f:
                 guidelines = f.read()
 
         
+        stale_retries = 0
+        max_stale_retries = 3
         while len(pairs_to_predict) > 0:
+            count_before = len(pairs_to_predict)
 
             # Format entity pairs for the LLM
             formatted_pairs = self._format_batch_for_llm(pairs_to_predict)
-            
+
             try:
+                input_string = f"{marked_text}\n{formatted_pairs}\n{guidelines}"
+                input_tokens += count_tokens(input_string)
+
                 prediction = self.classifier(
                     marked_text=marked_text,
                     entities_pairs=formatted_pairs,
                     guidelines=guidelines
                 )
-                
+
                 if prediction is None or not hasattr(prediction, "temporal_relationships"):
                     print(f"Warning: No temporal_relationships in prediction: {prediction}")
+                    stale_retries += 1
+                    if stale_retries >= max_stale_retries:
+                        print(f"Giving up on {len(pairs_to_predict)} pairs after {max_stale_retries} stale retries")
+                        break
                     continue
-                
+
                 # Parse the JSON Lines output
                 parsed_results = self._parse_json_lines(prediction.temporal_relationships)
-                
+
                 # Convert to TLink objects
                 copy_pairs_to_predict = pairs_to_predict.copy()
                 for (ent1, ent2) in copy_pairs_to_predict:
@@ -497,28 +565,39 @@ class BatchTLinkPredictor(dspy.Module):
                         print(f"Warning: No relation found for {string_key}")
                         unpredicted_pairs.append((ent1, ent2))
                         continue
-                    
+
                     # Validate relation
                     relations_map = RELATION_STRING_TO_ENUM if not self.start_point else RELATION_STRING_TO_ENUM_START_POINT
                     if relation_str not in relations_map:
                         print(f"Warning: Invalid relation '{relation_str}' for {string_key}")
                         unpredicted_pairs.append((ent1, ent2))
                         continue
-                    
+
                     relation = relations_map[relation_str]
                     tlink = TLink(ent1, ent2, relation, explanation=explanation, confidence_score=confidence_score)
                     predicted_tlinks.append(tlink)
                     pairs_to_predict.remove((ent1, ent2))
                     predictions_responses[(ent1.format_str(), ent2.format_str())] = self._get_full_llm_response()
-                
-            
+
+                full_llm_response = self._get_full_llm_response()
+                output_tokens += count_tokens(full_llm_response)
+
+                # Check if progress was made
+                if len(pairs_to_predict) == count_before:
+                    stale_retries += 1
+                    if stale_retries >= max_stale_retries:
+                        print(f"Giving up on {len(pairs_to_predict)} pairs after {max_stale_retries} stale retries")
+                        break
+                else:
+                    stale_retries = 0
+
             except Exception as e:
                 print(f"Error in BatchTLinkPredictor.forward: {e}")
                 break
         if self.apply_closure:
             predicted_tlinks, corrected_tlinks = self._apply_closure(predicted_tlinks, entity_pairs)
 
-        return predicted_tlinks, {"unpredicted_pairs": unpredicted_pairs, "predictions_responses": predictions_responses}
+        return predicted_tlinks, {"unpredicted_pairs": unpredicted_pairs, "predictions_responses": predictions_responses, "input_tokens": input_tokens, "output_tokens": output_tokens}
 
     def _apply_closure(self, tlinks: List[TLink], entity_pairs: List[tuple]) -> List[TLink]:
         all_entities = set()
@@ -526,7 +605,7 @@ class BatchTLinkPredictor(dspy.Module):
             all_entities.add(pair[0])
             all_entities.add(pair[1])
 
-        tlinks_closure = TlinkClosure(entities=all_entities, tlinks=tlinks, start_point=self.start_point, confidence_mode=self.confidence_mode)
+        tlinks_closure = TlinkClosure(entities=all_entities, tlinks=tlinks, start_point=self.start_point, conflict_resolution=self.conflict_resolution)
         if self.confidence_calibrator:
             tlinks_closure.set_confidence_calibrator(self.confidence_calibrator)
         tlinks_closure.reset_contradiction(mode="before")
@@ -537,7 +616,7 @@ class BatchTLinkPredictor(dspy.Module):
             possibly_wrong_tlinks = tlinks_closure.possible_contradiction_tlinks
             if len(possibly_wrong_tlinks) == 0: 
                 return tlinks
-            corrected_tlinks = tlinks_closure.solve_contradictions_ilp()
+            corrected_tlinks = tlinks_closure.solve_contradictions(method=self.contradiction_solver)
             tlinks_closure.reset_contradiction(mode="before")
             tlinks_closure.update_tlinks(corrected_tlinks, mode="contradiction_correction", skip_contradiction=True)
             tlinks_closure.reset_contradiction(mode="after", known_tlinks=corrected_tlinks)

@@ -1,5 +1,5 @@
 from tre.domain.entities import Entity, TLink, EventInstance
-from typing import Iterable, Literal
+from typing import Dict, Iterable, Literal, Optional, Tuple
 from tre.domain.temporal_relations import Relations, is_sub_relation, get_separate_relations
 import numpy as np
 from tre.domain import temporal_relations
@@ -7,6 +7,7 @@ import time
 from collections import defaultdict, deque
 from copy import deepcopy
 import pickle
+import random
 import time
 import networkx as nx
 from tre.calibration.isotonic import _to_probability
@@ -97,7 +98,7 @@ class Trace:
         return self.change_nature == other.change_nature and self.relation == other.relation and self.chain == other.chain and self.relations_union == other.relations_union
 
 class TlinkClosure:
-    def __init__(self, entities: Iterable[Entity]=set(), tlinks: Iterable[TLink]=set(), start_point: bool = False, confidence_calibrator = None, confidence_mode: bool = False, confidence_threshold: float = 0.0):
+    def __init__(self, entities: Iterable[Entity]=set(), tlinks: Iterable[TLink]=set(), start_point: bool = False, confidence_calibrator = None, conflict_resolution: Literal["accumulate", "confidence"] = "accumulate", confidence_threshold: float = 0.0):
         if not entities and not tlinks:
             raise ValueError("Either entities or tlinks must be provided")
         if entities:
@@ -112,7 +113,7 @@ class TlinkClosure:
         # Confidence propagation
         self.confidence_calibrator = confidence_calibrator 
         self.tlinks_confidences = defaultdict(float) # key: (i, j), value: float
-        self.confidence_mode = confidence_mode
+        self.conflict_resolution = conflict_resolution
         self.confidence_threshold = confidence_threshold
         self.unknown_relation = Relations.UNKNOWN_START_POINT if start_point else Relations.UNKNOWN
         
@@ -125,6 +126,7 @@ class TlinkClosure:
         self.tlinks_matrices = self._set_initialize_matrix()
         self.traces = self._set_initialize_traces()
         self.contradiction = False
+        self.difficulty_scores = None
         self.lookup_table = self._create_lookup_table() if not start_point else self._create_start_point_lookup_table()
         self.possible_contradiction_tlinks = defaultdict(dict)
         self.cash_added_tlinks = defaultdict(list)
@@ -137,6 +139,13 @@ class TlinkClosure:
 
     def set_confidence_calibrator(self, calibrator):
         self.confidence_calibrator = calibrator
+
+    def set_difficulty_scorer(self, scorer):
+        """Set a DifficultyStrategy and compute scores for this closure."""
+        self.difficulty_scores = scorer.compute_scores(self)
+        # Reset cached sorted pairs so they're rebuilt with new scores
+        if hasattr(self, '_difficulty_sorted_pairs'):
+            self._difficulty_sorted_pairs = None
 
     def _update_confidence(self, i: int, j: int, new_confidence: float):
         if new_confidence is None:
@@ -213,7 +222,7 @@ class TlinkClosure:
                         relation, fallback_depth = self._find_last_relation(i, j, return_depth=True)
                         if fallback_depth == 0:
                             print(f"Warning: No fallback depth found for {self.idx_to_entity[i].format_str()} and {self.idx_to_entity[j].format_str()}")
-                            continue
+                            # continue
                         new_matrix[i, j] = relation
                         trace = Trace(change_nature="fallback", relation=Relations(relation), related_pairs_depth={(i, j): fallback_depth})
                         temp_traces[(i, j)].append(trace)
@@ -275,25 +284,30 @@ class TlinkClosure:
             current_relation = Relations(new_matrix[source_idx, target_idx])
             current_inverse_relation = Relations(new_matrix[target_idx, source_idx])
             trace_depth = len(updated_traces[(source_idx, target_idx)])
-            
+
+            # Use calibrated confidence if available, otherwise fall back to raw score
+            effective_confidence = tlink.calibrated_confidence_score if tlink.calibrated_confidence_score is not None else tlink.confidence_score
 
             if mode == "add":
-                if self.confidence_mode:
-                    new_relation, _ = self.confidence_merge_relations(source_idx, target_idx, current_relation, self.get_confidence(source_idx, target_idx), tlink.relation, tlink.calibrated_confidence_score)
-                    new_inverse_relation, _ = self.confidence_merge_relations(target_idx, source_idx, current_inverse_relation, self.get_confidence(target_idx, source_idx), temporal_relations.get_inverse_relation(tlink.relation), tlink.calibrated_confidence_score)
+                if self.conflict_resolution == "confidence":
+                    new_relation, _ = self.confidence_merge_relations(source_idx, target_idx, current_relation, self.get_confidence(source_idx, target_idx), tlink.relation, effective_confidence)
+                    new_inverse_relation, _ = self.confidence_merge_relations(target_idx, source_idx, current_inverse_relation, self.get_confidence(target_idx, source_idx), temporal_relations.get_inverse_relation(tlink.relation), effective_confidence)
                 else:
                     new_relation = current_relation & tlink.relation
                     new_inverse_relation = current_inverse_relation & temporal_relations.get_inverse_relation(tlink.relation)
+                    if effective_confidence is not None:
+                        self._update_confidence(source_idx, target_idx, effective_confidence)
+                        self._update_confidence(target_idx, source_idx, effective_confidence)
                 relations_union = Relations_union(current_relation=current_relation, new_relation=tlink.relation, result_relation=new_relation)
-                trace = Trace(change_nature="added", relation=new_relation, relations_union=relations_union)
-                inverse_trace = Trace(change_nature="inverse", relation=new_inverse_relation, related_pairs_depth={(source_idx, target_idx): trace_depth})# if new_inverse_relation != Relations.CONTRADICTION.value else Relations.UNKNOWN)
+                trace = Trace(change_nature="added", relation=new_relation, confidence=effective_confidence, explanation=tlink.explanation, relations_union=relations_union)
+                inverse_trace = Trace(change_nature="inverse", relation=new_inverse_relation, confidence=effective_confidence, explanation=tlink.explanation, related_pairs_depth={(source_idx, target_idx): trace_depth})# if new_inverse_relation != Relations.CONTRADICTION.value else Relations.UNKNOWN)
                 self.added_tlinks[(source_idx, target_idx)] = tlink
 
             elif mode == "contradiction_correction":
                 new_relation = tlink.relation
                 new_inverse_relation = temporal_relations.get_inverse_relation(tlink.relation)
-                trace = Trace(change_nature="set", relation=new_relation)
-                inverse_trace = Trace(change_nature="inverse", relation=new_inverse_relation, related_pairs_depth={(source_idx, target_idx): trace_depth})# if new_inverse_relation != Relations.CONTRADICTION.value else Relations.UNKNOWN)
+                trace = Trace(change_nature="set", relation=new_relation, confidence=tlink.calibrated_confidence_score, explanation=tlink.explanation)
+                inverse_trace = Trace(change_nature="inverse", relation=new_inverse_relation, confidence=tlink.calibrated_confidence_score, explanation=tlink.explanation, related_pairs_depth={(source_idx, target_idx): trace_depth})# if new_inverse_relation != Relations.CONTRADICTION.value else Relations.UNKNOWN)
                 self.added_tlinks[(source_idx, target_idx)] = tlink
                 confidence = tlink.calibrated_confidence_score if tlink.calibrated_confidence_score is not None else 0.5
                 self._update_confidence(source_idx, target_idx, confidence)
@@ -312,7 +326,7 @@ class TlinkClosure:
             
         self._add_matrix(new_matrix)
 
-        closed_matrix, updated_traces = self.calculate_closure(matrix=new_matrix, skip_contradiction=True, set_changes=False)
+        closed_matrix, updated_traces = self.calculate_closure(matrix=new_matrix, skip_contradiction=True, set_changes=False, traces=updated_traces)
         self._add_matrix(closed_matrix)
         self._update_contradictions(matrix=closed_matrix, traces=updated_traces)
         self._update_all_tlinks(matrix=closed_matrix)
@@ -358,7 +372,7 @@ class TlinkClosure:
                             # new_relations = M_relations[i, j] & allowed_relations
                             candidate_confidence = min(confidence_i_k, confidence_k_j)
                             current_confidence = self.get_confidence(i, j)
-                            if self.confidence_mode:
+                            if self.conflict_resolution == "confidence":
                                 # TODO: deal with contradictions
                                 new_relations, _ = self.confidence_merge_relations(i, j, current_relation, current_confidence, allowed_relations, candidate_confidence, deal_contradiction=True)
                             else:
@@ -539,8 +553,12 @@ class TlinkClosure:
             The start character offset (first element of offsets tuple)
         """
         if isinstance(entity, EventInstance):
-            return entity.event.offsets[0]
-        return entity.offsets[0]
+            offsets = entity.event.offsets
+        else:
+            offsets = entity.offsets
+        if offsets is None:
+            return -1
+        return offsets[0]
 
     def _normalize_pair_order(self, i: int, j: int) -> tuple[int, int]:
         """
@@ -599,19 +617,25 @@ class TlinkClosure:
         return relations_to_return, allowed_relations_counter
 
 
-    def get_next_batch(self, matrix: np.ndarray=None, batch_size: int=50, mode: Literal["connectivity", "proximity"] = "connectivity"):
+    def get_next_batch(self, matrix: np.ndarray=None, batch_size: int=50, mode: Literal["connectivity", "proximity", "difficulty", "random"] = "connectivity", seed: int = 42):
         """
         Select the next batch of entity pairs to predict relations for.
 
-        Supports two selection modes:
+        Supports four selection modes:
         - "connectivity": Prioritizes pairs where entities have high graph connectivity
           (sum of node degrees). This maximizes the information gain for transitive
           closure by selecting well-connected nodes first.
         - "proximity": Prioritizes pairs where entities are closest in the text
           (smallest character offset distance). This follows the intuition that
           temporally related events often appear close together in narrative text.
+        - "difficulty": Prioritizes pairs by ascending predicted difficulty (easiest first).
+          On first call, sorts all unlabeled pairs by difficulty score and caches the order.
+          Subsequent calls walk the cached list to select the next batch of still-unlabeled pairs.
+          Requires difficulty_scores to be provided.
+        - "random": Randomly samples pairs from the unlabeled pool. Uses a seeded RNG
+          for reproducibility without affecting global random state.
 
-        In both modes, pairs are normalized to text order: the entity appearing
+        In all modes, pairs are normalized to text order: the entity appearing
         earlier in the document is always the source, and the later entity is
         the target. Both (i, j) and (j, i) are removed from unlabeled pairs when
         a pair is selected.
@@ -619,11 +643,15 @@ class TlinkClosure:
         Args:
             matrix: Optional relation matrix to use. Defaults to the current matrix.
             batch_size: Maximum number of pairs to return.
-            mode: Selection strategy - "connectivity" (default) or "proximity".
+            mode: Selection strategy - "connectivity" (default), "proximity", "difficulty", or "random".
+            seed: Random seed for reproducibility. Used only by "random" mode.
 
         Returns:
             List of (source_entity, target_entity) tuples in text order.
         """
+        if mode == "difficulty" and self.difficulty_scores is None:
+            raise ValueError("difficulty_scores must be set via set_difficulty_scorer() before using mode='difficulty'")
+
         unlabeled_pairs = set(self.unlabeled_pairs.copy())
         batch = []
 
@@ -668,7 +696,7 @@ class TlinkClosure:
                 G_simulated.add_edge(i, j)
                 G_simulated.add_edge(j, i)
 
-        else:  # mode == "proximity"
+        elif mode == "proximity":
             while len(batch) < batch_size and len(unlabeled_pairs) > 0:
                 best_pair = None
                 best_score = float('-inf')
@@ -696,6 +724,60 @@ class TlinkClosure:
                 normalized_pair = self._normalize_pair_order(best_pair[0], best_pair[1])
                 batch.append(normalized_pair)
 
+        elif mode == "difficulty":
+            # On first call, sort all pairs by difficulty ascending and cache
+            if not hasattr(self, '_difficulty_sorted_pairs') or self._difficulty_sorted_pairs is None:
+                # Sort difficulty_scores dict by value ascending (easiest first), keep only unlabeled pairs
+                self._difficulty_sorted_pairs = [
+                    pair for pair in sorted(self.difficulty_scores, key=self.difficulty_scores.get)
+                    if (pair in unlabeled_pairs or (pair[1], pair[0]) in unlabeled_pairs)
+                ]
+
+            seen = set()
+            for pair in self._difficulty_sorted_pairs:
+                if len(batch) >= batch_size:
+                    break
+                i, j = pair
+                # Skip if already seen symmetric counterpart
+                if (j, i) in seen:
+                    continue
+                # Check if this pair is still unlabeled
+                if (i, j) not in unlabeled_pairs and (j, i) not in unlabeled_pairs:
+                    continue
+                seen.add((i, j))
+                unlabeled_pairs.discard((i, j))
+                unlabeled_pairs.discard((j, i))
+                normalized_pair = self._normalize_pair_order(i, j)
+                batch.append(normalized_pair)
+
+            # Fallback: if cached difficulty list misses some still-unlabeled pairs,
+            # pick remaining pairs directly so callers always make progress.
+            while len(batch) < batch_size and len(unlabeled_pairs) > 0:
+                i, j = unlabeled_pairs.pop()
+                unlabeled_pairs.discard((j, i))
+                normalized_pair = self._normalize_pair_order(i, j)
+                batch.append(normalized_pair)
+
+        elif mode == "random":
+            rng = random.Random(seed)
+            pairs_list = list(unlabeled_pairs)
+            sample_size = min(batch_size, len(pairs_list))
+            sampled = rng.sample(pairs_list, sample_size)
+
+            seen = set()
+            for pair in sampled:
+                i, j = pair
+                if (j, i) in seen:
+                    continue
+                seen.add((i, j))
+                unlabeled_pairs.discard((i, j))
+                unlabeled_pairs.discard((j, i))
+                normalized_pair = self._normalize_pair_order(i, j)
+                batch.append(normalized_pair)
+
+        else:
+            raise ValueError(f"Unknown batch mode: {mode}")
+
         entities_batch = [(self.idx_to_entity[i], self.idx_to_entity[j]) for i, j in batch]
         return entities_batch
 
@@ -718,7 +800,28 @@ class TlinkClosure:
             )
     
 
-    def solve_contradictions_ilp(self, solver='HiGHS', time_limit=300, verbose=False):
+    def solve_contradictions(self, method: str = "ilp", **kwargs) -> list:
+        """
+        Dispatch contradiction resolution to the appropriate strategy.
+
+        Args:
+            method: Resolution strategy — "ilp", "ilp_confidence", "confidence", or "naive".
+            **kwargs: Forwarded to the underlying solver method.
+
+        Returns:
+            List[TLink]: Corrected relations, or empty list on failure.
+        """
+        if method == "ilp":
+            return self.solve_contradictions_ilp(**kwargs)
+        elif method == "ilp_confidence":
+            return self.solve_contradictions_ilp(use_confidence=True, **kwargs)
+        elif method == "naive":
+            return []
+        else:
+            raise ValueError(f"Unknown solve_contradictions method: '{method}'. "
+                             f"Note: 'confidence' mode is set via conflict_resolution='confidence' at TlinkClosure init.")
+
+    def solve_contradictions_ilp(self, solver='HiGHS', time_limit=300, verbose=False, use_confidence=False):
         """
         Solve contradictions using Integer Linear Programming optimization.
         
@@ -748,12 +851,20 @@ class TlinkClosure:
         }
 
         self._ensure_ilp_solver()
-        
+
+        # Build confidence weights when requested
+        confidence_weights = {}
+        if use_confidence:
+            confidence_weights = {
+                pair: self.tlinks_confidences.get(pair, 0.5)
+                for pair in possible_contradiction_tlinks_dict
+            }
+
         # Step 3: Set up the optimization problem with current state
         try:
             # current_matrix = self.tlinks_matrices[-1].copy()
             added_tlinks_matrix = self._get_added_tlinks_matrix()
-            self.ilp_solver.set_problem(added_tlinks_matrix, possible_contradiction_tlinks_dict) # was pairs_distributions
+            self.ilp_solver.set_problem(added_tlinks_matrix, possible_contradiction_tlinks_dict, confidence_weights=confidence_weights)
             
             # Step 4: Solve the ILP problem
             success = self.ilp_solver.solve(solver_name=solver, time_limit=time_limit, verbose=verbose)
@@ -1005,9 +1116,12 @@ class TlinkClosure:
         for i in range(current_matrix.shape[0]):
             for j in range(current_matrix.shape[1]):
                 current_relation = Relations(current_matrix[i, j])
-                if (i, j) in self.added_tlinks or ((current_relation != Relations.CONTRADICTION) and (current_relation.is_single_relation())):
-                # if ((current_relation != Relations.CONTRADICTION) and (current_relation.is_single_relation())):
-                    if self.get_confidence(i,j) < self.confidence_threshold:
+                # A pair counts as labeled if it has a direct prediction in either
+                # direction (added_tlinks only stores the asked direction, but the
+                # reverse direction was implicitly answered too) OR an inferred
+                # single relation in the matrix via closure.
+                if (i, j) in self.added_tlinks or (j, i) in self.added_tlinks or ((current_relation != Relations.CONTRADICTION) and (current_relation.is_single_relation())):
+                    if ((i, j) in self.added_tlinks or (j, i) in self.added_tlinks) and self.get_confidence(i, j) < self.confidence_threshold:
                         print(f"Confidence score for ({self.idx_to_entity[i]} - ({i}), {self.idx_to_entity[j]} - ({j})) is {self.get_confidence(i,j)}")
                     self.all_tlinks[(i, j)] = TLink(self.idx_to_entity[i], self.idx_to_entity[j], current_relation, calibrated_confidence_score=self.get_confidence(i,j))
                     if (i, j) in self.unlabeled_pairs:

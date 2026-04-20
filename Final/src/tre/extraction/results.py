@@ -39,15 +39,50 @@ def calculate_metrics_with_sklearn(y_gold: List[str], y_pred: List[str], labels:
             "per_relation": {}
         }
 
-    # Accuracy
-    acc = accuracy_score(y_gold, y_pred)
+    # Guard: if none of the requested labels appear in y_gold, metrics are undefined
+    # (e.g. computing "exclude-UNKNOWN" metrics when all gold labels are UNKNOWN)
+    if labels and not any(l in y_gold for l in labels):
+        return {
+            "accuracy": 0.0,
+            "f1_micro": 0.0,
+            "f1_macro": 0.0,
+            "precision_micro": 0.0,
+            "precision_macro": 0.0,
+            "recall_micro": 0.0,
+            "recall_macro": 0.0,
+            "per_relation": {}
+        }
+
+    # Accuracy — restrict to samples whose gold label is in `labels`.
+    # This makes "excluded" variants (e.g. UNKNOWN removed from labels) drop
+    # gold=UNKNOWN pairs from the denominator rather than silently counting them.
+    if labels:
+        filtered = [(g, p) for g, p in zip(y_gold, y_pred) if g in labels]
+        if filtered:
+            y_gold_acc, y_pred_acc = zip(*filtered)
+            acc = accuracy_score(list(y_gold_acc), list(y_pred_acc))
+        else:
+            acc = 0.0
+    else:
+        acc = accuracy_score(y_gold, y_pred)
     
-    # Macro Average
-    p_macro, r_macro, f1_macro, _ = precision_recall_fscore_support(y_gold, y_pred, labels=labels, average='macro', zero_division=0)
-    # Micro Average
-    p_micro, r_micro, f1_micro, _ = precision_recall_fscore_support(y_gold, y_pred, labels=labels, average='micro', zero_division=0)
-    # Per-class metrics
+    # Per-class metrics — also used to derive support-aware macro averages below
     p_class, r_class, f1_class, support_class = precision_recall_fscore_support(y_gold, y_pred, labels=labels, average=None, zero_division=0)
+
+    # Macro averaged only over classes that have at least one gold sample.
+    # Classes absent from gold (e.g. SIMULTANEOUS in a small MATRES doc, or
+    # UNKNOWN_START_POINT when only_known_pairs=True) would otherwise contribute
+    # 0 and drag the macro down artificially.
+    nonzero = support_class > 0
+    if nonzero.any():
+        p_macro = float(p_class[nonzero].mean())
+        r_macro = float(r_class[nonzero].mean())
+        f1_macro = float(f1_class[nonzero].mean())
+    else:
+        p_macro = r_macro = f1_macro = 0.0
+
+    # Micro Average (naturally ignores empty classes)
+    p_micro, r_micro, f1_micro, _ = precision_recall_fscore_support(y_gold, y_pred, labels=labels, average='micro', zero_division=0)
     
     # Confusion Matrix for per-class accuracy
     cm = sklearn_confusion_matrix(y_gold, y_pred, labels=labels)
@@ -163,8 +198,8 @@ def compute_confusion_matrix(predicted_tlinks: List[TLink], gold_tlinks: List[TL
     confusion_matrix = {g_rel: {p_rel: 0 for p_rel in all_relations} for g_rel in all_relations}
     for pair in all_pairs:
         if pair not in gold_pairs:
-            if pair[0] != pair[1]:
-                print(f"Pair {pair} not in gold pairs")
+            # if pair[0] != pair[1]:
+            #     print(f"Pair {pair} not in gold pairs")
             continue
         if pair not in predicted_pairs:
             if pair[0] != pair[1] and not subset:
@@ -197,6 +232,7 @@ def compute_metrics_from_matrix(confusion_matrix: Dict[Tuple[str, str], int], st
     precision_macro_total = 0.0
     recall_macro_total = 0.0
     f1_macro_total = 0.0
+    nonzero_support_classes = 0
 
     total_tp = 0
     total_fp = 0
@@ -209,31 +245,42 @@ def compute_metrics_from_matrix(confusion_matrix: Dict[Tuple[str, str], int], st
         fp = sum(confusion_matrix.get(r, {}).get(relation, 0) for r in all_relations if r != relation)
         fn = sum(confusion_matrix.get(relation, {}).get(r, 0) for r in all_relations if r != relation)
 
-        
+
         p = _safe_divide(tp, tp + fp)
         r = _safe_divide(tp, tp + fn)
         f1 = _safe_divide(2 * p * r, p + r)
-        
+
         # Accuracy per relation = (TP + TN) / Total
-        # Total samples for this matrix
-        total_samples_matrix = sum(sum(row.values()) for row in confusion_matrix.values())
+        # When `relations` is an explicit filter (e.g. excluded-UNKNOWN mode),
+        # restrict the denominator to pairs whose gold label is in `relations`.
+        if relations is not None:
+            total_samples_matrix = sum(
+                sum(confusion_matrix.get(r, {}).values()) for r in all_relations
+            )
+        else:
+            total_samples_matrix = sum(sum(row.values()) for row in confusion_matrix.values())
         tn = total_samples_matrix - (tp + fp + fn)
         acc = _safe_divide(tp + tn, total_samples_matrix)
 
+        support = sum(confusion_matrix.get(relation, {}).values())
         per_relation_metrics[relation] = {
             'precision': p,
             'recall': r,
             'f1': f1,
             'accuracy': acc,
-            'support': sum(confusion_matrix.get(relation, {}).values())
+            'support': support
         }
-        precision_macro_total += p
-        recall_macro_total += r
-        f1_macro_total += f1
+        # Macro sums only include classes with at least one gold sample so that
+        # classes absent from the gold set don't drag the average toward 0.
+        if support > 0:
+            precision_macro_total += p
+            recall_macro_total += r
+            f1_macro_total += f1
+            nonzero_support_classes += 1
         total_tp += tp
         total_fp += fp
         total_fn += fn
-    
+
     total_samples = 0
     for relation in all_relations:
         total_samples += sum(confusion_matrix.get(relation, {}).values())
@@ -242,9 +289,9 @@ def compute_metrics_from_matrix(confusion_matrix: Dict[Tuple[str, str], int], st
     f1_micro = _safe_divide(2 * precision_micro * recall_micro, precision_micro + recall_micro)
     results = {
         'per_relation': per_relation_metrics,
-        'precision_macro': _safe_divide(precision_macro_total, len(all_relations)),
-        'recall_macro': _safe_divide(recall_macro_total, len(all_relations)),
-        'f1_macro': _safe_divide(f1_macro_total, len(all_relations)),
+        'precision_macro': _safe_divide(precision_macro_total, nonzero_support_classes),
+        'recall_macro': _safe_divide(recall_macro_total, nonzero_support_classes),
+        'f1_macro': _safe_divide(f1_macro_total, nonzero_support_classes),
         'precision_micro': precision_micro,
         'recall_micro': recall_micro,
         'f1_micro': f1_micro,
@@ -279,7 +326,7 @@ def _format_per_relation_metrics(per_relation_metrics: Dict) -> Dict:
         }
     return per_relation
 class DocumentResult:
-    def __init__(self, doc: Document, model: str, batch_size: int, optimized_path: str = None, save_dir_path: str = None, start_point: bool = False, metrics_mode: Literal["sklearn", "matrix"] = "sklearn"):
+    def __init__(self, doc: Document, model: str, batch_size: int, optimized_path: str = None, save_dir_path: str = None, start_point: bool = False, metrics_mode: Literal["sklearn", "matrix"] = "sklearn", only_known_pairs: bool = False):
         self.id: str = f"{model}_bs{batch_size}_{'opt' if optimized_path else 'unopt'}_{doc.name}"
         self.model: str = model
         self.batch_size: int = batch_size
@@ -290,7 +337,10 @@ class DocumentResult:
         self.marked_text: str = doc.marked_text
         self.all_entities: List[Entity] = doc.tlink_closure.entities
         self.all_pairs: List[Tuple[Entity, Entity]] = [(e1, e2) for e1 in self.all_entities for e2 in self.all_entities if e1 != e2]
-        self.gold_tlinks: List[TLink] = doc.tlink_closure.get_tlinks(relation_mode="all")
+        self.only_known_pairs: bool = only_known_pairs
+        self.gold_tlinks: List[TLink] = self._filter_gold_tlinks(
+            doc.tlink_closure.get_tlinks(relation_mode="all"), start_point, only_known_pairs
+        )
         self.predicted_tlinks: List[TLink] = list()
         self.running_time: float = 0.0
         
@@ -310,6 +360,7 @@ class DocumentResult:
 
         self.num_iterations: int = 0
         self.num_contradictions: int = 0
+        self.solver_iterations: int = 0
         self.direct_predictions: List[TLink] = list()
         self.inferred_tlinks: List[TLink] = list()
         self.corrected_tlinks: List[TLink] = list()
@@ -326,6 +377,10 @@ class DocumentResult:
         self.unique_responses: List[str] = []
         self.pair_response_map: Dict[Tuple[str, str], int] = dict()
 
+        # Token usage tracking
+        self.input_tokens: int = 0
+        self.output_tokens: int = 0
+
         #for the app view:
         self.view_data = dict()
 
@@ -337,6 +392,11 @@ class DocumentResult:
         self.num_iterations = num_iterations
     def set_num_contradictions(self, num_contradictions: int):
         self.num_contradictions = num_contradictions
+    def set_solver_iterations(self, solver_iterations: int):
+        self.solver_iterations = solver_iterations
+    def set_token_usage(self, input_tokens: int, output_tokens: int):
+        self.input_tokens = input_tokens
+        self.output_tokens = output_tokens
     def set_predictions_responses(self, predictions_responses: Dict[Tuple[str, str], str]):
         """
         Store responses efficiently by deduplicating them.
@@ -451,6 +511,28 @@ class DocumentResult:
     #         return False
 
     
+    @staticmethod
+    def _filter_gold_tlinks(gold_tlinks: List[TLink], start_point: bool, only_known_pairs: bool) -> List[TLink]:
+        """Drop gold TLinks whose relation is UNKNOWN (or ambiguous multi-relation)
+        when only_known_pairs is True. This is the single source of truth: every
+        metric and confusion matrix downstream derives from self.gold_tlinks."""
+        if not only_known_pairs:
+            return list(gold_tlinks)
+        unknown_rel = Relations.UNKNOWN_START_POINT if start_point else Relations.UNKNOWN
+        return [
+            tl for tl in gold_tlinks
+            if tl.relation.is_single_relation() and tl.relation != unknown_rel
+        ]
+
+    def set_only_known_pairs(self, only_known_pairs: bool, original_gold_tlinks: Optional[List[TLink]] = None):
+        """Toggle only_known_pairs after construction (used when re-processing
+        cached pickles). Caller must provide the unfiltered gold_tlinks if the
+        filter is being turned on from False, since self.gold_tlinks may already
+        be filtered or missing UNKNOWN entries."""
+        self.only_known_pairs = only_known_pairs
+        source = original_gold_tlinks if original_gold_tlinks is not None else self.gold_tlinks
+        self.gold_tlinks = self._filter_gold_tlinks(source, self.start_point, only_known_pairs)
+
     def _compute_confusion_matrix(self):
         self.confusion_matrix = compute_confusion_matrix(self.predicted_tlinks, self.gold_tlinks, start_point=self.start_point)
         self.top_k_confusion_matrix = compute_confusion_matrix(self.predicted_tlinks, self.gold_tlinks, top_k=2, start_point=self.start_point)
@@ -680,6 +762,7 @@ class DocumentResult:
         # Run Data
         run_data = {
             "contradiction_counter": self.num_contradictions,
+            "solver_iterations": self.solver_iterations,
             "number_of_iterations": self.num_iterations,
             "unique_responses": self.unique_responses,
         }
@@ -732,6 +815,7 @@ class DocumentResult:
             "name": self.doc_name,
             "text_content": self.text_content,
             "marked_text": self.marked_text,
+            "onlyKnownPairs": bool(getattr(self, "only_known_pairs", False)),
             "metrics": metrics_output,
             "confusionMatrix": matrix_2d,
             "relationLabels": relation_names,
@@ -743,7 +827,9 @@ class DocumentResult:
                 "optimizedPath": self.optimized_path,
                 "runningTime": self.running_time,
                 "numEvents": self.num_events,
-                "numTimexes": self.num_timexes
+                "numTimexes": self.num_timexes,
+                "inputTokens": self.input_tokens,
+                "outputTokens": self.output_tokens
             },
             "view_data": view_data_formatted,
         }
@@ -761,7 +847,7 @@ class DocumentResult:
         return json_data
 
 class ExperimentResults:
-    def __init__(self, model: str, batch_size: int, optimized_path: str, save_dir_path: str, docs: List[Document], start_point: bool = False, metrics_mode: Literal["sklearn", "matrix"] = "sklearn", name_tag: str = None):
+    def __init__(self, model: str, batch_size: int, optimized_path: str, save_dir_path: str, docs: List[Document], start_point: bool = False, metrics_mode: Literal["sklearn", "matrix"] = "sklearn", name_tag: str = None, only_known_pairs: bool = False):
         docs_hash: str = hashlib.sha256(str(docs).encode()).hexdigest()
         self.id: str = f"{model}_bs{batch_size}_{'opt' if optimized_path else 'unopt'}_{docs_hash}"
         if name_tag:
@@ -771,6 +857,7 @@ class ExperimentResults:
         self.optimized_path: str = optimized_path
         self.save_dir_path: str = save_dir_path
         self.docs: List[Document] = docs
+        self.only_known_pairs: bool = only_known_pairs
         self.running_time: float = 0.0
         self.doc_results: Dict[str, DocumentResult] = dict()
         self.confusion_matrix: Dict[str, Dict[str, int]] = dict()
@@ -1249,6 +1336,7 @@ class ExperimentResults:
             "batchSize": self.batch_size,
             "isOptimized": bool(self.optimized_path),
             "nameTag": self.name_tag,
+            "onlyKnownPairs": bool(getattr(self, "only_known_pairs", False)),
             "globalMetrics": {
                 "variants": _format_metrics_variants(self.metrics_variants), # Added variants
                 "views": views_formatted,  # Pre-calculated metrics per data source
@@ -1262,6 +1350,8 @@ class ExperimentResults:
                 "totalDocs": len(self.doc_results),
                 "totalTime": self.running_time,
                 "totalLLMCalls": total_llm_calls,
+                "totalTokensIn": sum(getattr(dr, 'input_tokens', 0) or 0 for dr in self.doc_results.values()),
+                "totalTokensOut": sum(getattr(dr, 'output_tokens', 0) or 0 for dr in self.doc_results.values()),
                 "confusionMatrix": matrix_2d,
                 "relationLabels": relation_names,
                 "perClassMetrics": per_class,
