@@ -1,0 +1,962 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ910225-0066
+910225-0066.
+Breakthrough:
+U.S. Hails Invasion
+Of Kuwait and Iraq
+As `Dramatic Success'
+---
+Troops Meet Little Resistance
+But Allied Forces Face
+Political, Military Risks
+---
+Long Columns of Iraqi POWs
+----
+By Gerald F. Seib
+Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t432" type="DATE" value="1991-02-25" temporalFunction="false" functionInDocument="CREATION_TIME">02/25/91</TIMEX3>
+WALL STREET JOURNAL (J), PAGE A1
+MDEST EUROP FREST
+EXECUTIVE (EXE)
+DEFENSE DEPARTMENT (DEF)
+STATE DEPARTMENT (STD)
+WASHINGTON -- <TEXT>With the ground <EVENT eid="e433" class="OCCURRENCE" offsets="16 22">battle</EVENT> to <EVENT eid="e435" class="OCCURRENCE" offsets="26 34">liberate</EVENT> Kuwait
+<EVENT eid="e436" class="ASPECTUAL" offsets="42 52">proceeding</EVENT> with surprising speed and success, Bush
+administration officials are optimistic the Persian Gulf <EVENT eid="e438" class="OCCURRENCE" offsets="150 153">war</EVENT>
+can <EVENT eid="e439" class="ASPECTUAL" offsets="158 163">begin</EVENT> <EVENT eid="e441" class="OCCURRENCE" offsets="164 171">winding</EVENT> down in a matter of days.
+The enormous ground <EVENT eid="e524" class="OCCURRENCE" offsets="218 227">offensive</EVENT> by U.S. Marines and Army
+troops, at least during its first 24 hours, <EVENT eid="e442" class="OCCURRENCE" offsets="297 300">met</EVENT> only sporadic
+Iraqi <EVENT eid="e443" class="OCCURRENCE" offsets="321 331">resistance</EVENT> as it quickly <EVENT eid="e444" class="OCCURRENCE" offsets="346 356">penetrated</EVENT> deep into Kuwait
+and parts of Iraq, military officials <EVENT eid="e446" class="REPORTING" offsets="412 416">said</EVENT>. According to
+press pool <EVENT eid="e447" class="REPORTING" offsets="442 449">reports</EVENT>, U.S. Marines are already <EVENT eid="e534" class="STATE" offsets="476 478">on</EVENT> the outskirts
+of Kuwait City.
+"So far, the <EVENT eid="e449" class="OCCURRENCE" offsets="522 531">offensive</EVENT> is <EVENT eid="e2" class="OCCURRENCE" offsets="535 546">progressing</EVENT> with dramatic
+success," <EVENT eid="e4" class="REPORTING" offsets="571 575">said</EVENT> a buoyant Gen. Norman Schwarzkopf, commander
+of U.S. forces. Similarly, while <EVENT eid="e6" class="OCCURRENCE" offsets="654 664">cautioning</EVENT> about the
+<EVENT eid="e531" class="STATE" offsets="675 686">uncertainty</EVENT> of early <EVENT eid="e450" class="OCCURRENCE" offsets="696 702">battle</EVENT> <EVENT eid="e7" class="OCCURRENCE" offsets="703 710">reports</EVENT>, White House spokesman
+Marlin Fitzwater <EVENT eid="e8" class="REPORTING" offsets="751 755">said</EVENT> <TIMEX3 tid="t451" type="DATE" value="1991-02-24" mod="END" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t432" offsets="756 770">late yesterday</TIMEX3> that "the <EVENT eid="e9" class="OCCURRENCE" offsets="781 790">operation</EVENT> has been very successful." Amid <EVENT eid="e10" class="REPORTING" offsets="823 830">reports</EVENT> that thousands of Iraqi
+soldiers had <EVENT eid="e11" class="OCCURRENCE" offsets="868 879">surrendered</EVENT>, administration aides were also
+upbeat in private, with one even <EVENT eid="e12" class="OCCURRENCE" offsets="945 952">talking</EVENT> of <EVENT eid="e13" class="OCCURRENCE" offsets="956 963">victory</EVENT> within a
+week.
+But even <EVENT eid="e14" class="OCCURRENCE" offsets="988 997">continued</EVENT> military success <EVENT eid="e16" class="OCCURRENCE" offsets="1015 1022">carries</EVENT> political and
+diplomatic <EVENT eid="e17" class="OCCURRENCE" offsets="1048 1053">risks</EVENT> for President Bush and the U.S. The allied
+<EVENT eid="e18" class="OCCURRENCE" offsets="1097 1106">rejection</EVENT> of the last-minute Soviet-led diplomatic <EVENT eid="e19" class="OCCURRENCE" offsets="1148 1154">effort</EVENT> to <EVENT eid="e21" class="I_ACTION" offsets="1158 1163">avoid</EVENT> the ground <EVENT eid="e22" class="OCCURRENCE" offsets="1175 1178">war</EVENT> <EVENT eid="e23" class="I_STATE" offsets="1179 1186">enabled</EVENT> Mr. Bush to <EVENT eid="e25" class="OCCURRENCE" offsets="1199 1204">seize</EVENT> the initiative
+from an Iraq seemingly bent on <EVENT eid="e452" class="OCCURRENCE" offsets="1251 1260">dictating</EVENT> peace terms. But it
+has <EVENT eid="e28" class="OCCURRENCE" offsets="1285 1293">offended</EVENT> some, especially in Arab countries, who now <EVENT eid="e29" class="I_STATE" offsets="1338 1345">believe</EVENT> that Mr. Bush's real <EVENT eid="e454" class="OCCURRENCE" offsets="1367 1377">objectives</EVENT> are the <EVENT eid="e453" class="OCCURRENCE" offsets="1386 1392">demise</EVENT> of
+Saddam Hussein and the <EVENT eid="e30" class="OCCURRENCE" offsets="1419 1430">destruction</EVENT> of the Iraqi military, not
+just the <EVENT eid="e31" class="OCCURRENCE" offsets="1467 1477">liberation</EVENT> of Kuwait.
+"Why have a <EVENT eid="e32" class="STATE" offsets="1501 1504">war</EVENT>?" <EVENT eid="e33" class="I_ACTION" offsets="1507 1512">asked</EVENT> Abdul Latif Shekar, a customs
+officer in Egypt, a country <EVENT eid="e34" class="OCCURRENCE" offsets="1571 1584">participating</EVENT> in the <EVENT eid="e35" class="OCCURRENCE" offsets="1592 1598">attack</EVENT> on
+Iraqi troops. "I <EVENT eid="e37" class="I_STATE" offsets="1619 1624">think</EVENT> the Gorbachev plan was a <EVENT eid="e535" class="STATE" offsets="1650 1654">good</EVENT> one.
+Iraq was ready to <EVENT eid="e39" class="OCCURRENCE" offsets="1678 1686">withdraw</EVENT>." Now, he <EVENT eid="e40" class="REPORTING" offsets="1697 1701">says</EVENT>, "it <EVENT eid="e41" class="PERCEPTION" offsets="1707 1712">looks</EVENT> like the
+West just <EVENT eid="e42" class="I_STATE" offsets="1732 1737">wants</EVENT> to <EVENT eid="e44" class="OCCURRENCE" offsets="1741 1748">destroy</EVENT> Iraq."
+Despite the early <EVENT eid="e45" class="OCCURRENCE" offsets="1774 1785">indications</EVENT> of success, the allied
+forces could still <EVENT eid="e47" class="OCCURRENCE" offsets="1828 1834">suffer</EVENT> greater <EVENT eid="e455" class="OCCURRENCE" offsets="1843 1853">casualties</EVENT> and <EVENT eid="e526" class="OCCURRENCE" offsets="1858 1864">become</EVENT>
+<EVENT eid="e456" class="OCCURRENCE" offsets="1865 1871">bogged</EVENT> down militarily  , especially when they <EVENT eid="e52" class="OCCURRENCE" offsets="1912 1921">encounter</EVENT> the
+tough Republican Guard, which is <EVENT eid="e53" class="OCCURRENCE" offsets="1959 1969">entrenched</EVENT> along the
+Iraq-Kuwait border. If so, and if it <EVENT eid="e55" class="OCCURRENCE" offsets="2017 2024">appears</EVENT> that the
+American <EVENT eid="e56" class="OCCURRENCE" offsets="2043 2047">goal</EVENT> actually is to <EVENT eid="e58" class="OCCURRENCE" offsets="2063 2070">destroy</EVENT> the Iraqi <EVENT eid="e457" class="STATE" offsets="2081 2087">regime</EVENT> even at
+the cost of badly <EVENT eid="e60" class="OCCURRENCE" offsets="2114 2121">hurting</EVENT> Iraqi society, "the lingering cost
+of that could be high," <EVENT eid="e458" class="OCCURRENCE" offsets="2181 2188">worries</EVENT> former national security
+adviser Zbigniew Brzezinski. But, he <EVENT eid="e62" class="REPORTING" offsets="2251 2256">notes</EVENT>, "If everything
+<EVENT eid="e459" class="OCCURRENCE" offsets="2273 2281">crumbles</EVENT> totally, that won't be such a problem."
+American officials staunchly <EVENT eid="e64" class="OCCURRENCE" offsets="2351 2358">disavow</EVENT> any interest in
+<EVENT eid="e66" class="OCCURRENCE" offsets="2375 2382">driving</EVENT> through Iraq toward Baghdad, either in <EVENT eid="e67" class="OCCURRENCE" offsets="2422 2429">pursuit</EVENT> of
+Saddam Hussein himself or to <EVENT eid="e69" class="OCCURRENCE" offsets="2462 2465">set</EVENT> up some American-controlled
+government inside Iraq. The Americans <EVENT eid="e70" class="REPORTING" offsets="2532 2535">say</EVENT> their battle plans
+<EVENT eid="e71" class="OCCURRENCE" offsets="2555 2559">call</EVENT> for <EVENT eid="e72" class="OCCURRENCE" offsets="2564 2573">operating</EVENT> against forces inside Iraq as far north as
+the city of Basra, about 30 miles north of Kuwait, but <EVENT eid="e73" class="REPORTING" offsets="2672 2675">say</EVENT>
+there is n't  any <EVENT eid="e462" class="OCCURRENCE" offsets="2694 2698">plan</EVENT> to <EVENT eid="e76" class="OCCURRENCE" offsets="2702 2707">drive</EVENT> beyond that.
+Indeed, French President Francois Mitterrand <EVENT eid="e77" class="REPORTING" offsets="2766 2770">said</EVENT>
+<TIMEX3 tid="t463" type="DATE" value="1991-02-24" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t432" offsets="2771 2780">yesterday</TIMEX3> that some allied forces are <EVENT eid="e78" class="OCCURRENCE" offsets="2809 2817">crossing</EVENT> Iraqi
+territory as part of a "pincer" <EVENT eid="e79" class="OCCURRENCE" offsets="2856 2864">movement</EVENT> to <EVENT eid="e466" class="OCCURRENCE" offsets="2868 2872">trap</EVENT> the soldiers
+<EVENT eid="e80" class="OCCURRENCE" offsets="2886 2895">occupying</EVENT> Kuwait, but <EVENT eid="e81" class="REPORTING" offsets="2908 2916">insisted</EVENT>, "The <EVENT eid="e468" class="OCCURRENCE" offsets="2923 2930">purpose</EVENT> isn't to <EVENT eid="e82" class="OCCURRENCE" offsets="2940 2946">invade</EVENT>
+Iraqi territory, that's not the <EVENT eid="e470" class="OCCURRENCE" offsets="2979 2982">aim</EVENT>, that isn't the <EVENT eid="e83" class="OCCURRENCE" offsets="2999 3006">mandate</EVENT>."
+Nevertheless, American officials over <TIMEX3 tid="t472" type="DATE" value="1991-W08-WE" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t432" offsets="3047 3058">the weekend</TIMEX3> <EVENT eid="e84" class="OCCURRENCE" offsets="3059 3065">became</EVENT>
+more <EVENT eid="e473" class="STATE" offsets="3071 3075">open</EVENT> in <EVENT eid="e86" class="REPORTING" offsets="3079 3088">declaring</EVENT> that by <EVENT eid="e87" class="OCCURRENCE" offsets="3097 3107">destroying</EVENT> Saddam Hussein's
+military machine they <EVENT eid="e88" class="I_STATE" offsets="3147 3151">hope</EVENT> to <EVENT eid="e90" class="OCCURRENCE" offsets="3155 3162">destroy</EVENT> his <EVENT eid="e474" class="STATE" offsets="3167 3173">regime</EVENT> -- a <EVENT eid="e91" class="OCCURRENCE" offsets="3179 3183">goal</EVENT>
+likely to be <EVENT eid="e93" class="OCCURRENCE" offsets="3197 3206">supported</EVENT> by most Americans.
+In a pre-attack <EVENT eid="e94" class="OCCURRENCE" offsets="3242 3249">message</EVENT>, Lt. Gen. Walter Boomer, the top
+Marine in the Persian Gulf, <EVENT eid="e95" class="REPORTING" offsets="3311 3315">told</EVENT> U.S. Marines that their <EVENT eid="e96" class="OCCURRENCE" offsets="3340 3344">goal</EVENT>
+is to " <EVENT eid="e98" class="OCCURRENCE" offsets="3353 3360">restore</EVENT> {Kuwait} to its citizens." He <EVENT eid="e99" class="OCCURRENCE" offsets="3391 3395">went</EVENT> on to <EVENT eid="e102" class="REPORTING" offsets="3402 3405">add</EVENT>
+that "in so <EVENT eid="e104" class="OCCURRENCE" offsets="3418 3423">doing</EVENT> you not only <EVENT eid="e105" class="OCCURRENCE" offsets="3437 3443">return</EVENT> a nation to its people,
+but you will <EVENT eid="e106" class="OCCURRENCE" offsets="3481 3488">destroy</EVENT> the war machine of a ruthless dictator."
+Secretary of State James Baker <EVENT eid="e107" class="REPORTING" offsets="3561 3565">said</EVENT> on ABC-TV's "This Week
+With David Brinkley" that the series of United Nations
+<EVENT eid="e477" class="OCCURRENCE" offsets="3644 3655">resolutions</EVENT> <EVENT eid="e478" class="OCCURRENCE" offsets="3656 3666">condemning</EVENT> Iraq's <EVENT eid="e110" class="OCCURRENCE" offsets="3674 3682">invasion</EVENT> of Kuwait "<EVENT eid="e111" class="OCCURRENCE" offsets="3694 3699">imply</EVENT> that
+the <EVENT eid="e112" class="OCCURRENCE" offsets="3709 3720">restoration</EVENT> of <EVENT eid="e479" class="STATE" offsets="3724 3729">peace</EVENT> and <EVENT eid="e480" class="STATE" offsets="3734 3743">stability</EVENT> in the Gulf would be a
+heck of a lot <EVENT eid="e532" class="STATE" offsets="3781 3787">easier</EVENT> if he and that <EVENT eid="e116" class="OCCURRENCE" offsets="3803 3813">leadership</EVENT> were not  in
+power in Iraq."
+Of course, it is still far too <EVENT eid="e536" class="STATE" offsets="3874 3879">early</EVENT> to <EVENT eid="e120" class="OCCURRENCE" offsets="3883 3889">assume</EVENT> that the
+military <EVENT eid="e482" class="STATE" offsets="3908 3917">situation</EVENT> on the ground will <EVENT eid="e122" class="OCCURRENCE" offsets="3937 3941">stay</EVENT> as smooth for
+allied forces as it <EVENT eid="e124" class="OCCURRENCE" offsets="3976 3983">appears</EVENT> to have been so far. Iraq still
+<EVENT eid="e127" class="OCCURRENCE" offsets="4016 4019">has</EVENT> the potential to <EVENT eid="e129" class="OCCURRENCE" offsets="4037 4042">cause</EVENT> significant <EVENT eid="e485" class="OCCURRENCE" offsets="4055 4063">problems</EVENT> by <EVENT eid="e130" class="OCCURRENCE" offsets="4067 4072">using</EVENT>
+forces and weapons that don't yet <EVENT eid="e132" class="PERCEPTION" offsets="4107 4111">seem</EVENT> fully <EVENT eid="e133" class="OCCURRENCE" offsets="4118 4125">engaged</EVENT>.
+For one thing, Iraq still apparently has n't <EVENT eid="e135" class="OCCURRENCE" offsets="4172 4181">unleashed</EVENT> its
+stockpile of chemical weapons. Gen. Schwarzkopf <EVENT eid="e138" class="REPORTING" offsets="4234 4238">said</EVENT> that
+some early <EVENT eid="e139" class="REPORTING" offsets="4255 4262">reports</EVENT> that chemical weapons were <EVENT eid="e141" class="OCCURRENCE" offsets="4290 4294">used</EVENT> against
+allied troops <EVENT eid="e142" class="OCCURRENCE" offsets="4317 4323">turned</EVENT> out to be "bogus." Iraq is <EVENT eid="e144" class="OCCURRENCE" offsets="4351 4359">believed</EVENT> to <EVENT eid="e146" class="OCCURRENCE" offsets="4363 4367">have</EVENT> the ability to <EVENT eid="e148" class="OCCURRENCE" offsets="4383 4390">deliver</EVENT> chemical weapons in artillery
+shells or, perhaps, atop Soviet-made Frog7 missiles.
+Perhaps more important, it <EVENT eid="e150" class="OCCURRENCE" offsets="4501 4508">appears</EVENT> that allied troops
+have n't yet fully <EVENT eid="e151" class="OCCURRENCE" offsets="4547 4554">engaged</EVENT> Iraq's vaunted Republican Guard,
+which has been <EVENT eid="e487" class="OCCURRENCE" offsets="4603 4610">sitting</EVENT> just north of the Iraq-Kuwait border
+and is <EVENT eid="e154" class="I_STATE" offsets="4655 4665">considered</EVENT> the most potent element in the Iraqi
+<EVENT eid="e155" class="OCCURRENCE" offsets="4703 4710">defense</EVENT>. It <EVENT eid="e157" class="STATE" offsets="4715 4722">remains</EVENT> to be <EVENT eid="e159" class="PERCEPTION" offsets="4729 4733">seen</EVENT> how much <EVENT eid="e160" class="OCCURRENCE" offsets="4743 4749">damage</EVENT> the allied air
+<EVENT eid="e161" class="OCCURRENCE" offsets="4765 4773">campaign</EVENT> was <EVENT eid="e488" class="I_STATE" offsets="4778 4782">able</EVENT> to <EVENT eid="e163" class="OCCURRENCE" offsets="4786 4793">inflict</EVENT> on the Guard, and whether
+President Hussein will <EVENT eid="e164" class="OCCURRENCE" offsets="4843 4849">commit</EVENT> his most valued troops to a
+fight-to-the-death <EVENT eid="e165" class="OCCURRENCE" offsets="4897 4903">finish</EVENT>.
+Certainly Saddam Hussein <EVENT eid="e166" class="ASPECTUAL" offsets="4930 4939">continues</EVENT> to <EVENT eid="e168" class="OCCURRENCE" offsets="4943 4950">implore</EVENT> his country
+to <EVENT eid="e169" class="OCCURRENCE" offsets="4966 4971">fight</EVENT> on. "<EVENT eid="e170" class="OCCURRENCE" offsets="4977 4982">Fight</EVENT> them," he <EVENT eid="e171" class="OCCURRENCE" offsets="4993 4998">urged</EVENT> Iraqis in a radio
+<EVENT eid="e173" class="OCCURRENCE" offsets="5017 5024">address</EVENT>. "All Iraqis, <EVENT eid="e174" class="OCCURRENCE" offsets="5039 5044">fight</EVENT> them with all the power you <EVENT eid="e175" class="OCCURRENCE" offsets="5073 5077">have</EVENT>,
+and all <EVENT eid="e176" class="OCCURRENCE" offsets="5087 5095">struggle</EVENT> for everything."
+American war planners have long <EVENT eid="e180" class="OCCURRENCE" offsets="5145 5152">assumed</EVENT> that the early
+stage of the ground <EVENT eid="e181" class="OCCURRENCE" offsets="5188 5194">attack</EVENT>, in which American forces would <EVENT eid="e182" class="OCCURRENCE" offsets="5227 5230">use</EVENT> their speed to <EVENT eid="e185" class="OCCURRENCE" offsets="5246 5251">sweep</EVENT> around Iraqi defenses and their
+strength to <EVENT eid="e188" class="OCCURRENCE" offsets="5296 5301">punch</EVENT> through the relatively weak Iraqi front
+line, would be the <EVENT eid="e537" class="STATE" offsets="5361 5368">easiest</EVENT> part.
+Despite these early successes, the mere fact that a ground
+<EVENT eid="e194" class="OCCURRENCE" offsets="5434 5442">campaign</EVENT> has <EVENT eid="e195" class="I_ACTION" offsets="5447 5452">begun</EVENT> almost <EVENT eid="e196" class="OCCURRENCE" offsets="5460 5470">guarantees</EVENT> that the Bush
+administration will <EVENT eid="e527" class="OCCURRENCE" offsets="5505 5509">face</EVENT> fresh <EVENT eid="e490" class="OCCURRENCE" offsets="5516 5524">problems</EVENT> <EVENT eid="e197" class="OCCURRENCE" offsets="5525 5532">growing</EVENT> out of the
+military <EVENT eid="e491" class="STATE" offsets="5553 5562">situation</EVENT>. There are likely to be additional
+American prisoners of war taken, and there are <EVENT eid="e201" class="OCCURRENCE" offsets="5645 5650">signs</EVENT> that
+President Hussein is <EVENT eid="e202" class="OCCURRENCE" offsets="5677 5683">taking</EVENT> Kuwaiti hostages. U.S. and
+Kuwaiti officials <EVENT eid="e203" class="REPORTING" offsets="5729 5732">say</EVENT> there are <EVENT eid="e204" class="REPORTING" offsets="5743 5750">reports</EVENT> that large numbers of
+civilians from Kuwait City are being <EVENT eid="e492" class="OCCURRENCE" offsets="5810 5817">rounded</EVENT> up and <EVENT eid="e207" class="OCCURRENCE" offsets="5825 5829">held</EVENT> by
+Iraqi troops, apparently either for <EVENT eid="e208" class="OCCURRENCE" offsets="5869 5872">use</EVENT> as human shields or
+for <EVENT eid="e209" class="OCCURRENCE" offsets="5897 5900">use</EVENT> later in <EVENT eid="e210" class="OCCURRENCE" offsets="5910 5920">bargaining</EVENT> once the <EVENT eid="e211" class="STATE" offsets="5930 5933">war</EVENT> is over.
+President Bush's political <EVENT eid="e212" class="OCCURRENCE" offsets="5970 5978">argument</EVENT> for <EVENT eid="e213" class="OCCURRENCE" offsets="5983 5988">going</EVENT> to a ground
+<EVENT eid="e214" class="OCCURRENCE" offsets="6001 6004">war</EVENT> has been <EVENT eid="e215" class="OCCURRENCE" offsets="6014 6026">strengthened</EVENT> by the growing stream of <EVENT eid="e216" class="REPORTING" offsets="6052 6059">reports</EVENT> of
+wanton Iraqi <EVENT eid="e217" class="OCCURRENCE" offsets="6076 6087">destruction</EVENT> inside Kuwait. U.S. officials <EVENT eid="e218" class="REPORTING" offsets="6118 6121">say</EVENT>
+that hundreds of Kuwaiti oil wells now may have been <EVENT eid="e219" class="OCCURRENCE" offsets="6175 6178">set</EVENT> <EVENT eid="e493" class="OCCURRENCE" offsets="6179 6184">afire</EVENT>. And Robert Gates, Mr. Bush's deputy national security
+adviser, <EVENT eid="e221" class="REPORTING" offsets="6249 6257">asserted</EVENT> in an <EVENT eid="e222" class="OCCURRENCE" offsets="6264 6273">interview</EVENT> on the Cable News Network
+that Iraqi troops have <EVENT eid="e224" class="OCCURRENCE" offsets="6323 6326">set</EVENT> <EVENT eid="e225" class="OCCURRENCE" offsets="6327 6331">fire</EVENT> to "large sections" of Kuwait
+City.
+Mr. Bush and his aides were <EVENT eid="e227" class="PERCEPTION" offsets="6396 6403">leaning</EVENT> toward a military
+<EVENT eid="e528" class="ASPECTUAL" offsets="6422 6432">conclusion</EVENT> of the <EVENT eid="e228" class="STATE" offsets="6440 6446">crisis</EVENT> even before the latest <EVENT eid="e229" class="REPORTING" offsets="6470 6477">reports</EVENT> of
+Iraqi <EVENT eid="e231" class="OCCURRENCE" offsets="6487 6497">atrocities</EVENT> in Kuwait <EVENT eid="e232" class="OCCURRENCE" offsets="6508 6512">came</EVENT> to light. The president and
+his top aides tentatively <EVENT eid="e235" class="OCCURRENCE" offsets="6567 6574">decided</EVENT> on <TIMEX3 tid="t494" type="DATE" value="1991-02-11" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t432" offsets="6578 6585">Feb. 11</TIMEX3> that a ground
+<EVENT eid="e236" class="OCCURRENCE" offsets="6600 6603">war</EVENT> would be <EVENT eid="e538" class="STATE" offsets="6613 6622">necessary</EVENT>. The <EVENT eid="e238" class="OCCURRENCE" offsets="6628 6636">decision</EVENT> was <EVENT eid="e239" class="OCCURRENCE" offsets="6641 6645">made</EVENT> after Defense
+Secretary Dick Cheney and Gen. Colin Powell, chairman of the
+Joint Chiefs of Staff, <EVENT eid="e240" class="OCCURRENCE" offsets="6744 6752">returned</EVENT> from a <EVENT eid="e241" class="OCCURRENCE" offsets="6760 6765">visit</EVENT> with military
+commanders in Saudi Arabia, administration officials <EVENT eid="e243" class="REPORTING" offsets="6833 6836">say</EVENT>.
+Then, <TIMEX3 tid="t496" type="DATE" value="1991-02-18" mod="APPROX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t432" offsets="6844 6860">a week or so ago</TIMEX3>, Gen. Schwarzkopf secretly <EVENT eid="e244" class="OCCURRENCE" offsets="6888 6894">picked</EVENT>
+<TIMEX3 tid="t498" type="TIME" value="1991-02-23TNI" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t432" offsets="6895 6909">Saturday night</TIMEX3> as the optimal time to <EVENT eid="e247" class="ASPECTUAL" offsets="6933 6938">start</EVENT> the <EVENT eid="e248" class="OCCURRENCE" offsets="6943 6952">offensive</EVENT>.
+<TIMEX3 tid="t499" type="DATE" value="1991-02-23" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t498" offsets="6954 6962">The date</TIMEX3> was <EVENT eid="e500" class="OCCURRENCE" offsets="6967 6977">unaffected</EVENT> by the last-ditch Soviet peace
+<EVENT eid="e249" class="OCCURRENCE" offsets="7009 7019">initiative</EVENT>. The real <EVENT eid="e501" class="OCCURRENCE" offsets="7030 7037">problem</EVENT> with the Soviet <EVENT eid="e250" class="OCCURRENCE" offsets="7054 7063">proposals</EVENT>, U.S.
+officials now <EVENT eid="e251" class="REPORTING" offsets="7084 7087">say</EVENT>, was that they all would have <EVENT eid="e252" class="OCCURRENCE" offsets="7118 7126">required</EVENT>
+<EVENT eid="e254" class="OCCURRENCE" offsets="7127 7134">lifting</EVENT> economic <EVENT eid="e255" class="OCCURRENCE" offsets="7144 7153">sanctions</EVENT> against Iraq. The Bush
+administration <EVENT eid="e256" class="I_STATE" offsets="7192 7201">considers</EVENT> the <EVENT eid="e257" class="OCCURRENCE" offsets="7206 7215">sanctions</EVENT> essential to <EVENT eid="e258" class="ASPECTUAL" offsets="7229 7236">keeping</EVENT>
+Saddam Hussein under <EVENT eid="e502" class="STATE" offsets="7258 7265">control</EVENT> should he <EVENT eid="e259" class="OCCURRENCE" offsets="7276 7283">survive</EVENT> the <EVENT eid="e260" class="STATE" offsets="7288 7291">war</EVENT>.
+Mr. Bush <EVENT eid="e261" class="OCCURRENCE" offsets="7302 7313">forestalled</EVENT> further diplomatic <EVENT eid="e504" class="OCCURRENCE" offsets="7333 7344">maneuvering</EVENT> by
+<EVENT eid="e262" class="OCCURRENCE" offsets="7348 7355">issuing</EVENT> an <EVENT eid="e263" class="OCCURRENCE" offsets="7359 7368">ultimatum</EVENT> on behalf of the allies <EVENT eid="e266" class="OCCURRENCE" offsets="7393 7402">demanding</EVENT> that
+Iraq <EVENT eid="e267" class="OCCURRENCE" offsets="7413 7421">withdraw</EVENT> <TIMEX3 tid="t505" type="DURATION" value="P1W" mod="EQUAL_OR_LESS" temporalFunction="true" functionInDocument="NONE" beginPoint="t507" offsets="7422 7435">within a week</TIMEX3>, <EVENT eid="e268" class="ASPECTUAL" offsets="7437 7445">starting</EVENT> at <TIMEX3 tid="t507" type="TIME" value="1991-02-16T12:00" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t432" offsets="7449 7463">noon Saturday.</TIMEX3>
+Administration aides <EVENT eid="e269" class="REPORTING" offsets="7485 7489">said</EVENT> that the idea of the <EVENT eid="e270" class="OCCURRENCE" offsets="7511 7520">ultimatum</EVENT> was
+Gen. Powell's. He <EVENT eid="e271" class="OCCURRENCE" offsets="7543 7549">argued</EVENT> <EVENT eid="e272" class="OCCURRENCE" offsets="7550 7557">setting</EVENT> an explicit deadline for
+Saddam Hussein to <EVENT eid="e274" class="OCCURRENCE" offsets="7601 7606">break</EVENT> would, when it was <EVENT eid="e276" class="OCCURRENCE" offsets="7626 7632">broken</EVENT>, <EVENT eid="e277" class="OCCURRENCE" offsets="7634 7638">give</EVENT> the
+U.S. military a clear green light to <EVENT eid="e279" class="OCCURRENCE" offsets="7680 7687">proceed</EVENT>.
+In <EVENT eid="e280" class="OCCURRENCE" offsets="7692 7699">setting</EVENT> out his final <EVENT eid="e281" class="OCCURRENCE" offsets="7714 7723">challenge</EVENT> to Saddam Hussein, Mr.
+Bush <EVENT eid="e282" class="ASPECTUAL" offsets="7752 7761">continued</EVENT> the intensive personal <EVENT eid="e283" class="OCCURRENCE" offsets="7785 7794">diplomacy</EVENT> he <EVENT eid="e284" class="I_ACTION" offsets="7798 7803">began</EVENT>
+after the <EVENT eid="e285" class="OCCURRENCE" offsets="7814 7822">invasion</EVENT> l<TIMEX3 tid="t508" type="DATE" value="1990-08" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t432" offsets="7824 7835">last August</TIMEX3>. After <EVENT eid="e287" class="OCCURRENCE" offsets="7843 7850">cabling</EVENT> world leaders
+about his <EVENT eid="e509" class="I_ACTION" offsets="7875 7884">intention</EVENT> to <EVENT eid="e289" class="OCCURRENCE" offsets="7888 7892">give</EVENT> Saddam Hussein a final deadline
+to <EVENT eid="e290" class="OCCURRENCE" offsets="7928 7932">exit</EVENT> Kuwait, he <EVENT eid="e291" class="I_ACTION" offsets="7944 7951">offered</EVENT> him <TIMEX3 tid="t518" type="DURATION" value="P1W" temporalFunction="false" functionInDocument="NONE" offsets="7956 7962">a week</TIMEX3> to <EVENT eid="e293" class="OCCURRENCE" offsets="7966 7974">withdraw</EVENT> fully  , instead of <TIMEX3 tid="t519" type="DURATION" value="P4D" temporalFunction="false" functionInDocument="NONE" offsets="7995 8008">the four days</TIMEX3> he originally <EVENT eid="e294" class="I_STATE" offsets="8023 8033">considered</EVENT>, because of
+<EVENT eid="e295" class="OCCURRENCE" offsets="8046 8056">objections</EVENT> from some European partners that four days <EVENT eid="e296" class="PERCEPTION" offsets="8100 8106">seemed</EVENT>
+punitive and unrealistic.
+And when he and President Gorbachev <EVENT eid="e298" class="OCCURRENCE" offsets="8169 8174">spoke</EVENT> about the
+<EVENT eid="e299" class="OCCURRENCE" offsets="8185 8193">decision</EVENT> in a <EVENT eid="e511" class="OCCURRENCE" offsets="8199 8203">talk</EVENT> lasting <TIMEX3 tid="t520" type="DURATION" value="PT1H" mod="APPROX" temporalFunction="false" functionInDocument="NONE" offsets="8212 8226">nearly an hour</TIMEX3>, the President <EVENT eid="e300" class="OCCURRENCE" offsets="8242 8246">took</EVENT>
+pains to <EVENT eid="e303" class="PERCEPTION" offsets="8256 8262">listen</EVENT> to what his counterpart had to <EVENT eid="e306" class="REPORTING" offsets="8294 8297">say</EVENT>, although
+he already had <EVENT eid="e307" class="OCCURRENCE" offsets="8323 8330">decided</EVENT> that the Soviet alternative to the
+allied deadline was <EVENT eid="e539" class="STATE" offsets="8386 8398">unacceptable</EVENT>.
+Finally, when Iraq <EVENT eid="e309" class="OCCURRENCE" offsets="8419 8425">failed</EVENT> to <EVENT eid="e311" class="OCCURRENCE" offsets="8429 8436">respond</EVENT> to the U.S.
+<EVENT eid="e529" class="OCCURRENCE" offsets="8449 8458">ultimatum</EVENT>, Mr. Bush <EVENT eid="e312" class="OCCURRENCE" offsets="8469 8472">let</EVENT> the ground <EVENT eid="e513" class="OCCURRENCE" offsets="8484 8493">offensive</EVENT> <EVENT eid="e313" class="I_ACTION" offsets="8494 8499">begin</EVENT> as
+previously <EVENT eid="e314" class="I_STATE" offsets="8514 8521">planned</EVENT> <TIMEX3 tid="t514" type="TIME" value="1991-02-16TNI" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t432" offsets="8522 8536">Saturday night</TIMEX3>.
+The <EVENT eid="e315" class="OCCURRENCE" offsets="8542 8548">attack</EVENT> was lightning quick, as allied forces <EVENT eid="e317" class="OCCURRENCE" offsets="8587 8594">punched</EVENT>
+through tall sand berms on the border and <EVENT eid="e318" class="OCCURRENCE" offsets="8637 8643">pushed</EVENT> forward into
+Iraq and Kuwait. U.S. Marines were <EVENT eid="e319" class="REPORTING" offsets="8692 8696">said</EVENT> to have <EVENT eid="e321" class="I_STATE" offsets="8705 8713">breached</EVENT>
+troublesome mine fields along the Iraqi lines but Pentagon
+officials <EVENT eid="e323" class="REPORTING" offsets="8783 8787">said</EVENT> no amphibious <EVENT eid="e324" class="OCCURRENCE" offsets="8802 8809">assault</EVENT> on Kuwait's beaches had <EVENT eid="e325" class="I_ACTION" offsets="8834 8839">begun</EVENT>. Long columns of Iraqi prisoners of war could be <EVENT eid="e327" class="PERCEPTION" offsets="8889 8893">seen</EVENT>
+<EVENT eid="e329" class="OCCURRENCE" offsets="8894 8902">trudging</EVENT> through the desert toward the allied rear. U.S.
+commanders <EVENT eid="e331" class="REPORTING" offsets="8962 8966">said</EVENT> 5,500 Iraqi prisoners were <EVENT eid="e332" class="OCCURRENCE" offsets="8994 8999">taken</EVENT> in the first
+hours of the ground <EVENT eid="e334" class="STATE" offsets="9033 9036">war</EVENT>, though some military officials later <EVENT eid="e335" class="REPORTING" offsets="9075 9079">said</EVENT> the total may have <EVENT eid="e336" class="OCCURRENCE" offsets="9099 9106">climbed</EVENT> above 8,000.
+The U.S. <EVENT eid="e338" class="I_STATE" offsets="9129 9134">hopes</EVENT> its troops will <EVENT eid="e339" class="OCCURRENCE" offsets="9151 9156">drive</EVENT> Iraqi forces out of
+Kuwait quickly , <EVENT eid="e340" class="OCCURRENCE" offsets="9194 9201">leaving</EVENT> much of Iraq's offensive military
+equipment <EVENT eid="e341" class="OCCURRENCE" offsets="9246 9255">destroyed</EVENT> or <EVENT eid="e342" class="STATE" offsets="9259 9268">abandoned</EVENT> in Kuwait. It <EVENT eid="e343" class="I_STATE" offsets="9283 9290">expects</EVENT> that
+tens of thousands of Iraqi soldiers will <EVENT eid="e344" class="OCCURRENCE" offsets="9337 9346">surrender</EVENT> to the
+U.S. and its allies over the <TIMEX3 tid="t517" type="DURATION" value="PXD" temporalFunction="true" functionInDocument="NONE" beginPoint="t432" offsets="9383 9401">the next few days.</TIMEX3>
+If the allies <EVENT eid="e345" class="OCCURRENCE" offsets="9416 9423">succeed</EVENT>, Saddam Hussein will have <EVENT eid="e346" class="OCCURRENCE" offsets="9450 9457">plunged</EVENT>
+his country first into a fruitless <TIMEX3 tid="t521" type="DURATION" value="P8Y" temporalFunction="false" functionInDocument="NONE" offsets="9493 9503">eight-year</TIMEX3>-long <EVENT eid="e347" class="STATE" offsets="9509 9512">war</EVENT>
+against Iran and then into a humiliating <EVENT eid="e349" class="OCCURRENCE" offsets="9554 9557">war</EVENT> against the U.S.
+and the allies to <EVENT eid="e352" class="OCCURRENCE" offsets="9593 9599">defend</EVENT> his <EVENT eid="e353" class="OCCURRENCE" offsets="9604 9612">conquest</EVENT> of Kuwait, <EVENT eid="e354" class="OCCURRENCE" offsets="9624 9631">leaving</EVENT> much
+of his country's military <EVENT eid="e355" class="OCCURRENCE" offsets="9663 9676">establishment</EVENT> and modern
+infrastructure in ruins.
+Meanwhile, the U.S. <EVENT eid="e356" class="I_STATE" offsets="9733 9738">hopes</EVENT>, economic <EVENT eid="e357" class="OCCURRENCE" offsets="9749 9758">sanctions</EVENT> and an
+international arms <EVENT eid="e518" class="OCCURRENCE" offsets="9785 9792">embargo</EVENT> will <EVENT eid="e358" class="STATE" offsets="9798 9804">remain</EVENT> in effect until Iraq
+<EVENT eid="e359" class="OCCURRENCE" offsets="9826 9830">pays</EVENT> war <EVENT eid="e360" class="OCCURRENCE" offsets="9835 9846">reparations</EVENT> to Kuwait to <EVENT eid="e362" class="OCCURRENCE" offsets="9860 9865">cover</EVENT> war <EVENT eid="e521" class="OCCURRENCE" offsets="9870 9877">damages</EVENT>. That
+would <EVENT eid="e363" class="OCCURRENCE" offsets="9890 9899">undermine</EVENT> any chances of <EVENT eid="e365" class="OCCURRENCE" offsets="9915 9925">rebuilding</EVENT> either Iraq or its
+armed forces in short order as long as Saddam Hussein <EVENT eid="e368" class="STATE" offsets="9999 10006">remains</EVENT>
+in power. The American hope is that someone from within Iraq,
+perhaps from the army's professional ranks, will step forward
+and push Saddam Hussein aside so that the country can begin
+recovering from the disaster.
+Outside analysts think Saddam Hussein's position is indeed
+precarious. "I <EVENT eid="e377" class="I_STATE" offsets="10295 10300">think</EVENT> frankly Saddam is <EVENT eid="e378" class="OCCURRENCE" offsets="10319 10327">finished</EVENT>, no matter
+what <EVENT eid="e380" class="OCCURRENCE" offsets="10344 10351">happens</EVENT>," <EVENT eid="e381" class="REPORTING" offsets="10354 10358">says</EVENT> Christine Helms, a Middle East scholar
+who has <EVENT eid="e382" class="OCCURRENCE" offsets="10406 10413">written</EVENT> extensively about Iraq. "These guys simply do n't <EVENT eid="e383" class="OCCURRENCE" offsets="10464 10470">retire</EVENT> to condos over the Euphrates."
+Despite the lack of any obvious successors, the Iraqi
+leader's internal power base <EVENT eid="e385" class="OCCURRENCE" offsets="10585 10593">appeared</EVENT> to be <EVENT eid="e387" class="OCCURRENCE" offsets="10600 10609">narrowing</EVENT> even
+before the <EVENT eid="e388" class="STATE" offsets="10626 10629">war</EVENT> <EVENT eid="e390" class="ASPECTUAL" offsets="10630 10635">began</EVENT>. Some analysts <EVENT eid="e391" class="REPORTING" offsets="10651 10654">say</EVENT> he <EVENT eid="e392" class="OCCURRENCE" offsets="10658 10666">appeared</EVENT> to be <EVENT eid="e394" class="OCCURRENCE" offsets="10673 10680">relying</EVENT> on a smaller and smaller circle of close advisers and
+relatives. If that's true, the narrowing of his <EVENT eid="e397" class="OCCURRENCE" offsets="10783 10790">support</EVENT> would <EVENT eid="e398" class="OCCURRENCE" offsets="10797 10801">make</EVENT> it easier for someone to <EVENT eid="e401" class="OCCURRENCE" offsets="10827 10831">push</EVENT> him aside from within.
+Yet, paradoxically, the perception that the U.S. <EVENT eid="e402" class="I_STATE" offsets="10904 10909">wants</EVENT> to <EVENT eid="e404" class="OCCURRENCE" offsets="10913 10920">destroy</EVENT> Iraq may <EVENT eid="e405" class="OCCURRENCE" offsets="10930 10938">increase</EVENT> Saddam Hussein's <EVENT eid="e407" class="OCCURRENCE" offsets="10956 10963">support</EVENT> within the
+Iraqi military. And the U.S. now will <EVENT eid="e523" class="OCCURRENCE" offsets="11013 11017">face</EVENT> sharper questions
+in the Arab world since it did n't <EVENT eid="e409" class="OCCURRENCE" offsets="11071 11075">back</EVENT> the peace <EVENT eid="e411" class="OCCURRENCE" offsets="11086 11095">proposals</EVENT>
+worked out in Moscow. "We <EVENT eid="e413" class="OCCURRENCE" offsets="11122 11128">looked</EVENT> to the United States, we
+<EVENT eid="e414" class="I_STATE" offsets="11154 11162">expected</EVENT> you to <EVENT eid="e416" class="OCCURRENCE" offsets="11170 11174">have</EVENT> the moral edge," <EVENT eid="e417" class="REPORTING" offsets="11192 11196">says</EVENT> Nasser Tahboub, a
+Jerusalem-born Jordanian who <EVENT eid="e418" class="OCCURRENCE" offsets="11244 11247">has</EVENT> an American wife and a
+doctorate in political science from Duke University. "Now we
+<EVENT eid="e420" class="PERCEPTION" offsets="11332 11335">see</EVENT> that edge <EVENT eid="e421" class="OCCURRENCE" offsets="11346 11352">eroded</EVENT>. For me, it is a great <EVENT eid="e422" class="OCCURRENCE" offsets="11376 11383">tragedy</EVENT>. For the
+first time in history, the U.S. has <EVENT eid="e424" class="OCCURRENCE" offsets="11429 11433">gone</EVENT> to <EVENT eid="e425" class="STATE" offsets="11437 11440">war</EVENT> with an Arab
+and Muslim nation, and we <EVENT eid="e426" class="OCCURRENCE" offsets="11480 11484">know</EVENT> a peaceful <EVENT eid="e427" class="OCCURRENCE" offsets="11496 11504">solution</EVENT> was in
+<EVENT eid="e429" class="OCCURRENCE" offsets="11512 11517">reach</EVENT>."
+---
+Geraldine Brooks in Amman, Jordan, and Craig Forman in
+Cairo, Egypt, contributed to this article.</TEXT>
+<MAKEINSTANCE eid="e433" eiid="ei1176" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e435" eiid="ei1177" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e436" eiid="ei1178" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e438" eiid="ei1179" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e439" eiid="ei1180" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="can" />
+<MAKEINSTANCE eid="e441" eiid="ei1181" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e524" eiid="ei1182" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e442" eiid="ei1183" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e443" eiid="ei1184" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e444" eiid="ei1185" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e446" eiid="ei1186" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e447" eiid="ei1187" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e449" eiid="ei1189" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2" eiid="ei1190" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei1191" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei1192" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e450" eiid="ei1193" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei1194" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e8" eiid="ei1195" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei1196" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei1197" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei1198" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei1199" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei1200" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e14" eiid="ei1201" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei1202" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei1203" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e18" eiid="ei1204" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e19" eiid="ei1205" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e21" eiid="ei1206" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei1207" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e23" eiid="ei1208" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei1209" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e452" eiid="ei1210" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei1211" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei1212" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e454" eiid="ei1213" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e453" eiid="ei1214" tense="PRESENT" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e30" eiid="ei1215" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e31" eiid="ei1216" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e32" eiid="ei1217" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei1218" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei1219" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei1220" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e37" eiid="ei1221" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei1222" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei1223" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e41" eiid="ei1224" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e42" eiid="ei1225" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e44" eiid="ei1226" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e45" eiid="ei1227" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e47" eiid="ei1228" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e455" eiid="ei1229" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e526" eiid="ei1230" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e456" eiid="ei1231" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e52" eiid="ei1232" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e53" eiid="ei1233" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e55" eiid="ei1234" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e56" eiid="ei1235" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e58" eiid="ei1236" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e457" eiid="ei1237" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e60" eiid="ei1238" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e458" eiid="ei1239" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e62" eiid="ei1240" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e459" eiid="ei1241" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e64" eiid="ei1242" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e66" eiid="ei1243" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e67" eiid="ei1244" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e69" eiid="ei1245" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e70" eiid="ei1246" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e71" eiid="ei1247" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e72" eiid="ei1248" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e73" eiid="ei1249" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e462" eiid="ei1250" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e76" eiid="ei1251" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e77" eiid="ei1252" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e78" eiid="ei1253" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e79" eiid="ei1254" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e466" eiid="ei1255" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e80" eiid="ei1256" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e81" eiid="ei1257" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e468" eiid="ei1258" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e82" eiid="ei1259" tense="INFINITIVE" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e470" eiid="ei1260" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e83" eiid="ei1261" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e84" eiid="ei1262" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e473" eiid="ei1263" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e86" eiid="ei1264" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e87" eiid="ei1265" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e88" eiid="ei1266" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e90" eiid="ei1267" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e474" eiid="ei1268" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e91" eiid="ei1269" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e93" eiid="ei1270" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e94" eiid="ei1271" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e95" eiid="ei1272" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e96" eiid="ei1273" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e98" eiid="ei1274" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e99" eiid="ei1275" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e102" eiid="ei1276" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e104" eiid="ei1277" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e105" eiid="ei1278" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e106" eiid="ei1279" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e107" eiid="ei1280" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e477" eiid="ei1281" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e478" eiid="ei1282" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e110" eiid="ei1283" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e111" eiid="ei1284" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e112" eiid="ei1285" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e479" eiid="ei1286" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e480" eiid="ei1287" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e116" eiid="ei1288" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e120" eiid="ei1290" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e482" eiid="ei1291" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e122" eiid="ei1292" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e124" eiid="ei1293" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e127" eiid="ei1295" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e129" eiid="ei1296" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e485" eiid="ei1297" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e130" eiid="ei1298" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e132" eiid="ei1299" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e133" eiid="ei1300" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e135" eiid="ei1301" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e138" eiid="ei1302" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e139" eiid="ei1303" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e141" eiid="ei1304" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e142" eiid="ei1305" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e144" eiid="ei1306" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e146" eiid="ei1307" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e148" eiid="ei1308" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e150" eiid="ei1309" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e151" eiid="ei1310" tense="PRESENT" aspect="PERFECTIVE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e487" eiid="ei1311" tense="PRESENT" aspect="PERFECTIVE_PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e154" eiid="ei1312" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e155" eiid="ei1313" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e157" eiid="ei1314" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e159" eiid="ei1315" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e160" eiid="ei1316" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e161" eiid="ei1317" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e488" eiid="ei1318" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e163" eiid="ei1319" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e164" eiid="ei1320" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e165" eiid="ei1321" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e166" eiid="ei1322" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e168" eiid="ei1323" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e169" eiid="ei1324" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e170" eiid="ei1325" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e171" eiid="ei1326" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e173" eiid="ei1327" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e174" eiid="ei1328" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e175" eiid="ei1329" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e176" eiid="ei1330" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e180" eiid="ei1331" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e181" eiid="ei1332" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e182" eiid="ei1333" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e185" eiid="ei1334" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e188" eiid="ei1335" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e194" eiid="ei1336" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e195" eiid="ei1337" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e196" eiid="ei1338" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e527" eiid="ei1339" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e490" eiid="ei1340" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e197" eiid="ei1341" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e491" eiid="ei1342" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e201" eiid="ei1343" tense="PRESENT" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e202" eiid="ei1344" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e203" eiid="ei1345" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e204" eiid="ei1346" tense="PRESENT" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e492" eiid="ei1347" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e207" eiid="ei1348" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e208" eiid="ei1349" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e209" eiid="ei1350" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e210" eiid="ei1351" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e211" eiid="ei1352" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e212" eiid="ei1353" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e213" eiid="ei1354" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e214" eiid="ei1355" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e215" eiid="ei1356" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e216" eiid="ei1357" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e217" eiid="ei1358" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e218" eiid="ei1359" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e219" eiid="ei1360" tense="NONE" aspect="PERFECTIVE" polarity="POS" pos="VERB" modality="may" />
+<MAKEINSTANCE eid="e493" eiid="ei1361" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e221" eiid="ei1362" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e222" eiid="ei1363" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e224" eiid="ei1364" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e225" eiid="ei1365" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e227" eiid="ei1366" tense="PAST" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e528" eiid="ei1367" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e228" eiid="ei1368" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e229" eiid="ei1369" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e231" eiid="ei1370" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e232" eiid="ei1371" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e235" eiid="ei1372" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e236" eiid="ei1373" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e238" eiid="ei1375" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e239" eiid="ei1376" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e240" eiid="ei1377" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e241" eiid="ei1378" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e243" eiid="ei1379" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e244" eiid="ei1380" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e247" eiid="ei1381" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e248" eiid="ei1382" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e500" eiid="ei1383" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e249" eiid="ei1384" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e501" eiid="ei1385" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e250" eiid="ei1386" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e251" eiid="ei1387" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e252" eiid="ei1388" tense="NONE" aspect="PERFECTIVE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e254" eiid="ei1389" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e255" eiid="ei1390" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e256" eiid="ei1391" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e257" eiid="ei1392" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e258" eiid="ei1393" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e502" eiid="ei1394" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e259" eiid="ei1395" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="should" />
+<MAKEINSTANCE eid="e260" eiid="ei1396" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e261" eiid="ei1397" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e504" eiid="ei1398" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e262" eiid="ei1399" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e263" eiid="ei1400" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e266" eiid="ei1401" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e267" eiid="ei1402" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e268" eiid="ei1403" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e269" eiid="ei1404" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e270" eiid="ei1405" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e271" eiid="ei1406" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e272" eiid="ei1407" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e274" eiid="ei1408" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e276" eiid="ei1409" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e277" eiid="ei1410" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e279" eiid="ei1411" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e280" eiid="ei1412" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e281" eiid="ei1413" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e282" eiid="ei1414" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e283" eiid="ei1415" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e284" eiid="ei1416" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e285" eiid="ei1417" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e287" eiid="ei1418" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e509" eiid="ei1419" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e289" eiid="ei1420" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e290" eiid="ei1421" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e291" eiid="ei1422" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e293" eiid="ei1423" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e294" eiid="ei1424" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e295" eiid="ei1425" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e296" eiid="ei1426" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e298" eiid="ei1427" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e299" eiid="ei1428" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e511" eiid="ei1429" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e300" eiid="ei1430" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e303" eiid="ei1432" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e306" eiid="ei1434" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e307" eiid="ei1435" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e309" eiid="ei1437" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e311" eiid="ei1438" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e529" eiid="ei1439" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e312" eiid="ei1440" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e513" eiid="ei1441" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e313" eiid="ei1442" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e314" eiid="ei1443" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e315" eiid="ei1444" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e317" eiid="ei1445" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e318" eiid="ei1446" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e319" eiid="ei1447" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e321" eiid="ei1448" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e323" eiid="ei1449" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e324" eiid="ei1450" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e325" eiid="ei1451" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e327" eiid="ei1452" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e329" eiid="ei1453" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e331" eiid="ei1454" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e332" eiid="ei1455" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e334" eiid="ei1456" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e335" eiid="ei1457" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e336" eiid="ei1458" tense="NONE" aspect="PERFECTIVE" polarity="POS" pos="VERB" modality="may" />
+<MAKEINSTANCE eid="e338" eiid="ei1459" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e339" eiid="ei1460" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e340" eiid="ei1461" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e341" eiid="ei1462" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e342" eiid="ei1463" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e343" eiid="ei1464" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e344" eiid="ei1465" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e345" eiid="ei1466" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e346" eiid="ei1467" tense="FUTURE" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e347" eiid="ei1468" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e349" eiid="ei1469" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e352" eiid="ei1470" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e353" eiid="ei1471" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e354" eiid="ei1472" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e355" eiid="ei1473" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e356" eiid="ei1474" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e357" eiid="ei1475" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e518" eiid="ei1476" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e358" eiid="ei1477" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e359" eiid="ei1478" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e360" eiid="ei1479" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e362" eiid="ei1480" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e521" eiid="ei1481" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e363" eiid="ei1482" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e365" eiid="ei1483" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e368" eiid="ei1484" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e377" eiid="ei1485" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e378" eiid="ei1486" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e380" eiid="ei1487" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e381" eiid="ei1488" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e382" eiid="ei1489" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e383" eiid="ei1490" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e385" eiid="ei1491" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e387" eiid="ei1492" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e388" eiid="ei1493" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e390" eiid="ei1494" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e391" eiid="ei1495" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e392" eiid="ei1496" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e394" eiid="ei1497" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e397" eiid="ei1498" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e398" eiid="ei1499" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e401" eiid="ei1500" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e402" eiid="ei1501" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e404" eiid="ei1502" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e405" eiid="ei1503" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="may" />
+<MAKEINSTANCE eid="e407" eiid="ei1504" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e523" eiid="ei1505" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e409" eiid="ei1506" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e411" eiid="ei1507" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e413" eiid="ei1508" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e414" eiid="ei1509" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e416" eiid="ei1510" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e417" eiid="ei1511" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e418" eiid="ei1512" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e420" eiid="ei1513" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e421" eiid="ei1514" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e422" eiid="ei1515" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e424" eiid="ei1516" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e425" eiid="ei1517" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e426" eiid="ei1518" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e427" eiid="ei1519" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e429" eiid="ei1520" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e531" eiid="ei1522" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e532" eiid="ei1523" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e534" eiid="ei1525" tense="PRESENT" aspect="NONE" polarity="POS" pos="PREPOSITION" />
+<MAKEINSTANCE eid="e535" eiid="ei1526" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e536" eiid="ei1527" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e537" eiid="ei1528" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" modality="would" />
+<MAKEINSTANCE eid="e538" eiid="ei1529" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" modality="would" />
+<MAKEINSTANCE eid="e539" eiid="ei1530" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<TLINK lid="l397" relType="AFTER" from="ei1519" to="ei1516" />
+<TLINK lid="l396" relType="IS_INCLUDED" from="ei1515" to="t432" />
+<TLINK lid="l395" relType="DURING" from="ei1510" to="ei1509" />
+<TLINK lid="l394" relType="IS_INCLUDED" from="ei1512" to="t432" />
+<TLINK lid="l393" relType="IS_INCLUDED" from="ei1511" to="t432" />
+<TLINK lid="l392" relType="AFTER" from="ei1500" to="ei1496" />
+<TLINK lid="l391" relType="IDENTITY" from="ei1498" to="ei1504" />
+<TLINK lid="l390" relType="AFTER" from="ei1499" to="ei1497" />
+<TLINK lid="l389" relType="IS_INCLUDED" from="ei1495" to="t432" />
+<TLINK lid="l388" relType="AFTER" from="ei1494" to="ei1491" />
+<TLINK lid="l387" relType="IS_INCLUDED" from="ei1490" to="t432" />
+<TLINK lid="l386" relType="IS_INCLUDED" from="ei1488" to="t432" />
+<TLINK lid="l385" relType="BEFORE" from="ei1489" to="t432" />
+<TLINK lid="l384" relType="AFTER" from="ei1487" to="t432" />
+<TLINK lid="l383" relType="IS_INCLUDED" from="ei1482" to="ei1482" />
+<TLINK lid="l382" relType="IS_INCLUDED" from="ei1474" to="t432" />
+<TLINK lid="l381" relType="DURING" from="ei1481" to="ei1468" />
+<TLINK lid="l380" relType="ENDS" from="ei1479" to="ei1475" />
+<TLINK lid="l379" relType="SIMULTANEOUS" from="ei1480" to="ei1478" />
+<TLINK lid="l378" relType="IDENTITY" from="ei1473" to="ei1237" />
+<TLINK lid="l377" relType="IS_INCLUDED" from="ei1459" to="t432" />
+<TLINK lid="l376" relType="AFTER" from="ei1454" to="ei1454" />
+<TLINK lid="l375" relType="AFTER" from="ei1457" to="ei1456" />
+<TLINK lid="l374" relType="BEFORE" from="ei1452" to="t432" />
+<TLINK lid="l373" relType="BEGINS" from="ei1451" to="ei1450" />
+<TLINK lid="l372" relType="AFTER" from="ei1449" to="ei1444" />
+<TLINK lid="l371" relType="AFTER" from="ei1447" to="ei1444" />
+<TLINK lid="l370" relType="BEFORE" from="ei1530" to="ei1435" />
+<TLINK lid="l369" relType="IDENTITY" from="ei1434" to="ei1427" />
+<TLINK lid="l367" relType="BEFORE" from="ei1425" to="ei1422" />
+<TLINK lid="l366" relType="DURING" from="ei1426" to="ei1425" />
+<TLINK lid="l365" relType="BEFORE" from="ei1418" to="ei1422" />
+<TLINK lid="l364" relType="DURING" from="ei1415" to="ei1414" />
+<TLINK lid="l363" relType="AFTER" from="ei1411" to="ei1409" />
+<TLINK lid="l362" relType="BEFORE" from="ei1406" to="t432" />
+<TLINK lid="l361" relType="AFTER" from="ei1404" to="ei1397" />
+<TLINK lid="l360" relType="DURING" from="ei1403" to="t507" />
+<TLINK lid="l359" relType="BEFORE" from="ei1397" to="t432" />
+<TLINK lid="l358" relType="IS_INCLUDED" from="ei1391" to="t432" />
+<TLINK lid="l357" relType="SIMULTANEOUS" from="ei1394" to="ei1393" />
+<TLINK lid="l356" relType="AFTER" from="ei1393" to="t432" />
+<TLINK lid="l355" relType="IS_INCLUDED" from="ei1387" to="t432" />
+<TLINK lid="l354" relType="BEFORE" from="ei1384" to="t499" />
+<TLINK lid="l353" relType="AFTER" from="ei1383" to="ei1384" />
+<TLINK lid="l352" relType="DURING" from="ei1381" to="t498" />
+<TLINK lid="l351" relType="BEGUN_BY" from="ei1382" to="t498" />
+<TLINK lid="l350" relType="IS_INCLUDED" from="ei1379" to="t432" />
+<TLINK lid="l349" relType="DURING" from="ei1529" to="ei1375" />
+<TLINK lid="l348" relType="IDENTITY" from="ei1368" to="ei1352" />
+<TLINK lid="l347" relType="BEFORE" from="ei1371" to="ei1428" />
+<TLINK lid="l346" relType="IS_INCLUDED" from="ei1359" to="t432" />
+<TLINK lid="l345" relType="AFTER" from="ei1356" to="ei1356" />
+<TLINK lid="l344" relType="SIMULTANEOUS" from="ei1358" to="ei1357" />
+<TLINK lid="l343" relType="IS_INCLUDED" from="ei1345" to="t432" />
+<TLINK lid="l342" relType="SIMULTANEOUS" from="ei1343" to="ei1344" />
+<TLINK lid="l341" relType="IS_INCLUDED" from="ei1341" to="t432" />
+<TLINK lid="l340" relType="IDENTITY" from="ei1342" to="ei1336" />
+<TLINK lid="l339" relType="SIMULTANEOUS" from="ei1528" to="ei1334" />
+<TLINK lid="l338" relType="BEFORE" from="ei1331" to="t432" />
+<TLINK lid="l337" relType="IS_INCLUDED" from="ei1329" to="t432" />
+<TLINK lid="l336" relType="IS_INCLUDED" from="ei1322" to="t432" />
+<TLINK lid="l335" relType="IDENTITY" from="ei1323" to="ei1326" />
+<TLINK lid="l334" relType="AFTER" from="ei1320" to="t432" />
+<TLINK lid="l333" relType="ENDS" from="ei1321" to="ei1179" />
+<TLINK lid="l332" relType="IS_INCLUDED" from="ei1314" to="t432" />
+<TLINK lid="l331" relType="BEFORE" from="ei1318" to="t432" />
+<TLINK lid="l330" relType="AFTER" from="ei1315" to="t432" />
+<TLINK lid="l329" relType="IS_INCLUDED" from="ei1313" to="t432" />
+<TLINK lid="l328" relType="IS_INCLUDED" from="ei1309" to="t432" />
+<TLINK lid="l327" relType="AFTER" from="ei1308" to="t432" />
+<TLINK lid="l326" relType="IS_INCLUDED" from="ei1306" to="t432" />
+<TLINK lid="l325" relType="BEFORE" from="ei1302" to="t432" />
+<TLINK lid="l324" relType="IS_INCLUDED" from="ei1301" to="t432" />
+<TLINK lid="l323" relType="SIMULTANEOUS" from="ei1300" to="ei1299" />
+<TLINK lid="l322" relType="IS_INCLUDED" from="ei1299" to="t432" />
+<TLINK lid="l321" relType="SIMULTANEOUS" from="ei1297" to="ei1296" />
+<TLINK lid="l320" relType="IBEFORE" from="ei1298" to="ei1296" />
+<TLINK lid="l319" relType="IS_INCLUDED" from="ei1295" to="t432" />
+<TLINK lid="l318" relType="AFTER" from="ei1296" to="t432" />
+<TLINK lid="l317" relType="BEFORE" from="ei1290" to="ei1292" />
+<TLINK lid="l316" relType="SIMULTANEOUS" from="ei1527" to="ei1290" />
+<TLINK lid="l315" relType="IDENTITY" from="ei1288" to="ei1268" />
+<TLINK lid="l314" relType="BEFORE" from="ei1280" to="t432" />
+<TLINK lid="l313" relType="AFTER" from="ei1285" to="ei1283" />
+<TLINK lid="l312" relType="IDENTITY" from="ei1276" to="ei1272" />
+<TLINK lid="l311" relType="SIMULTANEOUS" from="ei1270" to="ei1269" />
+<TLINK lid="l310" relType="IS_INCLUDED" from="ei1264" to="t472" />
+<TLINK lid="l309" relType="IS_INCLUDED" from="ei1242" to="t432" />
+<TLINK lid="l308" relType="IS_INCLUDED" from="ei1234" to="t432" />
+<TLINK lid="l307" relType="IS_INCLUDED" from="ei1233" to="t432" />
+<TLINK lid="l306" relType="IDENTITY" from="ei1223" to="ei1218" />
+<TLINK lid="l305" relType="BEFORE" from="ei1526" to="t432" />
+<TLINK lid="l304" relType="BEFORE" from="ei1218" to="t432" />
+<TLINK lid="l303" relType="IS_INCLUDED" from="ei1219" to="t432" />
+<TLINK lid="l302" relType="BEFORE" from="ei1211" to="t432" />
+<TLINK lid="l301" relType="SIMULTANEOUS" from="ei1212" to="ei1211" />
+<TLINK lid="l300" relType="SIMULTANEOUS" from="ei1203" to="ei1202" />
+<TLINK lid="l299" relType="IS_INCLUDED" from="ei1210" to="t432" />
+<TLINK lid="l298" relType="AFTER" from="ei1201" to="t432" />
+<TLINK lid="l297" relType="DURING" from="ei1202" to="ei1201" />
+<TLINK lid="l296" relType="IDENTITY" from="ei1194" to="ei1187" />
+<TLINK lid="l295" relType="BEFORE" from="ei1191" to="t432" />
+<TLINK lid="l294" relType="IS_INCLUDED" from="ei1190" to="t432" />
+<TLINK lid="l293" relType="DURING" from="ei1180" to="ei1179" />
+<TLINK lid="l292" relType="BEGUN_BY" from="ei1181" to="ei1180" />
+<TLINK lid="l291" relType="BEFORE" from="ei1186" to="t432" />
+<TLINK lid="l290" relType="IS_INCLUDED" from="ei1178" to="t432" />
+<TLINK lid="l289" relType="SIMULTANEOUS" from="ei1525" to="ei1187" />
+<TLINK lid="l288" relType="IS_INCLUDED" from="ei1187" to="t432" />
+<TLINK lid="l1" relType="IDENTITY" from="ei1392" to="ei1390" />
+<TLINK lid="l2" relType="IDENTITY" from="ei1336" to="ei1317" />
+<TLINK lid="l3" relType="IDENTITY" from="ei1507" to="ei1386" />
+<TLINK lid="l4" relType="INCLUDES" from="ei1468" to="ei1417" />
+<TLINK lid="l5" relType="IDENTITY" from="ei1283" to="ei1417" />
+<TLINK lid="l6" relType="IDENTITY" from="ei1193" to="ei1176" />
+<TLINK lid="l7" relType="IS_INCLUDED" from="ei1176" to="ei1179" />
+<TLINK lid="l8" relType="IS_INCLUDED" from="ei1182" to="ei1179" />
+<TLINK lid="l9" relType="SIMULTANEOUS" from="ei1184" to="ei1185" />
+<TLINK lid="l10" relType="INCLUDES" from="t451" to="ei1195" />
+<TLINK lid="l11" relType="SIMULTANEOUS" from="ei1199" to="ei1197" />
+<TLINK lid="l12" relType="IAFTER" from="ei1204" to="ei1205" />
+<TLINK lid="l13" relType="SIMULTANEOUS" from="ei1204" to="ei1208" />
+<TLINK lid="l14" relType="INCLUDES" from="ei1213" to="ei1214" />
+<TLINK lid="l15" relType="INCLUDES" from="ei1213" to="ei1215" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei1216" to="ei1213" />
+<TLINK lid="l17" relType="AFTER" from="ei1228" to="ei1227" />
+<TLINK lid="l18" relType="AFTER" from="ei1228" to="ei1230" />
+<TLINK lid="l19" relType="BEFORE" from="ei1232" to="ei1228" />
+<TLINK lid="l20" relType="SIMULTANEOUS" from="ei1236" to="ei1238" />
+<TLINK lid="l21" relType="SIMULTANEOUS" from="ei1240" to="ei1239" />
+<TLINK lid="l22" relType="BEFORE" from="ei1243" to="ei1244" />
+<TLINK lid="l23" relType="BEFORE" from="ei1243" to="ei1245" />
+<TLINK lid="l24" relType="BEFORE" from="ei1246" to="ei1249" />
+<TLINK lid="l25" relType="BEFORE" from="ei1248" to="ei1251" />
+<TLINK lid="l26" relType="IS_INCLUDED" from="ei1253" to="ei1254" />
+<TLINK lid="l27" relType="BEFORE" from="ei1253" to="ei1255" />
+<TLINK lid="l28" relType="SIMULTANEOUS" from="ei1256" to="ei1255" />
+<TLINK lid="l29" relType="BEFORE" from="ei1252" to="ei1257" />
+<TLINK lid="l30" relType="IDENTITY" from="ei1258" to="ei1260" />
+<TLINK lid="l31" relType="IDENTITY" from="ei1261" to="ei1260" />
+<TLINK lid="l32" relType="INCLUDES" from="t472" to="ei1262" />
+<TLINK lid="l33" relType="IDENTITY" from="ei1439" to="ei1400" />
+<TLINK lid="l34" relType="SIMULTANEOUS" from="ei1266" to="ei1265" />
+<TLINK lid="l35" relType="IDENTITY" from="ei1267" to="ei1269" />
+<TLINK lid="l36" relType="INCLUDES" from="ei1271" to="ei1272" />
+<TLINK lid="l37" relType="IDENTITY" from="ei1475" to="ei1390" />
+<TLINK lid="l38" relType="IDENTITY" from="ei1273" to="ei1274" />
+<TLINK lid="l39" relType="BEFORE" from="ei1272" to="ei1275" />
+<TLINK lid="l40" relType="BEFORE" from="ei1277" to="ei1278" />
+<TLINK lid="l41" relType="BEFORE" from="ei1277" to="ei1279" />
+<TLINK lid="l42" relType="SIMULTANEOUS" from="ei1278" to="ei1279" />
+<TLINK lid="l43" relType="INCLUDES" from="ei1281" to="ei1282" />
+<TLINK lid="l44" relType="IDENTITY" from="ei1281" to="ei1284" />
+<TLINK lid="l45" relType="AFTER" from="ei1292" to="ei1293" />
+<TLINK lid="l46" relType="BEFORE" from="ei1304" to="ei1305" />
+<TLINK lid="l47" relType="IS_INCLUDED" from="t432" to="ei1311" />
+<TLINK lid="l48" relType="SIMULTANEOUS" from="ei1312" to="ei1311" />
+<TLINK lid="l49" relType="INCLUDES" from="ei1326" to="ei1327" />
+<TLINK lid="l50" relType="SIMULTANEOUS" from="ei1330" to="ei1328" />
+<TLINK lid="l51" relType="IS_INCLUDED" from="ei1333" to="ei1332" />
+<TLINK lid="l52" relType="SIMULTANEOUS" from="ei1335" to="ei1334" />
+<TLINK lid="l53" relType="AFTER" from="t432" to="ei1337" />
+<TLINK lid="l54" relType="SIMULTANEOUS" from="ei1338" to="ei1337" />
+<TLINK lid="l55" relType="BEFORE" from="ei1337" to="ei1339" />
+<TLINK lid="l56" relType="IAFTER" from="ei1348" to="ei1347" />
+<TLINK lid="l57" relType="BEFORE" from="ei1348" to="ei1349" />
+<TLINK lid="l58" relType="AFTER" from="ei1350" to="ei1348" />
+<TLINK lid="l59" relType="AFTER" from="ei1351" to="ei1352" />
+<TLINK lid="l60" relType="IS_INCLUDED" from="ei1362" to="ei1363" />
+<TLINK lid="l61" relType="BEFORE" from="ei1366" to="ei1369" />
+<TLINK lid="l62" relType="INCLUDES" from="t494" to="ei1372" />
+<TLINK lid="l63" relType="IDENTITY" from="ei1372" to="ei1375" />
+<TLINK lid="l64" relType="BEFORE" from="ei1377" to="ei1376" />
+<TLINK lid="l65" relType="AFTER" from="ei1377" to="ei1378" />
+<TLINK lid="l66" relType="BEFORE" from="ei1377" to="ei1380" />
+<TLINK lid="l67" relType="IS_INCLUDED" from="ei1380" to="t496" />
+<TLINK lid="l68" relType="IDENTITY" from="ei1385" to="ei1388" />
+<TLINK lid="l69" relType="AFTER" from="ei1395" to="ei1396" />
+<TLINK lid="l70" relType="AFTER" from="ei1399" to="ei1398" />
+<TLINK lid="l71" relType="IDENTITY" from="ei1400" to="ei1401" />
+<TLINK lid="l72" relType="IS_INCLUDED" from="ei1402" to="t505" />
+<TLINK lid="l73" relType="AFTER" from="ei1402" to="t507" />
+<TLINK lid="l74" relType="BEFORE" from="ei1407" to="ei1408" />
+<TLINK lid="l75" relType="BEFORE" from="ei1408" to="ei1409" />
+<TLINK lid="l76" relType="SIMULTANEOUS" from="ei1409" to="ei1410" />
+<TLINK lid="l77" relType="IS_INCLUDED" from="ei1414" to="ei1412" />
+<TLINK lid="l78" relType="AFTER" from="ei1414" to="ei1416" />
+<TLINK lid="l79" relType="AFTER" from="ei1416" to="ei1417" />
+<TLINK lid="l80" relType="IS_INCLUDED" from="ei1416" to="t508" />
+<TLINK lid="l81" relType="IDENTITY" from="ei1420" to="ei1419" />
+<TLINK lid="l82" relType="AFTER" from="ei1422" to="ei1424" />
+<TLINK lid="l83" relType="IS_INCLUDED" from="ei1427" to="ei1429" />
+<TLINK lid="l84" relType="INCLUDES" from="ei1429" to="ei1430" />
+<TLINK lid="l85" relType="AFTER" from="ei1429" to="ei1435" />
+<TLINK lid="l86" relType="AFTER" from="ei1437" to="ei1439" />
+<TLINK lid="l87" relType="BEFORE" from="ei1437" to="ei1440" />
+<TLINK lid="l88" relType="AFTER" from="ei1441" to="ei1443" />
+<TLINK lid="l89" relType="INCLUDES" from="t514" to="ei1441" />
+<TLINK lid="l90" relType="BEFORE" from="ei1445" to="ei1446" />
+<TLINK lid="l91" relType="IS_INCLUDED" from="ei1455" to="ei1456" />
+<TLINK lid="l92" relType="SIMULTANEOUS" from="ei1461" to="ei1460" />
+<TLINK lid="l93" relType="BEFORE" from="ei1464" to="ei1465" />
+<TLINK lid="l94" relType="INCLUDES" from="t517" to="ei1465" />
+<TLINK lid="l95" relType="SIMULTANEOUS" from="ei1466" to="ei1467" />
+<TLINK lid="l96" relType="AFTER" from="ei1469" to="ei1468" />
+<TLINK lid="l97" relType="IBEFORE" from="ei1469" to="ei1472" />
+<TLINK lid="l98" relType="SIMULTANEOUS" from="ei1475" to="ei1476" />
+<TLINK lid="l99" relType="IBEFORE" from="ei1477" to="ei1478" />
+<TLINK lid="l100" relType="BEFORE" from="ei1483" to="ei1484" />
+<TLINK lid="l101" relType="AFTER" from="ei1493" to="ei1491" />
+<TLINK lid="l102" relType="BEFORE" from="ei1501" to="ei1503" />
+<TLINK lid="l103" relType="BEFORE" from="ei1506" to="ei1505" />
+<TLINK lid="l104" relType="AFTER" from="ei1509" to="ei1508" />
+<TLINK lid="l105" relType="BEFORE" from="ei1509" to="ei1513" />
+<TLINK lid="l106" relType="SIMULTANEOUS" from="ei1516" to="ei1518" />
+<TLINK lid="l107" relType="IDENTITY" from="t498" to="t514" />
+<TLINK lid="l108" relType="IDENTITY" from="ei1332" to="ei1444" />
+<TLINK lid="l109" relType="INCLUDES" from="ei1217" to="ei1444" />
+<TLINK lid="l110" relType="IS_INCLUDED" from="ei1207" to="ei1217" />
+<TLINK lid="l111" relType="IDENTITY" from="ei1220" to="ei1217" />
+<TLINK lid="l112" relType="IS_INCLUDED" from="ei1332" to="ei1217" />
+<TLINK lid="l113" relType="IDENTITY" from="ei1352" to="ei1217" />
+<TLINK lid="l114" relType="IS_INCLUDED" from="ei1355" to="ei1217" />
+<TLINK lid="l115" relType="IS_INCLUDED" from="ei1373" to="ei1217" />
+<TLINK lid="l116" relType="IDENTITY" from="ei1396" to="ei1217" />
+<TLINK lid="l117" relType="IS_INCLUDED" from="ei1456" to="ei1217" />
+<TLINK lid="l118" relType="IDENTITY" from="ei1469" to="ei1217" />
+<TLINK lid="l119" relType="IDENTITY" from="ei1493" to="ei1217" />
+<TLINK lid="l120" relType="IDENTITY" from="ei1517" to="ei1217" />
+<TLINK lid="l121" relType="IDENTITY" from="ei1179" to="ei1217" />
+<TLINK lid="l122" relType="IDENTITY" from="ei1402" to="ei1222" />
+<TLINK lid="l123" relType="IDENTITY" from="ei1423" to="ei1222" />
+<TLINK lid="l124" relType="IDENTITY" from="ei1405" to="ei1400" />
+<TLINK lid="l125" relType="BEFORE" from="ei1461" to="ei1463" />
+<TLINK lid="l126" relType="BEFORE" from="ei1461" to="ei1462" />
+<SLINK lid="l287" relType="MODAL" from="ei1509" to="ei1510" />
+<SLINK lid="l286" relType="MODAL" from="ei1478" to="ei1480" />
+<SLINK lid="l285" relType="MODAL" from="ei1464" to="ei1465" />
+<SLINK lid="l284" relType="FACTIVE" from="ei1438" to="ei1439" />
+<SLINK lid="l283" relType="MODAL" from="ei1435" to="ei1530" />
+<SLINK lid="l282" relType="MODAL" from="ei1419" to="ei1420" />
+<SLINK lid="l281" relType="MODAL" from="ei1407" to="ei1408" />
+<SLINK lid="l280" relType="FACTIVE" from="ei1389" to="ei1390" />
+<SLINK lid="l279" relType="EVIDENTIAL" from="ei1387" to="ei1388" />
+<SLINK lid="l278" relType="FACTIVE" from="ei1377" to="ei1378" />
+<SLINK lid="l277" relType="MODAL" from="ei1529" to="ei1373" />
+<SLINK lid="l276" relType="MODAL" from="ei1372" to="ei1529" />
+<SLINK lid="l274" relType="EVIDENTIAL" from="ei1357" to="ei1358" />
+<SLINK lid="l273" relType="MODAL" from="ei1348" to="ei1350" />
+<SLINK lid="l272" relType="MODAL" from="ei1348" to="ei1349" />
+<SLINK lid="l271" relType="EVIDENTIAL" from="ei1346" to="ei1348" />
+<SLINK lid="l270" relType="MODAL" from="ei1338" to="ei1339" />
+<SLINK lid="l269" relType="MODAL" from="ei1333" to="ei1335" />
+<SLINK lid="l268" relType="MODAL" from="ei1331" to="ei1528" />
+<SLINK lid="l267" relType="MODAL" from="ei1320" to="ei1321" />
+<SLINK lid="l266" relType="FACTIVE" from="ei1316" to="ei1317" />
+<SLINK lid="l265" relType="MODAL" from="ei1307" to="ei1308" />
+<SLINK lid="l264" relType="MODAL" from="ei1299" to="ei1300" />
+<SLINK lid="l263" relType="MODAL" from="ei1295" to="ei1296" />
+<SLINK lid="l262" relType="MODAL" from="ei1527" to="ei1290" />
+<SLINK lid="l261" relType="MODAL" from="ei1273" to="ei1274" />
+<SLINK lid="l260" relType="MODAL" from="ei1221" to="ei1526" />
+<SLINK lid="l259" relType="MODAL" from="ei1213" to="ei1215" />
+<SLINK lid="l258" relType="MODAL" from="ei1213" to="ei1214" />
+<SLINK lid="l257" relType="COUNTER_FACTIVE" from="ei1204" to="ei1205" />
+<SLINK lid="l256" relType="EVIDENTIAL" from="ei1192" to="ei1193" />
+<SLINK lid="l255" relType="EVIDENTIAL" from="ei1187" to="ei1525" />
+<SLINK lid="l127" relType="FACTIVE" from="ei1182" to="ei1183" />
+<SLINK lid="l128" relType="FACTIVE" from="ei1183" to="ei1184" />
+<SLINK lid="l129" relType="EVIDENTIAL" from="ei1186" to="ei1183" />
+<SLINK lid="l130" relType="EVIDENTIAL" from="ei1191" to="ei1190" />
+<SLINK lid="l131" relType="EVIDENTIAL" from="ei1195" to="ei1192" />
+<SLINK lid="l132" relType="EVIDENTIAL" from="ei1195" to="ei1196" />
+<SLINK lid="l133" relType="EVIDENTIAL" from="ei1197" to="ei1198" />
+<SLINK lid="l134" relType="MODAL" from="ei1199" to="ei1200" />
+<SLINK lid="l135" relType="MODAL" from="ei1205" to="ei1206" />
+<SLINK lid="l136" relType="COUNTER_FACTIVE" from="ei1206" to="ei1207" />
+<SLINK lid="l137" relType="FACTIVE" from="ei1208" to="ei1209" />
+<SLINK lid="l138" relType="MODAL" from="ei1212" to="ei1213" />
+<SLINK lid="l139" relType="MODAL" from="ei1218" to="ei1217" />
+<SLINK lid="l140" relType="FACTIVE" from="ei1219" to="ei1220" />
+<SLINK lid="l141" relType="EVIDENTIAL" from="ei1223" to="ei1221" />
+<SLINK lid="l142" relType="EVIDENTIAL" from="ei1223" to="ei1224" />
+<SLINK lid="l143" relType="EVIDENTIAL" from="ei1224" to="ei1225" />
+<SLINK lid="l144" relType="MODAL" from="ei1225" to="ei1226" />
+<SLINK lid="l145" relType="MODAL" from="ei1228" to="ei1229" />
+<SLINK lid="l146" relType="FACTIVE" from="ei1230" to="ei1231" />
+<SLINK lid="l147" relType="MODAL" from="ei1234" to="ei1235" />
+<SLINK lid="l148" relType="MODAL" from="ei1235" to="ei1236" />
+<SLINK lid="l149" relType="FACTIVE" from="ei1236" to="ei1237" />
+<SLINK lid="l150" relType="EVIDENTIAL" from="ei1240" to="ei1241" />
+<SLINK lid="l151" relType="NEG_EVIDENTIAL" from="ei1242" to="ei1243" />
+<SLINK lid="l152" relType="EVIDENTIAL" from="ei1246" to="ei1247" />
+<SLINK lid="l153" relType="MODAL" from="ei1247" to="ei1248" />
+<SLINK lid="l154" relType="MODAL" from="ei1250" to="ei1251" />
+<SLINK lid="l155" relType="EVIDENTIAL" from="ei1252" to="ei1253" />
+<SLINK lid="l156" relType="MODAL" from="ei1254" to="ei1255" />
+<SLINK lid="l157" relType="EVIDENTIAL" from="ei1257" to="ei1258" />
+<SLINK lid="l158" relType="MODAL" from="ei1258" to="ei1259" />
+<SLINK lid="l159" relType="FACTIVE" from="ei1262" to="ei1263" />
+<SLINK lid="l160" relType="EVIDENTIAL" from="ei1264" to="ei1266" />
+<SLINK lid="l161" relType="MODAL" from="ei1266" to="ei1267" />
+<SLINK lid="l162" relType="FACTIVE" from="ei1267" to="ei1268" />
+<SLINK lid="l163" relType="EVIDENTIAL" from="ei1272" to="ei1273" />
+<SLINK lid="l164" relType="EVIDENTIAL" from="ei1276" to="ei1279" />
+<SLINK lid="l165" relType="EVIDENTIAL" from="ei1280" to="ei1284" />
+<SLINK lid="l166" relType="FACTIVE" from="ei1282" to="ei1283" />
+<SLINK lid="l167" relType="MODAL" from="ei1285" to="ei1286" />
+<SLINK lid="l168" relType="MODAL" from="ei1285" to="ei1287" />
+<SLINK lid="l169" relType="FACTIVE" from="ei1290" to="ei1291" />
+<SLINK lid="l170" relType="EVIDENTIAL" from="ei1302" to="ei1305" />
+<SLINK lid="l171" relType="EVIDENTIAL" from="ei1303" to="ei1304" />
+<SLINK lid="l172" relType="MODAL" from="ei1306" to="ei1307" />
+<SLINK lid="l173" relType="MODAL" from="ei1309" to="ei1310" />
+<SLINK lid="l174" relType="MODAL" from="ei1315" to="ei1316" />
+<SLINK lid="l175" relType="MODAL" from="ei1318" to="ei1319" />
+<SLINK lid="l176" relType="MODAL" from="ei1323" to="ei1324" />
+<SLINK lid="l177" relType="MODAL" from="ei1333" to="ei1334" />
+<SLINK lid="l178" relType="FACTIVE" from="ei1339" to="ei1340" />
+<SLINK lid="l179" relType="MODAL" from="ei1343" to="ei1344" />
+<SLINK lid="l180" relType="EVIDENTIAL" from="ei1345" to="ei1346" />
+<SLINK lid="l181" relType="EVIDENTIAL" from="ei1346" to="ei1347" />
+<SLINK lid="l182" relType="MODAL" from="ei1350" to="ei1351" />
+<SLINK lid="l183" relType="MODAL" from="ei1353" to="ei1354" />
+<SLINK lid="l184" relType="FACTIVE" from="ei1354" to="ei1355" />
+<SLINK lid="l185" relType="FACTIVE" from="ei1356" to="ei1357" />
+<SLINK lid="l186" relType="EVIDENTIAL" from="ei1359" to="ei1360" />
+<SLINK lid="l187" relType="MODAL" from="ei1360" to="ei1361" />
+<SLINK lid="l188" relType="EVIDENTIAL" from="ei1362" to="ei1364" />
+<SLINK lid="l189" relType="MODAL" from="ei1364" to="ei1365" />
+<SLINK lid="l190" relType="MODAL" from="ei1366" to="ei1367" />
+<SLINK lid="l191" relType="EVIDENTIAL" from="ei1369" to="ei1370" />
+<SLINK lid="l192" relType="EVIDENTIAL" from="ei1379" to="ei1377" />
+<SLINK lid="l193" relType="EVIDENTIAL" from="ei1387" to="ei1385" />
+<SLINK lid="l194" relType="MODAL" from="ei1388" to="ei1389" />
+<SLINK lid="l195" relType="FACTIVE" from="ei1391" to="ei1392" />
+<SLINK lid="l196" relType="COUNTER_FACTIVE" from="ei1397" to="ei1398" />
+<SLINK lid="l197" relType="FACTIVE" from="ei1399" to="ei1400" />
+<SLINK lid="l198" relType="MODAL" from="ei1401" to="ei1402" />
+<SLINK lid="l199" relType="EVIDENTIAL" from="ei1404" to="ei1405" />
+<SLINK lid="l200" relType="MODAL" from="ei1412" to="ei1413" />
+<SLINK lid="l201" relType="MODAL" from="ei1422" to="ei1423" />
+<SLINK lid="l202" relType="MODAL" from="ei1420" to="ei1421" />
+<SLINK lid="l203" relType="FACTIVE" from="ei1427" to="ei1428" />
+<SLINK lid="l204" relType="COUNTER_FACTIVE" from="ei1437" to="ei1438" />
+<SLINK lid="l205" relType="EVIDENTIAL" from="ei1447" to="ei1448" />
+<SLINK lid="l206" relType="EVIDENTIAL" from="ei1449" to="ei1451" />
+<SLINK lid="l207" relType="EVIDENTIAL" from="ei1452" to="ei1453" />
+<SLINK lid="l208" relType="EVIDENTIAL" from="ei1454" to="ei1455" />
+<SLINK lid="l209" relType="EVIDENTIAL" from="ei1457" to="ei1458" />
+<SLINK lid="l210" relType="MODAL" from="ei1459" to="ei1460" />
+<SLINK lid="l211" relType="MODAL" from="ei1469" to="ei1470" />
+<SLINK lid="l212" relType="FACTIVE" from="ei1470" to="ei1471" />
+<SLINK lid="l213" relType="MODAL" from="ei1482" to="ei1483" />
+<SLINK lid="l214" relType="EVIDENTIAL" from="ei1488" to="ei1485" />
+<SLINK lid="l215" relType="MODAL" from="ei1485" to="ei1486" />
+<SLINK lid="l216" relType="MODAL" from="ei1491" to="ei1492" />
+<SLINK lid="l217" relType="MODAL" from="ei1495" to="ei1496" />
+<SLINK lid="l218" relType="MODAL" from="ei1496" to="ei1497" />
+<SLINK lid="l219" relType="MODAL" from="ei1501" to="ei1502" />
+<SLINK lid="l220" relType="FACTIVE" from="ei1503" to="ei1504" />
+<SLINK lid="l221" relType="FACTIVE" from="ei1506" to="ei1507" />
+<SLINK lid="l222" relType="EVIDENTIAL" from="ei1511" to="ei1508" />
+<SLINK lid="l223" relType="MODAL" from="ei1513" to="ei1514" />
+<SLINK lid="l224" relType="FACTIVE" from="ei1516" to="ei1517" />
+<SLINK lid="l225" relType="FACTIVE" from="ei1356" to="ei1353" />
+<SLINK lid="l226" relType="FACTIVE" from="ei1192" to="ei1522" />
+<SLINK lid="l227" relType="MODAL" from="ei1326" to="ei1325" />
+<SLINK lid="l228" relType="MODAL" from="ei1270" to="ei1269" />
+<SLINK lid="l229" relType="MODAL" from="ei1474" to="ei1477" />
+<SLINK lid="l230" relType="MODAL" from="ei1284" to="ei1523" />
+<SLINK lid="l231" relType="CONDITIONAL" from="ei1288" to="ei1523" />
+<SLINK lid="l232" relType="FACTIVE" from="ei1518" to="ei1520" />
+<SLINK lid="l233" relType="MODAL" from="ei1440" to="ei1442" />
+<SLINK lid="l234" relType="MODAL" from="ei1176" to="ei1177" />
+<SLINK lid="l235" relType="MODAL" from="ei1430" to="ei1432" />
+<SLINK lid="l236" relType="EVIDENTIAL" from="ei1249" to="ei1250" />
+<ALINK lid="l254" relType="CONTINUES" from="ei1477" to="ei1476" />
+<ALINK lid="l253" relType="CONTINUES" from="ei1477" to="ei1475" />
+<ALINK lid="l252" relType="INITIATES" from="ei1364" to="ei1365" />
+<ALINK lid="l251" relType="INITIATES" from="ei1360" to="ei1361" />
+<ALINK lid="l237" relType="CONTINUES" from="ei1178" to="ei1176" />
+<ALINK lid="l238" relType="INITIATES" from="ei1180" to="ei1181" />
+<ALINK lid="l239" relType="CONTINUES" from="ei1322" to="ei1323" />
+<ALINK lid="l240" relType="INITIATES" from="ei1337" to="ei1336" />
+<ALINK lid="l241" relType="TERMINATES" from="ei1367" to="ei1368" />
+<ALINK lid="l242" relType="INITIATES" from="ei1381" to="ei1382" />
+<ALINK lid="l243" relType="CONTINUES" from="ei1414" to="ei1415" />
+<ALINK lid="l244" relType="INITIATES" from="ei1416" to="ei1415" />
+<ALINK lid="l245" relType="INITIATES" from="ei1442" to="ei1441" />
+<ALINK lid="l246" relType="INITIATES" from="ei1451" to="ei1450" />
+<ALINK lid="l247" relType="INITIATES" from="ei1494" to="ei1493" />
+<ALINK lid="l248" relType="CONTINUES" from="ei1393" to="ei1394" />
+<ALINK lid="l249" relType="TERMINATES" from="ei1389" to="ei1390" />
+<ALINK lid="l250" relType="CONTINUES" from="ei1190" to="ei1189" />
+</TimeML>

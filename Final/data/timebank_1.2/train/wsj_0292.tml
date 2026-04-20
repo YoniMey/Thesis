@@ -1,0 +1,107 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891101-0072
+= 891101
+891101-0072.
+Kimberly-Clark Corp.
+@  Net Income Rose 20%
+@  In the Third Quarter
+<TIMEX3 tid="t76" type="DATE" value="1989-11-01" temporalFunction="false" functionInDocument="CREATION_TIME">11/01/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>KMB
+EARNINGS (ERN)
+PULP, PAPER, PACKAGING (ALL TYPES) (PUL)
+DALLAS
+Despite continuing problems in its newsprint business, Kimberly-Clark Corp. <EVENT eid="e4" class="REPORTING" offsets="143 149">posted</EVENT> a 20% <EVENT eid="e38" class="STATE" offsets="156 160">gain</EVENT> <SIGNAL sid="s34" offsets="161 163">in</SIGNAL> <TIMEX3 tid="t82" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t76" offsets="164 177">third-quarter</TIMEX3> net <EVENT eid="e37" class="STATE" offsets="182 188">income</EVENT>.
+The consumer-products and newsprint company <EVENT eid="e5" class="REPORTING" offsets="234 238">said</EVENT> net <EVENT eid="e6" class="OCCURRENCE" offsets="243 247">rose</EVENT> to <EVENT eid="e249" class="STATE" offsets="251 257">$108.8</EVENT> million, or $1.35 a share, from <EVENT eid="e250" class="STATE" offsets="290 295">$90.5</EVENT> million, or $1.12 a share, <TIMEX3 tid="t78" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t82" offsets="323 333">a year ago</TIMEX3>.
+Sales <EVENT eid="e8" class="OCCURRENCE" offsets="341 345">rose</EVENT> 6.2% to <EVENT eid="e251" class="STATE" offsets="354 359">$1.45</EVENT> billion from <EVENT eid="e252" class="STATE" offsets="373 378">$1.37</EVENT> billion.
+<SIGNAL sid="s48" offsets="388 393">After</SIGNAL> <TIMEX3 tid="t79" type="DATE" value="1989-Q2" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t76" offsets="394 415">a flat second quarter</TIMEX3> <EVENT eid="e9" class="STATE" offsets="416 420">tied</EVENT> largely to lower newsprint earnings, Kimberly-Clark <EVENT eid="e10" class="I_ACTION" offsets="473 483">attributed</EVENT> the <EVENT eid="e51" class="OCCURRENCE" offsets="488 492">gain</EVENT> to improved <EVENT eid="e11" class="STATE" offsets="505 512">results</EVENT> in its consumer businesses in North America, Brazil and Korea.
+Those <EVENT eid="e55" class="OCCURRENCE" offsets="582 587">gains</EVENT> came from higher <EVENT eid="e53" class="STATE" offsets="605 611">prices</EVENT>, particularly for disposable diapers and tissue products, and from increased <EVENT eid="e54" class="OCCURRENCE" offsets="689 694">sales</EVENT>, primarily for feminine-care products, the company <EVENT eid="e17" class="REPORTING" offsets="746 750">said</EVENT>.
+Newsprint results <EVENT eid="e19" class="ASPECTUAL" offsets="770 779">continued</EVENT> to be <EVENT eid="e57" class="STATE" offsets="786 795">depressed</EVENT>, the company <EVENT eid="e56" class="REPORTING" offsets="809 814">added</EVENT>, because of industrywide price <EVENT eid="e22" class="OCCURRENCE" offsets="846 857">discounting</EVENT>.
+The quarter-to-quarter comparison was also <EVENT eid="e24" class="OCCURRENCE" offsets="902 910">enhanced</EVENT> by <EVENT eid="e25" class="OCCURRENCE" offsets="914 921">charges</EVENT> <EVENT eid="e26" class="OCCURRENCE" offsets="922 927">taken</EVENT> <SIGNAL sid="s58" offsets="928 930">in</SIGNAL> <TIMEX3 tid="t85" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t82" offsets="931 954">the year-earlier period</TIMEX3>, including $11 million related to the <EVENT eid="e28" class="OCCURRENCE" offsets="993 1006">modernization</EVENT> of a pulp and newsprint mill in Alabama.
+<SIGNAL sid="s60" offsets="1048 1050">In</SIGNAL> <TIMEX3 tid="t86" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t82" offsets="1051 1066">the 1989 period</TIMEX3> also, interest expense and tax <EVENT eid="e248" class="STATE" offsets="1098 1103">rates</EVENT> were <EVENT eid="e62" class="STATE" offsets="1109 1114">lower</EVENT> than <TIMEX3 tid="t87" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t86" offsets="1120 1130">a year ago</TIMEX3>.
+<SIGNAL sid="s64" offsets="1132 1134">In</SIGNAL> <TIMEX3 tid="t88" type="DURATION" value="P9M" temporalFunction="true" functionInDocument="NONE" endPoint="t76" offsets="1135 1156">the first nine months</TIMEX3>, profit <EVENT eid="e30" class="OCCURRENCE" offsets="1165 1169">rose</EVENT> 10% to <EVENT eid="e253" class="STATE" offsets="1177 1183">$313.2</EVENT> million, or $3.89 a share, from <EVENT eid="e254" class="STATE" offsets="1216 1222">$283.9</EVENT> million, or $3.53 a share.
+Sales <EVENT eid="e32" class="OCCURRENCE" offsets="1256 1260">rose</EVENT> 6.7% to <EVENT eid="e255" class="STATE" offsets="1269 1274">$4.27</EVENT> billion from <EVENT eid="e256" class="STATE" offsets="1288 1290">$4</EVENT> billion.
+In New York Stock Exchange composite trading, Kimberly-Clark <EVENT eid="e33" class="OCCURRENCE" offsets="1361 1367">closed</EVENT> at <EVENT eid="e74" class="STATE" offsets="1371 1377">$66.50</EVENT> a share, up $1.50.</TEXT>
+<MAKEINSTANCE eid="e4" eiid="ei321" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei324" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e55" eiid="ei335" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e51" eiid="ei333" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e17" eiid="ei338" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e74" eiid="ei356" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e62" eiid="ei348" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e30" eiid="ei349" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei328" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e54" eiid="ei337" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e33" eiid="ei355" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei342" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e38" eiid="ei322" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei345" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei344" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei332" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei334" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e28" eiid="ei346" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e24" eiid="ei343" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei331" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei325" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei339" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e57" eiid="ei340" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e56" eiid="ei341" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei352" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e248" eiid="ei347" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e37" eiid="ei323" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e53" eiid="ei336" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e249" eiid="ei357" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e250" eiid="ei358" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e251" eiid="ei359" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e252" eiid="ei360" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e253" eiid="ei361" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e254" eiid="ei362" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e255" eiid="ei363" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e256" eiid="ei364" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l46" relType="BEFORE" from="ei364" to="ei352" />
+<TLINK lid="l45" relType="AFTER" from="ei363" to="ei352" />
+<TLINK lid="l44" relType="BEFORE" from="ei362" to="ei349" />
+<TLINK lid="l43" relType="AFTER" from="ei361" to="ei349" />
+<TLINK lid="l42" relType="IS_INCLUDED" from="ei340" to="ei339" />
+<TLINK lid="l41" relType="IDENTITY" from="ei338" to="ei324" />
+<TLINK lid="l40" relType="BEFORE" from="ei328" to="t76" />
+<TLINK lid="l39" relType="AFTER" from="ei359" to="ei359" />
+<TLINK lid="l38" relType="BEFORE" from="ei360" to="ei328" />
+<TLINK lid="l37" relType="BEFORE" from="ei358" to="ei358" />
+<TLINK lid="l36" relType="AFTER" from="ei357" to="ei325" />
+<TLINK lid="l1" relType="SIMULTANEOUS" from="ei355" to="ei356" />
+<TLINK lid="l2" relType="BEFORE" from="ei321" to="t76" />
+<TLINK lid="l3" relType="IS_INCLUDED" from="ei322" to="ei323" />
+<TLINK lid="l4" relType="DURING" from="ei323" to="t82" signalID="s34" />
+<TLINK lid="l5" relType="BEFORE" from="ei324" to="t76" />
+<TLINK lid="l6" relType="DURING" from="ei331" to="t79" />
+<TLINK lid="l7" relType="AFTER" from="ei333" to="t79" signalID="s48" />
+<TLINK lid="l8" relType="IS_INCLUDED" from="ei332" to="ei324" />
+<TLINK lid="l9" relType="IDENTITY" from="ei333" to="ei322" />
+<TLINK lid="l10" relType="AFTER" from="ei333" to="ei334" />
+<TLINK lid="l11" relType="IDENTITY" from="ei335" to="ei334" />
+<TLINK lid="l12" relType="BEFORE" from="ei336" to="ei335" />
+<TLINK lid="l13" relType="BEFORE" from="ei337" to="ei335" />
+<TLINK lid="l14" relType="SIMULTANEOUS" from="ei336" to="ei337" />
+<TLINK lid="l15" relType="IDENTITY" from="ei341" to="ei324" />
+<TLINK lid="l16" relType="BEFORE" from="ei342" to="ei339" />
+<TLINK lid="l17" relType="IDENTITY" from="ei344" to="ei345" />
+<TLINK lid="l18" relType="BEFORE" from="ei344" to="ei343" />
+<TLINK lid="l19" relType="IS_INCLUDED" from="ei344" to="t85" signalID="s58" />
+<TLINK lid="l20" relType="IS_INCLUDED" from="ei346" to="ei344" />
+<TLINK lid="l21" relType="BEFORE" from="ei347" to="ei348" />
+<TLINK lid="l22" relType="IS_INCLUDED" from="ei348" to="t86" signalID="s60" />
+<TLINK lid="l23" relType="DURING" from="ei349" to="t88" signalID="s64" />
+<TLINK lid="l24" relType="DURING" from="ei352" to="t88" signalID="s64" />
+<TLINK lid="l25" relType="BEFORE" from="ei355" to="t76" />
+<TLINK lid="l26" relType="BEGINS" from="ei347" to="t87" />
+<TLINK lid="l27" relType="ENDS" from="ei348" to="t87" />
+<SLINK lid="l35" relType="FACTIVE" from="ei343" to="ei344" />
+<SLINK lid="l34" relType="MODAL" from="ei332" to="ei334" />
+<SLINK lid="l28" relType="EVIDENTIAL" from="ei321" to="ei322" />
+<SLINK lid="l29" relType="EVIDENTIAL" from="ei324" to="ei325" />
+<SLINK lid="l30" relType="FACTIVE" from="ei332" to="ei333" />
+<SLINK lid="l31" relType="EVIDENTIAL" from="ei338" to="ei335" />
+<SLINK lid="l32" relType="EVIDENTIAL" from="ei341" to="ei339" />
+<ALINK lid="l33" relType="CONTINUES" from="ei339" to="ei340" />
+</TimeML>

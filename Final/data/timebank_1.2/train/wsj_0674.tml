@@ -1,0 +1,104 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891030-0022
+= 891030
+891030-0022.
+Jim Pattison to Seek
+@  Control of Innopac
+<TIMEX3 tid="t41" type="DATE" value="1989-10-30" temporalFunction="false" functionInDocument="CREATION_TIME">10/30/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>T.INA
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+EARNINGS (ERN)
+VANCOUVER, British Columbia
+Jim Pattison Industries Ltd., one of a group of closely held companies owned by entrepreneur James Pattison, <EVENT eid="e2" class="REPORTING" offsets="201 205">said</EVENT> it "<EVENT eid="e3" class="I_STATE" offsets="210 217">intends</EVENT> to <EVENT eid="e5" class="I_ACTION" offsets="221 225">seek</EVENT> <EVENT eid="e40" class="STATE" offsets="226 233">control</EVENT>" of 30%-owned Innopac Inc., a Toronto packaging concern.
+Jim Pattison Industries, a holding company with annual sales of about C$1.9 billion, largely from car dealerships and grocery stores, did n't <EVENT eid="e7" class="REPORTING" offsets="433 442">elaborate</EVENT> on the <EVENT eid="e9" class="OCCURRENCE" offsets="450 459">statement</EVENT>, and a company official <EVENT eid="e11" class="I_ACTION" offsets="484 492">declined</EVENT> further <EVENT eid="e12" class="OCCURRENCE" offsets="501 508">comment</EVENT>.
+The company <EVENT eid="e13" class="REPORTING" offsets="522 526">said</EVENT> it <TIMEX3 tid="t42" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41" offsets="530 539">currently</TIMEX3> <EVENT eid="e14" class="STATE" offsets="540 545">holds</EVENT> about 4.2 million of Innopac's 13.8 million common shares outstanding, which <EVENT eid="e43" class="STATE" offsets="623 627">have</EVENT> an aggregate market value of about 137.8 million Canadian dollars (US$117.3 million).
+Separately, Innopac <EVENT eid="e15" class="REPORTING" offsets="734 742">reported</EVENT> a <TIMEX3 tid="t44" type="DATE" value="1989-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41" offsets="745 759">fourth-quarter</TIMEX3> <EVENT eid="e16" class="STATE" offsets="760 764">loss</EVENT> of about C$2.6 million, or 18 Canadian cents a share, reflecting inventory <EVENT eid="e45" class="OCCURRENCE" offsets="840 851">write-downs</EVENT>.
+The <EVENT eid="e18" class="STATE" offsets="857 864">results</EVENT> <EVENT eid="e19" class="OCCURRENCE" offsets="865 869">made</EVENT> net income <SIGNAL sid="s47" offsets="881 884">for</SIGNAL> <TIMEX3 tid="t49" type="DURATION" value="P1Y" temporalFunction="true" functionInDocument="NONE" endPoint="t50" offsets="885 893">the year</TIMEX3> <SIGNAL sid="s48" offsets="894 899">ended</SIGNAL> <TIMEX3 tid="t50" type="DATE" value="1989-08-31" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41" offsets="900 907">Aug. 31</TIMEX3> <EVENT eid="e162" class="STATE" offsets="908 921">C$2.7 million</EVENT>, or 20 Canadian cents a share, down <SIGNAL sid="s55" offsets="958 962">from</SIGNAL> <EVENT eid="e54" class="STATE" offsets="963 976">C$9.7 million</EVENT>, or 70 Canadian cents a share <TIMEX3 tid="t52" type="DATE" value="1988" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41" offsets="1007 1016">last year</TIMEX3>.
+<EVENT eid="e56" class="STATE" offsets="1018 1025">Revenue</EVENT> was C$291.6 million, up from <EVENT eid="e57" class="STATE" offsets="1055 1068">C$252 million</EVENT> <SIGNAL sid="s60" offsets="1069 1071">in</SIGNAL> <TIMEX3 tid="t58" type="DATE" value="1988" temporalFunction="false" functionInDocument="NONE" offsets="1072 1076">1988</TIMEX3>.
+Martin Fabi, Innopac's president and chief executive, <EVENT eid="e21" class="REPORTING" offsets="1132 1136">said</EVENT> Innopac <EVENT eid="e22" class="I_STATE" offsets="1145 1151">viewed</EVENT> Mr. Pattison's <EVENT eid="e23" class="OCCURRENCE" offsets="1167 1175">decision</EVENT> to <EVENT eid="e25" class="I_ACTION" offsets="1179 1183">seek</EVENT> <EVENT eid="e62" class="STATE" offsets="1184 1191">control</EVENT> as a "very positive" <EVENT eid="e26" class="OCCURRENCE" offsets="1213 1217">move</EVENT>.
+"I'm <EVENT eid="e63" class="I_STATE" offsets="1224 1229">happy</EVENT> that he <EVENT eid="e64" class="STATE" offsets="1238 1243">feels</EVENT> positively about our company," he <EVENT eid="e28" class="REPORTING" offsets="1278 1282">said</EVENT>.
+Mr. Fabi wouldn't <EVENT eid="e29" class="REPORTING" offsets="1302 1305">say</EVENT> directly whether Mr. Pattison has <EVENT eid="e30" class="REPORTING" offsets="1340 1349">disclosed</EVENT> potential terms for his <EVENT eid="e68" class="I_STATE" offsets="1374 1381">planned</EVENT> <EVENT eid="e31" class="OCCURRENCE" offsets="1382 1385">bid</EVENT> for control.
+Among other things, Innopac is involved in recycling polystyrene foam products that are often used by fast food chains, such as McDonald's Corp., for food packaging.
+A joint venture involving units of Innopac and Mobil Corp. <TIMEX3 tid="t69" type="DATE" value="1989" mod="START" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41" offsets="1624 1641">earlier this year</TIMEX3> <EVENT eid="e37" class="OCCURRENCE" offsets="1642 1648">opened</EVENT> the first U.S. polystyrene recycling plant, in Leominster, Mass.</TEXT>
+<MAKEINSTANCE eid="e2" eiid="ei1990" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei1991" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei1992" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei1993" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei1994" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei1995" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei1996" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei1997" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e13" eiid="ei1998" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei1999" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e43" eiid="ei2000" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei2001" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei2002" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e45" eiid="ei2003" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e18" eiid="ei2004" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e19" eiid="ei2005" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e162" eiid="ei2006" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e54" eiid="ei2007" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e56" eiid="ei2008" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e57" eiid="ei2009" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e21" eiid="ei2010" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei2011" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei2012" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e25" eiid="ei2013" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e62" eiid="ei2014" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei2015" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e63" eiid="ei2016" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e64" eiid="ei2017" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei2018" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei2019" tense="NONE" aspect="NONE" polarity="NEG" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e30" eiid="ei2020" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e68" eiid="ei2021" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e31" eiid="ei2022" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e37" eiid="ei2023" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l48" relType="BEFORE" from="ei2019" to="t41" />
+<TLINK lid="l47" relType="IS_INCLUDED" from="ei2001" to="t44" />
+<TLINK lid="l1" relType="IS_INCLUDED" from="ei2023" to="t69" />
+<TLINK lid="l2" relType="BEFORE" from="ei1990" to="t41" />
+<TLINK lid="l3" relType="INCLUDES" from="ei1991" to="t41" />
+<TLINK lid="l4" relType="INCLUDES" from="ei1991" to="ei1990" />
+<TLINK lid="l5" relType="AFTER" from="ei1994" to="ei1995" />
+<TLINK lid="l6" relType="IDENTITY" from="ei1995" to="ei1990" />
+<TLINK lid="l7" relType="AFTER" from="ei1996" to="ei1990" />
+<TLINK lid="l8" relType="IDENTITY" from="ei1998" to="ei1990" />
+<TLINK lid="l9" relType="IS_INCLUDED" from="ei1999" to="t42" />
+<TLINK lid="l10" relType="IS_INCLUDED" from="ei2000" to="t42" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="ei2002" to="t44" />
+<TLINK lid="l12" relType="BEFORE" from="ei2003" to="ei2002" />
+<TLINK lid="l13" relType="IDENTITY" from="ei2004" to="ei2005" />
+<TLINK lid="l14" relType="BEFORE" from="ei2004" to="ei2006" />
+<TLINK lid="l15" relType="IS_INCLUDED" from="ei2006" to="t49" signalID="s47" />
+<TLINK lid="l16" relType="ENDED_BY" from="t49" to="t50" signalID="s48" />
+<TLINK lid="l17" relType="BEFORE" from="ei2007" to="ei2006" />
+<TLINK lid="l18" relType="BEGUN_BY" from="t49" to="ei2007" signalID="s55" />
+<TLINK lid="l19" relType="IS_INCLUDED" from="ei2007" to="t52" />
+<TLINK lid="l20" relType="BEGUN_BY" from="ei2008" to="ei2009" />
+<TLINK lid="l21" relType="IS_INCLUDED" from="ei2009" to="t58" signalID="s60" />
+<TLINK lid="l22" relType="BEFORE" from="ei2010" to="t41" />
+<TLINK lid="l24" relType="IDENTITY" from="ei2013" to="ei1992" />
+<TLINK lid="l25" relType="IDENTITY" from="ei2014" to="ei1993" />
+<TLINK lid="l26" relType="IDENTITY" from="ei2015" to="ei2012" />
+<TLINK lid="l27" relType="IDENTITY" from="ei2018" to="ei2010" />
+<TLINK lid="l28" relType="BEFORE" from="ei2021" to="ei2010" />
+<SLINK lid="l46" relType="FACTIVE" from="ei2011" to="ei2012" />
+<SLINK lid="l45" relType="FACTIVE" from="ei1994" to="ei1995" />
+<SLINK lid="l30" relType="EVIDENTIAL" from="ei1990" to="ei1991" />
+<SLINK lid="l31" relType="MODAL" from="ei1991" to="ei1992" />
+<SLINK lid="l32" relType="MODAL" from="ei1992" to="ei1993" />
+<SLINK lid="l33" relType="COUNTER_FACTIVE" from="ei1996" to="ei1997" />
+<SLINK lid="l34" relType="EVIDENTIAL" from="ei1998" to="ei1999" />
+<SLINK lid="l35" relType="EVIDENTIAL" from="ei2001" to="ei2002" />
+<SLINK lid="l36" relType="EVIDENTIAL" from="ei2010" to="ei2011" />
+<SLINK lid="l37" relType="MODAL" from="ei2012" to="ei2013" />
+<SLINK lid="l38" relType="MODAL" from="ei2013" to="ei2014" />
+<SLINK lid="l39" relType="EVIDENTIAL" from="ei2018" to="ei2016" />
+<SLINK lid="l40" relType="FACTIVE" from="ei2016" to="ei2017" />
+<SLINK lid="l41" relType="EVIDENTIAL" from="ei2019" to="ei2020" />
+<SLINK lid="l42" relType="EVIDENTIAL" from="ei2020" to="ei2022" />
+<SLINK lid="l43" relType="MODAL" from="ei2021" to="ei2022" />
+<SLINK lid="l44" relType="MODAL" from="ei2011" to="ei2015" />
+</TimeML>

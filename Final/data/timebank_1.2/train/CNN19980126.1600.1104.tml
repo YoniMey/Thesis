@@ -1,0 +1,85 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+CNN<TIMEX3 tid="t31" type="DATE" value="1998-01-26" temporalFunction="false" functionInDocument="CREATION_TIME">19980126</TIMEX3>.1600.1104
+NEWS STORY
+<TEXT>Major job <EVENT eid="e35" class="OCCURRENCE" offsets="10 14">cuts</EVENT> at AT and T.
+The long distance giant <EVENT eid="e1" class="OCCURRENCE" offsets="52 60">slashing</EVENT> up  to eighteen thousand jobs, <EVENT eid="e38" class="OCCURRENCE" offsets="92 100">freezing</EVENT> executive
+salaries and <EVENT eid="e3" class="OCCURRENCE" offsets="124 131">shaking</EVENT> up management.
+The <EVENT eid="e39" class="ASPECTUAL" offsets="151 158">changes</EVENT> are part of a one point six
+billion dollar cost <EVENT eid="e41" class="OCCURRENCE" offsets="207 214">cutting</EVENT> <EVENT eid="e40" class="I_ACTION" offsets="215 225">initiative</EVENT>  to <EVENT eid="e4" class="OCCURRENCE" offsets="230 240">revitalize</EVENT> its position in the telecommunications business.
+Earlier AT and T also <EVENT eid="e7" class="REPORTING" offsets="312 321">announced</EVENT> an eighteen percent <EVENT eid="e42" class="OCCURRENCE" offsets="342 346">drop</EVENT> in <EVENT eid="e43" class="STATE" offsets="350 357">profits</EVENT> <SIGNAL sid="s54" offsets="358 361">for</SIGNAL> <TIMEX3 tid="t32" type="DURATION" value="1997-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t31" offsets="362 380">the fourth quarter</TIMEX3>.
+The company's sales force <EVENT eid="e9" class="I_ACTION" offsets="408 417">applauded</EVENT> the <EVENT eid="e205" class="OCCURRENCE" offsets="422 427">shake</EVENT> up.
+It's not something we're not <EVENT eid="e206" class="STATE" offsets="461 465">used</EVENT> to in the industry.
+But I <EVENT eid="e14" class="I_STATE" offsets="492 497">think</EVENT> right <TIMEX3 tid="t34" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t31" offsets="504 507">now</TIMEX3>, for AT and T and the people here, it's fairly <EVENT eid="e46" class="STATE" offsets="555 562">intense</EVENT> as you might w- well imagine.
+I mean look at the stock.
+You know, since he's been <EVENT eid="e172" class="STATE" offsets="645 649">here</EVENT> the stock <EVENT eid="e22" class="OCCURRENCE" offsets="660 671">skyrocketed</EVENT> so,
+Yeah I <EVENT eid="e48" class="I_STATE" offsets="683 688">think</EVENT> he's <EVENT eid="e24" class="OCCURRENCE" offsets="694 699">doing</EVENT> the right thing.
+I <EVENT eid="e25" class="I_STATE" offsets="719 724">think</EVENT> it's a good thing that they 're  finally going  to  be <EVENT eid="e27" class="OCCURRENCE" offsets="780 790">downsizing</EVENT> you know some management because there is a whole lot of <EVENT eid="e50" class="STATE" offsets="848 853">waste</EVENT>.
+Good <EVENT eid="e51" class="REPORTING" offsets="860 864">news</EVENT> for AT and T <TIMEX3 tid="t33" type="DATE" value="1998-01-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t31" offsets="878 883">today</TIMEX3>.
+I <EVENT eid="e29" class="I_STATE" offsets="887 892">think</EVENT> it's <EVENT eid="e204" class="STATE" offsets="898 907">excellent</EVENT> for the company.
+But investors  are <EVENT eid="e30" class="I_ACTION" offsets="944 955">approaching</EVENT> the <EVENT eid="e52" class="OCCURRENCE" offsets="960 967">changes</EVENT> with caution shares of AT and T <EVENT eid="e53" class="OCCURRENCE" offsets="1000 1004">down</EVENT> nearly four at sixty-one and a half.</TEXT>
+<MAKEINSTANCE eid="e35" eiid="ei254" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e1" eiid="ei255" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei256" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei257" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei258" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e41" eiid="ei259" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e40" eiid="ei260" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei261" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei262" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e42" eiid="ei263" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e43" eiid="ei264" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e9" eiid="ei265" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei268" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e46" eiid="ei269" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e172" eiid="ei273" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e22" eiid="ei274" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e48" eiid="ei275" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei276" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei277" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e27" eiid="ei279" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e50" eiid="ei280" tense="PRESENT" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e51" eiid="ei281" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e29" eiid="ei282" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e204" eiid="ei283" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e30" eiid="ei284" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e52" eiid="ei285" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e53" eiid="ei286" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e205" eiid="ei287" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e206" eiid="ei288" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<TLINK lid="l42" relType="BEFORE" from="ei273" to="t31" />
+<TLINK lid="l41" relType="BEFORE" from="ei288" to="t31" />
+<TLINK lid="l40" relType="AFTER" from="ei265" to="ei262" />
+<TLINK lid="l39" relType="IDENTITY" from="ei287" to="ei257" />
+<TLINK lid="l38" relType="AFTER" from="ei259" to="ei260" />
+<TLINK lid="l37" relType="AFTER" from="ei261" to="ei260" />
+<TLINK lid="l1" relType="SIMULTANEOUS" from="ei268" to="t34" />
+<TLINK lid="l2" relType="INCLUDES" from="t34" to="t31" />
+<TLINK lid="l3" relType="INCLUDES" from="t34" to="ei269" />
+<TLINK lid="l4" relType="BEFORE" from="ei274" to="t31" />
+<TLINK lid="l5" relType="SIMULTANEOUS" from="ei275" to="ei268" />
+<TLINK lid="l6" relType="AFTER" from="ei279" to="ei280" />
+<TLINK lid="l7" relType="IS_INCLUDED" from="ei281" to="t33" />
+<TLINK lid="l8" relType="IDENTITY" from="t33" to="t31" />
+<TLINK lid="l9" relType="SIMULTANEOUS" from="ei282" to="ei277" />
+<TLINK lid="l10" relType="BEFORE" from="ei284" to="t31" />
+<TLINK lid="l11" relType="AFTER" from="ei284" to="ei285" />
+<TLINK lid="l12" relType="SIMULTANEOUS" from="ei257" to="ei254" />
+<TLINK lid="l13" relType="IDENTITY" from="ei285" to="ei258" />
+<TLINK lid="l14" relType="IS_INCLUDED" from="ei255" to="ei258" />
+<TLINK lid="l15" relType="IBEFORE" from="ei286" to="t31" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei264" to="t32" signalID="s54" />
+<TLINK lid="l17" relType="AFTER" from="ei262" to="ei263" />
+<TLINK lid="l20" relType="IS_INCLUDED" from="ei258" to="ei260" />
+<TLINK lid="l21" relType="IS_INCLUDED" from="ei257" to="ei258" />
+<TLINK lid="l22" relType="SIMULTANEOUS" from="ei254" to="t31" />
+<TLINK lid="l23" relType="IDENTITY" from="ei254" to="ei255" />
+<TLINK lid="l24" relType="SIMULTANEOUS" from="ei256" to="ei254" />
+<TLINK lid="l25" relType="IS_INCLUDED" from="ei256" to="ei258" />
+<SLINK lid="l36" relType="FACTIVE" from="ei284" to="ei285" />
+<SLINK lid="l33" relType="MODAL" from="ei268" to="ei269" />
+<SLINK lid="l32" relType="FACTIVE" from="ei265" to="ei287" />
+<SLINK lid="l31" relType="EVIDENTIAL" from="ei262" to="ei263" />
+<SLINK lid="l30" relType="MODAL" from="ei260" to="ei261" />
+<SLINK lid="l26" relType="MODAL" from="ei275" to="ei276" />
+<SLINK lid="l27" relType="MODAL" from="ei282" to="ei283" />
+</TimeML>

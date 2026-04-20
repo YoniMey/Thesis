@@ -1,0 +1,95 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+ea<TIMEX3 tid="t51" type="DATE" value="1998-01-20" temporalFunction="false" functionInDocument="CREATION_TIME">980120</TIMEX3>.1830.0071
+NEWS STORY
+<TEXT>Good evening from the central park in downtown Havana. We are <EVENT eid="e116" class="STATE" offsets="62 66">here</EVENT> <TIMEX3 tid="t53" type="DATE" value="1998-W04" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t51" offsets="67 76">this week</TIMEX3> to <EVENT eid="e61" class="PERCEPTION" offsets="80 87">witness</EVENT> the <EVENT eid="e62" class="OCCURRENCE" offsets="92 102">rendezvous</EVENT> that Fidel Castro and the Pope  are having with history.
+We are <EVENT eid="e117" class="STATE" offsets="167 171">here</EVENT> because what <EVENT eid="e3" class="OCCURRENCE" offsets="185 192">happens</EVENT> on this island will also have an <EVENT eid="e4" class="OCCURRENCE" offsets="226 232">impact</EVENT> on the United States. Everything that happens in Cuba gets America's attention.
+Incidentally, we just show <EVENT eid="e6" class="OCCURRENCE" offsets="340 342">up</EVENT>  to do the <EVENT eid="e65" class="OCCURRENCE" offsets="354 363">broadcast</EVENT>, and Cubans <EVENT eid="e8" class="I_STATE" offsets="376 380">want</EVENT>  to <EVENT eid="e9" class="I_STATE" offsets="385 389">know</EVENT> what we 're going  to <EVENT eid="e11" class="REPORTING" offsets="412 416">tell</EVENT> Americans, in many cases, what their relatives in the United States  are going  to <EVENT eid="e15" class="PERCEPTION" offsets="500 504">hear</EVENT>.
+Well, this is the <EVENT eid="e101" class="OCCURRENCE" offsets="524 527">eve</EVENT> of the Pope's <EVENT eid="e66" class="OCCURRENCE" offsets="542 547">visit</EVENT> to one of the last bastions of Communism anywhere in the world, and it  is  already <EVENT eid="e16" class="OCCURRENCE" offsets="632 639">causing</EVENT> enormous <EVENT eid="e67" class="I_STATE" offsets="649 661">expectations</EVENT>.
+In Revolution Square, they <EVENT eid="e17" class="OCCURRENCE" offsets="690 693">put</EVENT> up a giant cross <TIMEX3 tid="t59" type="DATE" value="1998-01-20" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t51" offsets="711 716">today</TIMEX3>. And right across from the Cuban revolutionary icon Che Guevara, they <TIMEX3 tid="t56" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t51" offsets="787 790">now</TIMEX3> have a giant portrait of Jesus. Above it in Spanish, Jesus, in you we believe.
+Not all Cubans <EVENT eid="e22" class="I_STATE" offsets="885 892">believe</EVENT>, but Castro  has <EVENT eid="e23" class="I_ACTION" offsets="910 917">invited</EVENT> everyone  to <EVENT eid="e24" class="OCCURRENCE" offsets="931 938">welcome</EVENT> the man who has been one of Communism's most effective adversaries, and that's why there is suspense.
+Everyone <EVENT eid="e25" class="I_STATE" offsets="1050 1057">appears</EVENT>  to <EVENT eid="e26" class="I_STATE" offsets="1062 1069">believe</EVENT> that somehow Cuba  is going  to <EVENT eid="e28" class="OCCURRENCE" offsets="1102 1108">change</EVENT>. Castro  has <EVENT eid="e29" class="REPORTING" offsets="1122 1126">said</EVENT> officially that it's okay to be enthusiastic. And so, people are increasingly <EVENT eid="e69" class="STATE" offsets="1205 1217">enthusiastic</EVENT> by the day-
+[[NS]]
+<TIMEX3 tid="t68" type="DATE" value="1998-01-20" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t51" offsets="1237 1242">Today</TIMEX3>, Cuban television, which clings to the Communist Party line, actually <EVENT eid="e31" class="ASPECTUAL" offsets="1313 1318">began</EVENT>  to <EVENT eid="e32" class="OCCURRENCE" offsets="1323 1330">promote</EVENT> its papal <EVENT eid="e70" class="OCCURRENCE" offsets="1341 1349">coverage</EVENT>.
+<TIMEX3 tid="t57" type="DATE" value="1998-01-20" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t51" offsets="1351 1356">Today</TIMEX3>, hundreds of people from the US <EVENT eid="e33" class="ASPECTUAL" offsets="1389 1394">began</EVENT>  to <EVENT eid="e34" class="OCCURRENCE" offsets="1399 1405">arrive</EVENT>, including some Cuban Americans who <EVENT eid="e36" class="OCCURRENCE" offsets="1442 1446">left</EVENT> here <SIGNAL sid="s37" offsets="1452 1456">when</SIGNAL> Castro <EVENT eid="e38" class="OCCURRENCE" offsets="1464 1468">came</EVENT>  to power and  are <EVENT eid="e40" class="OCCURRENCE" offsets="1488 1497">returning</EVENT> to Havana for the first time. The Pope's <EVENT eid="e72" class="OCCURRENCE" offsets="1539 1544">visit</EVENT> is important, but they  are  also <EVENT eid="e41" class="I_ACTION" offsets="1579 1585">coming</EVENT> home.
+This is quite an extraordinary <EVENT eid="e42" class="OCCURRENCE" offsets="1623 1628">story</EVENT> <EVENT eid="e43" class="ASPECTUAL" offsets="1629 1638">unfolding</EVENT> here. We'll <EVENT eid="e44" class="OCCURRENCE" offsets="1651 1655">come</EVENT> back to Havana later <SIGNAL sid="s47" offsets="1677 1679">in</SIGNAL> the <EVENT eid="e46" class="OCCURRENCE" offsets="1684 1693">broadcast</EVENT>.
+But <TIMEX3 tid="t58" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t51" offsets="1699 1702">now</TIMEX3> we 're going  to <EVENT eid="e49" class="OCCURRENCE" offsets="1720 1722">go</EVENT> back to New York, where Diane Sawyer has the rest of the news. Diane?</TEXT>
+<MAKEINSTANCE eid="e61" eiid="ei199" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e62" eiid="ei200" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e3" eiid="ei202" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei203" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e6" eiid="ei204" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e65" eiid="ei205" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e8" eiid="ei206" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei207" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei208" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei209" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e101" eiid="ei211" tense="PRESENT" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e66" eiid="ei212" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e16" eiid="ei214" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e67" eiid="ei215" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e17" eiid="ei216" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei218" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei219" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei220" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei221" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei222" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei223" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei224" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e69" eiid="ei225" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e31" eiid="ei226" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei227" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e70" eiid="ei228" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e33" eiid="ei229" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei230" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei231" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei232" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei234" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e72" eiid="ei235" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e41" eiid="ei236" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e42" eiid="ei237" tense="PRESENT" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e43" eiid="ei238" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e44" eiid="ei239" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e46" eiid="ei240" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e49" eiid="ei241" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e116" eiid="ei242" tense="PRESENT" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e117" eiid="ei243" tense="PRESENT" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l45" relType="IDENTITY" from="ei237" to="ei235" />
+<TLINK lid="l44" relType="IS_INCLUDED" from="ei238" to="t57" />
+<TLINK lid="l43" relType="IDENTITY" from="ei236" to="ei230" />
+<TLINK lid="l42" relType="DURING" from="ei230" to="t57" />
+<TLINK lid="l41" relType="IS_INCLUDED" from="ei234" to="t51" />
+<TLINK lid="l40" relType="SIMULTANEOUS" from="ei228" to="ei227" />
+<TLINK lid="l39" relType="DURING" from="ei227" to="t68" />
+<TLINK lid="l38" relType="IS_INCLUDED" from="ei225" to="t51" />
+<TLINK lid="l37" relType="BEFORE" from="ei224" to="t51" />
+<TLINK lid="l36" relType="IS_INCLUDED" from="ei221" to="t51" />
+<TLINK lid="l35" relType="IS_INCLUDED" from="ei218" to="t51" />
+<TLINK lid="l34" relType="IS_INCLUDED" from="ei205" to="t51" />
+<TLINK lid="l33" relType="IDENTITY" from="ei208" to="ei205" />
+<TLINK lid="l32" relType="IS_INCLUDED" from="ei206" to="t51" />
+<TLINK lid="l31" relType="SIMULTANEOUS" from="ei209" to="ei208" />
+<TLINK lid="l30" relType="BEFORE" from="ei204" to="ei242" />
+<TLINK lid="l29" relType="IDENTITY" from="ei243" to="ei242" />
+<TLINK lid="l1" relType="BEFORE" from="t58" to="ei241" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei239" to="ei240" signalID="s47" />
+<TLINK lid="l3" relType="IDENTITY" from="ei235" to="ei200" />
+<TLINK lid="l5" relType="AFTER" from="ei231" to="ei232" signalID="s37" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei229" to="t57" />
+<TLINK lid="l7" relType="IS_INCLUDED" from="ei226" to="t68" />
+<TLINK lid="l8" relType="SIMULTANEOUS" from="ei199" to="ei200" />
+<TLINK lid="l9" relType="BEFORE" from="ei202" to="ei203" />
+<TLINK lid="l12" relType="ENDED_BY" from="ei212" to="ei211" />
+<TLINK lid="l14" relType="BEFORE" from="ei214" to="ei215" />
+<TLINK lid="l15" relType="IS_INCLUDED" from="ei216" to="t59" />
+<SLINK lid="l28" relType="MODAL" from="ei227" to="ei228" />
+<SLINK lid="l27" relType="FACTIVE" from="ei207" to="ei208" />
+<SLINK lid="l26" relType="FACTIVE" from="ei199" to="ei200" />
+<SLINK lid="l25" relType="MODAL" from="ei242" to="ei199" />
+<SLINK lid="l17" relType="MODAL" from="ei206" to="ei207" />
+<SLINK lid="l19" relType="MODAL" from="ei219" to="ei220" />
+<SLINK lid="l20" relType="MODAL" from="ei221" to="ei222" />
+<SLINK lid="l21" relType="MODAL" from="ei222" to="ei223" />
+<ALINK lid="l22" relType="INITIATES" from="ei226" to="ei227" />
+<ALINK lid="l23" relType="CONTINUES" from="ei238" to="ei237" />
+<ALINK lid="l24" relType="INITIATES" from="ei229" to="ei230" />
+</TimeML>

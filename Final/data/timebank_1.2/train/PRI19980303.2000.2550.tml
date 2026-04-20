@@ -1,0 +1,204 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+PRI<TIMEX3 tid="t133" type="DATE" value="1998-03-03" temporalFunction="false" functionInDocument="CREATION_TIME">19980303</TIMEX3>.2000.2550
+NEWS STORY
+<TEXT><TIMEX3 tid="t135" type="DATE" value="1998-03-04" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t133" offsets="0 8">Tomorrow</TIMEX3> the board of supervisors of Loudon county, Virginia, will <EVENT eid="e136" class="I_ACTION" offsets="67 71">vote</EVENT> on
+whether a school <TIMEX3 tid="t138" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t133" offsets="92 95">now</TIMEX3> <EVENT eid="e3" class="OCCURRENCE" offsets="96 103">located</EVENT> in Mount Vernon can <EVENT eid="e4" class="OCCURRENCE" offsets="124 132">relocate</EVENT> to their county.
+In some respects, that's typical county business, but <TIMEX3 tid="t139" type="DATE" value="1998-03-04" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t133" offsets="204 212">tomorrow</TIMEX3><SIGNAL sid="s140" offsets="212 214">'s</SIGNAL> <EVENT eid="e8" class="OCCURRENCE" offsets="215 219">vote</EVENT> has
+international <EVENT eid="e141" class="STATE" offsets="238 250">implications</EVENT>. The board will <EVENT eid="e10" class="I_ACTION" offsets="267 273">decide</EVENT> whether the Islamic Saudi
+Academy, <EVENT eid="e11" class="STATE" offsets="309 315">funded</EVENT> by the government of Saudi Arabia, can <EVENT eid="e12" class="OCCURRENCE" offsets="355 359">move</EVENT> to Ashburn village,
+Virginia. But local residents have not exactly <EVENT eid="e14" class="I_ACTION" offsets="427 431">laid</EVENT> out the
+red carpet for their would be neighbors. The World's Nancy Marshalll has
+our story.
+Inside the Islamic Saudi academy in Mount Vernon, Virginia, many of the
+girls wear head scarves and some of the neatly dressed children are in uniforms.
+The instruction is in English for most classes, in Arabic for language and
+religious studies. The school <EVENT eid="e23" class="REPORTING" offsets="782 786">says</EVENT> it <EVENT eid="e24" class="OCCURRENCE" offsets="790 797">teaches</EVENT> the children to be good
+Muslims and good students. They're <EVENT eid="e26" class="OCCURRENCE" offsets="857 865">learning</EVENT> a civics lesson from the residents of
+Loudon county. The Islamic Saudi Academy <EVENT eid="e28" class="STATE" offsets="945 948">has</EVENT> twelve hundred mostly American
+students but would <EVENT eid="e29" class="OCCURRENCE" offsets="999 1003">take</EVENT> thirty-five hundred <SIGNAL sid="s31" offsets="1024 1026">if</SIGNAL> it <EVENT eid="e32" class="STATE" offsets="1030 1033">had</EVENT> the room.
+The academy <EVENT eid="e33" class="OCCURRENCE" offsets="1056 1062">bought</EVENT> a hundred acres in Loudon county, Virginia, and <EVENT eid="e34" class="I_ACTION" offsets="1111 1116">asked</EVENT> for <EVENT eid="e35" class="I_STATE" offsets="1121 1131">permission</EVENT>
+to <EVENT eid="e37" class="OCCURRENCE" offsets="1135 1140">build</EVENT> a fifty million dollar campus. In the nearby suburban housing
+tracts, someone <EVENT eid="e38" class="OCCURRENCE" offsets="1219 1226">dropped</EVENT> off leaflets <EVENT eid="e39" class="I_ACTION" offsets="1240 1247">warning</EVENT> the school could <EVENT eid="e40" class="OCCURRENCE" offsets="1265 1270">bring</EVENT>
+thousands of Middle Eastern strangers and terrorists. Some residents of the mostly
+white, mostly middle class area <EVENT eid="e42" class="I_STATE" offsets="1386 1392">became</EVENT> alarmed. James Zogby of the Arab
+American Institute <EVENT eid="e147" class="REPORTING" offsets="1445 1449">says</EVENT> it's a familiar story.
+There is, a- at a very deep level in our culture, um I <EVENT eid="e146" class="I_STATE" offsets="1528 1533">think</EVENT>, a sense of, of
+<EVENT eid="e148" class="STATE" offsets="1550 1559">ignorance</EVENT> about Islam, a <EVENT eid="e149" class="STATE" offsets="1575 1579">fear</EVENT> about who Muslims are and what they're doing.
+Many local residents <EVENT eid="e50" class="I_ACTION" offsets="1647 1656">denounced</EVENT> the <EVENT eid="e150" class="STATE" offsets="1661 1668">bigotry</EVENT>, but <EVENT eid="e51" class="OCCURRENCE" offsets="1674 1684">opposition</EVENT> to the school
+then <EVENT eid="e52" class="ASPECTUAL" offsets="1704 1711">shifted</EVENT>. <TIMEX3 tid="t346" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t133" offsets="1713 1716">Now</TIMEX3> critics of the academy are <EVENT eid="e53" class="OCCURRENCE" offsets="1744 1753">targeting</EVENT> its owner, the Saudi
+government. Pastor James Allmen of the fellowship church and school in
+Ashburn has <EVENT eid="e54" class="OCCURRENCE" offsets="1858 1861">led</EVENT> the anti-Saudi <EVENT eid="e55" class="OCCURRENCE" offsets="1877 1885">campaign</EVENT>. James Allmen <EVENT eid="e56" class="REPORTING" offsets="1900 1904">says</EVENT> he <EVENT eid="e57" class="STATE" offsets="1908 1911">has</EVENT> no problem with a
+privately funded academy, but he <EVENT eid="e59" class="STATE" offsets="1963 1966">has</EVENT> a big problem with a Saudi funded school.
+The Saudi Arabian government has an atrocious record on human rights and is known to be one of the worst offending countries when it comes to religious
+persecution.
+That's correct.
+And that is a condition of the application, then.
+That is a condition of-
+At a public <EVENT eid="e69" class="OCCURRENCE" offsets="2276 2283">hearing</EVENT> on the Islamic Saudi Academy's application, the <EVENT eid="e71" class="STATE" offsets="2332 2337">split</EVENT>
+in county opinion was obvious, supporters of the academy, including Ann
+Robinson, <EVENT eid="e72" class="REPORTING" offsets="2420 2424">said</EVENT> the Saudis were just <EVENT eid="e73" class="OCCURRENCE" offsets="2446 2455">providing</EVENT> a service and it was <EVENT eid="e153" class="I_STATE" offsets="2477 2483">unfair</EVENT>
+to <EVENT eid="e76" class="OCCURRENCE" offsets="2487 2495">penalize</EVENT> children.
+We do not <EVENT eid="e155" class="OCCURRENCE" offsets="2516 2523">further</EVENT> the purpose of human rights in the world by <EVENT eid="e78" class="OCCURRENCE" offsets="2568 2577">violating</EVENT>
+the human rights under our own constitution.
+But opponents <EVENT eid="e80" class="REPORTING" offsets="2637 2641">said</EVENT> the school might be a <EVENT eid="e82" class="I_STATE" offsets="2664 2670">target</EVENT> for terrorist <EVENT eid="e83" class="OCCURRENCE" offsets="2685 2692">attacks</EVENT>,
+<EVENT eid="e84" class="I_ACTION" offsets="2694 2704">complained</EVENT> about its tax exempt <EVENT eid="e157" class="STATE" offsets="2726 2732">status</EVENT>, and <EVENT eid="e85" class="I_ACTION" offsets="2738 2746">wondered</EVENT> why the Saudis are not <EVENT eid="e86" class="I_ACTION" offsets="2770 2779">compelled</EVENT> to <EVENT eid="e89" class="I_ACTION" offsets="2783 2788">allow</EVENT> Christians to <EVENT eid="e90" class="OCCURRENCE" offsets="2803 2810">worship</EVENT> in their country. Virginia Welch
+<EVENT eid="e91" class="REPORTING" offsets="2844 2853">delivered</EVENT> this message to the county board of supervisors.
+I <EVENT eid="e94" class="I_ACTION" offsets="2905 2909">urge</EVENT> you to <EVENT eid="e96" class="OCCURRENCE" offsets="2917 2919">do</EVENT> the right thing and <EVENT eid="e98" class="I_ACTION" offsets="2940 2944">send</EVENT> a message to the Saudis that the
+citizens of Loudon county <EVENT eid="e100" class="STATE" offsets="3004 3011">embrace</EVENT> religious and human freedom.
+Loudon county officials <EVENT eid="e101" class="REPORTING" offsets="3065 3068">say</EVENT> they'll <EVENT eid="e102" class="OCCURRENCE" offsets="3077 3081">rule</EVENT> on the application <EVENT eid="e106" class="STATE" offsets="3101 3106">based</EVENT> only on
+land use issues and <EVENT eid="e108" class="I_ACTION" offsets="3135 3141">ignore</EVENT> all the other <EVENT eid="e109" class="OCCURRENCE" offsets="3156 3166">objections</EVENT>. What's really behind those
+<EVENT eid="e110" class="OCCURRENCE" offsets="3195 3205">objections</EVENT>, some <EVENT eid="e111" class="REPORTING" offsets="3212 3215">say</EVENT>, is Loudon county's <EVENT eid="e112" class="OCCURRENCE" offsets="3236 3245">collision</EVENT> with a new reality in
+America that the country is <EVENT eid="e160" class="OCCURRENCE" offsets="3296 3304">changing</EVENT> religiously as surely as it is racially and ethnically. <EVENT eid="e161" class="I_STATE" offsets="3361 3370">According</EVENT> to the Arab American institute, Islam will <TIMEX3 tid="t163" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t133" offsets="3414 3421">one
+day</TIMEX3> be the second largest <EVENT eid="e162" class="STATE" offsets="3444 3452">religion</EVENT> in the country. For an indication of the
+problems that could face Muslims as they integrate into American life, one
+need look no farther than Loudon county, Virginia. For The World, I'm
+Nancy Marshalll.</TEXT>
+<MAKEINSTANCE eid="e136" eiid="ei539" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei540" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei541" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="can" />
+<MAKEINSTANCE eid="e8" eiid="ei542" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e141" eiid="ei543" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei544" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei545" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei546" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="can" />
+<MAKEINSTANCE eid="e14" eiid="ei547" tense="PRESENT" aspect="PERFECTIVE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei549" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei550" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei551" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei552" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei553" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei554" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei555" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei556" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei557" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e37" eiid="ei558" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei559" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei560" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei561" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e42" eiid="ei562" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e147" eiid="ei564" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e146" eiid="ei565" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e148" eiid="ei566" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e149" eiid="ei567" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e50" eiid="ei568" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e150" eiid="ei569" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e51" eiid="ei570" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e52" eiid="ei571" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e53" eiid="ei572" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e54" eiid="ei573" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e55" eiid="ei574" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e56" eiid="ei575" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e57" eiid="ei576" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e59" eiid="ei577" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e69" eiid="ei578" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e71" eiid="ei579" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e72" eiid="ei580" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e73" eiid="ei581" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e153" eiid="ei582" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e76" eiid="ei583" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e155" eiid="ei584" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e78" eiid="ei585" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e80" eiid="ei586" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e82" eiid="ei587" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" modality="might" />
+<MAKEINSTANCE eid="e83" eiid="ei588" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e84" eiid="ei589" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e157" eiid="ei590" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e85" eiid="ei591" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e86" eiid="ei592" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e89" eiid="ei593" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e90" eiid="ei594" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e91" eiid="ei595" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e94" eiid="ei596" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e96" eiid="ei597" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e98" eiid="ei598" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e100" eiid="ei599" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e101" eiid="ei600" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e102" eiid="ei601" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e106" eiid="ei602" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e108" eiid="ei603" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e109" eiid="ei604" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e110" eiid="ei605" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e111" eiid="ei606" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e112" eiid="ei607" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e160" eiid="ei608" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e161" eiid="ei609" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e162" eiid="ei610" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l80" relType="IS_INCLUDED" from="ei606" to="t133" />
+<TLINK lid="l79" relType="IS_INCLUDED" from="ei600" to="t133" />
+<TLINK lid="l78" relType="BEFORE" from="ei595" to="t133" />
+<TLINK lid="l1" relType="BEGUN_BY" from="ei610" to="t163" />
+<TLINK lid="l2" relType="INCLUDES" from="t135" to="ei539" />
+<TLINK lid="l3" relType="IS_INCLUDED" from="ei540" to="t138" />
+<TLINK lid="l4" relType="INCLUDES" from="t138" to="t133" />
+<TLINK lid="l5" relType="INCLUDES" from="t139" to="ei542" signalID="s140" />
+<TLINK lid="l6" relType="IDENTITY" from="ei542" to="ei539" />
+<TLINK lid="l7" relType="IDENTITY" from="t135" to="t139" />
+<TLINK lid="l8" relType="AFTER" from="ei543" to="ei542" />
+<TLINK lid="l9" relType="IDENTITY" from="ei544" to="ei539" />
+<TLINK lid="l10" relType="INCLUDES" from="ei545" to="t133" />
+<TLINK lid="l11" relType="INCLUDES" from="ei545" to="ei540" />
+<TLINK lid="l12" relType="BEFORE" from="ei547" to="t133" />
+<TLINK lid="l14" relType="BEFORE" from="ei549" to="t133" />
+<TLINK lid="l15" relType="INCLUDES" from="ei550" to="t133" />
+<TLINK lid="l16" relType="INCLUDES" from="ei549" to="t138" />
+<TLINK lid="l17" relType="DURING" from="ei551" to="t138" />
+<TLINK lid="l18" relType="DURING" from="ei552" to="t138" />
+<TLINK lid="l19" relType="AFTER" from="ei553" to="ei554" />
+<TLINK lid="l20" relType="BEFORE" from="ei555" to="t133" />
+<TLINK lid="l21" relType="BEFORE" from="ei555" to="ei556" />
+<TLINK lid="l22" relType="AFTER" from="ei559" to="ei556" />
+<TLINK lid="l23" relType="SIMULTANEOUS" from="ei559" to="ei560" />
+<TLINK lid="l24" relType="BEFORE" from="ei559" to="ei562" />
+<TLINK lid="l25" relType="BEFORE" from="ei564" to="t133" />
+<TLINK lid="l26" relType="AFTER" from="ei568" to="ei559" />
+<TLINK lid="l27" relType="BEFORE" from="ei568" to="ei571" />
+<TLINK lid="l28" relType="INCLUDES" from="t346" to="ei570" />
+<TLINK lid="l29" relType="DURING" from="t346" to="ei572" />
+<TLINK lid="l30" relType="IS_INCLUDED" from="ei573" to="ei570" />
+<TLINK lid="l31" relType="BEFORE" from="ei575" to="t133" />
+<TLINK lid="l32" relType="BEFORE" from="ei578" to="t133" />
+<TLINK lid="l33" relType="INCLUDES" from="ei578" to="ei579" />
+<TLINK lid="l34" relType="IS_INCLUDED" from="ei580" to="ei578" />
+<TLINK lid="l35" relType="AFTER" from="ei584" to="ei585" />
+<TLINK lid="l36" relType="IS_INCLUDED" from="ei586" to="ei578" />
+<TLINK lid="l37" relType="SIMULTANEOUS" from="ei586" to="ei589" />
+<TLINK lid="l38" relType="SIMULTANEOUS" from="ei591" to="ei589" />
+<TLINK lid="l39" relType="DURING" from="ei601" to="ei602" />
+<TLINK lid="l40" relType="IDENTITY" from="ei605" to="ei604" />
+<TLINK lid="l41" relType="AFTER" from="ei607" to="ei608" />
+<TLINK lid="l42" relType="BEFORE" from="ei607" to="ei604" />
+<TLINK lid="l43" relType="BEFORE" from="ei609" to="t133" />
+<SLINK lid="l44" relType="CONDITIONAL" from="ei554" to="ei553" signalID="s31" />
+<SLINK lid="l45" relType="MODAL" from="ei539" to="ei541" />
+<SLINK lid="l46" relType="MODAL" from="ei544" to="ei546" />
+<SLINK lid="l47" relType="EVIDENTIAL" from="ei549" to="ei550" />
+<SLINK lid="l48" relType="MODAL" from="ei556" to="ei557" />
+<SLINK lid="l49" relType="MODAL" from="ei557" to="ei558" />
+<SLINK lid="l50" relType="MODAL" from="ei560" to="ei561" />
+<SLINK lid="l51" relType="EVIDENTIAL" from="ei564" to="ei565" />
+<SLINK lid="l52" relType="MODAL" from="ei565" to="ei566" />
+<SLINK lid="l53" relType="MODAL" from="ei565" to="ei567" />
+<SLINK lid="l54" relType="FACTIVE" from="ei568" to="ei569" />
+<SLINK lid="l55" relType="FACTIVE" from="ei573" to="ei574" />
+<SLINK lid="l56" relType="EVIDENTIAL" from="ei575" to="ei576" />
+<SLINK lid="l57" relType="EVIDENTIAL" from="ei575" to="ei577" />
+<SLINK lid="l58" relType="EVIDENTIAL" from="ei580" to="ei581" />
+<SLINK lid="l59" relType="EVIDENTIAL" from="ei580" to="ei582" />
+<SLINK lid="l60" relType="FACTIVE" from="ei582" to="ei583" />
+<SLINK lid="l61" relType="EVIDENTIAL" from="ei580" to="ei584" />
+<SLINK lid="l62" relType="EVIDENTIAL" from="ei586" to="ei587" />
+<SLINK lid="l63" relType="MODAL" from="ei587" to="ei588" />
+<SLINK lid="l64" relType="FACTIVE" from="ei589" to="ei590" />
+<SLINK lid="l65" relType="MODAL" from="ei591" to="ei592" />
+<SLINK lid="l66" relType="MODAL" from="ei592" to="ei593" />
+<SLINK lid="l67" relType="MODAL" from="ei593" to="ei594" />
+<SLINK lid="l68" relType="EVIDENTIAL" from="ei595" to="ei596" />
+<SLINK lid="l69" relType="MODAL" from="ei596" to="ei597" />
+<SLINK lid="l70" relType="MODAL" from="ei596" to="ei598" />
+<SLINK lid="l71" relType="MODAL" from="ei598" to="ei599" />
+<SLINK lid="l72" relType="EVIDENTIAL" from="ei600" to="ei601" />
+<SLINK lid="l73" relType="EVIDENTIAL" from="ei600" to="ei603" />
+<SLINK lid="l74" relType="FACTIVE" from="ei603" to="ei604" />
+<SLINK lid="l75" relType="EVIDENTIAL" from="ei606" to="ei607" />
+<SLINK lid="l76" relType="EVIDENTIAL" from="ei609" to="ei610" />
+</TimeML>

@@ -1,0 +1,128 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891031-0138
+= 891031
+891031-0138.
+International:
+@  Courtaulds PLC
+@  Plans to Spin Off
+@  Textiles Business
+@  ----
+@  By Craig Forman
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t89" type="DATE" value="1989-10-31" temporalFunction="false" functionInDocument="CREATION_TIME">10/31/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>COU
+DIVIDENDS (DIV)
+STOCK MARKET, OFFERINGS (STK)
+TEXTILES AND APPAREL (TEX)
+LONDON
+Courtaulds PLC <EVENT eid="e1" class="I_ACTION" offsets="99 108">announced</EVENT> <EVENT eid="e85" class="I_STATE" offsets="109 114">plans</EVENT> to <EVENT eid="e3" class="OCCURRENCE" offsets="118 122">spin</EVENT> off its textiles operations to existing shareholders in a <EVENT eid="e86" class="OCCURRENCE" offsets="181 194">restructuring</EVENT> to <EVENT eid="e8" class="OCCURRENCE" offsets="198 203">boost</EVENT> shareholder value.
+The British chemical and textile company's plan, which requires shareholder approval, would <EVENT eid="e11" class="OCCURRENCE" offsets="315 321">create</EVENT> a new, listed U.K. stock with a probable market capitalization between #300 million ($473 million) and #400 million, analysts <EVENT eid="e15" class="REPORTING" offsets="448 452">said</EVENT>.
+The <EVENT eid="e16" class="OCCURRENCE" offsets="458 471">establishment</EVENT> of the separate company, to be called Courtaulds Textiles, could be effective <SIGNAL sid="s88" offsets="550 561">as early as</SIGNAL> <TIMEX3 tid="t90" type="DATE" value="1990-Q1" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t89" offsets="562 587">next year's first quarter</TIMEX3>.
+Investors <EVENT eid="e20" class="OCCURRENCE" offsets="599 607">welcomed</EVENT> the <EVENT eid="e21" class="OCCURRENCE" offsets="612 616">move</EVENT>.
+Courtaulds' shares <EVENT eid="e22" class="OCCURRENCE" offsets="637 641">rose</EVENT> 15 pence to <EVENT eid="e120" class="STATE" offsets="654 657">362</EVENT> pence, valuing the entire company at about #1.44 billion.
+Courtaulds' <EVENT eid="e93" class="OCCURRENCE" offsets="728 735">spinoff</EVENT> reflects pressure on British industry to boost share prices beyond the reach of corporate raiders.
+Courtaulds' <EVENT eid="e94" class="OCCURRENCE" offsets="847 860">restructuring</EVENT> is among the largest thus far in Britain, though it is dwarfed by B.A.T Industries PLC's <EVENT eid="e95" class="I_STATE" offsets="950 955">plans</EVENT> to <EVENT eid="e31" class="OCCURRENCE" offsets="959 963">spin</EVENT> roughly off #4 billion in assets to <EVENT eid="e33" class="I_ACTION" offsets="1000 1004">help</EVENT> <EVENT eid="e34" class="OCCURRENCE" offsets="1005 1009">fend</EVENT> off a takeover bid from Anglo-French financier Sir James Goldsmith.
+The divested Courtaulds textile operations <EVENT eid="e96" class="STATE" offsets="1121 1124">had</EVENT> operating <EVENT eid="e97" class="STATE" offsets="1135 1141">profit</EVENT> of #50 million on #980 million in revenue <SIGNAL sid="s98" offsets="1184 1186">in</SIGNAL> <TIMEX3 tid="t99" type="DURATION" value="P1Y" temporalFunction="true" functionInDocument="NONE" endPoint="t100" offsets="1187 1195">the year</TIMEX3> <SIGNAL sid="s101" offsets="1196 1201">ended</SIGNAL> <TIMEX3 tid="t100" type="DATE" value="1989-03-31" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t89" offsets="1202 1210">March 31</TIMEX3>.
+Some analysts have <EVENT eid="e37" class="REPORTING" offsets="1231 1235">said</EVENT> Courtaulds' <EVENT eid="e38" class="OCCURRENCE" offsets="1248 1253">moves</EVENT> could <EVENT eid="e39" class="OCCURRENCE" offsets="1260 1265">boost</EVENT> the company's value by 5% to 10%, because the two entities separately will <EVENT eid="e41" class="OCCURRENCE" offsets="1341 1346">carry</EVENT> a higher price earnings multiple than they <EVENT eid="e42" class="OCCURRENCE" offsets="1390 1393">did</EVENT> <EVENT eid="e103" class="STATE" offsets="1394 1402">combined</EVENT>.
+In addition, Courtaulds <EVENT eid="e45" class="REPORTING" offsets="1428 1432">said</EVENT> the <EVENT eid="e46" class="OCCURRENCE" offsets="1437 1442">moves</EVENT> are logical because they will <EVENT eid="e47" class="I_STATE" offsets="1473 1478">allow</EVENT> both the chemicals and textile businesses to <EVENT eid="e104" class="OCCURRENCE" offsets="1524 1529">focus</EVENT> more closely on core activities.
+Courtaulds has been <EVENT eid="e119" class="STATE" offsets="1583 1588">under</EVENT> pressure to <EVENT eid="e54" class="OCCURRENCE" offsets="1601 1608">enhance</EVENT> shareholder value since takeover speculators -- including Australian financier Kerry Packer -- <EVENT eid="e55" class="OCCURRENCE" offsets="1704 1712">surfaced</EVENT> holding small stakes <TIMEX3 tid="t108" type="DATE" value="1988" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t89" offsets="1734 1743">last year</TIMEX3>.
+Though Mr. Packer has <SIGNAL sid="s311" offsets="1767 1772">since</SIGNAL> <EVENT eid="e58" class="OCCURRENCE" offsets="1773 1777">sold</EVENT> his stake, Courtaulds is <EVENT eid="e60" class="OCCURRENCE" offsets="1803 1809">moving</EVENT> to <EVENT eid="e62" class="ASPECTUAL" offsets="1813 1817">keep</EVENT> its institutional shareholders <EVENT eid="e110" class="STATE" offsets="1849 1854">happy</EVENT>.
+Even without a specific takeover <EVENT eid="e63" class="OCCURRENCE" offsets="1889 1895">threat</EVENT>, Courtaulds is <EVENT eid="e64" class="OCCURRENCE" offsets="1911 1917">giving</EVENT> shareholders "<EVENT eid="e65" class="OCCURRENCE" offsets="1932 1938">choice</EVENT> and value," <EVENT eid="e66" class="REPORTING" offsets="1951 1955">said</EVENT> Julia Blake, an analyst at London stockbrokers Barclays de Zoete Wedd.
+In a statement, the company said: "Both parts can only realize their full potential and be appropriately valued by the market if they are separately quoted companies.
+The sharper definition and the autonomy which each will thereby gain will benefit shareholders, customers and employees."
+Courtaulds Chairman and Chief Executive Sir Christopher Hogg will <EVENT eid="e77" class="STATE" offsets="2382 2388">remain</EVENT> in both posts at the surviving chemical company <SIGNAL sid="s119" offsets="2437 2442">after</SIGNAL> the <EVENT eid="e118" class="OCCURRENCE" offsets="2447 2454">spinoff</EVENT>.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei1989" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e85" eiid="ei1990" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e3" eiid="ei1991" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e86" eiid="ei1992" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e8" eiid="ei1993" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei1994" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e15" eiid="ei1995" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei1996" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" modality="none" />
+<MAKEINSTANCE eid="e20" eiid="ei1997" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e21" eiid="ei1998" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e22" eiid="ei1999" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e93" eiid="ei2001" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e94" eiid="ei2002" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e95" eiid="ei2003" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e31" eiid="ei2004" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei2005" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei2006" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e96" eiid="ei2007" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e97" eiid="ei2008" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e37" eiid="ei2009" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei2010" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e39" eiid="ei2011" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e41" eiid="ei2013" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e42" eiid="ei2014" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e103" eiid="ei2015" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e45" eiid="ei2016" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e46" eiid="ei2017" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e47" eiid="ei2018" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e104" eiid="ei2019" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e54" eiid="ei2021" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e55" eiid="ei2022" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e58" eiid="ei2023" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e60" eiid="ei2024" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e62" eiid="ei2025" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e110" eiid="ei2026" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e63" eiid="ei2027" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e64" eiid="ei2028" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e65" eiid="ei2029" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e66" eiid="ei2030" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e77" eiid="ei2031" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e118" eiid="ei2032" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e119" eiid="ei2033" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="PREPOSITION" />
+<MAKEINSTANCE eid="e120" eiid="ei2034" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l51" relType="IS_INCLUDED" from="ei2026" to="ei2024" />
+<TLINK lid="l50" relType="BEFORE" from="ei2033" to="t89" />
+<TLINK lid="l49" relType="AFTER" from="ei1999" to="ei1989" />
+<TLINK lid="l48" relType="AFTER" from="ei2034" to="ei1999" />
+<TLINK lid="l47" relType="AFTER" from="ei1995" to="ei1989" />
+<TLINK lid="l1" relType="BEFORE" from="ei1989" to="t89" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei1991" to="ei1992" />
+<TLINK lid="l3" relType="IS_INCLUDED" from="ei1996" to="t90" signalID="s88" />
+<TLINK lid="l4" relType="BEFORE" from="ei1997" to="t89" />
+<TLINK lid="l5" relType="IDENTITY" from="ei2001" to="ei1991" />
+<TLINK lid="l6" relType="IDENTITY" from="ei2002" to="ei1992" />
+<TLINK lid="l7" relType="SIMULTANEOUS" from="ei2003" to="ei1990" />
+<TLINK lid="l8" relType="IDENTITY" from="ei2007" to="ei2008" />
+<TLINK lid="l9" relType="BEFORE" from="ei2007" to="t89" />
+<TLINK lid="l10" relType="DURING" from="ei2007" to="t99" signalID="s98" />
+<TLINK lid="l11" relType="ENDED_BY" from="ei2007" to="t100" signalID="s101" />
+<TLINK lid="l12" relType="BEFORE" from="ei2009" to="t89" />
+<TLINK lid="l13" relType="BEFORE" from="ei2010" to="ei2011" />
+<TLINK lid="l14" relType="AFTER" from="ei2013" to="ei2010" />
+<TLINK lid="l15" relType="BEFORE" from="ei2013" to="ei2011" />
+<TLINK lid="l17" relType="BEFORE" from="ei2014" to="ei2010" />
+<TLINK lid="l18" relType="SIMULTANEOUS" from="ei2014" to="ei2015" />
+<TLINK lid="l19" relType="BEFORE" from="ei2016" to="t89" />
+<TLINK lid="l20" relType="SIMULTANEOUS" from="ei2017" to="ei2010" />
+<TLINK lid="l21" relType="BEFORE" from="ei2018" to="ei2019" />
+<TLINK lid="l22" relType="IDENTITY" from="ei2017" to="ei2018" />
+<TLINK lid="l23" relType="IS_INCLUDED" from="ei2022" to="t108" />
+<TLINK lid="l24" relType="BEGUN_BY" from="ei2023" to="ei2022" signalID="s311" />
+<TLINK lid="l25" relType="SIMULTANEOUS" from="ei2024" to="ei2023" />
+<TLINK lid="l26" relType="SIMULTANEOUS" from="ei2028" to="ei2027" />
+<TLINK lid="l27" relType="IDENTITY" from="ei2028" to="ei2029" />
+<TLINK lid="l28" relType="BEFORE" from="ei2030" to="t89" />
+<TLINK lid="l29" relType="INCLUDES" from="ei2031" to="t89" />
+<TLINK lid="l30" relType="AFTER" from="ei2031" to="ei2032" signalID="s119" />
+<SLINK lid="l46" relType="MODAL" from="ei2018" to="ei2019" />
+<SLINK lid="l31" relType="EVIDENTIAL" from="ei1989" to="ei1990" />
+<SLINK lid="l32" relType="MODAL" from="ei1990" to="ei1991" />
+<SLINK lid="l33" relType="MODAL" from="ei1992" to="ei1993" />
+<SLINK lid="l34" relType="EVIDENTIAL" from="ei1995" to="ei1994" />
+<SLINK lid="l35" relType="FACTIVE" from="ei1997" to="ei1998" />
+<SLINK lid="l36" relType="MODAL" from="ei2003" to="ei2004" />
+<SLINK lid="l37" relType="MODAL" from="ei2004" to="ei2005" />
+<SLINK lid="l38" relType="MODAL" from="ei2005" to="ei2006" />
+<SLINK lid="l39" relType="EVIDENTIAL" from="ei2009" to="ei2011" />
+<SLINK lid="l40" relType="EVIDENTIAL" from="ei2016" to="ei2017" />
+<SLINK lid="l41" relType="EVIDENTIAL" from="ei2016" to="ei2018" />
+<SLINK lid="l42" relType="MODAL" from="ei2024" to="ei2025" />
+<SLINK lid="l43" relType="EVIDENTIAL" from="ei2030" to="ei2028" />
+<SLINK lid="l44" relType="MODAL" from="ei2033" to="ei2021" />
+<ALINK lid="l45" relType="CONTINUES" from="ei2025" to="ei2026" />
+</TimeML>

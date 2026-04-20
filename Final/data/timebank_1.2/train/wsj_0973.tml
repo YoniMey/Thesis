@@ -1,0 +1,193 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891026-0085
+= 891026
+891026-0085.
+Westinghouse
+@  Sees Big Gains
+@  For Next Year
+@  ---
+@  Boost in Operating Margins,
+@  Double-Digit Per-Share
+@  Growth Forecast by Firm
+@  ----
+@  By Gregory Stricharchuk
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t118" type="DATE" value="1989-10-26" temporalFunction="false" functionInDocument="CREATION_TIME">10/26/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>WX
+ELECTRICAL COMPONENTS AND EQUIPMENT (ELQ)
+NEW YORK
+Westinghouse Electric Corp., <EVENT eid="e1" class="OCCURRENCE" offsets="83 95">capitalizing</EVENT> on a major restructuring program, <EVENT eid="e3" class="I_STATE" offsets="130 137">expects</EVENT> operating margins of more than 10% and double-digit per-share earnings <EVENT eid="e117" class="OCCURRENCE" offsets="209 215">growth</EVENT> <TIMEX3 tid="t119" type="DATE" value="1990" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t118" offsets="216 225">next year</TIMEX3>, top officers <EVENT eid="e4" class="REPORTING" offsets="240 244">told</EVENT> securities analysts here.
+John C. Marous, chairman and chief executive officer, also <EVENT eid="e6" class="REPORTING" offsets="330 334">said</EVENT> the company <EVENT eid="e7" class="I_STATE" offsets="347 354">expects</EVENT> sales from continuing businesses to <EVENT eid="e12" class="OCCURRENCE" offsets="391 395">rise</EVENT> 8.5% annually <SIGNAL sid="s120" offsets="410 417">through</SIGNAL> <TIMEX3 tid="t121" type="DURATION" value="P3Y" temporalFunction="true" functionInDocument="NONE" beginPoint="t118" offsets="418 438">the next three years</TIMEX3>.
+<SIGNAL sid="s123" offsets="440 442">In</SIGNAL> <TIMEX3 tid="t122" type="DATE" value="1988" temporalFunction="false" functionInDocument="NONE" offsets="443 447">1988</TIMEX3>, the company <EVENT eid="e13" class="OCCURRENCE" offsets="461 467">earned</EVENT> $822.8 million, or $5.66 a share, on sales of $12.49 billion.
+<SIGNAL sid="s125" offsets="530 535">Since</SIGNAL> <TIMEX3 tid="t126" type="DATE" value="1983" temporalFunction="false" functionInDocument="NONE" offsets="536 540">1983</TIMEX3>, Westinghouse has <EVENT eid="e15" class="OCCURRENCE" offsets="559 563">shed</EVENT> 70 businesses that it did n't <EVENT eid="e17" class="I_STATE" offsets="594 600">expect</EVENT> to <EVENT eid="e20" class="OCCURRENCE" offsets="604 611">produce</EVENT> 10% operating margins <SIGNAL sid="s21" offsets="634 639">while</SIGNAL> <EVENT eid="e22" class="OCCURRENCE" offsets="640 649">acquiring</EVENT> 55 businesses.
+In <TIMEX3 tid="t127" type="DURATION" value="P20M" temporalFunction="true" functionInDocument="NONE" endPoint="t118" offsets="668 686">the past 20 months</TIMEX3> alone, Paul E. Lego, president and chief operating officer, <EVENT eid="e24" class="REPORTING" offsets="747 751">said</EVENT> the divestiture of $300 million of slow-growth, low-profit businesses has been more than <EVENT eid="e467" class="OCCURRENCE" offsets="841 847">offset</EVENT> by $600 million in profitable acquisitions.
+Westinghouse <EVENT eid="e31" class="I_STATE" offsets="905 912">expects</EVENT> to <EVENT eid="e33" class="OCCURRENCE" offsets="916 920">meet</EVENT> its corporate goals despite a softening in the economy.
+Even if the gross national product is either <EVENT eid="e130" class="STATE" offsets="1022 1026">flat</EVENT> or <EVENT eid="e468" class="STATE" offsets="1030 1032">in</EVENT> the growth range of 2% to 2.5%, "we can <EVENT eid="e37" class="OCCURRENCE" offsets="1073 1079">handle</EVENT> that," Mr. Marous <EVENT eid="e39" class="REPORTING" offsets="1098 1102">said</EVENT>.
+GNP is the total value of the nation's output of goods and services.
+A bright spot is the company's power-generation business, which is <EVENT eid="e44" class="I_STATE" offsets="1240 1252">experiencing</EVENT> a surge of <EVENT eid="e134" class="OCCURRENCE" offsets="1264 1270">growth</EVENT> for the first time <SIGNAL sid="s135" offsets="1290 1292">in</SIGNAL> <TIMEX3 tid="t136" type="DURATION" value="PXY" temporalFunction="false" functionInDocument="NONE" offsets="1293 1298">years</TIMEX3>.
+Mr. Marous <EVENT eid="e47" class="REPORTING" offsets="1311 1315">said</EVENT> the business will <EVENT eid="e49" class="OCCURRENCE" offsets="1334 1341">achieve</EVENT> higher sales <TIMEX3 tid="t137" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t118" offsets="1355 1364">this year</TIMEX3> than the company's target goal of 8.5%.
+While Westinghouse hasn't <EVENT eid="e138" class="STATE" offsets="1431 1434">had</EVENT> a nuclear power plant <EVENT eid="e51" class="OCCURRENCE" offsets="1457 1462">order</EVENT> from a U.S. utility <SIGNAL sid="s140" offsets="1483 1485">in</SIGNAL> <TIMEX3 tid="t141" type="DURATION" value="P1E" mod="APPROX" temporalFunction="false" functionInDocument="NONE" offsets="1486 1500">about a decade</TIMEX3>, excess capacity is <EVENT eid="e52" class="ASPECTUAL" offsets="1521 1530">beginning</EVENT> to <EVENT eid="e54" class="OCCURRENCE" offsets="1534 1540">shrink</EVENT>.
+Mr. Lego <EVENT eid="e55" class="REPORTING" offsets="1551 1555">said</EVENT> the company <EVENT eid="e56" class="I_STATE" offsets="1568 1576">foresees</EVENT> the <EVENT eid="e142" class="I_STATE" offsets="1581 1585">need</EVENT> for a major <EVENT eid="e57" class="OCCURRENCE" offsets="1598 1603">boost</EVENT> in new-generation capability <SIGNAL sid="s143" offsets="1633 1643">throughout</SIGNAL> <TIMEX3 tid="t144" type="DURATION" value="199" temporalFunction="false" functionInDocument="NONE" offsets="1644 1653">the 1990s</TIMEX3>.
+Westinghouse also is well <EVENT eid="e58" class="I_STATE" offsets="1681 1691">positioned</EVENT> to <EVENT eid="e60" class="OCCURRENCE" offsets="1695 1699">sell</EVENT> steam turbine and gas turbine plants to independent power producers.
+The company's ability to respond to energy needs world-wide will be <EVENT eid="e65" class="OCCURRENCE" offsets="1837 1845">enhanced</EVENT> through a <TIMEX3 tid="t145" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t118" offsets="1856 1864">recently</TIMEX3> <EVENT eid="e146" class="I_ACTION" offsets="1865 1874">announced</EVENT> <EVENT eid="e66" class="OCCURRENCE" offsets="1875 1882">venture</EVENT> with Mitsubishi Heavy Industries, Mr. Lego <EVENT eid="e68" class="REPORTING" offsets="1926 1930">said</EVENT>.
+He <EVENT eid="e69" class="REPORTING" offsets="1935 1939">said</EVENT> the independent power segment could <EVENT eid="e70" class="OCCURRENCE" offsets="1976 1980">grow</EVENT> to <EVENT eid="e73" class="OCCURRENCE" offsets="1984 1991">provide</EVENT> as much as 50% of near-term generation capacity, <EVENT eid="e74" class="REPORTING" offsets="2041 2047">adding</EVENT>: "We <EVENT eid="e75" class="I_STATE" offsets="2053 2059">expect</EVENT> to <EVENT eid="e77" class="OCCURRENCE" offsets="2063 2069">supply</EVENT> a significant share of this market."
+Westinghouse also <EVENT eid="e79" class="I_STATE" offsets="2125 2132">expects</EVENT> its international sales to <TIMEX3 tid="t147" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t118" offsets="2160 2164">soon</TIMEX3> <EVENT eid="e81" class="OCCURRENCE" offsets="2165 2169">grow</EVENT> to <EVENT eid="e469" class="STATE" offsets="2173 2176">25%</EVENT> of total corporate sales <SIGNAL sid="s149" offsets="2202 2206">from</SIGNAL> <EVENT eid="e152" class="STATE" offsets="2207 2210">20%</EVENT> <TIMEX3 tid="t150" type="DATE" value="1988" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t118" offsets="2211 2220">last year</TIMEX3>.
+The company is <EVENT eid="e82" class="OCCURRENCE" offsets="2237 2248">negotiating</EVENT> with the Soviets to <EVENT eid="e84" class="OCCURRENCE" offsets="2269 2274">build</EVENT> a Thermo King truck-refrigeration plant that would <EVENT eid="e85" class="OCCURRENCE" offsets="2326 2333">produce</EVENT> about 10,000 units annually.
+Mr. Marous <EVENT eid="e87" class="REPORTING" offsets="2374 2378">said</EVENT> Westinghouse would <EVENT eid="e154" class="STATE" offsets="2398 2401">own</EVENT> 70% of the facility.
+The <EVENT eid="e466" class="OCCURRENCE" offsets="2427 2431">deal</EVENT>, which will <EVENT eid="e89" class="I_STATE" offsets="2444 2451">involve</EVENT> an initial $20 million <EVENT eid="e90" class="OCCURRENCE" offsets="2475 2485">investment</EVENT>, was <EVENT eid="e91" class="OCCURRENCE" offsets="2491 2497">struck</EVENT> with a <EVENT eid="e155" class="OCCURRENCE" offsets="2505 2514">handshake</EVENT>, he <EVENT eid="e93" class="REPORTING" offsets="2519 2524">added</EVENT>.
+Company officials also <EVENT eid="e94" class="REPORTING" offsets="2549 2553">said</EVENT> that any gain from the <EVENT eid="e95" class="OCCURRENCE" offsets="2577 2581">sale</EVENT> of Westinghouse's 55% stake in its transmission and distribution venture with the Swiss firm of Asea Brown Boveri will be <EVENT eid="e101" class="OCCURRENCE" offsets="2704 2710">offset</EVENT> by a restructuring charge <SIGNAL sid="s156" offsets="2737 2739">in</SIGNAL> <TIMEX3 tid="t157" type="DATE" value="1989-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t118" offsets="2740 2758">the fourth quarter</TIMEX3>.
+The executives did n't <EVENT eid="e102" class="OCCURRENCE" offsets="2783 2791">disclose</EVENT> the size of the expected gain.
+Capital expenditure <SIGNAL sid="s159" offsets="2843 2845">in</SIGNAL> <TIMEX3 tid="t158" type="DATE" value="1990" temporalFunction="false" functionInDocument="NONE" offsets="2846 2850">1990</TIMEX3> will <EVENT eid="e105" class="OCCURRENCE" offsets="2856 2860">rise</EVENT> slightly, Mr. Marous <EVENT eid="e106" class="REPORTING" offsets="2882 2886">said</EVENT>, from an <EVENT eid="e161" class="I_STATE" offsets="2896 2905">estimated</EVENT> <EVENT eid="e470" class="STATE" offsets="2906 2910">$470</EVENT> million <TIMEX3 tid="t163" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t118" offsets="2919 2928">this year</TIMEX3>.</TEXT>
+<MAKEINSTANCE eid="e93" eiid="ei2049" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e94" eiid="ei2050" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e117" eiid="ei1993" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e161" eiid="ei2056" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e152" eiid="ei2038" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e142" eiid="ei2021" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e66" eiid="ei2027" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e79" eiid="ei2035" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e70" eiid="ei2030" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e17" eiid="ei2000" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e155" eiid="ei2048" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e69" eiid="ei2029" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei1996" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e31" eiid="ei2005" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e54" eiid="ei2018" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e44" eiid="ei2011" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e101" eiid="ei2052" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1" eiid="ei1991" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e95" eiid="ei2051" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e90" eiid="ei2046" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e466" eiid="ei2044" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e65" eiid="ei2025" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei1999" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e89" eiid="ei2045" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei2003" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e58" eiid="ei2023" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e75" eiid="ei2033" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e91" eiid="ei2047" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e74" eiid="ei2032" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e51" eiid="ei2016" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e52" eiid="ei2017" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei2010" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e85" eiid="ei2041" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" modality="would" />
+<MAKEINSTANCE eid="e134" eiid="ei2012" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e55" eiid="ei2019" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei2002" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e82" eiid="ei2039" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e77" eiid="ei2034" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei1995" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e56" eiid="ei2020" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei1998" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e49" eiid="ei2014" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei1992" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e84" eiid="ei2040" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e146" eiid="ei2026" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e60" eiid="ei2024" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e138" eiid="ei2015" tense="PRESENT" aspect="PERFECTIVE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e37" eiid="ei2009" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" modality="can" />
+<MAKEINSTANCE eid="e33" eiid="ei2006" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei2001" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei1994" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e102" eiid="ei2053" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e106" eiid="ei2055" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei1997" tense="INFINITIVE" aspect="NONE" polarity="POS" cardinality="3" pos="VERB" />
+<MAKEINSTANCE eid="e154" eiid="ei2043" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" modality="would" />
+<MAKEINSTANCE eid="e130" eiid="ei2007" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e73" eiid="ei2031" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e87" eiid="ei2042" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e68" eiid="ei2028" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e81" eiid="ei2036" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e105" eiid="ei2054" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e47" eiid="ei2013" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e57" eiid="ei2022" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e467" eiid="ei2058" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e468" eiid="ei2059" tense="PRESENT" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e469" eiid="ei2060" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e470" eiid="ei2061" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l85" relType="IS_INCLUDED" from="ei2061" to="t163" />
+<TLINK lid="l84" relType="IDENTITY" from="ei2044" to="ei2039" />
+<TLINK lid="l83" relType="IDENTITY" from="ei2049" to="ei2042" />
+<TLINK lid="l82" relType="IS_INCLUDED" from="ei2039" to="t118" />
+<TLINK lid="l81" relType="AFTER" from="ei2060" to="ei2036" />
+<TLINK lid="l80" relType="IS_INCLUDED" from="ei2035" to="t118" />
+<TLINK lid="l79" relType="BEFORE" from="ei2019" to="t118" />
+<TLINK lid="l78" relType="IS_INCLUDED" from="ei2018" to="t118" />
+<TLINK lid="l77" relType="BEFORE" from="ei2010" to="t118" />
+<TLINK lid="l76" relType="AFTER" from="ei2059" to="t118" />
+<TLINK lid="l75" relType="IS_INCLUDED" from="ei2058" to="t127" />
+<TLINK lid="l74" relType="IDENTITY" from="ei2003" to="ei1994" />
+<TLINK lid="l1" relType="BEGUN_BY" from="ei1999" to="t126" signalID="s125" />
+<TLINK lid="l2" relType="AFTER" from="ei1999" to="ei2000" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei1999" to="ei2002" signalID="s21" />
+<TLINK lid="l4" relType="BEGUN_BY" from="ei2002" to="t126" signalID="s125" />
+<TLINK lid="l5" relType="INCLUDES" from="ei2005" to="t118" />
+<TLINK lid="l6" relType="DURING" from="ei2022" to="t144" signalID="s143" />
+<TLINK lid="l7" relType="INCLUDES" from="ei2023" to="t118" />
+<TLINK lid="l8" relType="AFTER" from="ei2025" to="ei2027" />
+<TLINK lid="l9" relType="INCLUDES" from="t145" to="ei2026" />
+<TLINK lid="l10" relType="SIMULTANEOUS" from="ei2009" to="ei2007" />
+<TLINK lid="l11" relType="SIMULTANEOUS" from="ei1991" to="ei1992" />
+<TLINK lid="l12" relType="IDENTITY" from="ei2029" to="ei2028" />
+<TLINK lid="l13" relType="IS_INCLUDED" from="ei2032" to="ei2029" />
+<TLINK lid="l14" relType="IS_INCLUDED" from="ei2036" to="t147" />
+<TLINK lid="l15" relType="BEGUN_BY" from="ei2036" to="ei2038" signalID="s149" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei2038" to="t150" />
+<TLINK lid="l17" relType="BEFORE" from="ei2040" to="ei2041" />
+<TLINK lid="l18" relType="IDENTITY" from="ei2042" to="ei1995" />
+<TLINK lid="l19" relType="AFTER" from="ei2045" to="t118" />
+<TLINK lid="l20" relType="IDENTITY" from="ei2045" to="ei2046" />
+<TLINK lid="l21" relType="IS_INCLUDED" from="ei1995" to="ei1994" />
+<TLINK lid="l22" relType="IDENTITY" from="ei2047" to="ei2048" />
+<TLINK lid="l23" relType="INCLUDES" from="ei1992" to="ei1994" />
+<TLINK lid="l24" relType="INCLUDES" from="ei2011" to="t118" />
+<TLINK lid="l25" relType="BEFORE" from="ei1994" to="t118" />
+<TLINK lid="l26" relType="IDENTITY" from="ei2050" to="ei1994" />
+<TLINK lid="l27" relType="AFTER" from="ei2052" to="ei2051" />
+<TLINK lid="l28" relType="IS_INCLUDED" from="ei2052" to="t157" signalID="s156" />
+<TLINK lid="l29" relType="IS_INCLUDED" from="ei1998" to="t122" signalID="s123" />
+<TLINK lid="l30" relType="IS_INCLUDED" from="ei2053" to="ei2050" />
+<TLINK lid="l31" relType="IS_INCLUDED" from="ei2054" to="t158" signalID="s159" />
+<TLINK lid="l32" relType="IDENTITY" from="ei2055" to="ei2042" />
+<TLINK lid="l33" relType="IS_INCLUDED" from="ei1993" to="t119" />
+<TLINK lid="l34" relType="BEFORE" from="ei2056" to="ei2055" />
+<TLINK lid="l35" relType="INCLUDES" from="ei1992" to="t118" />
+<TLINK lid="l36" relType="INCLUDES" from="ei2017" to="t118" />
+<TLINK lid="l37" relType="IS_INCLUDED" from="ei2015" to="t141" signalID="s140" />
+<TLINK lid="l38" relType="DURING" from="ei1997" to="t121" signalID="s120" />
+<TLINK lid="l39" relType="IDENTITY" from="ei2015" to="ei2016" />
+<TLINK lid="l40" relType="IS_INCLUDED" from="ei2014" to="t137" />
+<TLINK lid="l41" relType="IDENTITY" from="ei2013" to="ei1995" />
+<TLINK lid="l42" relType="IS_INCLUDED" from="ei2012" to="t136" signalID="s135" />
+<SLINK lid="l73" relType="MODAL" from="ei2056" to="ei2061" />
+<SLINK lid="l72" relType="FACTIVE" from="ei2047" to="ei2044" />
+<SLINK lid="l71" relType="EVIDENTIAL" from="ei2003" to="ei2058" />
+<SLINK lid="l70" relType="EVIDENTIAL" from="ei1994" to="ei1992" />
+<SLINK lid="l44" relType="EVIDENTIAL" from="ei2019" to="ei2020" />
+<SLINK lid="l45" relType="MODAL" from="ei2020" to="ei2021" />
+<SLINK lid="l46" relType="MODAL" from="ei2021" to="ei2022" />
+<SLINK lid="l47" relType="MODAL" from="ei2000" to="ei2001" />
+<SLINK lid="l48" relType="MODAL" from="ei2005" to="ei2006" />
+<SLINK lid="l49" relType="MODAL" from="ei2023" to="ei2024" />
+<SLINK lid="l50" relType="EVIDENTIAL" from="ei2026" to="ei2027" />
+<SLINK lid="l51" relType="EVIDENTIAL" from="ei2028" to="ei2025" />
+<SLINK lid="l52" relType="EVIDENTIAL" from="ei2029" to="ei2030" />
+<SLINK lid="l53" relType="MODAL" from="ei2030" to="ei2031" />
+<SLINK lid="l54" relType="EVIDENTIAL" from="ei2032" to="ei2033" />
+<SLINK lid="l55" relType="MODAL" from="ei2033" to="ei2034" />
+<SLINK lid="l56" relType="MODAL" from="ei2035" to="ei2036" />
+<SLINK lid="l57" relType="MODAL" from="ei2039" to="ei2040" />
+<SLINK lid="l58" relType="EVIDENTIAL" from="ei2042" to="ei2043" />
+<SLINK lid="l59" relType="EVIDENTIAL" from="ei2010" to="ei2009" />
+<SLINK lid="l60" relType="EVIDENTIAL" from="ei1995" to="ei1996" />
+<SLINK lid="l61" relType="EVIDENTIAL" from="ei2049" to="ei2047" />
+<SLINK lid="l62" relType="EVIDENTIAL" from="ei2050" to="ei2052" />
+<SLINK lid="l63" relType="MODAL" from="ei1996" to="ei1997" />
+<SLINK lid="l64" relType="MODAL" from="ei1992" to="ei1993" />
+<SLINK lid="l65" relType="EVIDENTIAL" from="ei2055" to="ei2054" />
+<SLINK lid="l66" relType="EVIDENTIAL" from="ei2013" to="ei2014" />
+<SLINK lid="l67" relType="FACTIVE" from="ei2011" to="ei2012" />
+<ALINK lid="l68" relType="CULMINATES" from="ei2047" to="ei2044" />
+<ALINK lid="l69" relType="INITIATES" from="ei2017" to="ei2018" />
+</TimeML>

@@ -1,0 +1,76 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891101-0020
+= 891101
+891101-0020.
+Publishing Firm Hires
+@  Financial Adviser
+@  To Weigh Alternatives
+<TIMEX3 tid="t40" type="DATE" value="1989-11-01" temporalFunction="false" functionInDocument="CREATION_TIME">11/01/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>PSSP
+EARNINGS (ERN)
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+LOS ANGELES
+Price Stern Sloan Inc. <EVENT eid="e1" class="REPORTING" offsets="98 102">said</EVENT> it <EVENT eid="e2" class="OCCURRENCE" offsets="106 111">hired</EVENT> an investment banking firm to <EVENT eid="e4" class="I_ACTION" offsets="142 148">assist</EVENT> in <EVENT eid="e5" class="OCCURRENCE" offsets="152 162">evaluating</EVENT> restructuring or merger alternatives and <EVENT eid="e6" class="REPORTING" offsets="204 212">reported</EVENT> a net <EVENT eid="e7" class="STATE" offsets="219 223">loss</EVENT> of $8.1 million, or $2.14 a share, <SIGNAL sid="s43" offsets="259 262">for</SIGNAL> <TIMEX3 tid="t41" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t40" offsets="263 280">the third quarter</TIMEX3> <SIGNAL sid="s2025" offsets="281 286">ended</SIGNAL> <TIMEX3 tid="t42" type="DATE" value="1989-09-30" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t40" offsets="287 295">Sept. 30</TIMEX3>.
+These results <EVENT eid="e62" class="STATE" offsets="311 318">compare</EVENT> with net <EVENT eid="e58" class="OCCURRENCE" offsets="328 334">income</EVENT> of $1.8 million, or 44 cents a share, for <TIMEX3 tid="t46" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41" offsets="377 411">the corresponding period last year</TIMEX3>.
+<TIMEX3 tid="t47" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41" offsets="413 425">This quarter</TIMEX3><SIGNAL sid="s2036" offsets="425 427">'s</SIGNAL> <EVENT eid="e11" class="STATE" offsets="428 432">loss</EVENT> includes pretax <EVENT eid="e13" class="OCCURRENCE" offsets="449 456">charges</EVENT> of $4.9 million on the proposed discontinuation of the company's troubled British subsidiary, and $3.7 million of other write-offs the company <EVENT eid="e17" class="REPORTING" offsets="600 604">said</EVENT> were non-recurring and principally related to inventory, publishing advances and pre-publication costs.
+The publishing concern <EVENT eid="e21" class="REPORTING" offsets="732 736">said</EVENT> it <EVENT eid="e22" class="OCCURRENCE" offsets="740 748">retained</EVENT> the investment banking firm of Donaldson, Lufkin amp Jenrette Securities Inc. to <EVENT eid="e23" class="OCCURRENCE" offsets="830 833">act</EVENT> as its financial adviser, <EVENT eid="e24" class="I_ACTION" offsets="860 869">assisting</EVENT> in the <EVENT eid="e25" class="OCCURRENCE" offsets="877 887">evaluation</EVENT> of various financial and strategic alternatives, including debt refinancing, raising capital, recapitalization, a merger or sale of the company.
+The company also <EVENT eid="e30" class="OCCURRENCE" offsets="1050 1058">retained</EVENT> attorney Martin P. Levin, a director of the company and former head of the Times-Mirror Publishing Group, as an adviser.
+Net sales for <TIMEX3 tid="t49" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t40" offsets="1194 1219">this year's third quarter</TIMEX3> were <EVENT eid="e59" class="STATE" offsets="1225 1228">$14</EVENT> million, down from <EVENT eid="e60" class="STATE" offsets="1248 1253">$21.4</EVENT> million <TIMEX3 tid="t53" type="DATE" value="1988" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t40" offsets="1262 1271">last year</TIMEX3>.
+The company <EVENT eid="e31" class="I_ACTION" offsets="1285 1295">attributed</EVENT> the <EVENT eid="e32" class="OCCURRENCE" offsets="1300 1308">decrease</EVENT> in part to the <EVENT eid="e54" class="OCCURRENCE" offsets="1324 1333">exclusion</EVENT> of the company's British sales from the current year's figures as a result of the subsidiary's <EVENT eid="e56" class="STATE" offsets="1429 1435">status</EVENT> as a proposed discontinued operation and, in part, to lower <EVENT eid="e55" class="STATE" offsets="1496 1501">sales</EVENT> in certain key foreign and domestic accounts.
+U.K. sales for <TIMEX3 tid="t58" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41" offsets="1563 1582">last year's quarter</TIMEX3> were about <EVENT eid="e61" class="STATE" offsets="1594 1596">$3</EVENT> million.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei2141" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei2142" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei2143" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei2144" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei2145" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei2146" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei2148" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e13" eiid="ei2149" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e17" eiid="ei2150" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e21" eiid="ei2151" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei2152" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei2153" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei2154" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei2155" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e30" eiid="ei2156" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e31" eiid="ei2159" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei2160" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e54" eiid="ei2161" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e56" eiid="ei2162" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e55" eiid="ei2163" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e58" eiid="ei2165" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e59" eiid="ei2166" tense="PAST" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e60" eiid="ei2168" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e61" eiid="ei2169" tense="PAST" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e62" eiid="ei2170" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l29" relType="IS_INCLUDED" from="ei2169" to="t58" />
+<TLINK lid="l28" relType="BEFORE" from="ei2159" to="t40" />
+<TLINK lid="l27" relType="IS_INCLUDED" from="ei2168" to="t53" />
+<TLINK lid="l26" relType="IS_INCLUDED" from="ei2166" to="t49" />
+<TLINK lid="l25" relType="IS_INCLUDED" from="ei2170" to="t40" />
+<TLINK lid="l24" relType="IS_INCLUDED" from="ei2165" to="t46" />
+<TLINK lid="l1" relType="BEFORE" from="ei2141" to="t40" />
+<TLINK lid="l2" relType="SIMULTANEOUS" from="ei2141" to="ei2145" />
+<TLINK lid="l3" relType="DURING" from="ei2146" to="t41" signalID="s43" />
+<TLINK lid="l4" relType="ENDED_BY" from="ei2146" to="t42" signalID="s2025" />
+<TLINK lid="l5" relType="DURING" from="t47" to="ei2148" signalID="s2036" />
+<TLINK lid="l6" relType="IDENTITY" from="ei2148" to="ei2146" />
+<TLINK lid="l7" relType="INCLUDES" from="ei2148" to="ei2149" />
+<TLINK lid="l8" relType="INCLUDES" from="ei2150" to="ei2148" />
+<TLINK lid="l9" relType="BEFORE" from="ei2151" to="t40" />
+<TLINK lid="l10" relType="INCLUDES" from="ei2153" to="ei2154" />
+<TLINK lid="l11" relType="SIMULTANEOUS" from="ei2156" to="ei2152" />
+<TLINK lid="l12" relType="BEFORE" from="ei2161" to="ei2160" />
+<TLINK lid="l13" relType="BEFORE" from="ei2162" to="ei2161" />
+<TLINK lid="l14" relType="BEFORE" from="ei2163" to="ei2161" />
+<SLINK lid="l23" relType="MODAL" from="ei2159" to="ei2161" />
+<SLINK lid="l15" relType="EVIDENTIAL" from="ei2141" to="ei2142" />
+<SLINK lid="l16" relType="MODAL" from="ei2142" to="ei2143" />
+<SLINK lid="l17" relType="MODAL" from="ei2143" to="ei2144" />
+<SLINK lid="l18" relType="EVIDENTIAL" from="ei2145" to="ei2146" />
+<SLINK lid="l19" relType="EVIDENTIAL" from="ei2151" to="ei2152" />
+<SLINK lid="l20" relType="MODAL" from="ei2152" to="ei2153" />
+<SLINK lid="l21" relType="MODAL" from="ei2154" to="ei2155" />
+<SLINK lid="l22" relType="FACTIVE" from="ei2159" to="ei2160" />
+</TimeML>

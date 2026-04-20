@@ -1,0 +1,160 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891030-0168
+= 891030
+891030-0168.
+Two Rival Bidders
+@  Extend Offers
+@  To Buy Connaught
+@  ----
+@  By Suzanne McGee
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t101" type="DATE" value="1989-10-30" temporalFunction="false" functionInDocument="CREATION_TIME">10/30/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>CSESF F.INM Z.CIG CHIR EUROP RHPOY CANDA
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+MEDICAL AND BIOTECHNOLOGY (MTC)
+TORONTO
+Two rival bidders for Connaught BioSciences <EVENT eid="e1" class="OCCURRENCE" offsets="168 176">extended</EVENT> their <EVENT eid="e2" class="I_ACTION" offsets="183 189">offers</EVENT> to <EVENT eid="e4" class="OCCURRENCE" offsets="193 200">acquire</EVENT> the Toronto-based vaccine manufacturer <TIMEX3 tid="t102" type="DATE" value="1989-10-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t101" offsets="240 246">Friday</TIMEX3>.
+Institut Merieux S.A., which <EVENT eid="e5" class="OCCURRENCE" offsets="277 284">offered</EVENT> 942 million Canadian dollars (US$801.2 million), or C$37 a share for Connaught, <EVENT eid="e6" class="REPORTING" offsets="365 369">said</EVENT> it would <EVENT eid="e7" class="OCCURRENCE" offsets="379 385">extend</EVENT> its <EVENT eid="e9" class="OCCURRENCE" offsets="390 393">bid</EVENT>, <EVENT eid="e108" class="I_STATE" offsets="395 398">due</EVENT> to <EVENT eid="e109" class="OCCURRENCE" offsets="402 408">expire</EVENT> <TIMEX3 tid="t103" type="DATE" value="1989-10-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t101" offsets="409 422">last Thursday</TIMEX3>, to <TIMEX3 tid="t104" type="DATE" value="1989-11-06" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t101" offsets="427 433">Nov. 6</TIMEX3>.
+A C$30-a-share <EVENT eid="e12" class="OCCURRENCE" offsets="450 453">bid</EVENT> by Ciba-Geigy Ltd., a pharmaceutical company based in Basel, Switzerland, and California-based Chiron Corp., a bioresearch concern, was <EVENT eid="e14" class="OCCURRENCE" offsets="590 598">extended</EVENT> to <TIMEX3 tid="t107" type="DATE" value="1989-11-16" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t101" offsets="602 609">Nov. 16</TIMEX3>.
+It had been <EVENT eid="e110" class="I_STATE" offsets="623 626">due</EVENT> to <EVENT eid="e111" class="OCCURRENCE" offsets="630 636">expire</EVENT> <TIMEX3 tid="t112" type="TIME" value="1989-10-27TEV" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t101" offsets="637 651">Friday evening</TIMEX3>.
+Merieux <SIGNAL sid="s280" offsets="661 671">previously</SIGNAL> <EVENT eid="e17" class="REPORTING" offsets="672 676">said</EVENT> it would <EVENT eid="e18" class="I_ACTION" offsets="686 692">ensure</EVENT> its bid <EVENT eid="e21" class="ASPECTUAL" offsets="701 709">remained</EVENT> <EVENT eid="e116" class="STATE" offsets="710 714">open</EVENT> <SIGNAL sid="s299" offsets="715 722">pending</SIGNAL> a final <EVENT eid="e118" class="I_ACTION" offsets="731 739">decision</EVENT> by Canadian regulators on whether to <EVENT eid="e119" class="I_ACTION" offsets="777 784">approve</EVENT> the <EVENT eid="e26" class="OCCURRENCE" offsets="789 797">takeover</EVENT>.
+Merieux, a vaccine and bioresearch firm based in Lyon, France, is controlled 50.1% by state-owned Rhone Poulenc S.A.
+The Canadian government <SIGNAL sid="s314" offsets="940 950">previously</SIGNAL> <EVENT eid="e30" class="REPORTING" offsets="951 955">said</EVENT> Merieux's bid did n't <EVENT eid="e32" class="I_STATE" offsets="978 983">offer</EVENT> enough "net <EVENT eid="e121" class="STATE" offsets="996 1003">benefit</EVENT>" to Canada to be approved, and <EVENT eid="e36" class="OCCURRENCE" offsets="1035 1039">gave</EVENT> Merieux an <SIGNAL sid="s123" offsets="1051 1056">until</SIGNAL> <TIMEX3 tid="t122" type="DATE" value="1989-11" mod="MID" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t101" offsets="1057 1069">mid-November</TIMEX3> to <EVENT eid="e38" class="OCCURRENCE" offsets="1073 1079">submit</EVENT> additional information.
+Merieux officials <EVENT eid="e40" class="REPORTING" offsets="1122 1126">said</EVENT> <TIMEX3 tid="t124" type="DATE" value="1989-WXX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t101" offsets="1127 1136">last week</TIMEX3> that they are "highly <EVENT eid="e125" class="I_STATE" offsets="1159 1168">confident</EVENT>" the offer will be <EVENT eid="e42" class="OCCURRENCE" offsets="1188 1196">approved</EVENT> <SIGNAL sid="s126" offsets="1197 1201">once</SIGNAL> it <EVENT eid="e43" class="OCCURRENCE" offsets="1205 1212">submits</EVENT> details of its proposed investments to federal regulators.
+Both <EVENT eid="e46" class="OCCURRENCE" offsets="1277 1283">offers</EVENT> are conditional on regulatory approvals and enough shares being tendered to give the bidders a majority of Connaught's shares outstanding.
+Institut Merieux, which already holds a 12.5% stake in Connaught, <EVENT eid="e54" class="REPORTING" offsets="1489 1493">said</EVENT> that at the <EVENT eid="e55" class="ASPECTUAL" offsets="1506 1511">close</EVENT> of <EVENT eid="e57" class="OCCURRENCE" offsets="1515 1523">business</EVENT> <TIMEX3 tid="t127" type="DATE" value="1989-10-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t101" offsets="1524 1532">Thursday</TIMEX3>, 5,745,188 shares of Connaught and C$44.3 million face amount of debentures, convertible into 1,826,596 common shares, had been <EVENT eid="e60" class="OCCURRENCE" offsets="1661 1669">tendered</EVENT> to its <EVENT eid="e61" class="OCCURRENCE" offsets="1677 1682">offer</EVENT>.
+At the <EVENT eid="e62" class="ASPECTUAL" offsets="1691 1696">close</EVENT> of <EVENT eid="e63" class="OCCURRENCE" offsets="1700 1708">business</EVENT> <TIMEX3 tid="t128" type="DATE" value="1989-10-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t101" offsets="1709 1717">Thursday</TIMEX3>, Ciba-Geigy and Chiron <EVENT eid="e64" class="REPORTING" offsets="1741 1745">said</EVENT> 11,580 common shares had been <EVENT eid="e65" class="OCCURRENCE" offsets="1776 1784">tendered</EVENT> to their <EVENT eid="e66" class="OCCURRENCE" offsets="1794 1799">offer</EVENT>.
+At last <EVENT eid="e67" class="REPORTING" offsets="1809 1815">report</EVENT>, Connaught <EVENT eid="e129" class="STATE" offsets="1827 1830">had</EVENT> 21.8 million shares outstanding.
+Separately, the Ontario Supreme Court <EVENT eid="e68" class="REPORTING" offsets="1902 1906">said</EVENT> it will <EVENT eid="e69" class="I_ACTION" offsets="1915 1923">postpone</EVENT> indefinitely a <EVENT eid="e70" class="STATE" offsets="1939 1945">ruling</EVENT> on the lawsuit <EVENT eid="e73" class="OCCURRENCE" offsets="1961 1969">launched</EVENT> by the University of Toronto against Connaught in connection with the Merieux bid.
+In a statement prepared by lawyers for the university and Connaught, the parties <EVENT eid="e78" class="REPORTING" offsets="2134 2138">said</EVENT> they <EVENT eid="e79" class="I_ACTION" offsets="2144 2150">agreed</EVENT> that as a result of <EVENT eid="e81" class="I_STATE" offsets="2171 2179">reaching</EVENT> a C415 million research <EVENT eid="e131" class="STATE" offsets="2204 2210">accord</EVENT>, "It is unnecessary that there be a judgment on the merits {of the case} at this time."
+Lawyers for the two sides weren't immediately available for comment.
+The university had <EVENT eid="e88" class="I_ACTION" offsets="2387 2393">sought</EVENT> an injunction <EVENT eid="e90" class="I_ACTION" offsets="2408 2416">blocking</EVENT> Connaught's board from <EVENT eid="e92" class="I_ACTION" offsets="2440 2452">recommending</EVENT> or <EVENT eid="e93" class="I_ACTION" offsets="2456 2466">supporting</EVENT> an <EVENT eid="e94" class="OCCURRENCE" offsets="2470 2475">offer</EVENT> for the company by Merieux.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei478" tense="PAST" aspect="NONE" polarity="POS" cardinality="2" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei479" tense="NONE" aspect="NONE" polarity="POS" cardinality="2" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei480" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei481" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei482" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei483" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e9" eiid="ei484" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e108" eiid="ei485" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e109" eiid="ei486" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei487" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e14" eiid="ei488" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e110" eiid="ei489" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e111" eiid="ei490" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei491" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei492" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e21" eiid="ei493" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e116" eiid="ei494" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e118" eiid="ei495" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e119" eiid="ei496" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei497" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e30" eiid="ei498" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei499" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e121" eiid="ei500" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e36" eiid="ei501" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei502" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei503" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e125" eiid="ei504" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e42" eiid="ei505" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e43" eiid="ei506" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e46" eiid="ei507" tense="NONE" aspect="NONE" polarity="POS" cardinality="2" pos="NOUN" />
+<MAKEINSTANCE eid="e54" eiid="ei508" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e55" eiid="ei509" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e57" eiid="ei510" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e60" eiid="ei511" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e61" eiid="ei512" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e62" eiid="ei513" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e63" eiid="ei514" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e64" eiid="ei515" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e65" eiid="ei516" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e66" eiid="ei517" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e67" eiid="ei518" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e129" eiid="ei519" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e68" eiid="ei521" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e69" eiid="ei522" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e70" eiid="ei523" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e73" eiid="ei524" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e78" eiid="ei525" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e79" eiid="ei526" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e81" eiid="ei527" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e131" eiid="ei528" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e88" eiid="ei529" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e90" eiid="ei530" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e92" eiid="ei531" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e93" eiid="ei532" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e94" eiid="ei533" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l76" relType="BEFORE" from="ei529" to="t101" />
+<TLINK lid="l75" relType="BEFORE" from="ei525" to="t101" />
+<TLINK lid="l74" relType="IS_INCLUDED" from="ei528" to="ei527" />
+<TLINK lid="l73" relType="BEFORE" from="ei521" to="t101" />
+<TLINK lid="l72" relType="BEFORE" from="ei518" to="t101" />
+<TLINK lid="l71" relType="BEFORE" from="ei508" to="t101" />
+<TLINK lid="l1" relType="BEFORE" from="ei478" to="t101" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei478" to="t102" />
+<TLINK lid="l3" relType="IS_INCLUDED" from="ei481" to="ei479" />
+<TLINK lid="l4" relType="BEFORE" from="ei482" to="t101" />
+<TLINK lid="l5" relType="BEFORE" from="ei481" to="ei482" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei483" to="ei478" />
+<TLINK lid="l7" relType="IDENTITY" from="ei484" to="ei481" />
+<TLINK lid="l8" relType="INCLUDES" from="ei484" to="ei485" />
+<TLINK lid="l9" relType="IS_INCLUDED" from="ei486" to="t103" />
+<TLINK lid="l10" relType="ENDED_BY" from="ei484" to="ei486" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="ei486" to="t104" />
+<TLINK lid="l12" relType="IS_INCLUDED" from="ei487" to="ei479" />
+<TLINK lid="l13" relType="IS_INCLUDED" from="ei488" to="ei478" />
+<TLINK lid="l14" relType="INCLUDES" from="ei487" to="ei489" />
+<TLINK lid="l15" relType="IS_INCLUDED" from="ei490" to="t112" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei490" to="t107" />
+<TLINK lid="l17" relType="ENDED_BY" from="ei485" to="t102" />
+<TLINK lid="l19" relType="ENDED_BY" from="ei489" to="t102" />
+<TLINK lid="l21" relType="BEFORE" from="ei491" to="ei482" signalID="s280" />
+<TLINK lid="l22" relType="BEFORE" from="ei494" to="ei495" signalID="s299" />
+<TLINK lid="l23" relType="BEFORE" from="ei498" to="ei491" signalID="s314" />
+<TLINK lid="l24" relType="SIMULTANEOUS" from="ei498" to="ei501" />
+<TLINK lid="l25" relType="BEFORE" from="ei502" to="t122" signalID="s123" />
+<TLINK lid="l26" relType="IS_INCLUDED" from="ei503" to="t124" />
+<TLINK lid="l27" relType="AFTER" from="ei505" to="ei506" signalID="s126" />
+<TLINK lid="l28" relType="IDENTITY" from="ei507" to="ei479" />
+<TLINK lid="l29" relType="SIMULTANEOUS" from="ei511" to="ei509" />
+<TLINK lid="l30" relType="IS_INCLUDED" from="ei514" to="t128" />
+<TLINK lid="l31" relType="IS_INCLUDED" from="ei513" to="t128" />
+<TLINK lid="l32" relType="IS_INCLUDED" from="ei509" to="t127" />
+<TLINK lid="l33" relType="IS_INCLUDED" from="ei510" to="t127" />
+<TLINK lid="l34" relType="IS_INCLUDED" from="ei515" to="ei513" />
+<TLINK lid="l35" relType="AFTER" from="ei522" to="ei524" />
+<TLINK lid="l36" relType="AFTER" from="ei526" to="ei527" />
+<SLINK lid="l37" relType="MODAL" from="ei531" to="ei533" />
+<SLINK lid="l38" relType="FACTIVE" from="ei478" to="ei479" />
+<SLINK lid="l39" relType="MODAL" from="ei479" to="ei480" />
+<SLINK lid="l40" relType="EVIDENTIAL" from="ei482" to="ei483" />
+<SLINK lid="l41" relType="FACTIVE" from="ei483" to="ei484" />
+<SLINK lid="l42" relType="FACTIVE" from="ei488" to="ei487" />
+<SLINK lid="l43" relType="MODAL" from="ei485" to="ei486" />
+<SLINK lid="l45" relType="MODAL" from="ei489" to="ei490" />
+<SLINK lid="l47" relType="EVIDENTIAL" from="ei491" to="ei492" />
+<SLINK lid="l48" relType="MODAL" from="ei492" to="ei493" />
+<SLINK lid="l49" relType="MODAL" from="ei495" to="ei496" />
+<SLINK lid="l50" relType="MODAL" from="ei496" to="ei497" />
+<SLINK lid="l51" relType="EVIDENTIAL" from="ei498" to="ei499" />
+<SLINK lid="l52" relType="MODAL" from="ei499" to="ei500" />
+<SLINK lid="l53" relType="MODAL" from="ei501" to="ei502" />
+<SLINK lid="l54" relType="EVIDENTIAL" from="ei503" to="ei504" />
+<SLINK lid="l55" relType="MODAL" from="ei504" to="ei505" />
+<SLINK lid="l56" relType="EVIDENTIAL" from="ei508" to="ei511" />
+<SLINK lid="l57" relType="FACTIVE" from="ei511" to="ei512" />
+<SLINK lid="l58" relType="EVIDENTIAL" from="ei515" to="ei516" />
+<SLINK lid="l59" relType="FACTIVE" from="ei516" to="ei517" />
+<SLINK lid="l60" relType="EVIDENTIAL" from="ei518" to="ei519" />
+<SLINK lid="l61" relType="EVIDENTIAL" from="ei521" to="ei522" />
+<SLINK lid="l62" relType="MODAL" from="ei522" to="ei523" />
+<SLINK lid="l63" relType="EVIDENTIAL" from="ei525" to="ei526" />
+<SLINK lid="l64" relType="MODAL" from="ei529" to="ei530" />
+<SLINK lid="l65" relType="COUNTER_FACTIVE" from="ei530" to="ei531" />
+<SLINK lid="l66" relType="COUNTER_FACTIVE" from="ei530" to="ei532" />
+<SLINK lid="l67" relType="FACTIVE" from="ei532" to="ei533" />
+<ALINK lid="l70" relType="TERMINATES" from="ei513" to="ei514" />
+<ALINK lid="l68" relType="CONTINUES" from="ei493" to="ei494" />
+<ALINK lid="l69" relType="TERMINATES" from="ei509" to="ei510" />
+</TimeML>

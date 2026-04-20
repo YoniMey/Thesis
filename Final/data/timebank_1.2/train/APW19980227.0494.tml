@@ -1,0 +1,230 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+APW19980227.0494
+NEWS STORY<TIMEX3 tid="t142" type="TIME" value="1998-02-27T08:17:00" temporalFunction="false" functionInDocument="CREATION_TIME" offsets="0 19">02/27/1998 08:17:00</TIMEX3>
+w2399 Cx1f wstm-
+r i Cx13  Cx11  BC-Russia-Ukraine 1stLd-Writethru   02-27 0647
+BC-Russia-Ukraine, 1st Ld-Writethru
+Russia, Ukraine sign plan, Yeltsin claims progress in major
+disputes QL
+UR Eds: UPDATES throughout with joint statement of two presidents,
+UPGRADES attribution, CORRECTS in graf 14 that An-70 is cargo
+plane. QL
+UR By ANNA DOLGOV QC
+UR Associated Press Writer QC
+MOSCOW (AP) _ <TEXT>Presidents Leonid Kuchma of Ukraine and Boris
+Yeltsin of Russia <EVENT eid="e1" class="OCCURRENCE" offsets="64 70">signed</EVENT> an economic cooperation plan <TIMEX3 tid="t2297" type="DATE" value="1998-02-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t142" offsets="100 106">Friday</TIMEX3>, and
+Yeltsin <EVENT eid="e2" class="I_ACTION" offsets="120 127">claimed</EVENT> they <EVENT eid="e3" class="OCCURRENCE" offsets="133 141">resolved</EVENT> even more nagging problems.
+Russia and Ukraine share similar cultures and languages, and
+Ukraine was <EVENT eid="e4" class="OCCURRENCE" offsets="243 248">ruled</EVENT> from Moscow <SIGNAL sid="s2010" offsets="261 264">for</SIGNAL> <TIMEX3 tid="t154" type="DURATION" value="PXE" temporalFunction="false" functionInDocument="NONE" offsets="265 274">centuries</TIMEX3>. But while the two
+Slavic neighbors see themselves as natural partners, their
+relations <SIGNAL sid="s9" offsets="363 368">since</SIGNAL> the <EVENT eid="e8" class="OCCURRENCE" offsets="373 380">breakup</EVENT> of the Soviet Union have been <EVENT eid="e10" class="OCCURRENCE" offsets="411 420">bedeviled</EVENT>
+by a number of <EVENT eid="e11" class="OCCURRENCE" offsets="436 444">disputes</EVENT> _ Black Sea naval bases, border problems
+and Ukraine's natural gas debts.
+``We have <EVENT eid="e12" class="OCCURRENCE" offsets="529 536">covered</EVENT> the entire list of questions and <EVENT eid="e15" class="OCCURRENCE" offsets="570 579">discussed</EVENT> how
+we will be <EVENT eid="e16" class="OCCURRENCE" offsets="595 603">tackling</EVENT> them,'' Yeltsin was <EVENT eid="e17" class="REPORTING" offsets="624 630">quoted</EVENT> as <EVENT eid="e18" class="REPORTING" offsets="634 640">saying</EVENT> by the
+ITAR-Tass news agency. ``I must  <EVENT eid="e20" class="REPORTING" offsets="681 684">say</EVENT> there are no unsettled problems
+any more. We have <EVENT eid="e22" class="OCCURRENCE" offsets="735 741">solved</EVENT> them all.''
+But his sweeping statement contained no details, and gave no
+indication of how the <EVENT eid="e28" class="OCCURRENCE" offsets="837 845">disputes</EVENT> could be <EVENT eid="e29" class="OCCURRENCE" offsets="855 863">resolved</EVENT>. Their solution
+would <EVENT eid="e32" class="I_STATE" offsets="886 893">require</EVENT> a <EVENT eid="e34" class="OCCURRENCE" offsets="896 906">compromise</EVENT> between the two nations' parliaments.
+A major <EVENT eid="e37" class="OCCURRENCE" offsets="953 960">dispute</EVENT> concerns a broad political treaty calling for
+border demarcation, which the two presidents <EVENT eid="e41" class="OCCURRENCE" offsets="1052 1058">signed</EVENT> <TIMEX3 tid="t143" type="DATE" value="1997-05" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t142" offsets="1059 1067">last May</TIMEX3>.
+In effect, the treaty amounts to Russian recognition of
+Ukraine's sovereignty and borders, and the Ukrainian parliament has already <EVENT eid="e43" class="OCCURRENCE" offsets="1201 1209">ratified</EVENT> it. However, Russia has <EVENT eid="e44" class="I_ACTION" offsets="1234 1241">stalled</EVENT> <EVENT eid="e45" class="OCCURRENCE" offsets="1242 1254">ratification</EVENT>,
+<EVENT eid="e46" class="I_ACTION" offsets="1256 1262">trying</EVENT> to <EVENT eid="e48" class="OCCURRENCE" offsets="1266 1269">tie</EVENT> it to an <EVENT eid="e49" class="OCCURRENCE" offsets="1279 1288">agreement</EVENT> that would <EVENT eid="e50" class="I_ACTION" offsets="1300 1306">permit</EVENT> the Russian navy
+to <EVENT eid="e53" class="OCCURRENCE" offsets="1327 1330">use</EVENT> a naval base on Ukraine's Crimean peninsula <SIGNAL sid="s2082" offsets="1375 1378">for</SIGNAL> <TIMEX3 tid="t2300" type="DURATION" value="P20Y" mod="EQUAL_OR_MORE" temporalFunction="false" functionInDocument="NONE" offsets="1379 1401">at least 20
+more years</TIMEX3>.
+In their joint statement <EVENT eid="e55" class="OCCURRENCE" offsets="1428 1434">issued</EVENT> <SIGNAL sid="s57" offsets="1435 1440">after</SIGNAL> the <EVENT eid="e56" class="OCCURRENCE" offsets="1445 1450">talks</EVENT>, Yeltsin and
+Kuchma <EVENT eid="e58" class="I_ACTION" offsets="1471 1477">called</EVENT> for the fastest possible <EVENT eid="e59" class="OCCURRENCE" offsets="1503 1515">ratification</EVENT> of the treaty,
+<EVENT eid="e61" class="REPORTING" offsets="1531 1537">saying</EVENT> it would <EVENT eid="e62" class="OCCURRENCE" offsets="1547 1553">create</EVENT> a ``strong legal foundation'' for bilateral
+ties and <EVENT eid="e64" class="OCCURRENCE" offsets="1607 1611">help</EVENT> stability in Europe.
+Kuchma <EVENT eid="e65" class="I_ACTION" offsets="1640 1647">assured</EVENT> Yeltsin that Ukraine would not <EVENT eid="e66" class="OCCURRENCE" offsets="1679 1683">join</EVENT> NATO,
+Yeltsin's spokesman Sergei Yastrzhembsky <EVENT eid="e69" class="REPORTING" offsets="1731 1735">said</EVENT>, <EVENT eid="e156" class="REPORTING" offsets="1737 1746">according</EVENT> to the
+Interfax news agency. The Russian leadership has staunchly <EVENT eid="e71" class="I_ACTION" offsets="1813 1820">opposed</EVENT>
+the western alliance's <EVENT eid="e72" class="OCCURRENCE" offsets="1844 1853">expansion</EVENT> into Eastern Europe.
+In their joint statement, <EVENT eid="e74" class="OCCURRENCE" offsets="1901 1909">released</EVENT> by the Kremlin, the two
+leaders also <EVENT eid="e75" class="I_ACTION" offsets="1947 1954">pledged</EVENT> to <EVENT eid="e77" class="OCCURRENCE" offsets="1958 1965">consult</EVENT> each other regularly on their
+approaches to relations with NATO and, in particular, their action
+within the framework of NATO's Partnership for Peace program.
+<TIMEX3 tid="t146" type="DATE" value="1997" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t142" offsets="2125 2134">Last year</TIMEX3>, Russian officials <EVENT eid="e82" class="OCCURRENCE" offsets="2154 2162">assailed</EVENT> Ukraine for <EVENT eid="e83" class="OCCURRENCE" offsets="2175 2182">holding</EVENT> joint
+naval <EVENT eid="e84" class="OCCURRENCE" offsets="2195 2204">exercises</EVENT> with NATO in the Black Sea _ an area Moscow
+considers its own turf.
+Kuchma has <EVENT eid="e86" class="REPORTING" offsets="2284 2288">said</EVENT> repeatedly that Ukraine would <EVENT eid="e87" class="STATE" offsets="2319 2325">remain</EVENT> neutral for
+the foreseeable future.
+Yeltsin and Kuchma also <EVENT eid="e89" class="I_ACTION" offsets="2386 2392">called</EVENT> for <EVENT eid="e90" class="OCCURRENCE" offsets="2397 2407">developing</EVENT> the stagnant
+relations between the members of the Commonwealth of Independent
+States, a loose coalition of former Soviet republics. In <TIMEX3 tid="t149" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t142" offsets="2543 2551">the past</TIMEX3>,
+Russia has often <EVENT eid="e92" class="I_ACTION" offsets="2570 2577">claimed</EVENT> that Ukraine was <EVENT eid="e93" class="OCCURRENCE" offsets="2595 2606">undermining</EVENT> efforts at
+closer cooperation within the CIS.
+A major goal of Kuchma's <TIMEX3 tid="t150" type="DURATION" value="P4D" temporalFunction="false" functionInDocument="NONE" offsets="2678 2686">four-day</TIMEX3> state <EVENT eid="e98" class="OCCURRENCE" offsets="2693 2698">visit</EVENT> was the <EVENT eid="e158" class="OCCURRENCE" offsets="2707 2714">signing</EVENT> of
+a 10-year economic program <EVENT eid="e99" class="I_ACTION" offsets="2745 2750">aimed</EVENT> at <EVENT eid="e101" class="OCCURRENCE" offsets="2754 2762">doubling</EVENT> the two nations' trade
+turnover, which <EVENT eid="e102" class="OCCURRENCE" offsets="2802 2806">fell</EVENT> to dlrs 14 billion <TIMEX3 tid="t2303" type="DATE" value="1997" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t142" offsets="2826 2835">last year</TIMEX3>, down dlrs 2.5
+billion <SIGNAL sid="s2177" offsets="2859 2863">from</SIGNAL> <TIMEX3 tid="t152" type="DATE" value="1996" temporalFunction="false" functionInDocument="NONE" offsets="2864 2868">1996</TIMEX3>.
+The two presidents <SIGNAL sid="s159" offsets="2889 2891">on</SIGNAL> <TIMEX3 tid="t151" type="DATE" value="1998-02-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t142" offsets="2892 2898">Friday</TIMEX3> <EVENT eid="e105" class="OCCURRENCE" offsets="2899 2905">signed</EVENT> the plan, which <EVENT eid="e106" class="I_ACTION" offsets="2922 2927">calls</EVENT> for
+<EVENT eid="e107" class="OCCURRENCE" offsets="2932 2943">cooperation</EVENT> in the metallurgy, fuel, energy, aircraft building,
+missile, space and chemical industries. A major project is joint
+<EVENT eid="e111" class="OCCURRENCE" offsets="3061 3074">manufacturing</EVENT> of An-70 cargo planes, the Kremlin statement <EVENT eid="e112" class="REPORTING" offsets="3120 3124">said</EVENT>.
+The program also <EVENT eid="e113" class="I_ACTION" offsets="3143 3148">calls</EVENT> for <EVENT eid="e114" class="OCCURRENCE" offsets="3153 3165">coordination</EVENT> of economic reforms and
+joint <EVENT eid="e116" class="OCCURRENCE" offsets="3196 3207">improvement</EVENT> of social programs in the two countries, where
+many people have become <EVENT eid="e118" class="OCCURRENCE" offsets="3279 3291">impoverished</EVENT> <SIGNAL sid="s120" offsets="3292 3298">during</SIGNAL> the chaotic post-Soviet
+<EVENT eid="e119" class="OCCURRENCE" offsets="3323 3333">transition</EVENT> to capitalism.
+Kuchma also <EVENT eid="e121" class="I_STATE" offsets="3361 3368">planned</EVENT> to <EVENT eid="e123" class="OCCURRENCE" offsets="3372 3377">visit</EVENT> Russian gas giant Gazprom, most
+likely to <EVENT eid="e125" class="OCCURRENCE" offsets="3420 3427">discuss</EVENT> Ukraine's dlrs 1.2 billion debt to the company.
+(pvs/vi/ji)
+(PROFILE
+(WS SL:BC-Russia-Ukraine, 1st Ld-Writethru; CT:i;
+(REG:EURO;)
+(REG:BRIT;)
+(REG:SCAN;)
+(REG:MEST;)
+(REG:AFRI;)
+(REG:INDI;)
+(REG:ENGL;)
+(REG:ASIA;)
+(LANG:ENGLISH;))
+)
+AP-NY-02-27-98 0817EST</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei2306" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei2307" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei2308" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei2309" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei2310" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei2311" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei2312" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e12" eiid="ei2313" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei2314" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei2315" tense="FUTURE" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei2316" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei2317" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei2318" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="must" />
+<MAKEINSTANCE eid="e22" eiid="ei2319" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei2320" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e29" eiid="ei2321" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e32" eiid="ei2322" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e34" eiid="ei2323" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e37" eiid="ei2324" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e41" eiid="ei2325" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e43" eiid="ei2326" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e44" eiid="ei2327" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e45" eiid="ei2328" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e46" eiid="ei2329" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e48" eiid="ei2330" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e49" eiid="ei2331" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e50" eiid="ei2332" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e53" eiid="ei2333" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e55" eiid="ei2334" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e56" eiid="ei2335" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e58" eiid="ei2336" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e59" eiid="ei2337" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e61" eiid="ei2338" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e62" eiid="ei2339" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e64" eiid="ei2340" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e65" eiid="ei2341" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e66" eiid="ei2342" tense="NONE" aspect="NONE" polarity="NEG" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e69" eiid="ei2343" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e156" eiid="ei2344" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e71" eiid="ei2345" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e72" eiid="ei2346" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e74" eiid="ei2347" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e75" eiid="ei2348" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e77" eiid="ei2349" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e82" eiid="ei2350" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e83" eiid="ei2351" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e84" eiid="ei2352" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e86" eiid="ei2353" tense="PRESENT" aspect="NONE" polarity="POS" cardinality="PLURAL" pos="VERB" />
+<MAKEINSTANCE eid="e87" eiid="ei2354" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e89" eiid="ei2355" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e90" eiid="ei2356" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e92" eiid="ei2357" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" cardinality="PLURAL" pos="VERB" />
+<MAKEINSTANCE eid="e93" eiid="ei2358" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e98" eiid="ei2359" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e158" eiid="ei2360" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e99" eiid="ei2361" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e101" eiid="ei2362" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e102" eiid="ei2363" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e105" eiid="ei2364" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e106" eiid="ei2365" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e107" eiid="ei2366" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e111" eiid="ei2367" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e112" eiid="ei2368" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e113" eiid="ei2369" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e114" eiid="ei2370" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e116" eiid="ei2371" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e118" eiid="ei2372" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e119" eiid="ei2373" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e121" eiid="ei2374" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e123" eiid="ei2375" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e125" eiid="ei2376" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l72" relType="AFTER" from="ei2374" to="t2297" />
+<TLINK lid="l71" relType="IDENTITY" from="ei2369" to="ei2365" />
+<TLINK lid="l70" relType="IS_INCLUDED" from="ei2368" to="t151" />
+<TLINK lid="l69" relType="IS_INCLUDED" from="ei2365" to="t151" />
+<TLINK lid="l68" relType="IS_INCLUDED" from="ei2361" to="ei2359" />
+<TLINK lid="l67" relType="SIMULTANEOUS" from="ei2355" to="ei2348" />
+<TLINK lid="l66" relType="BEFORE" from="ei2353" to="t2297" />
+<TLINK lid="l65" relType="SIMULTANEOUS" from="ei2348" to="ei2347" />
+<TLINK lid="l64" relType="BEFORE" from="ei2345" to="t2297" />
+<TLINK lid="l63" relType="AFTER" from="ei2344" to="ei2343" />
+<TLINK lid="l62" relType="AFTER" from="ei2336" to="ei2335" />
+<TLINK lid="l61" relType="AFTER" from="ei2338" to="ei2338" />
+<TLINK lid="l60" relType="BEFORE" from="ei2327" to="t2297" />
+<TLINK lid="l59" relType="IS_INCLUDED" from="ei2329" to="t2297" />
+<TLINK lid="l58" relType="DURING" from="ei2322" to="ei2321" />
+<TLINK lid="l57" relType="IDENTITY" from="ei2321" to="ei2312" />
+<TLINK lid="l56" relType="DURING" from="ei2318" to="ei2317" />
+<TLINK lid="l55" relType="BEFORE" from="ei2316" to="t2297" />
+<TLINK lid="l54" relType="BEFORE" from="ei2307" to="t2297" />
+<TLINK lid="l1" relType="INCLUDES" from="ei2375" to="ei2376" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei2306" to="t2297" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei2309" to="t154" signalID="s2010" />
+<TLINK lid="l4" relType="AFTER" from="ei2311" to="ei2310" signalID="s9" />
+<TLINK lid="l5" relType="AFTER" from="ei2311" to="ei2312" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei2325" to="t143" />
+<TLINK lid="l7" relType="SIMULTANEOUS" from="ei2333" to="t2300" signalID="s2082" />
+<TLINK lid="l8" relType="AFTER" from="ei2334" to="ei2335" signalID="s57" />
+<TLINK lid="l9" relType="IS_INCLUDED" from="ei2357" to="t149" />
+<TLINK lid="l10" relType="SIMULTANEOUS" from="ei2359" to="t150" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="ei2363" to="t2303" />
+<TLINK lid="l12" relType="AFTER" from="ei2363" to="t152" signalID="s2177" />
+<TLINK lid="l13" relType="IS_INCLUDED" from="ei2364" to="t151" signalID="s159" />
+<TLINK lid="l14" relType="IDENTITY" from="ei2360" to="ei2364" />
+<TLINK lid="l15" relType="IDENTITY" from="ei2306" to="ei2364" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei2372" to="ei2373" signalID="s120" />
+<TLINK lid="l17" relType="IDENTITY" from="ei2320" to="ei2312" />
+<TLINK lid="l18" relType="IS_INCLUDED" from="ei2324" to="ei2320" />
+<TLINK lid="l19" relType="BEFORE" from="ei2326" to="t142" />
+<TLINK lid="l20" relType="IDENTITY" from="ei2331" to="ei2332" />
+<TLINK lid="l21" relType="BEFORE" from="ei2347" to="t142" />
+<TLINK lid="l22" relType="IS_INCLUDED" from="ei2350" to="t146" />
+<TLINK lid="l23" relType="IDENTITY" from="ei2351" to="ei2352" />
+<SLINK lid="l53" relType="MODAL" from="ei2375" to="ei2376" />
+<SLINK lid="l52" relType="FACTIVE" from="ei2321" to="ei2320" />
+<SLINK lid="l51" relType="MODAL" from="ei2314" to="ei2315" />
+<SLINK lid="l24" relType="MODAL" from="ei2307" to="ei2308" />
+<SLINK lid="l25" relType="EVIDENTIAL" from="ei2316" to="ei2317" />
+<SLINK lid="l26" relType="EVIDENTIAL" from="ei2317" to="ei2313" />
+<SLINK lid="l27" relType="EVIDENTIAL" from="ei2317" to="ei2314" />
+<SLINK lid="l28" relType="EVIDENTIAL" from="ei2317" to="ei2315" />
+<SLINK lid="l29" relType="MODAL" from="ei2322" to="ei2323" />
+<SLINK lid="l30" relType="MODAL" from="ei2327" to="ei2328" />
+<SLINK lid="l31" relType="MODAL" from="ei2329" to="ei2330" />
+<SLINK lid="l32" relType="MODAL" from="ei2332" to="ei2333" />
+<SLINK lid="l33" relType="MODAL" from="ei2336" to="ei2337" />
+<SLINK lid="l34" relType="EVIDENTIAL" from="ei2338" to="ei2339" />
+<SLINK lid="l35" relType="EVIDENTIAL" from="ei2338" to="ei2340" />
+<SLINK lid="l36" relType="EVIDENTIAL" from="ei2341" to="ei2342" />
+<SLINK lid="l37" relType="EVIDENTIAL" from="ei2343" to="ei2341" />
+<SLINK lid="l38" relType="EVIDENTIAL" from="ei2344" to="ei2343" />
+<SLINK lid="l39" relType="MODAL" from="ei2345" to="ei2346" />
+<SLINK lid="l40" relType="MODAL" from="ei2348" to="ei2349" />
+<SLINK lid="l41" relType="MODAL" from="ei2355" to="ei2356" />
+<SLINK lid="l42" relType="MODAL" from="ei2357" to="ei2358" />
+<SLINK lid="l43" relType="MODAL" from="ei2365" to="ei2366" />
+<SLINK lid="l44" relType="MODAL" from="ei2369" to="ei2370" />
+<SLINK lid="l45" relType="MODAL" from="ei2369" to="ei2371" />
+<SLINK lid="l46" relType="MODAL" from="ei2374" to="ei2375" />
+<SLINK lid="l47" relType="EVIDENTIAL" from="ei2318" to="ei2319" />
+<SLINK lid="l48" relType="EVIDENTIAL" from="ei2353" to="ei2354" />
+<SLINK lid="l49" relType="MODAL" from="ei2361" to="ei2362" />
+<SLINK lid="l50" relType="EVIDENTIAL" from="ei2368" to="ei2367" />
+</TimeML>

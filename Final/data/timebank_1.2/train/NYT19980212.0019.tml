@@ -1,0 +1,96 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+NYT19980212.0019
+NEWS STORY<TIMEX3 tid="t41" type="TIME" value="1998-02-12T01:58:00" temporalFunction="false" functionInDocument="CREATION_TIME" offsets="0 19">02/12/1998 01:58:00</TIMEX3>
+A4195 Cx1f taf-z
+u a Cx13  Cx11  BC-NY-LAUNDRY-MURDER-NYT     02-12 0207
+BC-NY-LAUNDRY-MURDER-NYT
+WOMAN KILLED AT BROOKLYN LAUNDROMAT
+(lh) QL
+UR c.1998 N.Y. Times News Service LR  QC  QL
+NEW YORK _ <TEXT>A Brooklyn woman who  was <EVENT eid="e1" class="OCCURRENCE" offsets="26 34">watching</EVENT> her clothes dry in
+a laundromat  was <EVENT eid="e2" class="OCCURRENCE" offsets="72 78">killed</EVENT> <TIMEX3 tid="t44" type="TIME" value="1998-02-12TEV" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41" offsets="79 95">Thursday evening</TIMEX3> <SIGNAL sid="s3" offsets="96 100">when</SIGNAL> two would-be robbers
+<EVENT eid="e4" class="OCCURRENCE" offsets="122 129">emptied</EVENT> their pistols into the store, the police <EVENT eid="e6" class="REPORTING" offsets="171 175">said</EVENT>.
+The men <EVENT eid="e7" class="OCCURRENCE" offsets="185 193">appeared</EVENT> in the store at 469 Vermont St. in Brownsville
+<TIMEX3 tid="t46" type="TIME" value="1998-02-12T19:15" mod="APPROX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t44" offsets="241 257">around 7:15 p.m.</TIMEX3>, <SIGNAL sid="s48" offsets="259 264">after</SIGNAL> the victim, Linda Sanders, 35,  had <EVENT eid="e9" class="ASPECTUAL" offsets="301 309">finished</EVENT>
+her <EVENT eid="e49" class="OCCURRENCE" offsets="314 322">cleaning</EVENT> and  was <EVENT eid="e10" class="OCCURRENCE" offsets="332 339">waiting</EVENT> for her clothes  to <EVENT eid="e11" class="OCCURRENCE" offsets="360 363">dry</EVENT>, detectives
+<EVENT eid="e12" class="REPORTING" offsets="376 380">said</EVENT>.
+``It <EVENT eid="e13" class="PERCEPTION" offsets="387 392">looks</EVENT> as though they <EVENT eid="e14" class="OCCURRENCE" offsets="408 416">panicked</EVENT>,'' a detective, <EVENT eid="e15" class="OCCURRENCE" offsets="433 441">speaking</EVENT> on
+condition of anonymity, <EVENT eid="e17" class="REPORTING" offsets="469 473">said</EVENT> of the robbers. ``They <EVENT eid="e18" class="I_ACTION" offsets="497 505">intended</EVENT>  to <EVENT eid="e19" class="OCCURRENCE" offsets="510 513">rob</EVENT>
+the place. There were four or five people inside, and they just <EVENT eid="e20" class="ASPECTUAL" offsets="578 585">started</EVENT> <EVENT eid="e50" class="OCCURRENCE" offsets="586 592">firing</EVENT>.''
+Ms. Sanders  was <EVENT eid="e21" class="OCCURRENCE" offsets="613 616">hit</EVENT> several times and  was <EVENT eid="e22" class="I_ACTION" offsets="640 650">pronounced</EVENT> <EVENT eid="e51" class="STATE" offsets="651 655">dead</EVENT> at the
+scene. The other customers <EVENT eid="e25" class="OCCURRENCE" offsets="690 694">fled</EVENT>, and the police <EVENT eid="e26" class="REPORTING" offsets="711 715">said</EVENT> it did not <EVENT eid="e27" class="I_ACTION" offsets="727 733">appear</EVENT> that anyone else was <EVENT eid="e29" class="OCCURRENCE" offsets="755 762">injured</EVENT>.
+The men <EVENT eid="e30" class="OCCURRENCE" offsets="772 776">took</EVENT> no money from their victim or from the
+establishment, <EVENT eid="e34" class="REPORTING" offsets="831 835">said</EVENT> Detective Joseph Pentangelo, a Police
+Department spokesman.
+Victor Miranda, who <EVENT eid="e35" class="OCCURRENCE" offsets="916 921">lives</EVENT> in Ms. Sanders' apartment building at
+405 Williams Ave., <EVENT eid="e36" class="REPORTING" offsets="979 983">said</EVENT> the laundry machines in the building  were <EVENT eid="e39" class="OCCURRENCE" offsets="1027 1034">removed</EVENT> <TIMEX3 tid="t47" type="DATE" value="199X" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t41" offsets="1035 1050">a few years ago</TIMEX3> to <EVENT eid="e40" class="I_ACTION" offsets="1054 1058">make</EVENT> room for management offices.
+NYT-02-12-98 0158EST</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei210" tense="PAST" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei211" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei212" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei213" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei214" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei215" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e49" eiid="ei216" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei217" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei218" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei219" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei220" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei221" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei222" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei223" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei224" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei225" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei226" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e50" eiid="ei227" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e21" eiid="ei228" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei229" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e51" eiid="ei230" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e25" eiid="ei231" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei232" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e27" eiid="ei233" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei234" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e30" eiid="ei235" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei236" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei237" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei238" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei239" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei240" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l37" relType="BEFORE" from="ei236" to="t41" />
+<TLINK lid="l36" relType="BEFORE" from="ei224" to="t46" />
+<TLINK lid="l35" relType="ENDED_BY" from="ei216" to="ei215" />
+<TLINK lid="l1" relType="DURING" from="ei237" to="t41" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei239" to="t47" />
+<TLINK lid="l3" relType="BEFORE" from="ei239" to="ei238" />
+<TLINK lid="l4" relType="ENDED_BY" from="ei210" to="ei211" />
+<TLINK lid="l5" relType="IS_INCLUDED" from="ei211" to="t44" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei210" to="t44" />
+<TLINK lid="l7" relType="SIMULTANEOUS" from="ei211" to="ei212" signalID="s3" />
+<TLINK lid="l8" relType="BEFORE" from="ei213" to="t41" />
+<TLINK lid="l9" relType="IS_INCLUDED" from="ei214" to="t46" />
+<TLINK lid="l10" relType="AFTER" from="ei214" to="ei215" signalID="s48" />
+<TLINK lid="l11" relType="AFTER" from="ei217" to="ei215" />
+<TLINK lid="l12" relType="BEFORE" from="ei219" to="t41" />
+<TLINK lid="l13" relType="SIMULTANEOUS" from="ei222" to="ei223" />
+<TLINK lid="l14" relType="IDENTITY" from="ei227" to="ei212" />
+<TLINK lid="l15" relType="IS_INCLUDED" from="ei228" to="ei227" />
+<TLINK lid="l16" relType="AFTER" from="ei229" to="ei228" />
+<TLINK lid="l17" relType="AFTER" from="ei231" to="ei226" />
+<TLINK lid="l18" relType="BEFORE" from="ei232" to="t41" />
+<SLINK lid="l34" relType="EVIDENTIAL" from="ei219" to="ei226" />
+<SLINK lid="l33" relType="EVIDENTIAL" from="ei219" to="ei224" />
+<SLINK lid="l19" relType="MODAL" from="ei239" to="ei240" />
+<SLINK lid="l20" relType="EVIDENTIAL" from="ei238" to="ei239" />
+<SLINK lid="l21" relType="EVIDENTIAL" from="ei213" to="ei211" />
+<SLINK lid="l22" relType="MODAL" from="ei217" to="ei218" />
+<SLINK lid="l23" relType="EVIDENTIAL" from="ei219" to="ei214" />
+<SLINK lid="l24" relType="MODAL" from="ei220" to="ei221" />
+<SLINK lid="l25" relType="EVIDENTIAL" from="ei223" to="ei220" />
+<SLINK lid="l26" relType="MODAL" from="ei224" to="ei225" />
+<SLINK lid="l27" relType="FACTIVE" from="ei229" to="ei230" />
+<SLINK lid="l28" relType="EVIDENTIAL" from="ei232" to="ei233" />
+<SLINK lid="l29" relType="MODAL" from="ei233" to="ei234" />
+<SLINK lid="l30" relType="EVIDENTIAL" from="ei236" to="ei235" />
+<ALINK lid="l31" relType="CULMINATES" from="ei215" to="ei216" />
+<ALINK lid="l32" relType="INITIATES" from="ei226" to="ei227" />
+</TimeML>

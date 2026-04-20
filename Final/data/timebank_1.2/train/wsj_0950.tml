@@ -1,0 +1,191 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891026-0108
+= 891026
+891026-0108.
+GM Hughes
+@  Profit Fell 22%
+@  In Third Period
+@  ---
+@  GMAC Net Slipped 3.1%;
+@  Electronic Data Systems
+@  Says Earnings Rose 16%
+@  ----
+@  By Neal Templin
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t73" type="DATE" value="1989-10-26" temporalFunction="false" functionInDocument="CREATION_TIME">10/26/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>GM GME GMH
+AUTOMOBILES (AUT)
+EARNINGS (ERN)
+General Motors Corp.'s big defense and automotive electronics unit, GM Hughes Electronics, <EVENT eid="e2" class="REPORTING" offsets="135 139">said</EVENT> net income <EVENT eid="e3" class="OCCURRENCE" offsets="151 155">fell</EVENT> 22% <SIGNAL sid="s72" offsets="160 162">in</SIGNAL> <TIMEX3 tid="t74" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t73" offsets="163 180">the third quarter</TIMEX3>, reflecting declining military spending and slumping GM vehicle <EVENT eid="e75" class="OCCURRENCE" offsets="245 255">production</EVENT>.
+<SIGNAL sid="s76" offsets="257 266">Meanwhile</SIGNAL>, net at GM's finance arm, General Motors Acceptance Corp., <EVENT eid="e8" class="OCCURRENCE" offsets="326 330">fell</EVENT> 3.1%.
+By contrast, Electronic Data Systems Corp., GM's data processing subsidiary, <EVENT eid="e10" class="OCCURRENCE" offsets="414 421">boosted</EVENT> net 16%.
+GM <EVENT eid="e11" class="OCCURRENCE" offsets="434 440">closed</EVENT> down $1.875 at <EVENT eid="e78" class="STATE" offsets="456 463">$44.875</EVENT> in New York Stock Exchange <EVENT eid="e79" class="OCCURRENCE" offsets="491 498">trading</EVENT> <TIMEX3 tid="t80" type="DATE" value="1989-10-25" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t73" offsets="499 508">yesterday</TIMEX3>.
+<EVENT eid="e82" class="STATE" offsets="510 518">Earnings</EVENT> for GM common stock, reflecting the performance of GM's core automotive <EVENT eid="e14" class="OCCURRENCE" offsets="591 601">operations</EVENT>, will be <EVENT eid="e15" class="I_ACTION" offsets="611 620">disclosed</EVENT> <TIMEX3 tid="t81" type="TIME" value="1989-10-26TMO" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t73" offsets="621 633">this morning</TIMEX3>.
+GM Class H, which represents a dividend interest in Hughes earnings, <EVENT eid="e17" class="OCCURRENCE" offsets="704 710">closed</EVENT> at <EVENT eid="e83" class="STATE" offsets="714 717">$29</EVENT>, up 25 cents in Big Board composite trading.
+GM Class E, which represents a dividend interest in EDS profit, <EVENT eid="e19" class="OCCURRENCE" offsets="827 831">fell</EVENT> 75 cents to <EVENT eid="e86" class="STATE" offsets="844 850">$52.25</EVENT> on the Big Board.
+The earnings <EVENT eid="e20" class="OCCURRENCE" offsets="882 886">drop</EVENT> at GM Hughes Electronics is a sign of tough times at both the defense operations of Hughes Aircraft Co. and GM's North American automotive operations, which are a primary customer for the Delco Electronics Corp. side of the GM Hughes unit.
+Profit at the unit <EVENT eid="e24" class="OCCURRENCE" offsets="1146 1150">fell</EVENT> to <EVENT eid="e393" class="STATE" offsets="1154 1160">$110.6</EVENT> million, or 37 cents a share, from <EVENT eid="e394" class="STATE" offsets="1196 1202">$142.4</EVENT> million, or 45 cents a share, largely because of a $24 million one-time <EVENT eid="e91" class="OCCURRENCE" offsets="1275 1281">charge</EVENT> associated with Hughes's <SIGNAL sid="s92" offsets="1307 1317">previously</SIGNAL> <EVENT eid="e26" class="I_ACTION" offsets="1318 1327">announced</EVENT> <EVENT eid="e93" class="I_STATE" offsets="1328 1332">plan</EVENT> to <EVENT eid="e28" class="OCCURRENCE" offsets="1336 1342">reduce</EVENT> employment by at least 6,000 people <SIGNAL sid="s95" offsets="1379 1381">by</SIGNAL> <TIMEX3 tid="t96" type="DATE" value="1989" mod="END" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t73" offsets="1382 1390">year end</TIMEX3>.
+Even excluding the charge, however , net <EVENT eid="e32" class="OCCURRENCE" offsets="1433 1437">fell</EVENT> 5%.
+In addition, GM's North American vehicle production <EVENT eid="e35" class="OCCURRENCE" offsets="1494 1498">fell</EVENT> 8.4% from <TIMEX3 tid="t97" type="DATE" value="1988-10" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t73" offsets="1509 1519">a year ago</TIMEX3>, which <EVENT eid="e36" class="OCCURRENCE" offsets="1527 1531">hurt</EVENT> Delco Electronic's earnings, a company spokesman <EVENT eid="e37" class="REPORTING" offsets="1581 1585">said</EVENT>.
+That <EVENT eid="e99" class="OCCURRENCE" offsets="1592 1599">decline</EVENT> was reflected in revenue for the GM Hughes unit, which <EVENT eid="e39" class="OCCURRENCE" offsets="1655 1660">edged</EVENT> down to <EVENT eid="e395" class="STATE" offsets="1669 1674">$2.58</EVENT> billion from <EVENT eid="e396" class="STATE" offsets="1688 1693">$2.63</EVENT> billion.
+<SIGNAL sid="s104" offsets="1703 1705">In</SIGNAL> <TIMEX3 tid="t105" type="DURATION" value="P9M" temporalFunction="false" functionInDocument="NONE" offsets="1706 1721">the nine months</TIMEX3>, GM Hughes net <EVENT eid="e40" class="OCCURRENCE" offsets="1737 1741">fell</EVENT> 6.6% to <EVENT eid="e397" class="STATE" offsets="1750 1756">$486.6</EVENT> million, or $1.48 a share, from <EVENT eid="e398" class="STATE" offsets="1789 1793">$521</EVENT> million, or $1.58 a share.
+Revenue <EVENT eid="e41" class="OCCURRENCE" offsets="1829 1833">rose</EVENT> 3.5% to <EVENT eid="e399" class="STATE" offsets="1842 1847">$8.47</EVENT> billion from <EVENT eid="e400" class="STATE" offsets="1861 1866">$8.18</EVENT> billion.
+At GMAC, net <EVENT eid="e42" class="OCCURRENCE" offsets="1889 1896">dropped</EVENT> 3.1% to <EVENT eid="e401" class="STATE" offsets="1905 1911">$234.5</EVENT> million from <EVENT eid="e402" class="STATE" offsets="1925 1931">$241.9</EVENT> million.
+The finance unit <EVENT eid="e43" class="I_ACTION" offsets="1958 1968">attributed</EVENT> the <EVENT eid="e118" class="OCCURRENCE" offsets="1973 1980">decline</EVENT> to <EVENT eid="e403" class="STATE" offsets="1984 1990">higher</EVENT> borrowing costs compared with <TIMEX3 tid="t120" type="DATE" value="1988" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t73" offsets="2021 2035">a year earlier</TIMEX3>.
+GMAC <EVENT eid="e45" class="REPORTING" offsets="2042 2046">said</EVENT> its automotive financing and leasing business <EVENT eid="e48" class="OCCURRENCE" offsets="2093 2097">rose</EVENT> 35% in the U.S., largely because of dealer and customer incentives <EVENT eid="e49" class="OCCURRENCE" offsets="2165 2169">used</EVENT> to <EVENT eid="e51" class="OCCURRENCE" offsets="2173 2178">boost</EVENT> sales.
+GMAC profits are combined with earnings from the rest of GM's operations and attributed to the company's traditional common stock.
+<SIGNAL sid="s122" offsets="2317 2319">In</SIGNAL> <TIMEX3 tid="t126" type="DURATION" value="P9M" temporalFunction="false" functionInDocument="NONE" offsets="2320 2341">the first nine months</TIMEX3>, GMAC's earnings <EVENT eid="e57" class="OCCURRENCE" offsets="2359 2363">fell</EVENT> 8% to <EVENT eid="e404" class="STATE" offsets="2370 2376">$859.5</EVENT> million from <EVENT eid="e405" class="STATE" offsets="2390 2396">$930.2</EVENT> million.
+At EDS, <TIMEX3 tid="t129" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t73" offsets="2414 2427">third-quarter</TIMEX3> profit <EVENT eid="e58" class="OCCURRENCE" offsets="2435 2441">jumped</EVENT> 16% to a record <EVENT eid="e406" class="STATE" offsets="2458 2464">$110.9</EVENT> million, or 93 cents a share, from <EVENT eid="e407" class="STATE" offsets="2500 2505">$95.9</EVENT> million, or 79 cents a share.
+Revenue <EVENT eid="e60" class="OCCURRENCE" offsets="2544 2548">rose</EVENT> 12% to <EVENT eid="e408" class="STATE" offsets="2556 2561">$1.37</EVENT> billion from <EVENT eid="e409" class="STATE" offsets="2575 2580">$1.22</EVENT> billion.
+<SIGNAL sid="s137" offsets="2590 2592">In</SIGNAL> <TIMEX3 tid="t144" type="DURATION" value="P9M" temporalFunction="false" functionInDocument="NONE" offsets="2593 2608">the nine months</TIMEX3>, EDS <EVENT eid="e61" class="OCCURRENCE" offsets="2614 2620">earned</EVENT> $315.8 million, or $2.62 a share, up 13% from <EVENT eid="e410" class="STATE" offsets="2667 2673">$280.7</EVENT> million, or $2.30 a share.
+Revenue <EVENT eid="e62" class="OCCURRENCE" offsets="2709 2713">rose</EVENT> 14% to <EVENT eid="e411" class="STATE" offsets="2721 2726">$4.03</EVENT> billion from <EVENT eid="e412" class="STATE" offsets="2740 2745">$3.54</EVENT> billion.
+Revenue from non-GM accounts was <EVENT eid="e413" class="STATE" offsets="2788 2791">45%</EVENT> of EDS's total business in <TIMEX3 tid="t151" type="DURATION" value="P9M" temporalFunction="true" functionInDocument="NONE" endPoint="t73" offsets="2819 2841">the latest nine months</TIMEX3>, compared with <EVENT eid="e150" class="STATE" offsets="2857 2860">40%</EVENT> <TIMEX3 tid="t152" type="DATE" value="1988" temporalFunction="true" functionInDocument="NONE" offsets="2861 2875">a year earlier</TIMEX3>.
+The company has <EVENT eid="e67" class="REPORTING" offsets="2893 2897">said</EVENT> it <EVENT eid="e68" class="I_STATE" offsets="2901 2906">wants</EVENT> to <EVENT eid="e70" class="OCCURRENCE" offsets="2910 2915">boost</EVENT> non-GM revenue to at least <EVENT eid="e414" class="STATE" offsets="2943 2946">50%</EVENT> of its total business by <TIMEX3 tid="t155" type="DATE" value="1990" mod="END" temporalFunction="false" functionInDocument="NONE" offsets="2972 2987">the end of 1990</TIMEX3>.</TEXT>
+<MAKEINSTANCE eid="e2" eiid="ei1991" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei1992" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e75" eiid="ei1993" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e8" eiid="ei1994" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei1995" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei1996" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e78" eiid="ei1997" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e79" eiid="ei1998" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e82" eiid="ei1999" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e14" eiid="ei2000" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e15" eiid="ei2001" tense="FUTURE" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei2002" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e83" eiid="ei2003" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e19" eiid="ei2004" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e86" eiid="ei2005" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e20" eiid="ei2006" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e24" eiid="ei2007" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e91" eiid="ei2010" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei2011" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e93" eiid="ei2012" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e28" eiid="ei2013" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei2014" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei2015" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei2016" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e37" eiid="ei2017" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e99" eiid="ei2018" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e39" eiid="ei2019" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei2022" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e41" eiid="ei2025" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e42" eiid="ei2028" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e43" eiid="ei2031" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e118" eiid="ei2032" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e45" eiid="ei2035" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e48" eiid="ei2036" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e49" eiid="ei2037" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e51" eiid="ei2038" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e57" eiid="ei2039" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e58" eiid="ei2042" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e60" eiid="ei2045" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e61" eiid="ei2048" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e62" eiid="ei2050" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e150" eiid="ei2054" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e67" eiid="ei2055" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e68" eiid="ei2056" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e70" eiid="ei2057" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e393" eiid="ei2059" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e394" eiid="ei2060" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e395" eiid="ei2061" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e396" eiid="ei2062" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e397" eiid="ei2063" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e398" eiid="ei2064" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e399" eiid="ei2065" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e400" eiid="ei2066" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e401" eiid="ei2067" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e402" eiid="ei2068" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e403" eiid="ei2069" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e404" eiid="ei2070" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e405" eiid="ei2071" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e406" eiid="ei2072" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e407" eiid="ei2073" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e408" eiid="ei2074" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e409" eiid="ei2075" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e410" eiid="ei2076" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e411" eiid="ei2077" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e412" eiid="ei2078" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e413" eiid="ei2079" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e414" eiid="ei2080" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l79" relType="IS_INCLUDED" from="ei2080" to="t152" />
+<TLINK lid="l78" relType="IS_INCLUDED" from="ei2079" to="t151" />
+<TLINK lid="l77" relType="BEFORE" from="ei2078" to="ei2050" />
+<TLINK lid="l76" relType="DURING" from="ei2050" to="t144" />
+<TLINK lid="l75" relType="AFTER" from="ei2077" to="ei2050" />
+<TLINK lid="l74" relType="AFTER" from="ei2076" to="ei2048" />
+<TLINK lid="l73" relType="AFTER" from="ei2074" to="ei2045" />
+<TLINK lid="l72" relType="BEFORE" from="ei2075" to="ei2045" />
+<TLINK lid="l71" relType="BEFORE" from="ei2073" to="ei2042" />
+<TLINK lid="l70" relType="AFTER" from="ei2072" to="ei2042" />
+<TLINK lid="l69" relType="BEFORE" from="ei2071" to="ei2039" />
+<TLINK lid="l68" relType="AFTER" from="ei2070" to="ei2039" />
+<TLINK lid="l67" relType="BEFORE" from="ei2031" to="t73" />
+<TLINK lid="l66" relType="IS_INCLUDED" from="ei2069" to="t120" />
+<TLINK lid="l65" relType="BEFORE" from="ei2068" to="ei2028" />
+<TLINK lid="l64" relType="AFTER" from="ei2067" to="ei2028" />
+<TLINK lid="l63" relType="BEFORE" from="ei2066" to="ei2025" />
+<TLINK lid="l62" relType="AFTER" from="ei2065" to="ei2025" />
+<TLINK lid="l61" relType="BEFORE" from="ei2064" to="ei2022" />
+<TLINK lid="l60" relType="AFTER" from="ei2063" to="ei2022" />
+<TLINK lid="l59" relType="AFTER" from="ei2061" to="ei2019" />
+<TLINK lid="l58" relType="BEFORE" from="ei2062" to="ei2019" />
+<TLINK lid="l57" relType="BEFORE" from="ei2017" to="t73" />
+<TLINK lid="l56" relType="BEFORE" from="ei2060" to="ei2007" />
+<TLINK lid="l55" relType="AFTER" from="ei2059" to="ei2007" />
+<TLINK lid="l1" relType="BEFORE" from="ei1991" to="t73" />
+<TLINK lid="l2" relType="DURING" from="ei1992" to="t74" signalID="s72" />
+<TLINK lid="l3" relType="AFTER" from="ei1992" to="ei1993" />
+<TLINK lid="l4" relType="SIMULTANEOUS" from="ei1992" to="ei1994" signalID="s76" />
+<TLINK lid="l5" relType="SIMULTANEOUS" from="ei1994" to="ei1995" />
+<TLINK lid="l6" relType="SIMULTANEOUS" from="ei1996" to="ei1997" />
+<TLINK lid="l7" relType="ENDS" from="ei1996" to="ei1998" />
+<TLINK lid="l8" relType="IS_INCLUDED" from="ei1998" to="t80" />
+<TLINK lid="l9" relType="BEFORE" from="ei2000" to="ei1999" />
+<TLINK lid="l10" relType="IS_INCLUDED" from="ei2001" to="t81" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="t81" to="t73" />
+<TLINK lid="l12" relType="SIMULTANEOUS" from="ei2002" to="ei2003" />
+<TLINK lid="l13" relType="ENDED_BY" from="ei2004" to="ei2005" />
+<TLINK lid="l14" relType="IS_INCLUDED" from="ei2004" to="ei1998" />
+<TLINK lid="l15" relType="ENDS" from="ei2002" to="ei1998" />
+<TLINK lid="l16" relType="IDENTITY" from="ei2006" to="ei2004" />
+<TLINK lid="l17" relType="IS_INCLUDED" from="ei2007" to="t80" />
+<TLINK lid="l18" relType="BEFORE" from="ei2010" to="ei2007" />
+<TLINK lid="l19" relType="BEFORE" from="ei2011" to="ei2010" signalID="s92" />
+<TLINK lid="l20" relType="ENDED_BY" from="ei2013" to="t96" signalID="s95" />
+<TLINK lid="l21" relType="SIMULTANEOUS" from="ei2014" to="ei2007" />
+<TLINK lid="l22" relType="SIMULTANEOUS" from="ei2015" to="ei2014" />
+<TLINK lid="l23" relType="BEGUN_BY" from="ei2015" to="t97" />
+<TLINK lid="l24" relType="BEFORE" from="ei2015" to="ei2016" />
+<TLINK lid="l25" relType="IDENTITY" from="ei2018" to="ei2015" />
+<TLINK lid="l26" relType="BEFORE" from="ei2018" to="ei2019" />
+<TLINK lid="l27" relType="DURING" from="ei2022" to="t105" signalID="s104" />
+<TLINK lid="l28" relType="DURING" from="ei2025" to="t105" signalID="s104" />
+<TLINK lid="l29" relType="SIMULTANEOUS" from="ei2028" to="ei2025" />
+<TLINK lid="l30" relType="BEFORE" from="ei2035" to="t73" />
+<TLINK lid="l31" relType="BEFORE" from="ei2037" to="ei2036" />
+<TLINK lid="l32" relType="BEFORE" from="ei2038" to="ei2036" />
+<TLINK lid="l33" relType="DURING" from="ei2039" to="t126" signalID="s122" />
+<TLINK lid="l34" relType="IDENTITY" from="t126" to="t105" />
+<TLINK lid="l35" relType="SIMULTANEOUS" from="ei2039" to="ei2022" />
+<TLINK lid="l36" relType="DURING" from="ei2042" to="t129" />
+<TLINK lid="l37" relType="SIMULTANEOUS" from="ei2042" to="ei2039" />
+<TLINK lid="l38" relType="SIMULTANEOUS" from="ei2045" to="ei2042" />
+<TLINK lid="l39" relType="DURING" from="ei2048" to="t144" signalID="s137" />
+<TLINK lid="l40" relType="IDENTITY" from="t144" to="t126" />
+<TLINK lid="l41" relType="SIMULTANEOUS" from="ei2048" to="ei2042" />
+<TLINK lid="l42" relType="BEFORE" from="ei2055" to="t73" />
+<TLINK lid="l43" relType="BEGINS" from="ei2054" to="t152" />
+<SLINK lid="l54" relType="MODAL" from="ei2031" to="ei2069" />
+<SLINK lid="l53" relType="FACTIVE" from="ei2031" to="ei2032" />
+<SLINK lid="l44" relType="EVIDENTIAL" from="ei1991" to="ei1992" />
+<SLINK lid="l45" relType="EVIDENTIAL" from="ei2001" to="ei1999" />
+<SLINK lid="l46" relType="EVIDENTIAL" from="ei2011" to="ei2012" />
+<SLINK lid="l47" relType="MODAL" from="ei2012" to="ei2013" />
+<SLINK lid="l48" relType="EVIDENTIAL" from="ei2017" to="ei2016" />
+<SLINK lid="l49" relType="EVIDENTIAL" from="ei2035" to="ei2036" />
+<SLINK lid="l50" relType="MODAL" from="ei2037" to="ei2038" />
+<SLINK lid="l51" relType="EVIDENTIAL" from="ei2055" to="ei2056" />
+<SLINK lid="l52" relType="MODAL" from="ei2056" to="ei2057" />
+</TimeML>

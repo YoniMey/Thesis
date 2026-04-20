@@ -1,0 +1,48 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891102-0124
+= 891102
+891102-0124.
+Dividend News:
+@  Goody Products Inc.
+<TIMEX3 tid="t8" type="DATE" value="1989-11-02" temporalFunction="false" functionInDocument="CREATION_TIME">11/02/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>GOOD
+DIVIDENDS (DIV)
+GOODY PRODUCTS Inc. <EVENT eid="e9" class="OCCURRENCE" offsets="41 44">cut</EVENT> its quarterly dividend to <EVENT eid="e33" class="STATE" offsets="71 75">five</EVENT> cents a share from <EVENT eid="e32" class="STATE" offsets="95 99">11.5</EVENT> cents a share.
+The <EVENT eid="e10" class="OCCURRENCE" offsets="119 126">reduced</EVENT> dividend is <EVENT eid="e15" class="OCCURRENCE" offsets="139 146">payable</EVENT> <TIMEX3 tid="t18" type="DATE" value="1990-01-02" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t8" offsets="147 153">Jan. 2</TIMEX3> to stock of <EVENT eid="e2" class="STATE" offsets="166 172">record</EVENT> <TIMEX3 tid="t17" type="DATE" value="1989-12-15" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t8" offsets="173 180">Dec. 15</TIMEX3>.
+The Kearny, N.J.-based maker of hair accessories and other cosmetic products <EVENT eid="e3" class="REPORTING" offsets="259 263">said</EVENT> it <EVENT eid="e4" class="OCCURRENCE" offsets="267 270">cut</EVENT> the dividend due to its <TIMEX3 tid="t26" type="TIME" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t8" offsets="295 308">third-quarter</TIMEX3> <EVENT eid="e5" class="OCCURRENCE" offsets="309 313">loss</EVENT> of $992,000, or 15 cents a share.
+In <TIMEX3 tid="t134" type="TIME" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t8" offsets="351 371">the year-ago quarter</TIMEX3>, the company <EVENT eid="e6" class="REPORTING" offsets="385 393">reported</EVENT> net income of $1.9 million, or 29 cents a share.
+The company also <EVENT eid="e7" class="I_ACTION" offsets="460 467">adopted</EVENT> an anti-<EVENT eid="e30" class="OCCURRENCE" offsets="476 484">takeover</EVENT> <EVENT eid="e31" class="OCCURRENCE" offsets="485 489">plan</EVENT>.</TEXT>
+<MAKEINSTANCE eid="e9" eiid="ei135" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei138" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e15" eiid="ei139" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e2" eiid="ei140" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e3" eiid="ei141" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei142" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei143" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e6" eiid="ei144" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei145" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e30" eiid="ei146" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e31" eiid="ei147" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e32" eiid="ei148" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e33" eiid="ei149" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l20" relType="AFTER" from="ei146" to="ei147" />
+<TLINK lid="l19" relType="BEFORE" from="ei144" to="t8" />
+<TLINK lid="l18" relType="IBEFORE" from="ei148" to="ei135" />
+<TLINK lid="l17" relType="IAFTER" from="ei149" to="ei135" />
+<TLINK lid="l1" relType="BEGINS" from="ei145" to="ei147" />
+<TLINK lid="l2" relType="AFTER" from="t8" to="ei135" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei138" to="ei139" />
+<TLINK lid="l4" relType="IS_INCLUDED" from="ei139" to="t18" />
+<TLINK lid="l5" relType="BEFORE" from="ei140" to="ei139" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei140" to="t17" />
+<TLINK lid="l7" relType="AFTER" from="t18" to="t8" />
+<TLINK lid="l8" relType="AFTER" from="t18" to="t17" />
+<TLINK lid="l9" relType="BEFORE" from="ei141" to="t8" />
+<TLINK lid="l10" relType="IDENTITY" from="ei142" to="ei135" />
+<TLINK lid="l11" relType="BEFORE" from="ei143" to="ei142" />
+<TLINK lid="l12" relType="ENDS" from="ei143" to="t26" />
+<TLINK lid="l13" relType="BEFORE" from="ei145" to="t8" />
+<SLINK lid="l16" relType="FACTIVE" from="ei145" to="ei147" />
+<SLINK lid="l15" relType="EVIDENTIAL" from="ei141" to="ei142" />
+</TimeML>

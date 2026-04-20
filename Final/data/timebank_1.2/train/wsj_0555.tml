@@ -1,0 +1,28 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891030-0145
+= 891030
+891030-0145.
+Waxman Industries Debentures
+<TIMEX3 tid="t12" type="DATE" value="1989-10-30" temporalFunction="false" functionInDocument="CREATION_TIME">10/30/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>WAX
+BUYBACKS, REDEMPTIONS, SWAP OFFERS (BBK)
+BEDFORD HEIGHTS, Ohio
+Waxman Industries Inc. <EVENT eid="e1" class="REPORTING" offsets="90 94">said</EVENT> holders of $6,542,000 face amount of its 6 1/4% convertible subordinated debentures, <EVENT eid="e11" class="STATE" offsets="180 183">due</EVENT> <TIMEX3 tid="t13" type="DATE" value="2007-03-15" temporalFunction="false" functionInDocument="NONE" offsets="184 198">March 15, 2007</TIMEX3>, have <EVENT eid="e2" class="I_ACTION" offsets="205 212">elected</EVENT> to <EVENT eid="e4" class="OCCURRENCE" offsets="216 223">convert</EVENT> the debt into about 683,000 common shares.
+The conversion price is $9.58 a share.
+The company <EVENT eid="e6" class="REPORTING" offsets="318 322">said</EVENT> the holders <EVENT eid="e7" class="STATE" offsets="335 344">represent</EVENT> 52% of the face amount of the debentures.
+Waxman sells a variety of hardware products for the home repair market.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei44" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei49" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei46" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei47" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei45" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e6" eiid="ei48" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l1" relType="BEFORE" from="ei44" to="t12" />
+<TLINK lid="l2" relType="ENDED_BY" from="ei45" to="t13" />
+<TLINK lid="l3" relType="BEFORE" from="ei46" to="ei44" />
+<TLINK lid="l4" relType="IDENTITY" from="ei48" to="ei44" />
+<SLINK lid="l5" relType="EVIDENTIAL" from="ei44" to="ei46" />
+<SLINK lid="l6" relType="MODAL" from="ei46" to="ei47" />
+<SLINK lid="l7" relType="EVIDENTIAL" from="ei48" to="ei49" />
+</TimeML>

@@ -1,0 +1,75 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+PRI<TIMEX3 tid="t17" type="DATE" value="1998-03-06" temporalFunction="false" functionInDocument="CREATION_TIME">19980306</TIMEX3>.2000.1675
+NEWS STORY
+<TEXT>For The World, this is Pamela McCall in the BBC news room in London.
+More heavy <EVENT eid="e20" class="OCCURRENCE" offsets="80 87">gunfire</EVENT> in the Serbian province of Kosovo. It's <TIMEX3 tid="t31" type="DATE" value="1998-03-06" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t17" offsets="128 142">the second day</TIMEX3>
+of an <EVENT eid="e21" class="OCCURRENCE" offsets="149 158">offensive</EVENT> by the security forces against villages populated by ethnic
+Albanians. BBC correspondent Karyn Coleman <EVENT eid="e22" class="REPORTING" offsets="262 269">reports</EVENT> from Kosovo.
+There were more <EVENT eid="e2" class="REPORTING" offsets="299 307">accounts</EVENT> of people <EVENT eid="e3" class="OCCURRENCE" offsets="318 325">fleeing</EVENT> from the villages near where the
+<EVENT eid="e23" class="OCCURRENCE" offsets="359 368">offensive</EVENT>  was <EVENT eid="e5" class="OCCURRENCE" offsets="374 380">taking</EVENT> place. They were too <EVENT eid="e24" class="I_STATE" offsets="402 408">afraid</EVENT>  to <EVENT eid="e6" class="I_STATE" offsets="413 417">stay</EVENT>, <EVENT eid="e7" class="I_STATE" offsets="419 426">fearing</EVENT> the
+forces may  also <EVENT eid="e8" class="ASPECTUAL" offsets="448 452">move</EVENT> their <EVENT eid="e25" class="OCCURRENCE" offsets="459 469">operations</EVENT> further afield. <SIGNAL sid="s29" offsets="486 488">By</SIGNAL> <TIMEX3 tid="t18" type="TIME" value="1998-03-06TAF" mod="MID" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t17" offsets="489 502">mid afternoon</TIMEX3>,
+official Serb sources  were <EVENT eid="e10" class="REPORTING" offsets="532 538">saying</EVENT> the <EVENT eid="e30" class="OCCURRENCE" offsets="543 552">operation</EVENT> was <EVENT eid="e26" class="ASPECTUAL" offsets="557 561">over</EVENT>, but
+that has not  yet been <EVENT eid="e11" class="REPORTING" offsets="590 599">confirmed</EVENT> from Belgrade, the capital of Serbia,
+which is where the whole <EVENT eid="e27" class="OCCURRENCE" offsets="663 669">attack</EVENT>  is <EVENT eid="e13" class="I_STATE" offsets="674 681">thought</EVENT>  to  have been <EVENT eid="e14" class="I_STATE" offsets="697 704">planned</EVENT>. The ethnic
+Albanians here in Kosovo  are  considerably <EVENT eid="e32" class="I_STATE" offsets="761 768">worried</EVENT> about <TIMEX3 tid="t19" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t17" offsets="775 785">the future</TIMEX3> and
+<EVENT eid="e35" class="I_STATE" offsets="790 794">fear</EVENT> they  are <EVENT eid="e16" class="PERCEPTION" offsets="805 815">witnessing</EVENT> the <EVENT eid="e36" class="ASPECTUAL" offsets="820 830">beginnings</EVENT> of a much wider <EVENT eid="e37" class="OCCURRENCE" offsets="847 855">conflict</EVENT>.
+Karyn Coleman, BBC news, Pristina.</TEXT>
+<MAKEINSTANCE eid="e20" eiid="ei194" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e21" eiid="ei195" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e22" eiid="ei196" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei197" tense="PAST" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e3" eiid="ei198" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei199" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e5" eiid="ei200" tense="PAST" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei201" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e6" eiid="ei202" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei203" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei204" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="may" />
+<MAKEINSTANCE eid="e25" eiid="ei205" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei206" tense="PAST" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e30" eiid="ei207" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei208" tense="PAST" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e11" eiid="ei209" tense="PRESENT" aspect="PERFECTIVE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e27" eiid="ei210" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e13" eiid="ei211" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei212" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei213" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei214" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei215" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei216" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e37" eiid="ei217" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l36" relType="BEGUN_BY" from="ei217" to="ei216" />
+<TLINK lid="l35" relType="ENDED_BY" from="ei207" to="t18" />
+<TLINK lid="l34" relType="IS_INCLUDED" from="ei209" to="t17" />
+<TLINK lid="l33" relType="IS_INCLUDED" from="ei211" to="t17" />
+<TLINK lid="l32" relType="BEFORE" from="ei205" to="ei198" />
+<TLINK lid="l1" relType="AFTER" from="ei216" to="t17" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei206" to="t18" signalID="s29" />
+<TLINK lid="l3" relType="IS_INCLUDED" from="ei214" to="ei213" />
+<TLINK lid="l4" relType="INCLUDES" from="ei213" to="t17" />
+<TLINK lid="l5" relType="BEFORE" from="ei212" to="t17" />
+<TLINK lid="l6" relType="IDENTITY" from="ei210" to="ei199" />
+<TLINK lid="l7" relType="IS_INCLUDED" from="t18" to="t17" />
+<TLINK lid="l8" relType="IDENTITY" from="t17" to="t31" />
+<TLINK lid="l9" relType="IS_INCLUDED" from="ei194" to="t17" />
+<TLINK lid="l10" relType="INCLUDES" from="ei195" to="t17" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="ei196" to="t17" />
+<TLINK lid="l12" relType="BEFORE" from="ei197" to="t17" />
+<TLINK lid="l13" relType="INCLUDES" from="ei195" to="ei194" />
+<TLINK lid="l14" relType="SIMULTANEOUS" from="ei198" to="ei199" />
+<TLINK lid="l15" relType="IDENTITY" from="ei199" to="ei200" />
+<TLINK lid="l16" relType="INCLUDES" from="ei201" to="ei203" />
+<TLINK lid="l17" relType="BEFORE" from="ei201" to="t17" />
+<SLINK lid="l18" relType="EVIDENTIAL" from="ei206" to="ei208" />
+<SLINK lid="l19" relType="EVIDENTIAL" from="ei215" to="ei216" />
+<SLINK lid="l20" relType="MODAL" from="ei214" to="ei215" />
+<SLINK lid="l21" relType="MODAL" from="ei211" to="ei212" />
+<SLINK lid="l22" relType="MODAL" from="ei212" to="ei210" />
+<SLINK lid="l23" relType="EVIDENTIAL" from="ei209" to="ei208" />
+<SLINK lid="l24" relType="EVIDENTIAL" from="ei197" to="ei198" />
+<SLINK lid="l25" relType="MODAL" from="ei201" to="ei202" />
+<SLINK lid="l26" relType="MODAL" from="ei203" to="ei204" />
+<ALINK lid="l27" relType="INITIATES" from="ei216" to="ei217" />
+<ALINK lid="l28" relType="TERMINATES" from="ei208" to="ei207" />
+<ALINK lid="l29" relType="CONTINUES" from="ei204" to="ei205" />
+</TimeML>

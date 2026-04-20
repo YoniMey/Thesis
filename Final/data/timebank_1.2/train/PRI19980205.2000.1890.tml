@@ -1,0 +1,75 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+PRI<TIMEX3 tid="t35" type="DATE" value="1998-02-05" temporalFunction="false" functionInDocument="CREATION_TIME">19980205</TIMEX3>.2000.1890
+NEWS STORY
+<TEXT>The US is <EVENT eid="e1" class="OCCURRENCE" offsets="10 20">bolstering</EVENT> its military presence in the gulf,
+<SIGNAL sid="s45" offsets="56 58">as</SIGNAL> President Clinton <EVENT eid="e2" class="I_ACTION" offsets="77 86">discussed</EVENT> the Iraq <EVENT eid="e32" class="OCCURRENCE" offsets="96 102">crisis</EVENT> with the one
+ally who has <EVENT eid="e3" class="I_ACTION" offsets="129 135">backed</EVENT> his <EVENT eid="e4" class="OCCURRENCE" offsets="140 146">threat</EVENT> of force, British prime
+minister Tony Blair.
+The World's Nancy Marshall reports on Mr. Blair's current
+visit to Washington and the special relationship between the
+two leaders.
+President Clinton <EVENT eid="e6" class="OCCURRENCE" offsets="342 348">rolled</EVENT> out the red carpet for prime
+minister Blair, <EVENT eid="e7" class="OCCURRENCE" offsets="394 403">welcoming</EVENT> him not only as a close ally, but a
+close friend.
+<EVENT eid="e8" class="OCCURRENCE" offsets="454 460">Posing</EVENT> for photographers with Clinton, Blair <EVENT eid="e9" class="I_ACTION" offsets="499 506">pledged</EVENT> to <EVENT eid="e11" class="I_STATE" offsets="510 515">stand</EVENT>
+united with the president against Iraq, <EVENT eid="e13" class="I_ACTION" offsets="556 563">warning</EVENT> Saddam Hussein
+that the <EVENT eid="e14" class="OCCURRENCE" offsets="588 594">threat</EVENT> of force is <EVENT eid="e33" class="STATE" offsets="607 611">real</EVENT>.
+The British aircraft carrier invincible is <TIMEX3 tid="t36" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="656 659">now</TIMEX3> <EVENT eid="e34" class="OCCURRENCE" offsets="660 670">patrolling</EVENT> the
+Persian Gulf alongside three US vessels.
+Washington and London are virtually <EVENT eid="e37" class="STATE" offsets="752 757">alone</EVENT> in <EVENT eid="e17" class="I_ACTION" offsets="761 768">warning</EVENT> Iraq of
+military <EVENT eid="e19" class="OCCURRENCE" offsets="786 793">strikes</EVENT> <SIGNAL sid="s20" offsets="794 796">if</SIGNAL> it does n't <EVENT eid="e21" class="OCCURRENCE" offsets="809 813">back</EVENT> down on the weapons
+inspection issue.
+President Clinton <EVENT eid="e24" class="REPORTING" offsets="870 874">says</EVENT> he and Blair will <EVENT eid="e38" class="STATE" offsets="893 898">stand</EVENT> together not just on Iraq but also on <EVENT eid="e27" class="OCCURRENCE" offsets="937 946">arresting</EVENT> the terrorists <EVENT eid="e28" class="I_STATE" offsets="962 971">suspected</EVENT> of
+<EVENT eid="e29" class="OCCURRENCE" offsets="975 982">blowing</EVENT> up Pan Am flight one oh three over Scotland.
+For The World I'm Nancy Marshall in Washington.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei158" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei159" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei160" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e3" eiid="ei161" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei162" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e6" eiid="ei163" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei164" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei165" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei166" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei167" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei168" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei169" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e33" eiid="ei170" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e34" eiid="ei171" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e37" eiid="ei172" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e17" eiid="ei173" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei174" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e21" eiid="ei175" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei176" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei177" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e27" eiid="ei178" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei179" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei180" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l1" relType="BEFORE" from="ei180" to="ei179" />
+<TLINK lid="l2" relType="INCLUDES" from="ei158" to="t35" />
+<TLINK lid="l3" relType="AFTER" from="ei158" to="ei159" signalID="s45" />
+<TLINK lid="l4" relType="AFTER" from="ei159" to="ei161" />
+<TLINK lid="l5" relType="BEFORE" from="ei162" to="ei161" />
+<TLINK lid="l6" relType="BEFORE" from="ei162" to="ei159" />
+<TLINK lid="l7" relType="IS_INCLUDED" from="ei163" to="ei159" />
+<TLINK lid="l8" relType="IS_INCLUDED" from="ei164" to="ei159" />
+<TLINK lid="l9" relType="SIMULTANEOUS" from="ei164" to="ei163" />
+<TLINK lid="l10" relType="SIMULTANEOUS" from="ei165" to="ei166" />
+<TLINK lid="l11" relType="SIMULTANEOUS" from="ei168" to="ei166" />
+<TLINK lid="l12" relType="BEFORE" from="ei169" to="ei168" />
+<TLINK lid="l13" relType="DURING" from="ei171" to="t36" />
+<TLINK lid="l14" relType="INCLUDES" from="ei172" to="t35" />
+<TLINK lid="l15" relType="DURING" from="ei172" to="ei173" />
+<TLINK lid="l16" relType="BEFORE" from="ei175" to="ei174" />
+<TLINK lid="l17" relType="AFTER" from="ei176" to="ei163" />
+<TLINK lid="l18" relType="DURING" from="ei177" to="ei178" />
+<TLINK lid="l19" relType="AFTER" from="ei178" to="ei179" />
+<SLINK lid="l20" relType="CONDITIONAL" from="ei175" to="ei174" signalID="s20" />
+<SLINK lid="l21" relType="FACTIVE" from="ei159" to="ei160" />
+<SLINK lid="l22" relType="FACTIVE" from="ei161" to="ei162" />
+<SLINK lid="l23" relType="MODAL" from="ei166" to="ei167" />
+<SLINK lid="l24" relType="MODAL" from="ei168" to="ei170" />
+<SLINK lid="l25" relType="MODAL" from="ei173" to="ei174" />
+<SLINK lid="l26" relType="EVIDENTIAL" from="ei176" to="ei177" />
+<SLINK lid="l27" relType="MODAL" from="ei179" to="ei180" />
+</TimeML>

@@ -1,0 +1,79 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891027-0104
+= 891027
+891027-0104.
+Norwood May Offer
+@  To Acquire Phoenix
+@  Technologies Shares
+<TIMEX3 tid="t44" type="DATE" value="1989-10-27" temporalFunction="false" functionInDocument="CREATION_TIME">10/27/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>PTEC
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+WASHINGTON
+Norwood Partners Limited Partnership of Boston <EVENT eid="e1" class="REPORTING" stem="say" offsets="106 110">said</EVENT> it may <EVENT eid="e2" class="OCCURRENCE" stem="make" offsets="118 122">make</EVENT> a tender <EVENT eid="e4" class="OCCURRENCE" stem="offer" offsets="132 137">offer</EVENT> for some or all of Phoenix Technologies Ltd.'s common shares.
+Norwood, Mass.-based Phoenix, a once-high-flying maker of software for personal computers, has <EVENT eid="e6" class="OCCURRENCE" stem="have" offsets="295 298">had</EVENT> substantial <EVENT eid="e33" class="OCCURRENCE" stem="loss" offsets="311 317">losses</EVENT> <SIGNAL sid="s34" offsets="318 320">in</SIGNAL> <TIMEX3 tid="t46" type="DURATION" value="P2Q" temporalFunction="true" functionInDocument="NONE" endPoint="t44" offsets="321 342">the past two quarters</TIMEX3>.
+Its stock, which was as high as <EVENT eid="e36" class="STATE" stem="$18.75" offsets="376 390">$18.75 a share</EVENT>, has been <EVENT eid="e7" class="OCCURRENCE" stem="trade" offsets="401 408">trading</EVENT> under <EVENT eid="e38" class="STATE" stem="$4" offsets="415 425">$4 a share</EVENT> <TIMEX3 tid="t47" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t44" offsets="426 434">recently</TIMEX3>.
+<TIMEX3 tid="t48" type="DATE" value="1989-10-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t44" offsets="436 445">Yesterday</TIMEX3> it <EVENT eid="e8" class="OCCURRENCE" stem="close" offsets="449 455">closed</EVENT> at <EVENT eid="e41" class="STATE" stem="$4.375" offsets="459 473">$4.375 a share</EVENT>, up $1.125, in national over-the-counter <EVENT eid="e9" class="OCCURRENCE" stem="trade" offsets="515 522">trading</EVENT>.
+In a Securities and Exchange Commission filing, Norwood <EVENT eid="e11" class="REPORTING" stem="say" offsets="580 584">said</EVENT> it's part of a group that <EVENT eid="e12" class="OCCURRENCE" stem="hold" offsets="611 616">holds</EVENT> 525,546 Phoenix Technologies common shares, or a 5.3% stake.
+Norwood has <EVENT eid="e14" class="OCCURRENCE" stem="make" offsets="690 694">made</EVENT> "no detailed <EVENT eid="e43" class="OCCURRENCE" stem="plan" offsets="708 713">plans</EVENT>," but it has <EVENT eid="e16" class="OCCURRENCE" stem="engage" offsets="727 734">engaged</EVENT> in <EVENT eid="e17" class="OCCURRENCE" stem="talk" offsets="738 743">talks</EVENT> with other shareholders, the filing <EVENT eid="e20" class="REPORTING" stem="say" offsets="780 784">said</EVENT>.
+Phoenix <EVENT eid="e21" class="I_ACTION" stem="decline" offsets="794 802">declined</EVENT> to <EVENT eid="e23" class="OCCURRENCE" stem="comment" offsets="806 813">comment</EVENT>.
+Norwood is <EVENT eid="e24" class="OCCURRENCE" stem="control" offsets="826 836">controlled</EVENT> by Daniel L. Barnett and Paul A. Reese, both officers of Boston-based Oasis Capital Management Inc., a small Boston money management firm.
+Also <EVENT eid="e25" class="OCCURRENCE" stem="involve" offsets="981 989">involved</EVENT> in the group is Robert F. Angelo, formerly Phoenix's senior vice president, field operations, who <EVENT eid="e29" class="OCCURRENCE" stem="leave" offsets="1088 1092">left</EVENT> Phoenix <SIGNAL sid="s50" offsets="1101 1103">at</SIGNAL> <TIMEX3 tid="t49" type="DATE" value="1989-10" mod="START" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t44" offsets="1104 1128">the beginning of October</TIMEX3>.
+Mr. Angelo was <EVENT eid="e30" class="I_ACTION" stem="describe" offsets="1145 1154">described</EVENT> in the filing as a <EVENT eid="e170" class="STATE" stem="consultant" offsets="1174 1184">consultant</EVENT> to Oasis.</TEXT>
+<MAKEINSTANCE eid="e7" eiid="ei185" tense="PRESENT" aspect="PERFECTIVE_PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e41" eiid="ei188" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e170" eiid="ei203" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e21" eiid="ei197" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei191" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei183" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e29" eiid="ei201" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1" eiid="ei179" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei182" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei196" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei180" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="may" />
+<MAKEINSTANCE eid="e16" eiid="ei194" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei181" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e30" eiid="ei202" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e43" eiid="ei193" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e9" eiid="ei189" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei190" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei192" tense="PRESENT" aspect="PERFECTIVE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei184" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e38" eiid="ei186" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e25" eiid="ei200" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei187" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei195" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e23" eiid="ei198" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei199" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l31" relType="BEFORE" from="ei202" to="t44" />
+<TLINK lid="l30" relType="BEFORE" from="ei196" to="t44" />
+<TLINK lid="l1" relType="BEFORE" from="ei179" to="t44" />
+<TLINK lid="l2" relType="IDENTITY" from="ei180" to="ei181" />
+<TLINK lid="l3" relType="IDENTITY" from="ei182" to="ei183" />
+<TLINK lid="l4" relType="INCLUDES" from="ei199" to="t44" />
+<TLINK lid="l5" relType="AFTER" from="ei200" to="ei201" />
+<TLINK lid="l6" relType="BEFORE" from="ei182" to="ei179" />
+<TLINK lid="l7" relType="IS_INCLUDED" from="ei182" to="t46" signalID="s34" />
+<TLINK lid="l8" relType="BEGINS" from="ei184" to="ei182" />
+<TLINK lid="l9" relType="SIMULTANEOUS" from="ei200" to="ei199" />
+<TLINK lid="l10" relType="ENDS" from="ei186" to="ei182" />
+<TLINK lid="l11" relType="SIMULTANEOUS" from="ei185" to="ei186" />
+<TLINK lid="l12" relType="INCLUDES" from="t47" to="ei186" />
+<TLINK lid="l13" relType="IS_INCLUDED" from="ei187" to="t48" />
+<TLINK lid="l14" relType="SIMULTANEOUS" from="ei187" to="ei188" />
+<TLINK lid="l15" relType="IS_INCLUDED" from="ei188" to="ei189" />
+<TLINK lid="l16" relType="IDENTITY" from="ei190" to="ei179" />
+<TLINK lid="l17" relType="IS_INCLUDED" from="ei201" to="t49" signalID="s50" />
+<TLINK lid="l18" relType="BEFORE" from="ei192" to="t44" />
+<TLINK lid="l19" relType="IDENTITY" from="ei192" to="ei193" />
+<TLINK lid="l20" relType="BEFORE" from="ei197" to="t44" />
+<TLINK lid="l21" relType="IS_INCLUDED" from="ei194" to="ei195" />
+<TLINK lid="l22" relType="BEFORE" from="ei194" to="t44" />
+<SLINK lid="l29" relType="EVIDENTIAL" from="ei196" to="ei194" />
+<SLINK lid="l28" relType="FACTIVE" from="ei194" to="ei195" />
+<SLINK lid="l23" relType="EVIDENTIAL" from="ei179" to="ei180" />
+<SLINK lid="l24" relType="COUNTER_FACTIVE" from="ei197" to="ei198" />
+<SLINK lid="l25" relType="EVIDENTIAL" from="ei196" to="ei192" />
+<SLINK lid="l26" relType="EVIDENTIAL" from="ei202" to="ei203" />
+<SLINK lid="l27" relType="EVIDENTIAL" from="ei190" to="ei191" />
+</TimeML>

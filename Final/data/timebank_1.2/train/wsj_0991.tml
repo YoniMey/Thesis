@@ -1,0 +1,40 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891026-0066
+= 891026
+891026-0066.
+Total Assets Protection Inc.
+<TIMEX3 tid="t19" type="DATE" value="1989-10-26" temporalFunction="false" functionInDocument="CREATION_TIME">10/26/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>TAPP
+ARLINGTON, Texas
+Total Assets Protection Inc., <EVENT eid="e1" class="OCCURRENCE" stem="rebound" offsets="52 62">rebounding</EVENT> from its <SIGNAL sid="s16" offsets="72 79">earlier</SIGNAL> <EVENT eid="e2" class="OCCURRENCE" stem="loss" offsets="80 84">loss</EVENT>, <EVENT eid="e4" class="I_STATE" stem="expect" offsets="86 93">expects</EVENT> to <EVENT eid="e6" class="REPORTING" stem="report" offsets="97 103">report</EVENT> <EVENT eid="e17" class="STATE" stem="earnings" offsets="104 112">earnings</EVENT> from <EVENT eid="e7" class="OCCURRENCE" stem="operation" offsets="118 128">operations</EVENT> of about $200,000 <SIGNAL sid="s18" offsets="147 150">for</SIGNAL> <TIMEX3 tid="t20" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t19" offsets="151 168">the third quarter</TIMEX3>, J.C. Matlock, chairman, <EVENT eid="e9" class="REPORTING" stem="say" offsets="194 198">said</EVENT>.
+Net income includes an extraordinary <EVENT eid="e21" class="STATE" stem="gain" offsets="237 241">gain</EVENT> of about $100,000 from the <EVENT eid="e11" class="OCCURRENCE" stem="reversal" offsets="269 277">reversal</EVENT> of bad debt and interest income.
+Revenue was about $4.5 million.
+<SIGNAL sid="s22" offsets="343 345">In</SIGNAL> <TIMEX3 tid="t23" type="DATE" value="1988-Q3" temporalFunction="false" functionInDocument="NONE" offsets="346 368">the 1988 third quarter</TIMEX3>, the company <EVENT eid="e13" class="REPORTING" stem="post" offsets="382 388">posted</EVENT> a net loss of <EVENT eid="e24" class="STATE" stem="$876,706" offsets="403 411">$876,706</EVENT>, or 22 cents a share, on revenue of about $5.1 million.
+Total Assets plans and designs computer centers, computer security systems and computer backup systems.</TEXT>
+<MAKEINSTANCE eid="e6" eiid="ei88" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei94" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei91" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1" eiid="ei85" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei87" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e21" eiid="ei92" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei90" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2" eiid="ei86" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei93" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e24" eiid="ei95" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e17" eiid="ei89" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l14" relType="DURING" from="ei94" to="t23" />
+<TLINK lid="l1" relType="INCLUDES" from="ei87" to="t19" />
+<TLINK lid="l2" relType="AFTER" from="ei89" to="ei90" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei87" to="ei85" />
+<TLINK lid="l4" relType="AFTER" from="ei85" to="ei86" signalID="s16" />
+<TLINK lid="l5" relType="DURING" from="ei89" to="t20" signalID="s18" />
+<TLINK lid="l6" relType="AFTER" from="ei92" to="ei93" />
+<TLINK lid="l7" relType="ENDS" from="ei95" to="t23" signalID="s22" />
+<TLINK lid="l8" relType="BEFORE" from="ei91" to="t19" />
+<SLINK lid="l13" relType="FACTIVE" from="ei85" to="ei86" />
+<SLINK lid="l9" relType="EVIDENTIAL" from="ei91" to="ei87" />
+<SLINK lid="l10" relType="MODAL" from="ei87" to="ei88" />
+<SLINK lid="l11" relType="EVIDENTIAL" from="ei88" to="ei89" />
+<SLINK lid="l12" relType="EVIDENTIAL" from="ei94" to="ei95" />
+</TimeML>

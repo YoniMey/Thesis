@@ -1,0 +1,54 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891026-0153
+= 891026
+891026-0153.
+Diversified Investment Group
+<TIMEX3 tid="t27" type="DATE" value="1989-10-26" temporalFunction="false" functionInDocument="CREATION_TIME">10/26/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>DING STSS
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+PHILADELPHIA
+Diversified Investment Group Inc. <EVENT eid="e1" class="REPORTING" offsets="100 104">said</EVENT> it <EVENT eid="e2" class="I_ACTION" offsets="108 114">agreed</EVENT> to be <EVENT eid="e4" class="OCCURRENCE" offsets="121 129">acquired</EVENT> by Star States Corp. for stock <EVENT eid="e5" class="OCCURRENCE" offsets="161 167">valued</EVENT> at $13.75 a share, or about $24.4 million.
+Diversified, the holding company for Fidelity Federal Savings amp Loan Association, <EVENT eid="e6" class="REPORTING" offsets="295 299">said</EVENT> the <EVENT eid="e7" class="OCCURRENCE" offsets="304 313">agreement</EVENT> also <EVENT eid="e8" class="OCCURRENCE" offsets="319 324">gives</EVENT> Star States the <EVENT eid="e9" class="I_STATE" offsets="341 347">option</EVENT> to <EVENT eid="e11" class="OCCURRENCE" offsets="351 358">acquire</EVENT> 588,300 of Diversified's 1,774,326 shares outstanding "under certain circumstances."
+The <EVENT eid="e12" class="OCCURRENCE" offsets="448 459">acquisition</EVENT> would <EVENT eid="e13" class="OCCURRENCE" offsets="466 470">give</EVENT> Wilmington, Del.-based Star States <EVENT eid="e25" class="STATE" offsets="506 512">access</EVENT> to the Pennsylvania market.
+The <EVENT eid="e16" class="OCCURRENCE" offsets="545 554">agreement</EVENT> is <EVENT eid="e26" class="I_STATE" offsets="558 565">subject</EVENT> to regulatory <EVENT eid="e17" class="OCCURRENCE" offsets="580 588">approval</EVENT> and <EVENT eid="e18" class="OCCURRENCE" offsets="593 603">resolution</EVENT> of lawsuits <EVENT eid="e20" class="OCCURRENCE" offsets="616 623">brought</EVENT> by certain Diversified holders in connection with the proposed <EVENT eid="e22" class="OCCURRENCE" offsets="687 693">merger</EVENT>.</TEXT>
+<MAKEINSTANCE eid="e13" eiid="ei124" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e20" eiid="ei130" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei123" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2" eiid="ei115" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei121" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e17" eiid="ei128" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e16" eiid="ei126" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e5" eiid="ei117" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei118" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei131" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei119" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e8" eiid="ei120" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei127" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e4" eiid="ei116" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e1" eiid="ei114" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei129" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e25" eiid="ei125" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei122" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l21" relType="BEFORE" from="ei127" to="ei126" />
+<TLINK lid="l1" relType="INCLUDES" from="ei131" to="ei116" />
+<TLINK lid="l2" relType="BEFORE" from="ei114" to="t27" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei116" to="ei117" />
+<TLINK lid="l4" relType="IDENTITY" from="ei118" to="ei114" />
+<TLINK lid="l5" relType="IDENTITY" from="ei119" to="ei120" />
+<TLINK lid="l6" relType="AFTER" from="ei119" to="ei115" />
+<TLINK lid="l7" relType="BEFORE" from="ei119" to="ei121" />
+<TLINK lid="l8" relType="INCLUDES" from="ei123" to="ei116" />
+<TLINK lid="l9" relType="IDENTITY" from="ei123" to="ei124" />
+<TLINK lid="l10" relType="BEFORE" from="ei123" to="ei125" />
+<TLINK lid="l11" relType="AFTER" from="ei126" to="ei115" />
+<TLINK lid="l12" relType="IDENTITY" from="ei126" to="ei119" />
+<TLINK lid="l13" relType="BEFORE" from="ei130" to="ei129" />
+<SLINK lid="l20" relType="MODAL" from="ei127" to="ei126" />
+<SLINK lid="l14" relType="EVIDENTIAL" from="ei114" to="ei115" />
+<SLINK lid="l15" relType="MODAL" from="ei115" to="ei116" />
+<SLINK lid="l16" relType="EVIDENTIAL" from="ei118" to="ei120" />
+<SLINK lid="l17" relType="MODAL" from="ei121" to="ei122" />
+<SLINK lid="l18" relType="MODAL" from="ei127" to="ei128" />
+<SLINK lid="l19" relType="MODAL" from="ei127" to="ei129" />
+</TimeML>

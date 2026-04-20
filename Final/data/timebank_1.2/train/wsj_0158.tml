@@ -1,0 +1,149 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891102-0033
+= 891102
+891102-0033.
+Reupke Quits Post
+@  As General Manager
+@  Of Reuters Holdings
+<TIMEX3 tid="t40" type="DATE" value="1989-11-02" temporalFunction="false" functionInDocument="CREATION_TIME">11/02/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>RTRSY WNEWS
+LONDON
+Reuters Holdings PLC <EVENT eid="e1" class="REPORTING" offsets="40 44">said</EVENT> Michael Reupke <EVENT eid="e2" class="OCCURRENCE" offsets="60 68">resigned</EVENT> as general manager  to pursue unspecified interests, a <EVENT eid="e97" class="OCCURRENCE" offsets="124 128">move</EVENT> the news organization termed an "amicable separation."
+Mr. Reupke, 52 years old and a <TIMEX3 tid="t42" type="DURATION" value="P27Y" temporalFunction="false" functionInDocument="NONE" offsets="215 222">27-year</TIMEX3> Reuters <EVENT eid="e47" class="STATE" offsets="231 238">veteran</EVENT>, had been the information-services company's general <EVENT eid="e360" class="STATE" offsets="292 299">manager</EVENT> for only <TIMEX3 tid="t43" type="DURATION" value="P6M" temporalFunction="false" functionInDocument="NONE" offsets="309 319">six months</TIMEX3>.
+His <EVENT eid="e51" class="I_ACTION" offsets="325 336">appointment</EVENT> to that <EVENT eid="e127" class="STATE" offsets="345 349">post</EVENT>, which has senior administrative, staff and policy responsibilities, <EVENT eid="e6" class="ASPECTUAL" offsets="419 427">followed</EVENT> a <TIMEX3 tid="t44" type="DURATION" value="PXY" temporalFunction="false" functionInDocument="NONE" offsets="430 442">several-year</TIMEX3> <EVENT eid="e52" class="STATE" offsets="443 449">tenure</EVENT> as Reuters's editor in chief.
+No <EVENT eid="e157" class="STATE" offsets="483 492">successor</EVENT>  was <EVENT eid="e7" class="I_ACTION" offsets="498 503">named</EVENT>, and Mr. Reupke's <EVENT eid="e168" class="STATE" offsets="522 528">duties</EVENT> will be <EVENT eid="e8" class="ASPECTUAL" offsets="537 542">split</EVENT> among three other senior Reuters executives, the company <EVENT eid="e9" class="REPORTING" offsets="600 604">said</EVENT>.
+In a telephone interview, Mr. Reupke <EVENT eid="e10" class="REPORTING" offsets="643 647">said</EVENT> his <EVENT eid="e55" class="OCCURRENCE" offsets="652 661">departure</EVENT> was for "personal reasons," which he declined  to specify.
+"There is no business reason for my <EVENT eid="e57" class="OCCURRENCE" offsets="757 766">departure</EVENT>," nor any disagreement over policy, he <EVENT eid="e14" class="REPORTING" offsets="806 811">added</EVENT>.
+He also <EVENT eid="e15" class="REPORTING" offsets="821 829">rejected</EVENT> <EVENT eid="e58" class="REPORTING" offsets="830 837">reports</EVENT> that his <EVENT eid="e59" class="OCCURRENCE" offsets="847 856">departure</EVENT> <EVENT eid="e16" class="I_ACTION" offsets="857 864">stemmed</EVENT> from <EVENT eid="e17" class="I_STATE" offsets="870 884">disappointment</EVENT> the general manager's <EVENT eid="e359" class="STATE" offsets="907 911">post</EVENT> had n't  also <EVENT eid="e69" class="OCCURRENCE" offsets="926 929">led</EVENT> to a board <EVENT eid="e362" class="OCCURRENCE" offsets="941 953">directorship</EVENT> at the London-based news organization.
+Mr. Reupke was one of three executives on Reuters's eight-person executive committee who did n't  also <EVENT eid="e21" class="STATE" offsets="1096 1101">serve</EVENT> on the company's board of directors.
+"If I  were <EVENT eid="e23" class="ASPECTUAL" offsets="1151 1159">choosing</EVENT> the people of tomorrow, I would  have <EVENT eid="e24" class="ASPECTUAL" offsets="1198 1204">chosen</EVENT> the people who are <TIMEX3 tid="t46" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t40" offsets="1224 1227">now</TIMEX3> <EVENT eid="e363" class="STATE" offsets="1228 1230">on</EVENT> the board," he <EVENT eid="e27" class="REPORTING" offsets="1246 1250">said</EVENT>.
+A Reuters spokesman <EVENT eid="e28" class="REPORTING" offsets="1272 1276">said</EVENT> the <EVENT eid="e65" class="OCCURRENCE" offsets="1281 1290">departure</EVENT> <EVENT eid="e29" class="I_STATE" offsets="1291 1299">reflects</EVENT> "no <EVENT eid="e72" class="OCCURRENCE" offsets="1304 1310">change</EVENT> in <EVENT eid="e73" class="STATE" offsets="1314 1322">strategy</EVENT> or <EVENT eid="e74" class="OCCURRENCE" offsets="1326 1333">profits</EVENT>."
+Mark Shepperd, an analyst at UBS Phillips amp Drew in London, <EVENT eid="e30" class="REPORTING" offsets="1398 1402">said</EVENT>, "I <EVENT eid="e31" class="PERCEPTION" offsets="1407 1414">suspect</EVENT> (the <EVENT eid="e66" class="OCCURRENCE" offsets="1420 1429">departure</EVENT>) will be fairly <EVENT eid="e67" class="STATE" offsets="1446 1456">irrelevant</EVENT> for the company.
+I would  be very <EVENT eid="e32" class="I_STATE" offsets="1491 1500">surprised</EVENT> <SIGNAL sid="s381" offsets="1501 1503">if</SIGNAL> his <EVENT eid="e75" class="OCCURRENCE" offsets="1508 1517">departure</EVENT> <EVENT eid="e76" class="ASPECTUAL" offsets="1518 1525">signals</EVENT> any <EVENT eid="e77" class="OCCURRENCE" offsets="1530 1536">change</EVENT> in <EVENT eid="e78" class="STATE" offsets="1540 1548">strategy</EVENT> or <EVENT eid="e79" class="ASPECTUAL" offsets="1552 1558">change</EVENT> in <EVENT eid="e80" class="OCCURRENCE" offsets="1562 1568">profit</EVENT> <EVENT eid="e81" class="I_STATE" offsets="1569 1581">expectations</EVENT>."
+On London's Stock Exchange, Reuters shares <EVENT eid="e35" class="I_ACTION" offsets="1627 1631">rose</EVENT> five pence to 913 pence ($14.43).
+In the U.S. over-the-counter market, American depositary shares for Reuters, each representing three shares in the London market, <EVENT eid="e36" class="OCCURRENCE" offsets="1796 1802">closed</EVENT> unchanged at $43.875.
+The senior of the three executives who  will <EVENT eid="e37" class="I_ACTION" offsets="1870 1876">assume</EVENT> Mr. Reupke's <EVENT eid="e358" class="STATE" offsets="1890 1896">duties</EVENT> is Nigel Judah, 58, finance director and a Reuters board director.
+Peter Holland, 45, deputy general manager, <EVENT eid="e38" class="ASPECTUAL" offsets="2007 2014">becomes</EVENT> director of corporate affairs.
+And Patrick Mannix, 46, international technical manager, <EVENT eid="e39" class="OCCURRENCE" offsets="2103 2110">becomes</EVENT> director of group quality programs.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei489" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei490" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e97" eiid="ei491" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e47" eiid="ei492" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e51" eiid="ei495" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e127" eiid="ei496" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e6" eiid="ei497" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e52" eiid="ei498" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e157" eiid="ei500" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei501" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e168" eiid="ei502" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e8" eiid="ei503" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei504" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei505" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e55" eiid="ei506" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e57" eiid="ei507" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e14" eiid="ei508" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei509" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e58" eiid="ei510" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e59" eiid="ei511" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e16" eiid="ei512" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei513" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e69" eiid="ei515" tense="PAST" aspect="PERFECTIVE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e21" eiid="ei517" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei519" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei520" tense="NONE" aspect="PERFECTIVE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e27" eiid="ei522" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei523" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e65" eiid="ei524" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e29" eiid="ei525" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e72" eiid="ei526" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e73" eiid="ei527" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e74" eiid="ei528" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e30" eiid="ei529" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e31" eiid="ei530" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e66" eiid="ei531" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e67" eiid="ei532" tense="FUTURE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e32" eiid="ei533" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" modality="would" />
+<MAKEINSTANCE eid="e75" eiid="ei534" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e76" eiid="ei535" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e77" eiid="ei536" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e78" eiid="ei537" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e79" eiid="ei538" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e80" eiid="ei539" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e81" eiid="ei540" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e35" eiid="ei541" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei542" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e37" eiid="ei544" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e358" eiid="ei545" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e38" eiid="ei546" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei548" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e359" eiid="ei550" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e360" eiid="ei551" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e362" eiid="ei553" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e363" eiid="ei554" tense="PRESENT" aspect="NONE" polarity="POS" pos="PREPOSITION" />
+<TLINK lid="l76" relType="IS_INCLUDED" from="ei540" to="t40" />
+<TLINK lid="l75" relType="IS_INCLUDED" from="ei554" to="t40" />
+<TLINK lid="l74" relType="BEFORE" from="ei517" to="t40" />
+<TLINK lid="l73" relType="AFTER" from="ei515" to="ei550" />
+<TLINK lid="l72" relType="IS_INCLUDED" from="ei553" to="t40" />
+<TLINK lid="l71" relType="IDENTITY" from="ei550" to="ei496" />
+<TLINK lid="l70" relType="BEFORE" from="ei501" to="t40" />
+<TLINK lid="l69" relType="AFTER" from="ei500" to="ei490" />
+<TLINK lid="l68" relType="IDENTITY" from="ei496" to="ei551" />
+<TLINK lid="l67" relType="DURING" from="ei551" to="t43" />
+<TLINK lid="l1" relType="IDENTITY" from="ei491" to="ei490" />
+<TLINK lid="l2" relType="SIMULTANEOUS" from="t42" to="ei492" />
+<TLINK lid="l3" relType="IAFTER" from="ei495" to="ei497" />
+<TLINK lid="l4" relType="SIMULTANEOUS" from="ei498" to="t44" />
+<TLINK lid="l5" relType="SIMULTANEOUS" from="ei504" to="ei489" />
+<TLINK lid="l6" relType="BEFORE" from="ei504" to="ei503" />
+<TLINK lid="l7" relType="BEFORE" from="ei505" to="t40" />
+<TLINK lid="l8" relType="AFTER" from="ei505" to="ei506" />
+<TLINK lid="l9" relType="IDENTITY" from="ei506" to="ei490" />
+<TLINK lid="l10" relType="IDENTITY" from="ei506" to="ei507" />
+<TLINK lid="l11" relType="AFTER" from="ei508" to="ei505" />
+<TLINK lid="l13" relType="AFTER" from="ei509" to="ei505" />
+<TLINK lid="l14" relType="BEFORE" from="ei489" to="t40" />
+<TLINK lid="l15" relType="IDENTITY" from="ei511" to="ei506" />
+<TLINK lid="l16" relType="AFTER" from="ei489" to="ei490" />
+<TLINK lid="l17" relType="SIMULTANEOUS" from="ei522" to="ei505" />
+<TLINK lid="l18" relType="AFTER" from="ei548" to="t40" />
+<TLINK lid="l19" relType="AFTER" from="ei546" to="t40" />
+<TLINK lid="l20" relType="INCLUDES" from="t46" to="ei522" />
+<TLINK lid="l21" relType="SIMULTANEOUS" from="ei523" to="ei489" />
+<TLINK lid="l22" relType="IDENTITY" from="ei524" to="ei506" />
+<TLINK lid="l23" relType="AFTER" from="ei529" to="ei523" />
+<TLINK lid="l24" relType="IDENTITY" from="ei531" to="ei507" />
+<TLINK lid="l25" relType="IDENTITY" from="ei534" to="ei506" />
+<TLINK lid="l26" relType="SIMULTANEOUS" from="ei536" to="ei538" />
+<TLINK lid="l27" relType="IDENTITY" from="ei537" to="ei527" />
+<TLINK lid="l28" relType="IDENTITY" from="ei539" to="ei528" />
+<TLINK lid="l29" relType="BEFORE" from="ei541" to="t40" />
+<TLINK lid="l30" relType="BEFORE" from="ei542" to="t40" />
+<TLINK lid="l31" relType="IDENTITY" from="ei545" to="ei502" />
+<TLINK lid="l32" relType="AFTER" from="ei544" to="t40" />
+<SLINK lid="l66" relType="FACTIVE" from="ei544" to="ei545" />
+<SLINK lid="l65" relType="FACTIVE" from="ei537" to="ei540" />
+<SLINK lid="l64" relType="FACTIVE" from="ei536" to="ei537" />
+<SLINK lid="l63" relType="CONDITIONAL" from="ei535" to="ei533" signalID="s381" />
+<SLINK lid="l62" relType="FACTIVE" from="ei526" to="ei528" />
+<SLINK lid="l61" relType="FACTIVE" from="ei526" to="ei527" />
+<SLINK lid="l60" relType="MODAL" from="ei515" to="ei553" />
+<SLINK lid="l59" relType="EVIDENTIAL" from="ei505" to="ei506" />
+<SLINK lid="l58" relType="EVIDENTIAL" from="ei504" to="ei503" />
+<SLINK lid="l57" relType="MODAL" from="ei501" to="ei500" />
+<SLINK lid="l56" relType="MODAL" from="ei495" to="ei496" />
+<SLINK lid="l55" relType="EVIDENTIAL" from="ei489" to="ei490" />
+<SLINK lid="l33" relType="FACTIVE" from="ei509" to="ei510" />
+<SLINK lid="l34" relType="EVIDENTIAL" from="ei510" to="ei512" />
+<SLINK lid="l35" relType="MODAL" from="ei512" to="ei511" />
+<SLINK lid="l36" relType="EVIDENTIAL" from="ei522" to="ei520" />
+<SLINK lid="l37" relType="CONDITIONAL" from="ei519" to="ei520" />
+<SLINK lid="l38" relType="EVIDENTIAL" from="ei523" to="ei525" />
+<SLINK lid="l39" relType="FACTIVE" from="ei525" to="ei526" />
+<SLINK lid="l40" relType="EVIDENTIAL" from="ei529" to="ei530" />
+<SLINK lid="l41" relType="MODAL" from="ei530" to="ei532" />
+<SLINK lid="l42" relType="EVIDENTIAL" from="ei529" to="ei533" />
+<SLINK lid="l44" relType="MODAL" from="ei535" to="ei536" />
+<SLINK lid="l45" relType="MODAL" from="ei540" to="ei539" />
+</TimeML>

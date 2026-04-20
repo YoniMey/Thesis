@@ -1,0 +1,61 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891102-0021
+= 891102
+891102-0021.
+Business Brief -- Ratners Group PLC:
+@  Bid for Another Jeweler
+@  Is Raised to $62.1 Million
+<TIMEX3 tid="t27" type="DATE" value="1989-11-02" temporalFunction="false" functionInDocument="CREATION_TIME">11/02/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>RATNY WEIS
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+Ratners Group PLC, a fast-growing, acquisition-minded London-based jeweler, <EVENT eid="e1" class="OCCURRENCE" offsets="130 136">raised</EVENT> its price for Seattle-based specialty jeweler Weisfield's Inc. to <EVENT eid="e32" class="STATE" offsets="203 209">$57.50</EVENT> a share, or $62.1 million, <SIGNAL sid="s30" offsets="237 241">from</SIGNAL> <EVENT eid="e33" class="STATE" offsets="242 245">$50</EVENT> a share, or $55 million, <SIGNAL sid="s2" offsets="271 276">after</SIGNAL> another concern <EVENT eid="e3" class="REPORTING" offsets="293 297">said</EVENT> it would be prepared to <EVENT eid="e7" class="OCCURRENCE" offsets="322 328">outbid</EVENT> Ratners's initial <EVENT eid="e8" class="OCCURRENCE" offsets="347 352">offer</EVENT>.
+The other concern was n't identified.
+Ratners's chairman, Gerald Ratner, <EVENT eid="e11" class="REPORTING" offsets="427 431">said</EVENT> the deal remains of "substantial <EVENT eid="e37" class="STATE" offsets="465 472">benefit</EVENT> to Ratners."
+In London <SIGNAL sid="s13" offsets="496 498">at</SIGNAL> <TIMEX3 tid="t28" type="DATE" value="1989-11-01TAF" mod="MID" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t27" offsets="499 522">mid-afternoon yesterday</TIMEX3>, Ratners's shares were <EVENT eid="e34" class="STATE" offsets="546 548">up</EVENT> 2 pence (1.26 cents), at 260 pence ($1.64).
+The <EVENT eid="e91" class="OCCURRENCE" offsets="597 606">sweetened</EVENT> <EVENT eid="e14" class="OCCURRENCE" offsets="607 612">offer</EVENT> <EVENT eid="e15" class="STATE" offsets="613 616">has</EVENT> <EVENT eid="e16" class="OCCURRENCE" offsets="617 628">acceptances</EVENT> from more than 50% of Weisfield's shareholders, and it is <EVENT eid="e17" class="I_STATE" offsets="687 696">scheduled</EVENT> for <EVENT eid="e18" class="OCCURRENCE" offsets="701 711">completion</EVENT> <SIGNAL sid="s35" offsets="712 714">by</SIGNAL> <TIMEX3 tid="t36" type="DATE" value="1989-12-10" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t27" offsets="715 722">Dec. 10</TIMEX3>.
+The <EVENT eid="e19" class="OCCURRENCE" offsets="728 739">acquisition</EVENT> of 87-store Weisfield's <EVENT eid="e38" class="OCCURRENCE" offsets="764 770">raises</EVENT> Ratners's U.S. presence to 450 stores.
+About 30% of Ratners's profit <TIMEX3 tid="t101" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t27" offsets="840 847">already</TIMEX3> is <EVENT eid="e20" class="OCCURRENCE" offsets="851 858">derived</EVENT> from the U.S.</TEXT>
+<MAKEINSTANCE eid="e33" eiid="ei152" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e38" eiid="ei166" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei162" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e91" eiid="ei159" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e8" eiid="ei155" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e17" eiid="ei163" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei165" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e3" eiid="ei153" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei154" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e18" eiid="ei164" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e34" eiid="ei158" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e14" eiid="ei160" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e20" eiid="ei167" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei151" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e11" eiid="ei156" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e37" eiid="ei157" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e15" eiid="ei161" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1" eiid="ei150" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l1" relType="SIMULTANEOUS" from="t101" to="ei167" />
+<TLINK lid="l2" relType="AFTER" from="t27" to="ei150" />
+<TLINK lid="l3" relType="ENDED_BY" from="ei150" to="ei151" />
+<TLINK lid="l4" relType="BEGUN_BY" from="ei150" to="ei152" signalID="s30" />
+<TLINK lid="l5" relType="AFTER" from="ei150" to="ei153" signalID="s2" />
+<TLINK lid="l6" relType="AFTER" from="ei154" to="ei155" />
+<TLINK lid="l7" relType="BEFORE" from="ei156" to="t27" />
+<TLINK lid="l8" relType="IAFTER" from="ei156" to="ei150" />
+<TLINK lid="l9" relType="INCLUDES" from="t28" to="ei158" signalID="s13" />
+<TLINK lid="l10" relType="IDENTITY" from="ei159" to="ei150" />
+<TLINK lid="l11" relType="IDENTITY" from="ei160" to="ei151" />
+<TLINK lid="l12" relType="BEFORE" from="ei160" to="ei161" />
+<TLINK lid="l13" relType="AFTER" from="ei161" to="ei162" />
+<TLINK lid="l14" relType="IS_INCLUDED" from="t27" to="ei163" />
+<TLINK lid="l15" relType="ENDED_BY" from="ei164" to="t36" signalID="s35" />
+<TLINK lid="l16" relType="IDENTITY" from="ei165" to="ei160" />
+<TLINK lid="l17" relType="IBEFORE" from="ei165" to="ei166" />
+<TLINK lid="l18" relType="BEFORE" from="ei167" to="ei165" />
+<TLINK lid="l19" relType="INCLUDES" from="t101" to="t27" />
+<SLINK lid="l23" relType="FACTIVE" from="ei154" to="ei155" />
+<SLINK lid="l20" relType="EVIDENTIAL" from="ei153" to="ei154" />
+<SLINK lid="l21" relType="EVIDENTIAL" from="ei156" to="ei157" />
+<SLINK lid="l22" relType="MODAL" from="ei163" to="ei164" />
+<ALINK lid="l24" relType="TERMINATES" from="ei164" to="ei160" />
+</TimeML>

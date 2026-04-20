@@ -1,0 +1,257 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+APW19980301.0720
+NEWS STORY<TIMEX3 tid="t122" type="TIME" value="1998-03-01T14:11:00" temporalFunction="false" functionInDocument="CREATION_TIME" offsets="0 19">03/01/1998 14:11:00</TIMEX3>
+w1219 Cx1f wstm-
+u i Cx13  Cx11  BC-Israel-Lebanon     03-01 0570
+BC-Israel-Lebanon
+Political momentum gathers for Israeli pullout from Lebanon
+UR Eds: INCORPORATES Israel-Syria; ADDS background and additional
+comment Sunday QL
+JERUSALEM (AP) _ <TEXT>Top Israeli officials <EVENT eid="e1" class="OCCURRENCE" offsets="22 26">sent</EVENT> strong new <EVENT eid="e124" class="I_ACTION" offsets="38 45">signals</EVENT>
+<TIMEX3 tid="t123" type="DATE" value="1998-03-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="46 52">Sunday</TIMEX3> that Israel <EVENT eid="e3" class="I_STATE" offsets="65 70">wants</EVENT> to <EVENT eid="e5" class="OCCURRENCE" offsets="74 82">withdraw</EVENT> from southern Lebanon, where a
+costly <EVENT eid="e6" class="OCCURRENCE" offsets="121 124">war</EVENT> of attrition has been steadily <EVENT eid="e7" class="I_ACTION" offsets="156 164">claiming</EVENT> soldiers' lives.
+Prime Minister Benjamin Netanyahu <EVENT eid="e8" class="REPORTING" offsets="216 220">told</EVENT> his Cabinet on <TIMEX3 tid="t125" type="DATE" value="1998-03-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="236 242">Sunday</TIMEX3>
+that Israel was <EVENT eid="e1990" class="I_STATE" offsets="259 266">willing</EVENT> to <EVENT eid="e10" class="OCCURRENCE" offsets="270 278">withdraw</EVENT> from southern Lebanon provided
+Israel's northern frontier could be <EVENT eid="e12" class="OCCURRENCE" offsets="346 353">secured</EVENT>.
+``If the Lebanese government will <EVENT eid="e14" class="OCCURRENCE" offsets="389 398">cooperate</EVENT> with us in <EVENT eid="e16" class="OCCURRENCE" offsets="410 416">making</EVENT>
+appropriate security arrangements in south Lebanon, we will be
+happy to <EVENT eid="e18" class="OCCURRENCE" offsets="489 492">get</EVENT> out of Lebanon in the framework of implementation of
+U.N. Resolution 425,'' Netanyahu <EVENT eid="e20" class="REPORTING" offsets="579 583">told</EVENT> his ministers.
+That <TIMEX3 tid="t128" type="DATE" value="1978" temporalFunction="false" functionInDocument="NONE" offsets="604 608">1978</TIMEX3> <EVENT eid="e21" class="OCCURRENCE" offsets="609 619">resolution</EVENT> <EVENT eid="e22" class="OCCURRENCE" offsets="620 625">calls</EVENT> for Israel's unconditional <EVENT eid="e23" class="OCCURRENCE" offsets="653 663">withdrawal</EVENT>
+from the self-declared security zone it <EVENT eid="e24" class="OCCURRENCE" offsets="704 712">occupies</EVENT> in south Lebanon,
+and for the <EVENT eid="e25" class="OCCURRENCE" offsets="743 753">deployment</EVENT> of the Lebanese army and U.N. forces to <EVENT eid="e27" class="OCCURRENCE" offsets="794 800">ensure</EVENT> security along the Lebanese-Israeli border.
+On <TIMEX3 tid="t127" type="DATE" value="1998-02-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="848 854">Friday</TIMEX3>, Netanyahu <EVENT eid="e29" class="REPORTING" offsets="866 870">said</EVENT> he <EVENT eid="e30" class="OCCURRENCE" offsets="874 877">had</EVENT> ``no qualms'' about
+<EVENT eid="e32" class="OCCURRENCE" offsets="898 910">implementing</EVENT> the U.N. resolution, as long as Israel <EVENT eid="e33" class="OCCURRENCE" offsets="950 953">had</EVENT> ``the
+necessary security safeguards.''
+Cabinet minister Michael Eitan <EVENT eid="e35" class="REPORTING" offsets="1024 1028">said</EVENT> <TIMEX3 tid="t129" type="DATE" value="1998-03-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="1029 1035">Sunday</TIMEX3> that Netanyahu's
+<EVENT eid="e36" class="OCCURRENCE" offsets="1053 1060">remarks</EVENT> <EVENT eid="e37" class="OCCURRENCE" offsets="1061 1067">marked</EVENT> a substantive <EVENT eid="e38" class="OCCURRENCE" offsets="1082 1088">change</EVENT> in Israel's position.
+``We will <EVENT eid="e39" class="OCCURRENCE" offsets="1121 1127">defend</EVENT> our north from the international border,'' <EVENT eid="e40" class="REPORTING" offsets="1171 1175">said</EVENT>
+Eitan, the science minister. ``No one <EVENT eid="e41" class="I_STATE" offsets="1214 1219">wants</EVENT> to <EVENT eid="e43" class="OCCURRENCE" offsets="1223 1227">stay</EVENT> in Lebanon;
+thus we <EVENT eid="e44" class="I_STATE" offsets="1248 1253">think</EVENT> it <EVENT eid="e131" class="I_STATE" offsets="1257 1263">better</EVENT> to <EVENT eid="e46" class="OCCURRENCE" offsets="1267 1275">withdraw</EVENT>.''
+Uri Lubrani, Israel's top official for Lebanon affairs, also <EVENT eid="e47" class="OCCURRENCE" offsets="1340 1349">suggested</EVENT> Israel was <EVENT eid="e132" class="I_STATE" offsets="1361 1368">willing</EVENT> to <EVENT eid="e49" class="OCCURRENCE" offsets="1372 1378">modify</EVENT> its political goals in
+Lebanon.
+``This is a new thing...it means that we are <EVENT eid="e133" class="I_STATE" offsets="1456 1463">willing</EVENT> to <EVENT eid="e54" class="OCCURRENCE" offsets="1467 1471">talk</EVENT>
+<TIMEX3 tid="t134" type="DATE" value="1998-03-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="1472 1477">today</TIMEX3> _ full stop _ about security,'' Lubrani <EVENT eid="e57" class="REPORTING" offsets="1518 1522">told</EVENT> Israel's Channel
+One. ``We have <EVENT eid="e58" class="OCCURRENCE" offsets="1555 1561">gotten</EVENT> off the issue of peace, off the issue of
+normalization.''
+As the death toll in Lebanon has <EVENT eid="e60" class="OCCURRENCE" offsets="1653 1660">mounted</EVENT>, the Israeli government
+has been <EVENT eid="e61" class="OCCURRENCE" offsets="1694 1699">faced</EVENT> with a growing grassroots <EVENT eid="e62" class="OCCURRENCE" offsets="1726 1734">movement</EVENT> <EVENT eid="e63" class="OCCURRENCE" offsets="1735 1742">calling</EVENT> for
+Israel's unilateral <EVENT eid="e64" class="OCCURRENCE" offsets="1767 1777">withdrawal</EVENT> from Lebanon.
+Since <TIMEX3 tid="t1979" type="DATE" value="1985" temporalFunction="false" functionInDocument="NONE" offsets="1798 1802">1985</TIMEX3> _ <SIGNAL sid="s65" offsets="1805 1809">when</SIGNAL> the Israelis <EVENT eid="e66" class="OCCURRENCE" offsets="1823 1830">created</EVENT> a security buffer zone
+southern Lebanon _ nearly 200 Israeli soldiers have been <EVENT eid="e67" class="OCCURRENCE" offsets="1911 1917">killed</EVENT>
+<EVENT eid="e68" class="OCCURRENCE" offsets="1918 1926">fighting</EVENT> Hezbollah and other guerrillas. <TIMEX3 tid="t1980" type="DATE" value="1998-W08" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="1959 1968">Last week</TIMEX3>, Hezbollah
+fighters <EVENT eid="e69" class="OCCURRENCE" offsets="1989 1995">killed</EVENT> three Israeli soldiers and seriously <EVENT eid="e70" class="OCCURRENCE" offsets="2033 2040">wounded</EVENT> six
+others.
+The Israelis <EVENT eid="e71" class="OCCURRENCE" offsets="2066 2074">suffered</EVENT> a record 39 <EVENT eid="e73" class="OCCURRENCE" offsets="2087 2093">deaths</EVENT> in southern Lebanon
+<TIMEX3 tid="t1981" type="DURATION" value="1997" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="2114 2123">last year</TIMEX3>. In addition, 73 soldiers were <EVENT eid="e75" class="OCCURRENCE" offsets="2155 2161">killed</EVENT> en route to Lebanon
+when two military helicopters <EVENT eid="e77" class="OCCURRENCE" offsets="2212 2219">crashed</EVENT> <TIMEX3 tid="t1982" type="DATE" value="1997-02" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="2220 2233">last February</TIMEX3>.
+The Maariv newspaper <EVENT eid="e78" class="REPORTING" offsets="2256 2260">said</EVENT> <TIMEX3 tid="t1983" type="DATE" value="1998-03-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="2261 2267">Sunday</TIMEX3> that Netanyahu's <EVENT eid="e79" class="OCCURRENCE" offsets="2285 2293">comments</EVENT> <TIMEX3 tid="t1985" type="DATE" value="1998-W08" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="2294 2303">last
+week</TIMEX3> were in response to <EVENT eid="e80" class="OCCURRENCE" offsets="2324 2331">signals</EVENT> from Syria that it <EVENT eid="e81" class="I_STATE" offsets="2351 2356">wants</EVENT> to <EVENT eid="e83" class="ASPECTUAL" offsets="2360 2365">renew</EVENT>
+the long-stalled peace <EVENT eid="e84" class="OCCURRENCE" offsets="2389 2394">talks</EVENT> between the two countries.
+The newspaper, <EVENT eid="e85" class="OCCURRENCE" offsets="2437 2444">quoting</EVENT> ``secret <EVENT eid="e86" class="OCCURRENCE" offsets="2454 2461">reports</EVENT>,'' <EVENT eid="e87" class="REPORTING" offsets="2465 2469">said</EVENT> Syria had <EVENT eid="e88" class="I_ACTION" offsets="2480 2489">indicated</EVENT> its interest in <EVENT eid="e90" class="OCCURRENCE" offsets="2506 2514">resuming</EVENT> <EVENT eid="e91" class="OCCURRENCE" offsets="2515 2520">talks</EVENT> in <EVENT eid="e92" class="OCCURRENCE" offsets="2524 2531">remarks</EVENT> <EVENT eid="e94" class="OCCURRENCE" offsets="2532 2536">made</EVENT> <TIMEX3 tid="t1986" type="DATE" value="1998-W08" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="2537 2546">last week</TIMEX3>
+by the Syrian ambassador to Washington, Walid Mualem, in a <EVENT eid="e95" class="OCCURRENCE" offsets="2606 2613">lecture</EVENT>
+to a closed forum in Baltimore.
+Two top aides to Netanyahu, political adviser Uzi Arad and
+Cabinet Secretary Danny Naveh, <EVENT eid="e97" class="OCCURRENCE" offsets="2736 2740">left</EVENT> for Europe on <TIMEX3 tid="t1987" type="DATE" value="1998-03-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="2755 2761">Sunday</TIMEX3>,
+apparently to <EVENT eid="e98" class="I_ACTION" offsets="2777 2788">investigate</EVENT> the Syrian issue, the newspaper <EVENT eid="e99" class="REPORTING" offsets="2821 2825">said</EVENT>.
+Israel-Syrian <EVENT eid="e100" class="OCCURRENCE" offsets="2841 2846">talks</EVENT> have been <EVENT eid="e101" class="OCCURRENCE" offsets="2857 2860">cut</EVENT> off for <TIMEX3 tid="t1988" type="DURATION" value="P2Y" mod="EQUAL_OR_LESS" temporalFunction="false" functionInDocument="NONE" offsets="2869 2885">nearly two years</TIMEX3>.
+Defense Minister Yitzhak Mordechai was the first senior Israeli
+official to <EVENT eid="e102" class="OCCURRENCE" offsets="2963 2968">refer</EVENT> to U.N. resolution 425 in a <EVENT eid="e103" class="OCCURRENCE" offsets="2997 3003">speech</EVENT> <TIMEX3 tid="t1989" type="DATE" value="1998-W02" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t122" offsets="3004 3017">six weeks ago</TIMEX3>,
+<EVENT eid="e105" class="REPORTING" offsets="3019 3025">saying</EVENT> at the <TIMEX3 tid="t1993" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t1989" offsets="3033 3037">time</TIMEX3> he was <EVENT eid="e1994" class="I_STATE" offsets="3045 3052">willing</EVENT> to <EVENT eid="e109" class="OCCURRENCE" offsets="3056 3064">withdraw</EVENT> troops in <EVENT eid="e110" class="OCCURRENCE" offsets="3075 3083">exchange</EVENT>
+for <EVENT eid="e112" class="OCCURRENCE" offsets="3088 3098">guarantees</EVENT> that Israel would not be <EVENT eid="e113" class="OCCURRENCE" offsets="3124 3132">attacked</EVENT>.
+UR (pvs-dh-lk)
+(PROFILE
+(WS SL:BC-Israel-Lebanon; CT:i;
+(REG:MEST;)
+(REG:ENGL;)
+(REG:EURO;)
+(REG:BRIT;)
+(REG:SCAN;)
+(LANG:ENGLISH;))
+)
+AP-NY-03-01-98 1411EST</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei1998" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e124" eiid="ei1999" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e3" eiid="ei2000" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei2001" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei2002" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei2003" tense="PRESENT" aspect="PERFECTIVE_PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei2004" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1990" eiid="ei2005" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei2006" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei2007" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e14" eiid="ei2008" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei2009" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei2010" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei2011" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e21" eiid="ei2012" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e22" eiid="ei2013" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei2014" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e24" eiid="ei2015" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei2016" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e27" eiid="ei2017" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei2018" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e30" eiid="ei2019" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei2020" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei2021" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei2022" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei2023" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e37" eiid="ei2024" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei2025" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e39" eiid="ei2026" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei2027" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e41" eiid="ei2028" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e43" eiid="ei2029" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e44" eiid="ei2030" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e131" eiid="ei2031" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e46" eiid="ei2032" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e47" eiid="ei2033" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e132" eiid="ei2034" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e49" eiid="ei2035" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e133" eiid="ei2036" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e54" eiid="ei2037" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e57" eiid="ei2038" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e58" eiid="ei2039" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e60" eiid="ei2040" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e61" eiid="ei2041" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e62" eiid="ei2042" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e63" eiid="ei2043" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e64" eiid="ei2044" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e66" eiid="ei2045" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e67" eiid="ei2046" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e68" eiid="ei2047" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e69" eiid="ei2048" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e70" eiid="ei2049" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e71" eiid="ei2050" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e73" eiid="ei2051" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e75" eiid="ei2052" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e77" eiid="ei2053" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e78" eiid="ei2054" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e79" eiid="ei2055" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e80" eiid="ei2056" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e81" eiid="ei2057" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e83" eiid="ei2058" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e84" eiid="ei2059" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e85" eiid="ei2060" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e86" eiid="ei2061" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e87" eiid="ei2062" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e88" eiid="ei2063" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e90" eiid="ei2064" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e91" eiid="ei2065" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e92" eiid="ei2066" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e94" eiid="ei2067" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e95" eiid="ei2068" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e97" eiid="ei2069" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e98" eiid="ei2070" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e99" eiid="ei2071" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e100" eiid="ei2072" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e101" eiid="ei2073" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e102" eiid="ei2074" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e103" eiid="ei2075" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e105" eiid="ei2076" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1994" eiid="ei2077" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e109" eiid="ei2078" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e110" eiid="ei2079" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e112" eiid="ei2080" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e113" eiid="ei2081" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<TLINK lid="l100" relType="IDENTITY" from="ei2072" to="ei2072" />
+<TLINK lid="l99" relType="IS_INCLUDED" from="ei2071" to="t1986" />
+<TLINK lid="l98" relType="BEFORE" from="ei2059" to="t125" />
+<TLINK lid="l97" relType="IS_INCLUDED" from="ei2038" to="t129" />
+<TLINK lid="l96" relType="IS_INCLUDED" from="ei2033" to="t129" />
+<TLINK lid="l95" relType="AFTER" from="ei2031" to="ei2032" />
+<TLINK lid="l94" relType="IS_INCLUDED" from="ei2027" to="t129" />
+<TLINK lid="l93" relType="IS_INCLUDED" from="ei2011" to="t125" />
+<TLINK lid="l92" relType="IS_INCLUDED" from="ei2003" to="ei2002" />
+<TLINK lid="l1" relType="AFTER" from="ei1999" to="ei1998" />
+<TLINK lid="l2" relType="SIMULTANEOUS" from="ei2080" to="ei2078" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei2079" to="ei2078" />
+<TLINK lid="l4" relType="IS_INCLUDED" from="ei2076" to="t1993" />
+<TLINK lid="l5" relType="SIMULTANEOUS" from="ei2076" to="ei2074" />
+<TLINK lid="l6" relType="INCLUDES" from="t1989" to="ei2075" />
+<TLINK lid="l7" relType="INCLUDES" from="ei2075" to="ei2074" />
+<TLINK lid="l8" relType="DURING" from="ei2073" to="t1988" />
+<TLINK lid="l9" relType="INCLUDES" from="t1987" to="ei2069" />
+<TLINK lid="l10" relType="INCLUDES" from="t1986" to="ei2068" />
+<TLINK lid="l11" relType="INCLUDES" from="ei2068" to="ei2066" />
+<TLINK lid="l12" relType="INCLUDES" from="t1986" to="ei2066" />
+<TLINK lid="l13" relType="SIMULTANEOUS" from="ei2067" to="ei2066" />
+<TLINK lid="l14" relType="INCLUDES" from="ei2066" to="ei2063" />
+<TLINK lid="l15" relType="AFTER" from="ei2064" to="ei2063" />
+<TLINK lid="l16" relType="BEFORE" from="ei2061" to="ei2060" />
+<TLINK lid="l17" relType="SIMULTANEOUS" from="ei2062" to="ei2060" />
+<TLINK lid="l18" relType="DURING" from="ei2057" to="ei2056" />
+<TLINK lid="l19" relType="BEFORE" from="ei2056" to="ei2055" />
+<TLINK lid="l20" relType="INCLUDES" from="t1985" to="ei2055" />
+<TLINK lid="l21" relType="INCLUDES" from="t1983" to="ei2054" />
+<TLINK lid="l22" relType="INCLUDES" from="t1982" to="ei2052" />
+<TLINK lid="l23" relType="SIMULTANEOUS" from="ei2053" to="ei2052" />
+<TLINK lid="l24" relType="INCLUDES" from="t1981" to="ei2050" />
+<TLINK lid="l25" relType="SIMULTANEOUS" from="ei2051" to="ei2050" />
+<TLINK lid="l26" relType="IS_INCLUDED" from="ei2049" to="t1980" />
+<TLINK lid="l27" relType="IS_INCLUDED" from="ei2048" to="t1980" />
+<TLINK lid="l28" relType="SIMULTANEOUS" from="ei2047" to="ei2046" />
+<TLINK lid="l29" relType="AFTER" from="ei2046" to="t1979" />
+<TLINK lid="l30" relType="IS_INCLUDED" from="ei2045" to="t1979" signalID="s65" />
+<TLINK lid="l31" relType="SIMULTANEOUS" from="ei2043" to="ei2042" />
+<TLINK lid="l32" relType="DURING" from="ei2042" to="t122" />
+<TLINK lid="l33" relType="DURING" from="t122" to="ei2041" />
+<TLINK lid="l34" relType="AFTER" from="ei2041" to="ei2040" />
+<TLINK lid="l35" relType="AFTER" from="t122" to="ei2040" />
+<TLINK lid="l36" relType="BEFORE" from="t122" to="ei2039" />
+<TLINK lid="l37" relType="INCLUDES" from="t134" to="ei2037" />
+<TLINK lid="l38" relType="SIMULTANEOUS" from="ei2025" to="ei2024" />
+<TLINK lid="l39" relType="SIMULTANEOUS" from="ei2024" to="ei2023" />
+<TLINK lid="l40" relType="IS_INCLUDED" from="ei2022" to="t129" />
+<TLINK lid="l41" relType="SIMULTANEOUS" from="ei2021" to="ei2020" />
+<TLINK lid="l42" relType="IS_INCLUDED" from="ei2018" to="t127" />
+<TLINK lid="l43" relType="AFTER" from="ei2017" to="ei2016" />
+<TLINK lid="l44" relType="DURING" from="ei2015" to="t122" />
+<TLINK lid="l45" relType="DURING" from="ei2013" to="t122" />
+<TLINK lid="l46" relType="IS_INCLUDED" from="ei2012" to="t128" />
+<TLINK lid="l47" relType="AFTER" from="ei2010" to="ei2008" />
+<TLINK lid="l48" relType="SIMULTANEOUS" from="ei2009" to="ei2008" />
+<TLINK lid="l49" relType="BEFORE" from="t122" to="ei2008" />
+<TLINK lid="l50" relType="SIMULTANEOUS" from="ei2007" to="ei2005" />
+<TLINK lid="l51" relType="INCLUDES" from="t125" to="ei2004" />
+<TLINK lid="l52" relType="INCLUDES" from="ei2002" to="t122" />
+<TLINK lid="l53" relType="DURING" from="ei2000" to="t122" />
+<TLINK lid="l54" relType="INCLUDES" from="t123" to="ei1998" />
+<SLINK lid="l91" relType="EVIDENTIAL" from="ei2056" to="ei2057" />
+<SLINK lid="l90" relType="EVIDENTIAL" from="ei2054" to="ei2056" />
+<SLINK lid="l89" relType="FACTIVE" from="ei2041" to="ei2042" />
+<SLINK lid="l88" relType="EVIDENTIAL" from="ei2038" to="ei2039" />
+<SLINK lid="l87" relType="MODAL" from="ei2031" to="ei2032" />
+<SLINK lid="l86" relType="CONDITIONAL" from="ei2021" to="ei2019" />
+<SLINK lid="l85" relType="MODAL" from="ei2016" to="ei2017" />
+<SLINK lid="l84" relType="MODAL" from="ei2008" to="ei2009" />
+<SLINK lid="l55" relType="MODAL" from="ei2077" to="ei2078" />
+<SLINK lid="l56" relType="EVIDENTIAL" from="ei2076" to="ei2077" />
+<SLINK lid="l57" relType="EVIDENTIAL" from="ei2071" to="ei2070" />
+<SLINK lid="l58" relType="EVIDENTIAL" from="ei2071" to="ei2069" />
+<SLINK lid="l59" relType="MODAL" from="ei2069" to="ei2070" />
+<SLINK lid="l60" relType="EVIDENTIAL" from="ei2062" to="ei2063" />
+<SLINK lid="l61" relType="MODAL" from="ei2057" to="ei2058" />
+<SLINK lid="l62" relType="EVIDENTIAL" from="ei2054" to="ei2055" />
+<SLINK lid="l63" relType="MODAL" from="ei2043" to="ei2044" />
+<SLINK lid="l64" relType="EVIDENTIAL" from="ei2038" to="ei2036" />
+<SLINK lid="l65" relType="MODAL" from="ei2034" to="ei2035" />
+<SLINK lid="l66" relType="MODAL" from="ei2033" to="ei2034" />
+<SLINK lid="l67" relType="EVIDENTIAL" from="ei2027" to="ei2030" />
+<SLINK lid="l68" relType="EVIDENTIAL" from="ei2027" to="ei2028" />
+<SLINK lid="l69" relType="MODAL" from="ei2028" to="ei2029" />
+<SLINK lid="l70" relType="EVIDENTIAL" from="ei2027" to="ei2026" />
+<SLINK lid="l71" relType="EVIDENTIAL" from="ei2022" to="ei2024" />
+<SLINK lid="l72" relType="EVIDENTIAL" from="ei2018" to="ei2020" />
+<SLINK lid="l73" relType="EVIDENTIAL" from="ei2018" to="ei2019" />
+<SLINK lid="l74" relType="MODAL" from="ei2013" to="ei2016" />
+<SLINK lid="l75" relType="MODAL" from="ei2013" to="ei2014" />
+<SLINK lid="l76" relType="MODAL" from="ei2005" to="ei2006" />
+<SLINK lid="l77" relType="MODAL" from="ei2000" to="ei2001" />
+<SLINK lid="l78" relType="MODAL" from="ei2036" to="ei2037" />
+<SLINK lid="l79" relType="EVIDENTIAL" from="ei2004" to="ei2005" />
+<SLINK lid="l80" relType="MODAL" from="ei2030" to="ei2031" />
+<ALINK lid="l81" relType="TERMINATES" from="ei2073" to="ei2072" />
+<ALINK lid="l82" relType="REINITIATES" from="ei2064" to="ei2065" />
+<ALINK lid="l83" relType="REINITIATES" from="ei2058" to="ei2059" />
+</TimeML>

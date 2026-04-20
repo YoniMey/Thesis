@@ -1,50 +1,109 @@
 Output Labels: BEFORE, AFTER, SIMULTANEOUS, UNKNOWN.
 
-1. Basic Relation Definitions (NarrativeTime Standards)
+0. Core Principle: Strict Start-Time Comparison
 
-* BEFORE (Start(A) < Start(B)):
-    - Rule: Event A precedes Event B on the timeline.
-    - "Roughly Consecutive": Use this label even if there is a minor overlap, as long as the "bulk of the duration" of A happens before B.
-    - Example: "John fell (A) down and broke (B) his leg." (A clearly starts before B).
+* You MUST compare events strictly by their START times (initiation points).
+* IGNORE event end-points, durations, and termination times. End times and durations
+  are fuzzily expressed by authors and ambiguously perceived by readers, so they are
+  unreliable signals. Start points (e.g., the moment "killed" or "rebuilding" begins)
+  are far easier to pinpoint and are the only basis for the label.
+* The question is always: "Did Start(A) come before, after, or at the same time as
+  Start(B)?" — never "Did A finish before B?" and never "Was A's duration longer?"
 
-* AFTER (Start(A) > Start(B)):
-    - Rule: Event A follows Event B on the timeline.
-    - "Roughly Consecutive": Use this label if the narrative flows from B to A.
-    - Example: "He woke up (A). He had slept (B) well." (A happens after B).
+1. The Two-Question Heuristic (MATRES Decision Procedure)
 
-* SIMULTANEOUS (Start(A) ≈ Start(B)):
-    - Rule: Events occupy the same position on the timeline.
-    - "Roughly Simultaneous": Use this label if events happen in the same scene and their precise order is "neither known nor important". Do not over-analyze micro-timings.
-    - Example: "John ate (A) a sandwich and drank (B) soda." (Roughly simultaneous).
+For every event pair (A, B), ask the following two questions and assign the label
+from the truth table. This prevents over-use of UNKNOWN and blind guessing.
 
-* UNKNOWN:
-    - Rule: Use this label ONLY when the events belong to Branching Timelines that cannot be related. This occurs when an event has a known relation to some events (its anchor) but its ordering with respect to other events is unspecified (e.g., separate storylines).
-    - Guideline: If the text allows for a "Roughly Simultaneous" or sequence interpretation, prefer those over UNKNOWN. Only use UNKNOWN if the events are completely disconnected.
+    Q1: Is it possible that Event A started BEFORE Event B?
+    Q2: Is it possible that Event B started BEFORE Event A?
 
-2. Guidelines & Decision Logic
+    | Q1  | Q2  | Label                  |
+    |-----|-----|------------------------|
+    | Yes | No  | BEFORE                 |
+    | No  | Yes | AFTER                  |
+    | No  | No  | SIMULTANEOUS           |
+    | Yes | Yes | UNKNOWN                |
 
-A. "Rough" Simultaneity (The Anti-Pedantry Rule)
-    - Principle: Do not split hairs. If events overlap or occur in the same tight timeframe without explicit sequencing, mark them SIMULTANEOUS.
-    - Example 1: "John ate (A) a sandwich and drank (B) soda." -> SIMULTANEOUS (Same scene).
-    - Example 2: "The teachers taught (A), the students yawned (B)." -> SIMULTANEOUS (Parallel actions).
+* SIMULTANEOUS covers events that start at the exact same instant AND event clusters
+  that are "roughly simultaneous" (e.g., "John called, texted, and left voicemails").
+* UNKNOWN should be used when the text genuinely supports multiple plausible orderings,
+  the author leaves the order underspecified, or there is real semantic ambiguity —
+  NOT when you are simply unsure or lazy.
 
-B. States, Traits, and Processes (Background vs. Foreground)
-    - Definition: Distinguish between specific, punctual actions (e.g., "jumped") and continuous states/traits (e.g., "was angry", "loved jazz").
-    - Principle: Background states usually start BEFORE the specific actions that occur within them.
-    - Exception (Resulting States): If the state is triggered by the action, the action comes first.
-    - Example 1 (Background): "John was sleeping (A) when the phone rang (B)." -> BEFORE (A starts before B).
-    - Example 2 (Resulting State): "He fell (A) and was hurt (B)." -> BEFORE (A starts before B).
+2. Label Definitions
 
-C. Negated Events ("Did not happen")
-    - Principle: Negated events are real temporal nodes. Treat them as if the event occurred at the expected moment in the narrative flow.
-    - Example: "John waited (A) for an hour, but Mary did not come (B)." -> BEFORE (The "non-arrival" B happens after the wait A starts).
+* BEFORE  — Start(A) < Start(B). A initiates first on the timeline.
+* AFTER   — Start(A) > Start(B). A initiates after B.
+* SIMULTANEOUS — Start(A) ≈ Start(B). The two events begin at (essentially) the same
+  point. Do not split hairs over micro-timings inside the same scene.
+* UNKNOWN — The narrative leaves the relative ordering of the start points genuinely
+  open, or the events live on disconnected branches of the timeline.
 
-D. Future, Intentions, and Modality ("Might happen")
-    - Principle: Events expressed as intentions, desires, or future possibilities exist on a separate timeline branching from the moment of thought.
-    - Logic: The "Intention" (thinking/planning) always starts BEFORE the "Target" (the action being planned), even if the target never happens.
-    - Example 1 (Intention): "He wanted (A) to buy (B) a car." -> BEFORE (Desire A precedes potential purchase B).
-    - Example 2 (Promise): "She promised (A) to call (B) him later." -> BEFORE (Promise A precedes call B).
+3. Macro-Level Reasoning
 
-E. Flashbacks (Tense Shifts)
-    - Principle: Grammatical markers like Past Perfect ("had done") indicate a jump backward on the timeline.
-    - Example: "He ate (A) the dinner he had cooked (B) earlier." -> AFTER (A happens after B).
+A. Contextual Decay Over Long Distances
+   - Explicit linguistic markers ("after", "while", "before", "then") tend to disappear
+     as the textual distance between two events grows.
+   - When two events are far apart in the text, do NOT just look for a local cue word.
+     Rely on discourse-level reasoning, common sense, and transitivity through
+     intermediate events to place them on the timeline.
+
+B. Information Loss from Overlaps
+   - The task forces a single label, even when events overlap in duration.
+   - If Event A's start precedes Event B's start, the label is strictly BEFORE — even
+     if A is still ongoing when B begins, and even if A and B run together for a long
+     stretch afterward. Duration overlap does NOT promote the pair to SIMULTANEOUS.
+   - Only when the two events START together does SIMULTANEOUS apply.
+
+4. Edge Cases and Complex Semantic Phenomena
+
+A. Modals, Hypotheticals, and Negated Events (Factuality)
+   - Negated ("did not send"), conditional ("if he rebuilds"), and future-oriented
+     ("will act") events did not necessarily occur in the actual world.
+   - Use a "possible worlds" analysis: treat the core event as having occurred within
+     its own hypothetical / negated / future timeline, and locate its start at the
+     moment in the narrative flow where it was projected to occur.
+   - Example: "John waited and Mary did not come" — the non-arrival is anchored to
+     the expected arrival point and is AFTER the start of the waiting.
+   - Intentions and plans (e.g., "wanted to buy", "promised to call") start BEFORE
+     their target action, since the planning thought precedes the planned event.
+
+B. States vs. Actions (Resulting-State Disambiguation)
+   - Distinguish the underlying ACTION from the resulting STATE it produces. They
+     have different start points and you must pick one consistently.
+   - Default rule: focus on the start of the underlying ACTION, not the resulting
+     state.
+   - Example: in "found the decapitated body", the act of decapitation began BEFORE
+     the act of finding (action reading), not SIMULTANEOUS with it (state reading).
+   - Background states (e.g., "was sleeping when the phone rang") still begin BEFORE
+     the punctual event embedded inside them.
+
+C. Generic and Permanent Events
+   - Permanent characteristics ("John is a short man") and generic world-knowledge
+     facts ("lions eat meat") effectively span the entire narrative and have no
+     well-defined start point relative to specific story events.
+   - Label such generics/permanents as UNKNOWN with respect to specific, momentary
+     narrative events. Do NOT force them into BEFORE / AFTER / SIMULTANEOUS, because
+     their starting points are inherently underspecified.
+
+D. Aspectual Events
+   - Aspectual events describe the manner, proportion, or modality in which another
+     event is performed (e.g., "The move will help prevent a hostile takeover";
+     "began to run"; "continued speaking"). They have no independent temporal life.
+   - Treat aspectual events as starting SIMULTANEOUSLY with the broader event they
+     modify or encompass.
+
+E. Flashbacks and Tense Shifts
+   - Grammatical markers such as the Past Perfect ("had done") indicate a jump
+     backward on the timeline.
+   - Example: "He ate the dinner he had cooked earlier." — "ate" is AFTER "had cooked".
+
+5. Final Reminder
+
+For every pair, in order:
+  (1) Identify each event's start point in the narrative.
+  (2) Apply the Two-Question heuristic.
+  (3) Apply the relevant edge-case rule (negation, state-vs-action, generic,
+      aspectual, flashback) before committing.
+  (4) Output exactly one of: BEFORE, AFTER, SIMULTANEOUS, UNKNOWN.

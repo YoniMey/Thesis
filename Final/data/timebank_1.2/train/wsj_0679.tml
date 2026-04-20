@@ -1,0 +1,98 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891030-0016
+= 891030
+891030-0016.
+Business Brief -- Octel Communications Corp.:
+@  Hewlett-Packard Co. Raises
+@  Stake to 8.5% of Common
+<TIMEX3 tid="t46" type="DATE" value="1989-10-30" temporalFunction="false" functionInDocument="CREATION_TIME">10/30/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>HWP OCTL
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+Hewlett-Packard Co. <EVENT eid="e1" class="REPORTING" offsets="72 76">said</EVENT> it <EVENT eid="e2" class="OCCURRENCE" offsets="80 86">raised</EVENT> its stake in Octel Communications Corp. to 8.5% of the common shares outstanding.
+In a Securities and Exchange Commission <EVENT eid="e53" class="REPORTING" offsets="209 215">filing</EVENT>, Hewlett-Packard <EVENT eid="e4" class="REPORTING" offsets="233 237">said</EVENT> it now <EVENT eid="e5" class="STATE" offsets="245 250">holds</EVENT> 1,384,119 Octel common shares, including 100,000 shares <EVENT eid="e6" class="OCCURRENCE" offsets="307 313">bought</EVENT> <SIGNAL sid="s47" offsets="314 318">from</SIGNAL> <TIMEX3 tid="t94" type="DATE" value="1989-08-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t46" offsets="319 326">Aug. 26</TIMEX3> <SIGNAL sid="s49" offsets="327 329">to</SIGNAL> <TIMEX3 tid="t51" type="DATE" value="1989-10-20" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t46" offsets="330 337">Oct. 20</TIMEX3> for $23.31 to $24.25 a share.
+Hewlett-Packard, a Palo Alto, Calif., computer company, <EVENT eid="e7" class="REPORTING" offsets="424 428">said</EVENT> it <EVENT eid="e8" class="OCCURRENCE" offsets="432 440">acquired</EVENT> the stock "to <EVENT eid="e10" class="OCCURRENCE" offsets="455 462">develop</EVENT> and <EVENT eid="e11" class="STATE" offsets="467 475">maintain</EVENT> a strategic partnership in which each company <EVENT eid="e13" class="STATE" offsets="522 529">remains</EVENT> independent <SIGNAL sid="s14" offsets="542 547">while</SIGNAL> <EVENT eid="e15" class="OCCURRENCE" offsets="548 555">working</EVENT> together to <EVENT eid="e16" class="OCCURRENCE" offsets="568 574">market</EVENT> and <EVENT eid="e17" class="OCCURRENCE" offsets="579 583">sell</EVENT> their products."
+Octel <EVENT eid="e18" class="REPORTING" offsets="607 611">said</EVENT> the <EVENT eid="e19" class="OCCURRENCE" offsets="616 624">purchase</EVENT> was <EVENT eid="e20" class="I_STATE" offsets="629 637">expected</EVENT>.
+Hewlett-Packard <EVENT eid="e21" class="REPORTING" offsets="655 663">affirmed</EVENT> it does n't <EVENT eid="e22" class="I_STATE" offsets="676 680">plan</EVENT> to <EVENT eid="e25" class="OCCURRENCE" offsets="684 690">obtain</EVENT> control of Octel, a Milpitas, Calif., maker of voice-processing systems.
+<EVENT eid="e59" class="REPORTING" offsets="764 773">According</EVENT> to the <EVENT eid="e26" class="OCCURRENCE" offsets="781 787">filing</EVENT>, Hewlett-Packard <EVENT eid="e27" class="OCCURRENCE" offsets="805 813">acquired</EVENT> 730,070 common shares from Octel as a result of an <TIMEX3 tid="t57" type="DATE" value="1988-08-10" temporalFunction="false" functionInDocument="NONE" offsets="865 878">Aug. 10, 1988</TIMEX3>, stock <EVENT eid="e56" class="OCCURRENCE" offsets="886 894">purchase</EVENT> <EVENT eid="e29" class="I_ACTION" offsets="895 904">agreement</EVENT>.
+That <EVENT eid="e58" class="I_ACTION" offsets="911 917">accord</EVENT> also <EVENT eid="e30" class="I_ACTION" offsets="923 929">called</EVENT> for Hewlett-Packard to <EVENT eid="e32" class="OCCURRENCE" offsets="953 956">buy</EVENT> 730,070 Octel shares in the open market <SIGNAL sid="s59" offsets="997 1003">within</SIGNAL> <TIMEX3 tid="t60" type="DURATION" value="P18M" temporalFunction="false" functionInDocument="NONE" offsets="1004 1013">18 months</TIMEX3>.
+In addition, Hewlett-Packard <EVENT eid="e36" class="OCCURRENCE" offsets="1044 1052">acquired</EVENT> a <TIMEX3 tid="t61" type="DURATION" value="P2Y" temporalFunction="false" functionInDocument="NONE" offsets="1055 1063">two-year</TIMEX3> <EVENT eid="e37" class="I_STATE" offsets="1064 1070">option</EVENT> to <EVENT eid="e39" class="OCCURRENCE" offsets="1074 1077">buy</EVENT> an extra 10%, of which half may be <EVENT eid="e40" class="OCCURRENCE" offsets="1113 1117">sold</EVENT> directly to Hewlett-Packard by Octel.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei306" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei307" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e53" eiid="ei308" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei309" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei310" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei311" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei312" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei313" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei314" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei315" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei316" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei317" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e16" eiid="ei318" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei319" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e18" eiid="ei320" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei321" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e20" eiid="ei322" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e21" eiid="ei323" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei324" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei325" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei326" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e27" eiid="ei327" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e56" eiid="ei328" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e29" eiid="ei329" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e58" eiid="ei330" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e30" eiid="ei331" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei332" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei333" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e37" eiid="ei334" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e39" eiid="ei335" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei336" tense="NONE" aspect="PERFECTIVE" polarity="POS" pos="VERB" modality="may" />
+<MAKEINSTANCE eid="e59" eiid="ei337" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l46" relType="IS_INCLUDED" from="ei337" to="t46" />
+<TLINK lid="l1" relType="BEFORE" from="ei335" to="ei336" />
+<TLINK lid="l2" relType="AFTER" from="t46" to="ei311" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei308" to="ei306" />
+<TLINK lid="l4" relType="SIMULTANEOUS" from="ei308" to="ei309" />
+<TLINK lid="l5" relType="SIMULTANEOUS" from="ei309" to="ei309" />
+<TLINK lid="l6" relType="BEFORE" from="ei311" to="ei310" />
+<TLINK lid="l7" relType="BEFORE" from="ei311" to="t46" />
+<TLINK lid="l8" relType="AFTER" from="ei311" to="t94" signalID="s47" />
+<TLINK lid="l9" relType="BEFORE" from="ei311" to="t51" signalID="s49" />
+<TLINK lid="l10" relType="SIMULTANEOUS" from="ei312" to="ei306" />
+<TLINK lid="l11" relType="SIMULTANEOUS" from="ei314" to="ei315" />
+<TLINK lid="l12" relType="SIMULTANEOUS" from="ei315" to="ei316" />
+<TLINK lid="l13" relType="SIMULTANEOUS" from="ei316" to="ei317" signalID="s14" />
+<TLINK lid="l14" relType="AFTER" from="ei314" to="t46" />
+<TLINK lid="l15" relType="AFTER" from="ei315" to="t46" />
+<TLINK lid="l16" relType="BEFORE" from="ei320" to="t46" />
+<TLINK lid="l17" relType="SIMULTANEOUS" from="ei320" to="ei306" />
+<TLINK lid="l18" relType="SIMULTANEOUS" from="ei323" to="ei320" />
+<TLINK lid="l19" relType="IDENTITY" from="ei308" to="ei326" />
+<TLINK lid="l20" relType="AFTER" from="ei327" to="ei329" />
+<TLINK lid="l21" relType="SIMULTANEOUS" from="ei329" to="t57" />
+<TLINK lid="l22" relType="IDENTITY" from="ei330" to="ei329" />
+<TLINK lid="l23" relType="INCLUDES" from="ei330" to="ei331" />
+<TLINK lid="l24" relType="DURING" from="t60" to="ei332" signalID="s59" />
+<TLINK lid="l25" relType="AFTER" from="t60" to="t57" />
+<TLINK lid="l26" relType="SIMULTANEOUS" from="ei333" to="ei327" />
+<TLINK lid="l27" relType="BEGINS" from="ei333" to="ei334" />
+<TLINK lid="l28" relType="SIMULTANEOUS" from="ei334" to="t61" />
+<TLINK lid="l29" relType="IAFTER" from="ei335" to="ei333" />
+<SLINK lid="l30" relType="EVIDENTIAL" from="ei306" to="ei307" />
+<SLINK lid="l31" relType="EVIDENTIAL" from="ei309" to="ei310" />
+<SLINK lid="l32" relType="EVIDENTIAL" from="ei312" to="ei313" />
+<SLINK lid="l33" relType="MODAL" from="ei313" to="ei314" />
+<SLINK lid="l34" relType="MODAL" from="ei313" to="ei315" />
+<SLINK lid="l35" relType="MODAL" from="ei317" to="ei318" />
+<SLINK lid="l36" relType="MODAL" from="ei317" to="ei319" />
+<SLINK lid="l37" relType="EVIDENTIAL" from="ei320" to="ei322" />
+<SLINK lid="l38" relType="MODAL" from="ei322" to="ei321" />
+<SLINK lid="l39" relType="EVIDENTIAL" from="ei323" to="ei324" />
+<SLINK lid="l40" relType="MODAL" from="ei324" to="ei325" />
+<SLINK lid="l41" relType="MODAL" from="ei329" to="ei328" />
+<SLINK lid="l42" relType="MODAL" from="ei331" to="ei332" />
+<SLINK lid="l43" relType="MODAL" from="ei334" to="ei335" />
+<SLINK lid="l44" relType="EVIDENTIAL" from="ei337" to="ei327" />
+<SLINK lid="l45" relType="FACTIVE" from="ei337" to="ei326" />
+</TimeML>

@@ -1,0 +1,67 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891101-0032
+= 891101
+891101-0032.
+International Brief -- Coates Brothers PLC:
+@  Orkem Bids $7.43 a Share
+@  For Stake It Doesn't Own
+<TIMEX3 tid="t39" type="DATE" value="1989-11-01" temporalFunction="false" functionInDocument="CREATION_TIME">11/01/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>F.ORK EUROP U.CTB
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+CHEMICALS, PLASTICS (CHM)
+Orkem S.A., a French state-controlled chemical manufacturer, is <EVENT eid="e1" class="OCCURRENCE" stem="make" offsets="151 157">making</EVENT> a friendly <EVENT eid="e2" class="OCCURRENCE" stem="bid" offsets="169 172">bid</EVENT> of 470 pence ($7.43) a share for the 59.2% of U.K. specialty chemical group Coates Brothers PLC which it does n't <SIGNAL sid="s40" offsets="287 294">already</SIGNAL> <EVENT eid="e3" class="STATE" stem="own" offsets="295 298">own</EVENT>, the two sides <EVENT eid="e5" class="REPORTING" stem="say" offsets="314 318">said</EVENT>.
+The <EVENT eid="e6" class="OCCURRENCE" stem="offer" offsets="324 329">offer</EVENT>, which values the whole of Coates at #301 million, has <SIGNAL sid="s73" offsets="385 392">already</SIGNAL> been <EVENT eid="e8" class="I_ACTION" stem="accept" offsets="398 406">accepted</EVENT> by Coates executives and other shareholders owning 12.4% of the company.
+The <EVENT eid="e10" class="OCCURRENCE" stem="acceptance" offsets="484 495">acceptances</EVENT> <EVENT eid="e11" class="OCCURRENCE" stem="give" offsets="496 500">give</EVENT> Orkem a controlling 53.2% <EVENT eid="e42" class="STATE" stem="stake" offsets="527 532">stake</EVENT> in the company.
+Orkem and Coates <EVENT eid="e12" class="REPORTING" stem="say" offsets="566 570">said</EVENT> <TIMEX3 tid="t50" type="DATE" value="1989-10-25" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t39" offsets="571 585">last Wednesday</TIMEX3> that the two were <EVENT eid="e13" class="I_STATE" stem="consider" offsets="604 615">considering</EVENT> a <EVENT eid="e14" class="OCCURRENCE" stem="merger" offsets="618 624">merger</EVENT>, through Orkem's British subsidiary, Orkem Coatings U.K. Ltd.
+Orkem, France's third-largest chemical group, <EVENT eid="e15" class="REPORTING" stem="say" offsets="733 737">said</EVENT> it would <EVENT eid="e16" class="OCCURRENCE" stem="fund" offsets="747 751">fund</EVENT> the <EVENT eid="e18" class="OCCURRENCE" stem="acquisition" offsets="756 767">acquisition</EVENT> through internal resources.
+The <EVENT eid="e19" class="OCCURRENCE" stem="takeover" offsets="800 808">takeover</EVENT> would be <SIGNAL sid="s44" offsets="818 829">followed by</SIGNAL> a <EVENT eid="e45" class="OCCURRENCE" stem="restructure" offsets="832 845">restructuring</EVENT> of Orkem's U.K. unit, including the <EVENT eid="e22" class="OCCURRENCE" stem="addition" offsets="882 890">addition</EVENT> of related Orkem businesses and possibly further <EVENT eid="e24" class="OCCURRENCE" stem="acquisition" offsets="940 952">acquisitions</EVENT>.
+Orkem <EVENT eid="e25" class="REPORTING" stem="say" offsets="960 964">said</EVENT> it eventually would <EVENT eid="e26" class="I_ACTION" stem="seek" offsets="985 989">seek</EVENT> to <EVENT eid="e29" class="OCCURRENCE" stem="make" offsets="993 997">make</EVENT> a public share <EVENT eid="e30" class="OCCURRENCE" stem="offer" offsets="1013 1021">offering</EVENT> in its U.K. business.</TEXT>
+<MAKEINSTANCE eid="e15" eiid="ei166" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e45" eiid="ei170" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" modality="would" />
+<MAKEINSTANCE eid="e12" eiid="ei163" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei155" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e13" eiid="ei164" tense="PAST" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei172" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei160" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei161" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei159" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e42" eiid="ei162" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e25" eiid="ei173" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e30" eiid="ei176" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e14" eiid="ei165" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e22" eiid="ei171" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e29" eiid="ei175" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1" eiid="ei154" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei158" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e16" eiid="ei167" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e19" eiid="ei169" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei174" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e5" eiid="ei157" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei156" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei168" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l1" relType="BEFORE" from="ei157" to="t39" />
+<TLINK lid="l2" relType="INCLUDES" from="ei154" to="t39" />
+<TLINK lid="l3" relType="IDENTITY" from="ei154" to="ei155" />
+<TLINK lid="l4" relType="INCLUDES" from="ei156" to="t39" signalID="s40" />
+<TLINK lid="l5" relType="INCLUDES" from="ei158" to="ei155" />
+<TLINK lid="l6" relType="INCLUDES" from="ei159" to="t39" signalID="s73" />
+<TLINK lid="l7" relType="IDENTITY" from="ei160" to="ei159" />
+<TLINK lid="l8" relType="IDENTITY" from="ei160" to="ei161" />
+<TLINK lid="l9" relType="BEFORE" from="ei161" to="ei162" />
+<TLINK lid="l10" relType="IS_INCLUDED" from="ei163" to="t50" />
+<TLINK lid="l11" relType="IDENTITY" from="ei166" to="ei163" />
+<TLINK lid="l12" relType="SIMULTANEOUS" from="ei167" to="ei168" />
+<TLINK lid="l13" relType="BEFORE" from="ei169" to="ei170" signalID="s44" />
+<TLINK lid="l14" relType="INCLUDES" from="ei170" to="ei171" />
+<TLINK lid="l15" relType="INCLUDES" from="ei170" to="ei172" />
+<TLINK lid="l16" relType="IDENTITY" from="ei173" to="ei163" />
+<TLINK lid="l17" relType="IDENTITY" from="ei175" to="ei176" />
+<SLINK lid="l18" relType="EVIDENTIAL" from="ei157" to="ei154" />
+<SLINK lid="l19" relType="FACTIVE" from="ei159" to="ei158" />
+<SLINK lid="l20" relType="EVIDENTIAL" from="ei163" to="ei164" />
+<SLINK lid="l21" relType="MODAL" from="ei164" to="ei165" />
+<SLINK lid="l22" relType="EVIDENTIAL" from="ei166" to="ei167" />
+<SLINK lid="l23" relType="EVIDENTIAL" from="ei173" to="ei174" />
+<SLINK lid="l24" relType="MODAL" from="ei174" to="ei175" />
+</TimeML>

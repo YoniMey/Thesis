@@ -1,0 +1,50 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891101-0099
+= 891101
+891101-0099.
+Letters to the Editor:
+@  Innovators Overlooked
+<TIMEX3 tid="t34" type="DATE" value="1989-11-01" temporalFunction="false" functionInDocument="CREATION_TIME">11/01/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>MUTUAL AND MONEY-MARKET FUNDS (FND)
+I was <EVENT eid="e41" class="I_STATE" stem="please" offsets="42 49">pleased</EVENT> to <EVENT eid="e2" class="I_ACTION" stem="note" offsets="53 57">note</EVENT> that your <TIMEX3 tid="t42" type="DATE" value="1989-10-23" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t34" offsets="68 75">Oct. 23</TIMEX3> Centennial Journal item <EVENT eid="e3" class="OCCURRENCE" stem="recognize" offsets="100 110">recognized</EVENT> the money-fund concept as one of the significant events of the past century.
+Actually, <TIMEX3 tid="t39" type="DURATION" value="P2Y" mod="APPROX" temporalFunction="false" functionInDocument="NONE" endPoint="t42" offsets="198 217">about two years ago</TIMEX3>, the Journal <EVENT eid="e4" class="OCCURRENCE" stem="list" offsets="231 237">listed</EVENT> the <EVENT eid="e5" class="ASPECTUAL" stem="creation" offsets="242 250">creation</EVENT> of the money fund as one of the 10 most significant events in the world of finance <SIGNAL sid="s24" offsets="334 336">in</SIGNAL> <TIMEX3 tid="t40" type="DATE" value="19XX" temporalFunction="false" functionInDocument="NONE" offsets="337 353">the 20th century</TIMEX3>.
+But the Reserve Fund, America's first money fund, was not <EVENT eid="e9" class="OCCURRENCE" stem="name" offsets="413 418">named</EVENT>, nor were the creators of the money-fund concept, Harry Brown and myself.
+We <EVENT eid="e11" class="OCCURRENCE" stem="innovate" offsets="496 505">innovated</EVENT> telephone <EVENT eid="e29" class="OCCURRENCE" stem="redemption" offsets="516 527">redemptions</EVENT>, daily dividends, total <EVENT eid="e30" class="OCCURRENCE" stem="elimination" offsets="552 563">elimination</EVENT> of share certificates and the constant $1 pershare <EVENT eid="e31" class="OCCURRENCE" stem="price" offsets="615 622">pricing</EVENT>, all of which were painfully <EVENT eid="e15" class="I_ACTION" stem="think" offsets="652 659">thought</EVENT> out and not the result of some <EVENT eid="e32" class="STATE" stem="inadvertence" offsets="691 703">inadvertence</EVENT> on the part of the SEC.
+BRUCE R. BENT
+President
+The Reserve Fund
+New York</TEXT>
+<MAKEINSTANCE eid="e2" eiid="ei124" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei130" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e15" eiid="ei133" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e41" eiid="ei123" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei127" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e32" eiid="ei134" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e9" eiid="ei128" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei126" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e31" eiid="ei132" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei129" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei125" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e30" eiid="ei131" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l1" relType="BEFORE" from="ei123" to="t34" />
+<TLINK lid="l2" relType="BEFORE" from="ei125" to="ei123" />
+<TLINK lid="l3" relType="IS_INCLUDED" from="ei125" to="t42" />
+<TLINK lid="l4" relType="BEFORE" from="ei126" to="ei125" />
+<TLINK lid="l5" relType="IS_INCLUDED" from="ei127" to="t40" signalID="s24" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei128" to="ei126" />
+<TLINK lid="l8" relType="IS_INCLUDED" from="ei129" to="t40" signalID="s24" />
+<TLINK lid="l9" relType="INCLUDES" from="ei129" to="ei130" />
+<TLINK lid="l10" relType="INCLUDES" from="ei129" to="ei131" />
+<TLINK lid="l11" relType="INCLUDES" from="ei129" to="ei132" />
+<TLINK lid="l12" relType="BEFORE" from="ei134" to="ei129" />
+<TLINK lid="l13" relType="BEFORE" from="ei133" to="ei129" />
+<TLINK lid="l14" relType="BEGINS" from="ei126" to="t39" />
+<TLINK lid="l15" relType="ENDS" from="ei125" to="t39" />
+<SLINK lid="l21" relType="FACTIVE" from="ei129" to="ei132" />
+<SLINK lid="l20" relType="FACTIVE" from="ei129" to="ei131" />
+<SLINK lid="l19" relType="FACTIVE" from="ei129" to="ei130" />
+<SLINK lid="l18" relType="EVIDENTIAL" from="ei124" to="ei125" />
+<SLINK lid="l16" relType="FACTIVE" from="ei123" to="ei124" />
+<SLINK lid="l17" relType="FACTIVE" from="ei126" to="ei127" />
+</TimeML>

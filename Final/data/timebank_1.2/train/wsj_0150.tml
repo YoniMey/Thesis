@@ -1,0 +1,57 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891102-0041
+= 891102
+891102-0041.
+Business Brief -- Primerica Corp.:
+@  A.L. Williams Corp. Merges
+@  Into Firm on Holders' Vote
+<TIMEX3 tid="t20" type="DATE" value="1989-11-02" temporalFunction="false" functionInDocument="CREATION_TIME">11/02/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>PA
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+A.L. Williams Corp.  was <EVENT eid="e1" class="OCCURRENCE" offsets="71 77">merged</EVENT> into Primerica Corp., New York, <SIGNAL sid="s3" offsets="110 115">after</SIGNAL> a special <EVENT eid="e2" class="OCCURRENCE" offsets="126 133">meeting</EVENT> of Williams shareholders <EVENT eid="e4" class="I_ACTION" offsets="159 166">cleared</EVENT> the <EVENT eid="e23" class="OCCURRENCE" offsets="171 182">transaction</EVENT>, the companies <EVENT eid="e5" class="REPORTING" offsets="198 202">said</EVENT>.
+Primerica, which  had <EVENT eid="e6" class="STATE" offsets="226 231">owned</EVENT> nearly 70% of Williams,  will <EVENT eid="e7" class="OCCURRENCE" offsets="262 265">pay</EVENT> about 16.7 million shares, <TIMEX3 tid="t25" type="TIME" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t20" offsets="293 302">currently</TIMEX3> <EVENT eid="e8" class="STATE" offsets="303 309">valued</EVENT> at almost $472 million, for the rest of Williams.
+The financial-services company  will <EVENT eid="e9" class="OCCURRENCE" offsets="397 400">pay</EVENT> 0.82 share for each Williams share.
+Williams shares, which were  to  be <EVENT eid="e10" class="OCCURRENCE" offsets="473 481">delisted</EVENT> from the New York Stock Exchange <SIGNAL sid="s82" offsets="515 520">after</SIGNAL> the <EVENT eid="e26" class="OCCURRENCE" offsets="525 530">close</EVENT> of composite trading <TIMEX3 tid="t21" type="DATE" value="1989-11-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t20" offsets="552 561">yesterday</TIMEX3>, <EVENT eid="e11" class="OCCURRENCE" offsets="563 569">closed</EVENT> at $23.25, off 12.5 cents.
+Primerica <EVENT eid="e12" class="I_ACTION" offsets="607 613">closed</EVENT> at $28.25, down 50 cents.
+Williams, Duluth, Ga., is an insurance and financial-services holding company.
+Its subsidiaries' services  are marketed by closely held A.L. Williams amp Associates.
+Primerica, as expected, also <EVENT eid="e27" class="OCCURRENCE" offsets="835 843">acquired</EVENT> certain assets of the agency and <EVENT eid="e17" class="OCCURRENCE" offsets="877 884">assumed</EVENT> certain of its liabilities.
+Terms were n't <EVENT eid="e18" class="REPORTING" offsets="928 937">disclosed</EVENT>.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei137" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei138" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei139" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei140" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e5" eiid="ei141" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei142" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei143" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei144" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei145" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei146" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei147" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei148" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei149" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e27" eiid="ei150" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei151" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei152" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<TLINK lid="l1" relType="AFTER" from="ei143" to="t20" />
+<TLINK lid="l2" relType="INCLUDES" from="t25" to="t20" />
+<TLINK lid="l3" relType="IS_INCLUDED" from="ei144" to="t25" />
+<TLINK lid="l4" relType="INCLUDES" from="ei138" to="ei139" />
+<TLINK lid="l5" relType="SIMULTANEOUS" from="ei145" to="ei143" />
+<TLINK lid="l6" relType="AFTER" from="ei145" to="t20" />
+<TLINK lid="l7" relType="AFTER" from="ei146" to="ei147" signalID="s82" />
+<TLINK lid="l9" relType="IS_INCLUDED" from="ei147" to="t21" />
+<TLINK lid="l10" relType="IBEFORE" from="t21" to="t20" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="ei148" to="t21" />
+<TLINK lid="l12" relType="IS_INCLUDED" from="ei149" to="t21" />
+<TLINK lid="l13" relType="IS_INCLUDED" from="ei141" to="t20" />
+<TLINK lid="l14" relType="SIMULTANEOUS" from="ei150" to="ei140" />
+<TLINK lid="l15" relType="IDENTITY" from="ei140" to="ei137" />
+<TLINK lid="l16" relType="BEFORE" from="ei142" to="t20" />
+<TLINK lid="l17" relType="AFTER" from="ei137" to="ei138" signalID="s3" />
+<TLINK lid="l18" relType="SIMULTANEOUS" from="ei151" to="ei140" />
+<TLINK lid="l19" relType="IS_INCLUDED" from="ei152" to="t20" />
+<SLINK lid="l20" relType="MODAL" from="ei139" to="ei140" />
+<SLINK lid="l21" relType="EVIDENTIAL" from="ei141" to="ei137" />
+</TimeML>

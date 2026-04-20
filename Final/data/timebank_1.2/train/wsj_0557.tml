@@ -1,0 +1,132 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891030-0143
+= 891030
+891030-0143.
+RJR Is Selling
+@  Candy Brands
+@  For $370 Million
+@  ----
+@  By Peter Waldman
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t78" type="DATE" value="1989-10-30" temporalFunction="false" functionInDocument="CREATION_TIME">10/30/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>RJR Z.NES
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+FOOD PRODUCTS (FOD)
+RJR Nabisco Inc. <EVENT eid="e1" class="REPORTING" offsets="90 94">said</EVENT> it <EVENT eid="e2" class="I_STATE" offsets="98 104">agreed</EVENT> to <EVENT eid="e4" class="OCCURRENCE" offsets="108 112">sell</EVENT> its Baby Ruth, Butterfinger and Pearson candy businesses to Nestle S.A.'s Nestle Foods unit for $370 million.
+The <EVENT eid="e5" class="OCCURRENCE" offsets="227 231">sale</EVENT>, at a higher <EVENT eid="e121" class="STATE" offsets="245 250">price</EVENT> than some analysts had <EVENT eid="e7" class="I_STATE" offsets="274 282">expected</EVENT>, <EVENT eid="e8" class="I_ACTION" offsets="284 289">helps</EVENT> the food and tobacco giant <EVENT eid="e72" class="OCCURRENCE" offsets="317 322">raise</EVENT> funds to <EVENT eid="e10" class="OCCURRENCE" offsets="332 335">pay</EVENT> debt and <EVENT eid="e11" class="OCCURRENCE" offsets="345 351">boosts</EVENT> Nestle's 7% share of the U.S. candy market to <EVENT eid="e73" class="STATE" offsets="398 407">about 12%</EVENT>.
+The candy businesses <EVENT eid="e75" class="STATE" offsets="430 433">had</EVENT> <EVENT eid="e76" class="STATE" offsets="434 439">sales</EVENT> of about $154 million <TIMEX3 tid="t79" type="DATE" value="1988" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t78" offsets="462 471">last year</TIMEX3>, which was roughly 12% of total revenue for RJR's Planters LifeSavers unit, <EVENT eid="e80" class="REPORTING" offsets="548 557">according</EVENT> to a memorandum <EVENT eid="e14" class="OCCURRENCE" offsets="574 585">distributed</EVENT> by RJR's owner, Kohlberg Kravis Roberts amp Co., to bankers <TIMEX3 tid="t82" type="DATE" value="1988-12" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t78" offsets="646 659">last December</TIMEX3>.
+The Nestle acquisition includes a candy plant in Franklin Park, Ill., which employs about 800 workers.
+The <EVENT eid="e17" class="OCCURRENCE" offsets="768 772">sale</EVENT>, which had been <EVENT eid="e18" class="I_STATE" offsets="789 797">expected</EVENT>, is part of KKR's <EVENT eid="e83" class="I_STATE" offsets="816 823">program</EVENT> to <EVENT eid="e20" class="OCCURRENCE" offsets="827 830">pay</EVENT> down $5 billion of a $6 billion bridge loan <SIGNAL sid="s84" offsets="875 877">by</SIGNAL> <TIMEX3 tid="t85" type="DATE" value="1990-02" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t78" offsets="878 886">February</TIMEX3>.
+Roughly $2 billion of that debt has <SIGNAL sid="s86" offsets="924 931">already</SIGNAL> been <EVENT eid="e21" class="OCCURRENCE" offsets="937 943">repaid</EVENT> from previous asset sales, and RJR <EVENT eid="e23" class="I_STATE" offsets="979 986">expects</EVENT> to <EVENT eid="e24" class="OCCURRENCE" offsets="990 993">use</EVENT> another $2 billion from the pending, two-part <EVENT eid="e25" class="OCCURRENCE" offsets="1040 1044">sale</EVENT> of most of its Del Monte unit.
+That <EVENT eid="e26" class="OCCURRENCE" offsets="1081 1085">sale</EVENT>, however , could still <EVENT eid="e89" class="OCCURRENCE" offsets="1109 1113">fall</EVENT> through <SIGNAL sid="s28" offsets="1122 1124">if</SIGNAL> financing problems <EVENT eid="e29" class="OCCURRENCE" offsets="1144 1151">develop</EVENT>.
+Thus, it remains crucial for RJR to obtain top dollar for its smaller assets like the candy brands.
+Louis Gerstner Jr., chairman and chief executive officer of New York-based RJR, called the sale a "significant step" in the company's divestiture program, as well as a "a strategic divestiture."
+<SIGNAL sid="s274" offsets="1448 1453">Since</SIGNAL> KKR <EVENT eid="e38" class="OCCURRENCE" offsets="1458 1464">bought</EVENT> RJR <SIGNAL sid="s90" offsets="1469 1471">in</SIGNAL> <TIMEX3 tid="t91" type="DATE" value="1989-02" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t78" offsets="1472 1480">February</TIMEX3> for $25 billion of debt, it has <EVENT eid="e39" class="I_STATE" offsets="1513 1519">agreed</EVENT> to <EVENT eid="e41" class="OCCURRENCE" offsets="1523 1527">sell</EVENT> nearly $5 billion of RJR assets.
+RJR's executives have <EVENT eid="e42" class="REPORTING" offsets="1583 1587">said</EVENT> they will <EVENT eid="e43" class="OCCURRENCE" offsets="1598 1606">dispense</EVENT> with certain brands, in particular, that are n't  <EVENT eid="e93" class="STATE" offsets="1657 1664">leaders</EVENT> in their markets.
+"RJR Nabisco and Planters LifeSavers will <EVENT eid="e94" class="OCCURRENCE" offsets="1725 1736">concentrate</EVENT> more on our own core businesses," Mr. Gerstner <EVENT eid="e50" class="REPORTING" offsets="1784 1788">said</EVENT> <TIMEX3 tid="t95" type="DATE" value="1989-10-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t78" offsets="1789 1795">Friday</TIMEX3>.
+Baby Ruth and Butterfinger are both among the top-selling 15 chocolate bars in the U.S., but RJR's overall share of the roughly $5.1 billion market is less than 5%.
+Nestle's <EVENT eid="e96" class="STATE" offsets="1971 1976">share</EVENT> of 7% <SIGNAL sid="s98" offsets="1983 1989">before</SIGNAL> <TIMEX3 tid="t99" type="DATE" value="1989-10-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t78" offsets="1990 1996">Friday</TIMEX3>'s <EVENT eid="e52" class="OCCURRENCE" offsets="1999 2008">purchases</EVENT> is far below the shares of market leaders Hershey Foods Corp. and Mars Inc., which have about 40% and 36% of the market, respectively.
+"This means Nestle is now in the candybar business in a big way," <EVENT eid="e61" class="REPORTING" offsets="2210 2214">said</EVENT> Lisbeth Echeandia, publisher of Orlando, Fla.-based Confectioner Magazine.
+"For them, it makes all kinds of sense.
+They've been <EVENT eid="e64" class="OCCURRENCE" offsets="2343 2348">given</EVENT> a mandate from Switzerland" to <EVENT eid="e67" class="I_ACTION" offsets="2380 2386">expand</EVENT> their U.S. chocolate <EVENT eid="e100" class="OCCURRENCE" offsets="2408 2418">operations</EVENT>.
+Nestle S.A. is based in Vevey, Switzerland.
+The new candy bars, "<EVENT eid="e69" class="OCCURRENCE" offsets="2485 2489">make</EVENT> an important <EVENT eid="e70" class="OCCURRENCE" offsets="2503 2515">contribution</EVENT> to our Nestle Foods commitment to this very important strategic unit," <EVENT eid="e71" class="REPORTING" offsets="2587 2591">said</EVENT> C. Alan MacDonald, president of Nestle Foods in Purchase, N.Y.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei1989" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei1990" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei1991" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei1992" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e121" eiid="ei1993" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei1994" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei1995" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e72" eiid="ei1996" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei1997" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei1998" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e73" eiid="ei1999" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e75" eiid="ei2000" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e76" eiid="ei2001" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e80" eiid="ei2002" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei2003" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei2004" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e18" eiid="ei2005" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e83" eiid="ei2006" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e20" eiid="ei2007" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e21" eiid="ei2008" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei2009" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei2010" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei2011" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei2012" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e89" eiid="ei2013" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e29" eiid="ei2014" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei2015" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei2016" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e41" eiid="ei2017" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e42" eiid="ei2018" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e43" eiid="ei2019" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e93" eiid="ei2020" tense="PRESENT" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e94" eiid="ei2021" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e50" eiid="ei2022" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e96" eiid="ei2023" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e52" eiid="ei2024" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e61" eiid="ei2025" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e64" eiid="ei2026" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e67" eiid="ei2027" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e100" eiid="ei2028" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e69" eiid="ei2029" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e70" eiid="ei2030" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e71" eiid="ei2031" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l54" relType="IS_INCLUDED" from="ei2002" to="t82" />
+<TLINK lid="l1" relType="BEFORE" from="ei1989" to="t78" />
+<TLINK lid="l2" relType="IDENTITY" from="ei1992" to="ei1991" />
+<TLINK lid="l3" relType="BEFORE" from="ei1994" to="ei1992" />
+<TLINK lid="l4" relType="BEFORE" from="ei1994" to="ei1990" />
+<TLINK lid="l5" relType="BEFORE" from="ei1992" to="ei1995" />
+<TLINK lid="l6" relType="BEFORE" from="ei1992" to="ei1998" />
+<TLINK lid="l7" relType="SIMULTANEOUS" from="ei1995" to="ei1998" />
+<TLINK lid="l8" relType="ENDED_BY" from="ei1998" to="ei1999" />
+<TLINK lid="l9" relType="IDENTITY" from="ei2000" to="ei2001" />
+<TLINK lid="l10" relType="BEFORE" from="ei2000" to="t78" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="ei2000" to="t79" />
+<TLINK lid="l12" relType="IS_INCLUDED" from="ei2003" to="t82" />
+<TLINK lid="l13" relType="IDENTITY" from="ei2004" to="ei1992" />
+<TLINK lid="l14" relType="BEFORE" from="ei2005" to="t78" />
+<TLINK lid="l15" relType="IS_INCLUDED" from="ei2004" to="ei2006" />
+<TLINK lid="l16" relType="ENDED_BY" from="ei2007" to="t85" signalID="s84" />
+<TLINK lid="l17" relType="BEFORE" from="ei2008" to="t78" signalID="s86" />
+<TLINK lid="l18" relType="INCLUDES" from="ei2009" to="t78" />
+<TLINK lid="l19" relType="BEFORE" from="ei2011" to="ei2010" />
+<TLINK lid="l20" relType="IDENTITY" from="ei2012" to="ei2011" />
+<TLINK lid="l21" relType="AFTER" from="ei2013" to="ei2014" />
+<TLINK lid="l22" relType="BEFORE" from="ei2013" to="ei2012" />
+<TLINK lid="l23" relType="IS_INCLUDED" from="ei2015" to="t91" signalID="s90" />
+<TLINK lid="l24" relType="AFTER" from="ei2016" to="ei2015" signalID="s274" />
+<TLINK lid="l25" relType="BEFORE" from="ei2018" to="t78" />
+<TLINK lid="l26" relType="BEFORE" from="ei2020" to="ei2019" />
+<TLINK lid="l27" relType="AFTER" from="ei2021" to="t78" />
+<TLINK lid="l28" relType="IS_INCLUDED" from="ei2022" to="t95" />
+<TLINK lid="l29" relType="BEFORE" from="ei2023" to="ei2024" signalID="s98" />
+<TLINK lid="l30" relType="IS_INCLUDED" from="ei2024" to="t99" />
+<TLINK lid="l31" relType="SIMULTANEOUS" from="ei2024" to="ei1991" />
+<TLINK lid="l32" relType="BEFORE" from="ei2025" to="t78" />
+<TLINK lid="l33" relType="BEFORE" from="ei2026" to="t78" />
+<TLINK lid="l34" relType="BEFORE" from="ei2026" to="ei2025" />
+<TLINK lid="l35" relType="BEFORE" from="ei2031" to="t78" />
+<TLINK lid="l36" relType="IDENTITY" from="ei2029" to="ei2030" />
+<SLINK lid="l37" relType="CONDITIONAL" from="ei2014" to="ei2013" signalID="s28" />
+<SLINK lid="l38" relType="EVIDENTIAL" from="ei1989" to="ei1990" />
+<SLINK lid="l39" relType="MODAL" from="ei1990" to="ei1991" />
+<SLINK lid="l40" relType="MODAL" from="ei1994" to="ei1993" />
+<SLINK lid="l41" relType="MODAL" from="ei1995" to="ei1996" />
+<SLINK lid="l42" relType="FACTIVE" from="ei1996" to="ei1997" />
+<SLINK lid="l43" relType="EVIDENTIAL" from="ei2002" to="ei2000" />
+<SLINK lid="l44" relType="MODAL" from="ei2005" to="ei2004" />
+<SLINK lid="l45" relType="MODAL" from="ei2006" to="ei2007" />
+<SLINK lid="l46" relType="MODAL" from="ei2009" to="ei2010" />
+<SLINK lid="l47" relType="MODAL" from="ei2016" to="ei2017" />
+<SLINK lid="l48" relType="EVIDENTIAL" from="ei2018" to="ei2019" />
+<SLINK lid="l49" relType="EVIDENTIAL" from="ei2022" to="ei2021" />
+<SLINK lid="l50" relType="MODAL" from="ei2026" to="ei2027" />
+<SLINK lid="l51" relType="FACTIVE" from="ei2027" to="ei2028" />
+<SLINK lid="l52" relType="EVIDENTIAL" from="ei2025" to="ei2026" />
+<SLINK lid="l53" relType="EVIDENTIAL" from="ei2031" to="ei2029" />
+</TimeML>

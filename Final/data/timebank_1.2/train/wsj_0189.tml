@@ -1,0 +1,126 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891102-0001
+= 891102
+891102-0001.
+Ralston Profit
+@  Declined 47%
+@  In 4th Quarter
+@  ---
+@  By Richard Gibson
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t35" type="DATE" value="1989-11-02" temporalFunction="false" functionInDocument="CREATION_TIME">11/02/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>RAL
+EARNINGS (ERN)
+FOOD PRODUCTS (FOD)
+Ralston Purina Co. <EVENT eid="e1" class="REPORTING" offsets="58 66">reported</EVENT> a 47% <EVENT eid="e1991" class="OCCURRENCE" offsets="73 80">decline</EVENT> in <TIMEX3 tid="t38" type="DURATION" value="1989-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="84 98">fourth-quarter</TIMEX3> <EVENT eid="e2018" class="OCCURRENCE" offsets="99 107">earnings</EVENT>, <EVENT eid="e2" class="I_STATE" offsets="109 119">reflecting</EVENT> restructuring <EVENT eid="e2033" class="OCCURRENCE" offsets="134 139">costs</EVENT> as well as a more difficult pet food market.
+The St. Louis company <EVENT eid="e3" class="OCCURRENCE" offsets="207 213">earned</EVENT> $45.2 million, or 65 cents a share, compared with $84.9 million, or $1.24 a share, <TIMEX3 tid="t39" type="DATE" value="1988-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t38" offsets="297 311">a year earlier</TIMEX3>.
+<EVENT eid="e2044" class="OCCURRENCE" offsets="313 318">Sales</EVENT> <SIGNAL sid="s2049" offsets="319 321">in</SIGNAL> <TIMEX3 tid="t42" type="DATE" value="1989-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="322 339">the latest period</TIMEX3> were $1.76 billion, a 13% <EVENT eid="e1992" class="OCCURRENCE" offsets="366 374">increase</EVENT> from <TIMEX3 tid="t43" type="DATE" value="1988-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t42" offsets="380 389">last year</TIMEX3>'s $1.55 billion.
+<SIGNAL sid="s2066" offsets="407 410">For</SIGNAL> <TIMEX3 tid="t41" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="411 419">the year</TIMEX3> <EVENT eid="e5" class="ASPECTUAL" offsets="420 425">ended</EVENT> <TIMEX3 tid="t40" type="DATE" value="1989-09-30" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="426 434">Sept. 30</TIMEX3>, Ralston <EVENT eid="e6" class="OCCURRENCE" offsets="444 450">earned</EVENT> $422.5 million, or $6.44 a share, up 8.9% from $387.8 million, or $5.63 a share.
+<TIMEX3 tid="t50" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="532 541">This year</TIMEX3>'s <EVENT eid="e1993" class="OCCURRENCE" offsets="544 551">results</EVENT> included a <EVENT eid="e1994" class="OCCURRENCE" offsets="563 567">gain</EVENT> of $70.2 million on the <EVENT eid="e8" class="OCCURRENCE" offsets="592 600">disposal</EVENT> of seafood operations.
+<EVENT eid="e1995" class="OCCURRENCE" offsets="624 629">Sales</EVENT> <SIGNAL sid="s2085" offsets="630 633">for</SIGNAL> <TIMEX3 tid="t44" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="634 647">the full year</TIMEX3> were $6.6 billion, up 13% from $5.8 billion.
+Ralston <EVENT eid="e10" class="REPORTING" offsets="701 705">said</EVENT> its restructuring <EVENT eid="e1999" class="OCCURRENCE" offsets="724 729">costs</EVENT> <EVENT eid="e11" class="OCCURRENCE" offsets="730 737">include</EVENT> the <EVENT eid="e1996" class="OCCURRENCE" offsets="742 751">phase-out</EVENT> of a battery facility in Greenville, N.C., the <TIMEX3 tid="t45" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="799 805">recent</TIMEX3> <EVENT eid="e1997" class="OCCURRENCE" offsets="806 813">closing</EVENT> of a Hostess cake bakery in Cincinnati and a <EVENT eid="e1998" class="OCCURRENCE" offsets="859 868">reduction</EVENT> in staff throughout the company.
+The battery plant, which <EVENT eid="e13" class="OCCURRENCE" offsets="927 932">makes</EVENT> rechargeable nickel cadmium and carbon zinc products,  will  be <EVENT eid="e14" class="OCCURRENCE" offsets="997 1003">closed</EVENT> over <TIMEX3 tid="t46" type="DATE" value="1990" mod="APPROX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="1009 1028">the next year or so</TIMEX3>, a spokesman <EVENT eid="e2000" class="REPORTING" offsets="1042 1046">said</EVENT>.
+Ralston <EVENT eid="e15" class="I_STATE" offsets="1056 1066">attributed</EVENT> its <TIMEX3 tid="t47" type="DATE" value="1989-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="1071 1085">fourth-quarter</TIMEX3> <EVENT eid="e2001" class="OCCURRENCE" offsets="1086 1091">slump</EVENT> partly to higher <EVENT eid="e2003" class="OCCURRENCE" offsets="1109 1114">costs</EVENT> of ingredients in the pet food business as well as competitive <EVENT eid="e2002" class="OCCURRENCE" offsets="1178 1187">pressures</EVENT>, which <EVENT eid="e18" class="I_STATE" offsets="1195 1203">required</EVENT> higher advertising <EVENT eid="e2004" class="OCCURRENCE" offsets="1223 1231">spending</EVENT>.
+<SIGNAL sid="s2159" offsets="1233 1236">For</SIGNAL> <TIMEX3 tid="t48" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="1237 1245">the year</TIMEX3>, pet food volume was <EVENT eid="e2154" class="STATE" offsets="1267 1271">flat</EVENT>, the company <EVENT eid="e19" class="REPORTING" offsets="1285 1289">said</EVENT>.
+Its cereal division <EVENT eid="e20" class="OCCURRENCE" offsets="1311 1319">realized</EVENT> higher operating <EVENT eid="e2005" class="OCCURRENCE" offsets="1337 1343">profit</EVENT> <SIGNAL sid="s2176" offsets="1344 1346">on</SIGNAL> volume <EVENT eid="e21" class="OCCURRENCE" offsets="1354 1363">increases</EVENT>, but also <EVENT eid="e2006" class="OCCURRENCE" offsets="1374 1379">spent</EVENT> more on <EVENT eid="e24" class="OCCURRENCE" offsets="1388 1397">promotion</EVENT>.
+The Continental Baking business <EVENT eid="e26" class="OCCURRENCE" offsets="1431 1440">benefited</EVENT> from higher margins on bread and on <EVENT eid="e2007" class="STATE" offsets="1477 1486">increased</EVENT> cake <EVENT eid="e2008" class="OCCURRENCE" offsets="1492 1497">sales</EVENT>, it <EVENT eid="e30" class="REPORTING" offsets="1502 1507">added</EVENT>.
+Ralston <EVENT eid="e31" class="REPORTING" offsets="1517 1521">said</EVENT> its Eveready battery unit  was <EVENT eid="e32" class="OCCURRENCE" offsets="1553 1557">hurt</EVENT> by <EVENT eid="e33" class="ASPECTUAL" offsets="1561 1571">continuing</EVENT> economic <EVENT eid="e2009" class="OCCURRENCE" offsets="1581 1589">problems</EVENT> in South America.
+Ralston shares <EVENT eid="e34" class="OCCURRENCE" offsets="1623 1629">closed</EVENT> <TIMEX3 tid="t49" type="DATE" value="1989-11-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t35" offsets="1630 1639">yesterday</TIMEX3> at $80.50, off $1, in New York Stock Exchange composite trading.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei2211" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1991" eiid="ei2212" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2018" eiid="ei2213" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2" eiid="ei2214" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2033" eiid="ei2215" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e3" eiid="ei2216" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2044" eiid="ei2217" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e1992" eiid="ei2218" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e5" eiid="ei2219" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei2220" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1993" eiid="ei2221" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e1994" eiid="ei2222" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e8" eiid="ei2223" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e1995" eiid="ei2224" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei2225" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1999" eiid="ei2226" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei2227" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1996" eiid="ei2228" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e1997" eiid="ei2229" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e1998" eiid="ei2230" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e13" eiid="ei2231" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei2232" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2000" eiid="ei2233" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei2234" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2001" eiid="ei2235" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2003" eiid="ei2236" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2002" eiid="ei2237" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e18" eiid="ei2238" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2004" eiid="ei2239" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2154" eiid="ei2240" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e19" eiid="ei2241" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei2242" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2005" eiid="ei2243" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e21" eiid="ei2244" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2006" eiid="ei2245" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei2246" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei2247" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2007" eiid="ei2248" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e2008" eiid="ei2249" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e30" eiid="ei2250" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e31" eiid="ei2251" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei2252" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei2253" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e2009" eiid="ei2254" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e34" eiid="ei2255" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l52" relType="IDENTITY" from="ei2251" to="ei2241" />
+<TLINK lid="l51" relType="IS_INCLUDED" from="ei2254" to="ei2253" />
+<TLINK lid="l50" relType="IAFTER" from="ei2250" to="ei2241" />
+<TLINK lid="l49" relType="IDENTITY" from="ei2241" to="ei2233" />
+<TLINK lid="l48" relType="SIMULTANEOUS" from="ei2234" to="ei2225" />
+<TLINK lid="l1" relType="AFTER" from="ei2252" to="ei2253" />
+<TLINK lid="l2" relType="SIMULTANEOUS" from="ei2238" to="ei2237" />
+<TLINK lid="l3" relType="IAFTER" from="ei2224" to="t44" signalID="s2085" />
+<TLINK lid="l4" relType="SIMULTANEOUS" from="ei2248" to="ei2249" />
+<TLINK lid="l5" relType="SIMULTANEOUS" from="ei2247" to="ei2248" />
+<TLINK lid="l6" relType="BEFORE" from="ei2237" to="ei2235" />
+<TLINK lid="l7" relType="SIMULTANEOUS" from="ei2245" to="ei2246" />
+<TLINK lid="l8" relType="SIMULTANEOUS" from="ei2243" to="ei2244" signalID="s2176" />
+<TLINK lid="l9" relType="BEFORE" from="ei2236" to="ei2235" />
+<TLINK lid="l10" relType="INCLUDES" from="t47" to="ei2235" />
+<TLINK lid="l11" relType="INCLUDES" from="ei2221" to="ei2222" />
+<TLINK lid="l12" relType="SIMULTANEOUS" from="ei2242" to="ei2243" />
+<TLINK lid="l13" relType="IS_INCLUDED" from="ei2255" to="t49" />
+<TLINK lid="l14" relType="DURING" from="ei2232" to="t46" />
+<TLINK lid="l15" relType="DURING" from="ei2231" to="t35" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei2230" to="ei2226" />
+<TLINK lid="l17" relType="IS_INCLUDED" from="ei2229" to="ei2226" />
+<TLINK lid="l18" relType="IS_INCLUDED" from="t45" to="ei2229" />
+<TLINK lid="l19" relType="IS_INCLUDED" from="ei2228" to="ei2226" />
+<TLINK lid="l20" relType="SIMULTANEOUS" from="ei2239" to="ei2238" />
+<TLINK lid="l21" relType="SIMULTANEOUS" from="ei2222" to="ei2223" />
+<TLINK lid="l22" relType="SIMULTANEOUS" from="ei2226" to="ei2227" />
+<TLINK lid="l23" relType="BEFORE" from="ei2211" to="t35" />
+<TLINK lid="l24" relType="IS_INCLUDED" from="ei2212" to="ei2213" />
+<TLINK lid="l25" relType="IS_INCLUDED" from="ei2213" to="t38" />
+<TLINK lid="l26" relType="SIMULTANEOUS" from="ei2214" to="ei2212" />
+<TLINK lid="l27" relType="BEFORE" from="ei2216" to="t35" />
+<TLINK lid="l28" relType="BEFORE" from="ei2225" to="t35" />
+<TLINK lid="l29" relType="IS_INCLUDED" from="ei2217" to="t42" signalID="s2049" />
+<TLINK lid="l30" relType="SIMULTANEOUS" from="ei2218" to="ei2217" />
+<TLINK lid="l31" relType="ENDED_BY" from="t41" to="ei2219" />
+<TLINK lid="l32" relType="SIMULTANEOUS" from="ei2219" to="t40" />
+<TLINK lid="l33" relType="IS_INCLUDED" from="ei2220" to="t41" signalID="s2066" />
+<TLINK lid="l34" relType="IAFTER" from="ei2240" to="t48" signalID="s2159" />
+<TLINK lid="l35" relType="INCLUDES" from="t50" to="ei2221" />
+<SLINK lid="l46" relType="EVIDENTIAL" from="ei2251" to="ei2252" />
+<SLINK lid="l45" relType="MODAL" from="ei2234" to="ei2237" />
+<SLINK lid="l44" relType="MODAL" from="ei2234" to="ei2236" />
+<SLINK lid="l36" relType="FACTIVE" from="ei2234" to="ei2235" />
+<SLINK lid="l37" relType="EVIDENTIAL" from="ei2233" to="ei2232" />
+<SLINK lid="l38" relType="EVIDENTIAL" from="ei2211" to="ei2212" />
+<SLINK lid="l39" relType="FACTIVE" from="ei2214" to="ei2215" />
+<SLINK lid="l40" relType="EVIDENTIAL" from="ei2250" to="ei2247" />
+<SLINK lid="l41" relType="EVIDENTIAL" from="ei2225" to="ei2227" />
+<SLINK lid="l42" relType="EVIDENTIAL" from="ei2241" to="ei2240" />
+<ALINK lid="l43" relType="CONTINUES" from="ei2253" to="ei2254" />
+</TimeML>

@@ -1,0 +1,259 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891026-0120
+= 891026
+891026-0120.
+Cineplex Chairman Drabinsky Considers
+@  Bid of $666 Million to Acquire Company
+@  ----
+@  By Suzanne McGee
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t177" type="DATE" value="1989-10-26" temporalFunction="false" functionInDocument="CREATION_TIME">10/26/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>CPX MCA RANKY
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+RECREATION, ENTERTAINMENT, TOYS, MOVIES, PHOTOGRAPHY, SPORTS (REC)
+TORONTO
+Cineplex Odeon Corp. directors <EVENT eid="e1" class="REPORTING" offsets="163 167">said</EVENT> the company's chairman and chief executive, Garth Drabinsky, is <EVENT eid="e2" class="I_STATE" offsets="232 243">considering</EVENT> <EVENT eid="e3" class="OCCURRENCE" offsets="244 251">bidding</EVENT> 780.6 million Canadian dollars (US$666 million) to <EVENT eid="e5" class="OCCURRENCE" offsets="303 310">acquire</EVENT> the company.
+The board <EVENT eid="e6" class="REPORTING" offsets="334 338">said</EVENT> Mr. Drabinsky and Vice Chairman Myron Gottlieb are <EVENT eid="e7" class="I_ACTION" offsets="390 401">negotiating</EVENT> <EVENT eid="e8" class="OCCURRENCE" offsets="402 411">financing</EVENT> <SIGNAL sid="s9" offsets="412 418">before</SIGNAL> <EVENT eid="e10" class="I_ACTION" offsets="419 427">offering</EVENT> C$16.40 a share to <EVENT eid="e12" class="OCCURRENCE" offsets="447 454">acquire</EVENT> all of Cineplex's shares outstanding.
+The directors <EVENT eid="e13" class="REPORTING" offsets="507 512">added</EVENT> that the two executives have n't <EVENT eid="e14" class="OCCURRENCE" offsets="546 553">reached</EVENT> a final <EVENT eid="e16" class="OCCURRENCE" offsets="562 570">decision</EVENT> to <EVENT eid="e18" class="OCCURRENCE" offsets="574 581">proceed</EVENT> with a <EVENT eid="e19" class="OCCURRENCE" offsets="589 592">bid</EVENT> and that <SIGNAL sid="s21" offsets="602 607">until</SIGNAL> an <EVENT eid="e20" class="OCCURRENCE" offsets="611 616">offer</EVENT> is <EVENT eid="e22" class="OCCURRENCE" offsets="620 624">made</EVENT> the board will <EVENT eid="e23" class="ASPECTUAL" offsets="640 648">continue</EVENT> <EVENT eid="e24" class="I_ACTION" offsets="649 656">seeking</EVENT> higher offers from other bidders.
+The directors <EVENT eid="e26" class="REPORTING" offsets="705 709">said</EVENT> <SIGNAL sid="s27" offsets="710 712">if</SIGNAL> Messrs.
+Drabinsky and Gottlieb <EVENT eid="e176" class="OCCURRENCE" offsets="744 748">mail</EVENT> an <EVENT eid="e180" class="OCCURRENCE" offsets="752 757">offer</EVENT> to shareholders <SIGNAL sid="s178" offsets="774 776">by</SIGNAL> <TIMEX3 tid="t179" type="DATE" value="1989-11-22" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t177" offsets="777 784">Nov. 22</TIMEX3>, it will <EVENT eid="e29" class="OCCURRENCE" offsets="794 803">reimburse</EVENT> them a maximum of C$8.5 million for expenses related to a bid.
+"We <EVENT eid="e33" class="I_STATE" offsets="871 879">consider</EVENT> that his bid is an <EVENT eid="e226" class="STATE" offsets="899 909">acceptable</EVENT> bid," <EVENT eid="e36" class="REPORTING" offsets="916 920">said</EVENT> Sandra Kolber, spokeswoman for the independent directors' committee <EVENT eid="e37" class="OCCURRENCE" offsets="989 998">appointed</EVENT> <TIMEX3 tid="t183" type="DATE" value="1989-05" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t177" offsets="999 1007">last May</TIMEX3> to <EVENT eid="e39" class="OCCURRENCE" offsets="1011 1018">solicit</EVENT> and <EVENT eid="e40" class="OCCURRENCE" offsets="1023 1029">review</EVENT> bids for the company in the wake of a <EVENT eid="e43" class="OCCURRENCE" offsets="1068 1075">dispute</EVENT> between Mr. Drabinsky and Cineplex's major shareholder, MCA Inc.
+MCA and Cineplex's other major shareholder, Montreal-based financier Charles Bronfman and his associates, have <EVENT eid="e44" class="I_STATE" offsets="1252 1258">agreed</EVENT> to <EVENT eid="e46" class="OCCURRENCE" offsets="1262 1268">tender</EVENT> their holdings to an offer by Mr. Drabinsky unless a higher <EVENT eid="e49" class="OCCURRENCE" offsets="1329 1334">offer</EVENT> is <EVENT eid="e50" class="OCCURRENCE" offsets="1338 1342">made</EVENT> by another bidder.
+MCA holds half of Cineplex's equity and 33% of its voting rights through restricted voting shares, while Bronfman interests hold about 24% of the company's equity.
+Ms. Kolber <EVENT eid="e55" class="REPORTING" offsets="1537 1541">said</EVENT> the committee had <EVENT eid="e56" class="OCCURRENCE" offsets="1560 1568">received</EVENT> other bids.
+She <EVENT eid="e58" class="I_ACTION" offsets="1585 1593">declined</EVENT> to <EVENT eid="e60" class="OCCURRENCE" offsets="1597 1605">identify</EVENT> other bidders but <EVENT eid="e61" class="REPORTING" offsets="1624 1628">said</EVENT> Mr. Drabinsky's offer "is all cash, and it's <EVENT eid="e227" class="STATE" offsets="1674 1677">for</EVENT> all of the company."
+Several Cineplex analysts have <EVENT eid="e64" class="I_ACTION" offsets="1730 1740">speculated</EVENT> that outside bids received by the committee were either disappointingly <EVENT eid="e223" class="STATE" offsets="1813 1816">low</EVENT> or for only <EVENT eid="e224" class="STATE" offsets="1829 1833">part</EVENT> of the company.
+"All this has really established is that MCA and the Bronfmans have <EVENT eid="e68" class="I_STATE" offsets="1918 1924">agreed</EVENT> on a price at which they can be <EVENT eid="e70" class="OCCURRENCE" offsets="1957 1963">bought</EVENT> out," <EVENT eid="e72" class="REPORTING" offsets="1970 1974">said</EVENT> Jeffery Logsdon, an analyst with Crowell, Weedon in Los Angeles.
+"<SIGNAL sid="s191" offsets="2041 2043">If</SIGNAL> a bid <EVENT eid="e74" class="OCCURRENCE" offsets="2050 2062">materializes</EVENT> at that price, shareholders will have every reason to be <EVENT eid="e192" class="STATE" offsets="2120 2124">glad</EVENT>, but the question of financing still <EVENT eid="e81" class="STATE" offsets="2162 2169">remains</EVENT>."
+<TIMEX3 tid="t193" type="DATE" value="1989-04" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t177" offsets="2172 2182">Last April</TIMEX3>, Mr. Drabinsky and a group of financial backers <EVENT eid="e82" class="I_STATE" offsets="2231 2238">planned</EVENT> to <EVENT eid="e84" class="OCCURRENCE" offsets="2242 2249">acquire</EVENT> up to 30.2% of Cineplex for C$17.50 a share from Bronfman associates.
+Mr. Drabinsky, who would have <EVENT eid="e195" class="STATE" offsets="2350 2353">had</EVENT> the <EVENT eid="e225" class="STATE" offsets="2358 2363">right</EVENT> to <EVENT eid="e85" class="OCCURRENCE" offsets="2367 2371">vote</EVENT> those shares for <TIMEX3 tid="t201" type="DURATION" value="P2Y" temporalFunction="false" functionInDocument="NONE" offsets="2389 2398">two years</TIMEX3>, <EVENT eid="e86" class="REPORTING" offsets="2400 2404">said</EVENT> the <EVENT eid="e202" class="OCCURRENCE" offsets="2409 2417">purchase</EVENT>, <SIGNAL sid="s203" offsets="2419 2431">subsequently</SIGNAL> <EVENT eid="e88" class="OCCURRENCE" offsets="2432 2440">rejected</EVENT> by regulators, was <EVENT eid="e89" class="I_STATE" offsets="2460 2465">aimed</EVENT> at <EVENT eid="e91" class="I_ACTION" offsets="2469 2482">consolidating</EVENT> his <EVENT eid="e205" class="STATE" offsets="2487 2494">control</EVENT> of the company.
+MCA strongly <EVENT eid="e92" class="I_ACTION" offsets="2524 2531">opposed</EVENT> the Drabinsky group's move.
+The directors did n't <EVENT eid="e94" class="I_ACTION" offsets="2582 2590">indicate</EVENT> the source of financing for Mr. Drabinsky's new proposal, but <EVENT eid="e98" class="REPORTING" offsets="2653 2657">said</EVENT> MCA and the Bronfman associates <EVENT eid="e99" class="I_STATE" offsets="2690 2696">agreed</EVENT> in principle to <EVENT eid="e101" class="OCCURRENCE" offsets="2713 2716">buy</EVENT> for $57 million and <SIGNAL sid="s206" offsets="2737 2741">then</SIGNAL> <EVENT eid="e207" class="OCCURRENCE" offsets="2742 2747">lease</EVENT> back to Cineplex its 18-screen theater complex in Universal City, Calif., <SIGNAL sid="s102" offsets="2822 2824">if</SIGNAL> Mr. Drabinsky <EVENT eid="e103" class="OCCURRENCE" offsets="2839 2847">succeeds</EVENT> in an offer.
+"This is being <EVENT eid="e106" class="OCCURRENCE" offsets="2876 2880">done</EVENT> at the <EVENT eid="e107" class="OCCURRENCE" offsets="2888 2898">suggestion</EVENT> of {Mr.
+Drabinsky} and to <EVENT eid="e110" class="OCCURRENCE" offsets="2925 2936">accommodate</EVENT> him, to <EVENT eid="e112" class="I_STATE" offsets="2945 2955">facilitate</EVENT> his financing <EVENT eid="e208" class="OCCURRENCE" offsets="2970 2982">arrangements</EVENT>," Ms. Kolber <EVENT eid="e113" class="REPORTING" offsets="2996 3000">said</EVENT>.
+In addition, the directors <EVENT eid="e115" class="REPORTING" offsets="3029 3033">said</EVENT> <SIGNAL sid="s116" offsets="3034 3036">if</SIGNAL> a bid by Mr. Drabinsky is <EVENT eid="e209" class="STATE" offsets="3063 3073">successful</EVENT>, Cineplex <EVENT eid="e118" class="I_STATE" offsets="3084 3091">expects</EVENT> Rank Organisation PLC to <EVENT eid="e120" class="OCCURRENCE" offsets="3117 3124">acquire</EVENT> the 51% of Cineplex's Film House unit it doesn't <EVENT eid="e211" class="STATE" offsets="3174 3177">own</EVENT>, and <EVENT eid="e122" class="OCCURRENCE" offsets="3183 3190">provide</EVENT> Mr. Drabinsky with additional loan financing.
+Michael Gifford, Rank's chief executive, <EVENT eid="e124" class="REPORTING" offsets="3278 3282">said</EVENT> the British theater chain's total involvement "would n't <EVENT eid="e126" class="OCCURRENCE" offsets="3340 3346">exceed</EVENT> $100 million" but <EVENT eid="e129" class="OCCURRENCE" offsets="3365 3373">declined</EVENT> to <EVENT eid="e131" class="OCCURRENCE" offsets="3377 3381">give</EVENT> a breakdown between the loan financing and the proposed Film House purchase.
+Cineplex shareholders <EVENT eid="e135" class="OCCURRENCE" offsets="3481 3490">responded</EVENT> coolly to <TIMEX3 tid="t212" type="DATE" value="1989-10-25" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t177" offsets="3501 3510">yesterday</TIMEX3><SIGNAL sid="s213" offsets="3510 3512">'s</SIGNAL> <EVENT eid="e136" class="OCCURRENCE" offsets="3513 3525">announcement</EVENT>.
+In <EVENT eid="e214" class="OCCURRENCE" offsets="3530 3537">trading</EVENT> on the New York Stock Exchange, Cineplex <EVENT eid="e138" class="OCCURRENCE" offsets="3579 3585">closed</EVENT> at <EVENT eid="e216" class="STATE" offsets="3589 3592">$11</EVENT>, down 25 cents, with more than a million shares changing hands.
+On the Toronto Stock Exchange, Cineplex <EVENT eid="e141" class="OCCURRENCE" offsets="3697 3703">closed</EVENT> at <EVENT eid="e217" class="STATE" offsets="3707 3715">C$12.875</EVENT>, off 37.5 Canadian cents, well below the C$16.40 level.
+"Where's the bid?" asked Pierre Panet-Raymond, an analyst and broker with Toronto securities dealer McDermid St. Lawrence Ltd. Mr. Panet-Raymond <EVENT eid="e144" class="REPORTING" offsets="3917 3921">said</EVENT> he does n't <EVENT eid="e145" class="I_STATE" offsets="3934 3939">think</EVENT> Messrs.
+Drabinsky and Gottlieb are "anywhere <EVENT eid="e147" class="I_STATE" offsets="3985 3990">close</EVENT>" to <EVENT eid="e148" class="I_ACTION" offsets="3995 4004">arranging</EVENT> <EVENT eid="e149" class="OCCURRENCE" offsets="4005 4014">financing</EVENT> and that investors will <EVENT eid="e150" class="I_STATE" offsets="4039 4043">need</EVENT> a solid <EVENT eid="e222" class="OCCURRENCE" offsets="4052 4057">offer</EVENT> <SIGNAL sid="s152" offsets="4058 4064">before</SIGNAL> the stock <EVENT eid="e153" class="ASPECTUAL" offsets="4075 4081">begins</EVENT> to <EVENT eid="e155" class="OCCURRENCE" offsets="4085 4089">rise</EVENT> again.
+Mr. Drabinsky could n't be <EVENT eid="e156" class="OCCURRENCE" offsets="4124 4131">reached</EVENT> for comment.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei761" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei762" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei763" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e5" eiid="ei764" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei765" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei766" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei767" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei768" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei769" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei770" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei771" tense="PRESENT" aspect="PERFECTIVE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei772" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e18" eiid="ei773" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei774" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e20" eiid="ei775" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e22" eiid="ei776" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei777" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei778" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei779" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e176" eiid="ei780" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e180" eiid="ei781" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e29" eiid="ei782" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei783" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei785" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e37" eiid="ei786" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei787" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei788" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e43" eiid="ei789" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e44" eiid="ei790" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e46" eiid="ei791" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e49" eiid="ei792" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e50" eiid="ei793" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e55" eiid="ei794" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e56" eiid="ei795" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e58" eiid="ei796" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e60" eiid="ei797" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e61" eiid="ei798" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e64" eiid="ei800" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e68" eiid="ei803" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e70" eiid="ei804" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="can" />
+<MAKEINSTANCE eid="e72" eiid="ei805" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e74" eiid="ei806" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e192" eiid="ei807" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e81" eiid="ei808" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e82" eiid="ei809" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e84" eiid="ei810" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e195" eiid="ei811" tense="NONE" aspect="PERFECTIVE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e85" eiid="ei813" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e86" eiid="ei814" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e202" eiid="ei815" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e88" eiid="ei816" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e89" eiid="ei817" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e91" eiid="ei818" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e205" eiid="ei819" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e92" eiid="ei820" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e94" eiid="ei821" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e98" eiid="ei822" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e99" eiid="ei823" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e101" eiid="ei824" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e207" eiid="ei825" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e103" eiid="ei826" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e106" eiid="ei827" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e107" eiid="ei828" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e110" eiid="ei829" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e112" eiid="ei830" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e208" eiid="ei831" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e113" eiid="ei832" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e115" eiid="ei833" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e209" eiid="ei834" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e118" eiid="ei835" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e120" eiid="ei836" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e211" eiid="ei837" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e122" eiid="ei838" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e124" eiid="ei839" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e126" eiid="ei840" tense="NONE" aspect="NONE" polarity="NEG" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e129" eiid="ei841" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e131" eiid="ei842" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e135" eiid="ei843" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e136" eiid="ei844" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e214" eiid="ei845" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e138" eiid="ei846" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e216" eiid="ei847" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e141" eiid="ei848" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e217" eiid="ei849" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e144" eiid="ei850" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e145" eiid="ei851" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e147" eiid="ei852" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e148" eiid="ei853" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e149" eiid="ei854" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e150" eiid="ei855" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e222" eiid="ei856" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e153" eiid="ei857" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e155" eiid="ei858" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e156" eiid="ei859" tense="NONE" aspect="PERFECTIVE" polarity="NEG" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e223" eiid="ei860" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e224" eiid="ei861" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e225" eiid="ei862" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e226" eiid="ei863" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e227" eiid="ei864" tense="PRESENT" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l117" relType="BEGUN_BY" from="ei858" to="ei857" />
+<TLINK lid="l116" relType="IS_INCLUDED" from="ei862" to="t201" />
+<TLINK lid="l115" relType="IS_INCLUDED" from="ei864" to="ei781" />
+<TLINK lid="l114" relType="SIMULTANEOUS" from="ei863" to="ei783" />
+<TLINK lid="l113" relType="INCLUDES" from="ei778" to="ei777" />
+<TLINK lid="l1" relType="AFTER" from="ei859" to="ei850" />
+<TLINK lid="l2" relType="BEFORE" from="ei761" to="t177" />
+<TLINK lid="l3" relType="IDENTITY" from="ei765" to="ei761" />
+<TLINK lid="l4" relType="BEFORE" from="ei766" to="ei768" signalID="s9" />
+<TLINK lid="l5" relType="IS_INCLUDED" from="ei770" to="ei765" />
+<TLINK lid="l6" relType="ENDED_BY" from="ei771" to="ei772" />
+<TLINK lid="l7" relType="BEGINS" from="ei773" to="ei774" />
+<TLINK lid="l8" relType="ENDED_BY" from="ei777" to="ei775" signalID="s21" />
+<TLINK lid="l9" relType="IDENTITY" from="ei775" to="ei776" />
+<TLINK lid="l10" relType="INCLUDES" from="ei771" to="ei770" />
+<TLINK lid="l11" relType="IDENTITY" from="ei779" to="ei765" />
+<TLINK lid="l12" relType="AFTER" from="ei782" to="ei780" />
+<TLINK lid="l13" relType="IDENTITY" from="ei780" to="ei781" />
+<TLINK lid="l14" relType="BEFORE" from="ei780" to="t179" signalID="s178" />
+<TLINK lid="l15" relType="IS_INCLUDED" from="ei785" to="ei765" />
+<TLINK lid="l16" relType="BEFORE" from="ei786" to="ei785" />
+<TLINK lid="l17" relType="IS_INCLUDED" from="ei786" to="t183" />
+<TLINK lid="l18" relType="AFTER" from="ei787" to="ei789" />
+<TLINK lid="l19" relType="AFTER" from="ei788" to="ei789" />
+<TLINK lid="l20" relType="BEFORE" from="ei790" to="t177" />
+<TLINK lid="l21" relType="AFTER" from="ei791" to="ei792" />
+<TLINK lid="l22" relType="IDENTITY" from="ei792" to="ei793" />
+<TLINK lid="l23" relType="IDENTITY" from="ei794" to="ei785" />
+<TLINK lid="l24" relType="BEFORE" from="ei795" to="ei794" />
+<TLINK lid="l25" relType="IS_INCLUDED" from="ei796" to="ei794" />
+<TLINK lid="l26" relType="IDENTITY" from="ei798" to="ei794" />
+<TLINK lid="l27" relType="AFTER" from="ei800" to="ei798" />
+<TLINK lid="l28" relType="BEFORE" from="ei805" to="t177" />
+<TLINK lid="l29" relType="BEFORE" from="ei806" to="ei808" />
+<TLINK lid="l30" relType="IS_INCLUDED" from="ei809" to="t193" />
+<TLINK lid="l31" relType="IS_INCLUDED" from="ei814" to="t193" />
+<TLINK lid="l32" relType="ENDED_BY" from="ei818" to="ei819" />
+<TLINK lid="l33" relType="INCLUDES" from="ei815" to="ei810" />
+<TLINK lid="l34" relType="AFTER" from="ei816" to="ei809" signalID="s203" />
+<TLINK lid="l35" relType="AFTER" from="ei815" to="ei811" />
+<TLINK lid="l36" relType="IBEFORE" from="ei820" to="ei816" />
+<TLINK lid="l37" relType="BEFORE" from="ei809" to="ei820" />
+<TLINK lid="l38" relType="IS_INCLUDED" from="ei821" to="ei779" />
+<TLINK lid="l39" relType="IDENTITY" from="ei822" to="ei779" />
+<TLINK lid="l40" relType="BEFORE" from="ei824" to="ei825" signalID="s206" />
+<TLINK lid="l41" relType="AFTER" from="ei824" to="ei826" />
+<TLINK lid="l42" relType="IDENTITY" from="ei832" to="ei785" />
+<TLINK lid="l43" relType="AFTER" from="ei827" to="ei828" />
+<TLINK lid="l44" relType="IDENTITY" from="ei833" to="ei779" />
+<TLINK lid="l45" relType="AFTER" from="ei835" to="ei834" />
+<TLINK lid="l46" relType="SIMULTANEOUS" from="ei836" to="ei838" />
+<TLINK lid="l47" relType="ENDED_BY" from="ei837" to="ei836" />
+<TLINK lid="l48" relType="INCLUDES" from="ei839" to="ei841" />
+<TLINK lid="l49" relType="AFTER" from="ei843" to="ei844" />
+<TLINK lid="l50" relType="INCLUDES" from="t212" to="ei844" signalID="s213" />
+<TLINK lid="l51" relType="IS_INCLUDED" from="ei843" to="t212" />
+<TLINK lid="l52" relType="ENDED_BY" from="ei845" to="ei846" />
+<TLINK lid="l53" relType="SIMULTANEOUS" from="ei846" to="ei847" />
+<TLINK lid="l54" relType="SIMULTANEOUS" from="ei848" to="ei846" />
+<TLINK lid="l55" relType="SIMULTANEOUS" from="ei848" to="ei849" />
+<TLINK lid="l56" relType="IS_INCLUDED" from="ei850" to="t212" />
+<TLINK lid="l57" relType="BEFORE" from="ei856" to="ei857" signalID="s152" />
+<SLINK lid="l112" relType="FACTIVE" from="ei843" to="ei844" />
+<SLINK lid="l111" relType="FACTIVE" from="ei818" to="ei819" />
+<SLINK lid="l110" relType="EVIDENTIAL" from="ei798" to="ei864" />
+<SLINK lid="l109" relType="MODAL" from="ei783" to="ei863" />
+<SLINK lid="l108" relType="FACTIVE" from="ei780" to="ei781" />
+<SLINK lid="l107" relType="MODAL" from="ei773" to="ei774" />
+<SLINK lid="l106" relType="FACTIVE" from="ei771" to="ei772" />
+<SLINK lid="l58" relType="CONDITIONAL" from="ei780" to="ei782" signalID="s27" />
+<SLINK lid="l59" relType="CONDITIONAL" from="ei826" to="ei823" signalID="s102" />
+<SLINK lid="l60" relType="CONDITIONAL" from="ei834" to="ei835" signalID="s116" />
+<SLINK lid="l61" relType="EVIDENTIAL" from="ei761" to="ei762" />
+<SLINK lid="l62" relType="MODAL" from="ei762" to="ei763" />
+<SLINK lid="l63" relType="MODAL" from="ei763" to="ei764" />
+<SLINK lid="l64" relType="EVIDENTIAL" from="ei765" to="ei766" />
+<SLINK lid="l65" relType="MODAL" from="ei766" to="ei767" />
+<SLINK lid="l66" relType="MODAL" from="ei768" to="ei769" />
+<SLINK lid="l67" relType="EVIDENTIAL" from="ei770" to="ei771" />
+<SLINK lid="l68" relType="MODAL" from="ei772" to="ei773" />
+<SLINK lid="l69" relType="EVIDENTIAL" from="ei779" to="ei782" />
+<SLINK lid="l70" relType="EVIDENTIAL" from="ei785" to="ei783" />
+<SLINK lid="l71" relType="MODAL" from="ei786" to="ei787" />
+<SLINK lid="l72" relType="MODAL" from="ei786" to="ei788" />
+<SLINK lid="l73" relType="MODAL" from="ei790" to="ei791" />
+<SLINK lid="l74" relType="EVIDENTIAL" from="ei794" to="ei795" />
+<SLINK lid="l75" relType="COUNTER_FACTIVE" from="ei796" to="ei797" />
+<SLINK lid="l76" relType="EVIDENTIAL" from="ei805" to="ei803" />
+<SLINK lid="l77" relType="MODAL" from="ei803" to="ei804" />
+<SLINK lid="l78" relType="EVIDENTIAL" from="ei805" to="ei807" />
+<SLINK lid="l79" relType="MODAL" from="ei809" to="ei810" />
+<SLINK lid="l80" relType="EVIDENTIAL" from="ei814" to="ei817" />
+<SLINK lid="l81" relType="MODAL" from="ei817" to="ei818" />
+<SLINK lid="l82" relType="COUNTER_FACTIVE" from="ei816" to="ei815" />
+<SLINK lid="l83" relType="EVIDENTIAL" from="ei822" to="ei823" />
+<SLINK lid="l84" relType="MODAL" from="ei823" to="ei824" />
+<SLINK lid="l85" relType="EVIDENTIAL" from="ei832" to="ei827" />
+<SLINK lid="l86" relType="MODAL" from="ei827" to="ei829" />
+<SLINK lid="l87" relType="MODAL" from="ei827" to="ei830" />
+<SLINK lid="l88" relType="MODAL" from="ei830" to="ei831" />
+<SLINK lid="l89" relType="EVIDENTIAL" from="ei833" to="ei835" />
+<SLINK lid="l90" relType="MODAL" from="ei835" to="ei836" />
+<SLINK lid="l91" relType="MODAL" from="ei835" to="ei838" />
+<SLINK lid="l92" relType="EVIDENTIAL" from="ei839" to="ei840" />
+<SLINK lid="l93" relType="COUNTER_FACTIVE" from="ei841" to="ei842" />
+<SLINK lid="l94" relType="EVIDENTIAL" from="ei850" to="ei851" />
+<SLINK lid="l95" relType="MODAL" from="ei851" to="ei852" />
+<SLINK lid="l96" relType="MODAL" from="ei852" to="ei853" />
+<SLINK lid="l97" relType="MODAL" from="ei853" to="ei854" />
+<SLINK lid="l98" relType="EVIDENTIAL" from="ei850" to="ei855" />
+<SLINK lid="l99" relType="MODAL" from="ei855" to="ei856" />
+<SLINK lid="l100" relType="CONDITIONAL" from="ei806" to="ei807" signalID="s191" />
+<SLINK lid="l101" relType="MODAL" from="ei800" to="ei860" />
+<SLINK lid="l102" relType="MODAL" from="ei800" to="ei861" />
+<SLINK lid="l103" relType="MODAL" from="ei862" to="ei813" />
+<ALINK lid="l104" relType="CONTINUES" from="ei777" to="ei778" />
+<ALINK lid="l105" relType="INITIATES" from="ei857" to="ei858" />
+</TimeML>

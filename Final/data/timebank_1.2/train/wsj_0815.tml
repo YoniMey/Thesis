@@ -1,0 +1,56 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891027-0079
+= 891027
+891027-0079.
+Di Giorgio Corp. Seeks
+@  To Sell Certain Units
+<TIMEX3 tid="t26" type="DATE" value="1989-10-27" temporalFunction="false" functionInDocument="CREATION_TIME">10/27/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>DIG
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+SAN FRANCISCO
+Di Giorgio Corp. <EVENT eid="e1" class="REPORTING" offsets="78 82">said</EVENT> it's <EVENT eid="e2" class="ASPECTUAL" offsets="88 98">continuing</EVENT> <EVENT eid="e3" class="OCCURRENCE" offsets="99 104">talks</EVENT> with potential buyers of certain units, but has <EVENT eid="e4" class="OCCURRENCE" offsets="153 160">reached</EVENT> no <EVENT eid="e5" class="I_STATE" offsets="164 173">agreement</EVENT> on any <EVENT eid="e6" class="OCCURRENCE" offsets="181 186">deals</EVENT>.
+Di Giorgio, a food wholesaler and building products maker, is <EVENT eid="e8" class="I_STATE" offsets="250 257">seeking</EVENT> <EVENT eid="e25" class="OCCURRENCE" offsets="258 270">alternatives</EVENT> to an <EVENT eid="e79" class="OCCURRENCE" offsets="277 288">unsolicited</EVENT> $32-a-share tender <EVENT eid="e9" class="OCCURRENCE" offsets="308 313">offer</EVENT> of DIG Acquisition Corp., a unit of Rose Partners Limited Partnership.
+DIG is the vehicle being <EVENT eid="e10" class="OCCURRENCE" offsets="410 414">used</EVENT> to <EVENT eid="e12" class="I_ACTION" offsets="418 424">pursue</EVENT> to <EVENT eid="e13" class="OCCURRENCE" offsets="428 439">acquisition</EVENT>.
+Robert Mellor, Di Giorgio's executive vice president, <EVENT eid="e15" class="REPORTING" offsets="495 499">said</EVENT> the company <EVENT eid="e16" class="I_STATE" offsets="512 518">stands</EVENT> to <EVENT eid="e18" class="OCCURRENCE" offsets="522 526">reap</EVENT> more money through the <EVENT eid="e20" class="OCCURRENCE" offsets="550 554">sale</EVENT> of individual units to others than by <EVENT eid="e22" class="I_ACTION" offsets="593 602">accepting</EVENT> DIG's <EVENT eid="e23" class="OCCURRENCE" offsets="609 614">offer</EVENT>.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei132" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei133" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei134" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei135" tense="PRESENT" aspect="PERFECTIVE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei136" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e6" eiid="ei137" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e8" eiid="ei138" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei139" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e79" eiid="ei140" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e9" eiid="ei141" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei142" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei143" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei144" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei145" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei146" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei147" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei148" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e22" eiid="ei149" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e23" eiid="ei150" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l21" relType="BEFORE" from="ei145" to="t26" />
+<TLINK lid="l1" relType="BEFORE" from="ei132" to="t26" />
+<TLINK lid="l2" relType="AFTER" from="ei135" to="ei134" />
+<TLINK lid="l3" relType="ENDED_BY" from="ei135" to="ei136" />
+<TLINK lid="l4" relType="INCLUDES" from="ei138" to="t26" />
+<TLINK lid="l5" relType="SIMULTANEOUS" from="ei138" to="ei133" />
+<TLINK lid="l6" relType="AFTER" from="ei138" to="ei141" />
+<TLINK lid="l7" relType="BEFORE" from="ei140" to="ei141" />
+<TLINK lid="l8" relType="INCLUDES" from="ei142" to="t26" />
+<TLINK lid="l9" relType="AFTER" from="ei147" to="ei148" />
+<TLINK lid="l10" relType="AFTER" from="ei147" to="ei149" />
+<SLINK lid="l11" relType="EVIDENTIAL" from="ei132" to="ei133" />
+<SLINK lid="l12" relType="EVIDENTIAL" from="ei132" to="ei135" />
+<SLINK lid="l13" relType="MODAL" from="ei136" to="ei137" />
+<SLINK lid="l14" relType="MODAL" from="ei138" to="ei139" />
+<SLINK lid="l15" relType="MODAL" from="ei142" to="ei143" />
+<SLINK lid="l16" relType="MODAL" from="ei143" to="ei144" />
+<SLINK lid="l17" relType="EVIDENTIAL" from="ei145" to="ei146" />
+<SLINK lid="l18" relType="MODAL" from="ei146" to="ei147" />
+<SLINK lid="l19" relType="FACTIVE" from="ei149" to="ei150" />
+<ALINK lid="l20" relType="CONTINUES" from="ei133" to="ei134" />
+</TimeML>

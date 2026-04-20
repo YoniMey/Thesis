@@ -1,0 +1,267 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891030-0020
+= 891030
+891030-0020.
+What's News --
+@  Business and Finance
+<TIMEX3 tid="t138" type="DATE" value="1989-10-30" temporalFunction="false" functionInDocument="CREATION_TIME">10/30/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>PROGRAM <EVENT eid="e143" class="STATE" offsets="8 15">TRADING</EVENT> is being <EVENT eid="e2" class="OCCURRENCE" offsets="25 31">curbed</EVENT> by more securities firms, but big institutional investors are <EVENT eid="e3" class="I_STATE" offsets="94 102">expected</EVENT> to <EVENT eid="e5" class="ASPECTUAL" offsets="106 114">continue</EVENT> the <EVENT eid="e144" class="OCCURRENCE" offsets="119 127">practice</EVENT>, further <EVENT eid="e7" class="OCCURRENCE" offsets="137 144">roiling</EVENT> the stock market.
+<EVENT eid="e319" class="OCCURRENCE" offsets="163 169">Bowing</EVENT> to <EVENT eid="e10" class="OCCURRENCE" offsets="173 182">criticism</EVENT>, Bear Stearns, Morgan Stanley and Oppenheimer <EVENT eid="e160" class="OCCURRENCE" offsets="229 235">joined</EVENT> PaineWebber in <EVENT eid="e13" class="OCCURRENCE" offsets="251 261">suspending</EVENT> stock-index arbitrage <EVENT eid="e147" class="OCCURRENCE" offsets="284 291">trading</EVENT> for their own accounts.
+Still, stock-index funds are <EVENT eid="e16" class="I_STATE" offsets="345 353">expected</EVENT> to <EVENT eid="e18" class="ASPECTUAL" offsets="357 365">continue</EVENT> <EVENT eid="e19" class="ASPECTUAL" offsets="366 375">launching</EVENT> big <EVENT eid="e146" class="OCCURRENCE" offsets="380 388">programs</EVENT> through the market.
+Several Big Board firms are <EVENT eid="e22" class="OCCURRENCE" offsets="437 447">organizing</EVENT> to <EVENT eid="e195" class="I_ACTION" offsets="451 459">complain</EVENT> about program <EVENT eid="e145" class="OCCURRENCE" offsets="474 481">trading</EVENT> and the exchange's role in it.
+The <EVENT eid="e28" class="OCCURRENCE" offsets="517 523">effort</EVENT> is being <EVENT eid="e29" class="I_ACTION" offsets="533 536">led</EVENT> by Contel.
+---
+Personal spending <EVENT eid="e30" class="OCCURRENCE" offsets="570 574">rose</EVENT> 0.2% <SIGNAL sid="s141" offsets="580 582">in</SIGNAL> <TIMEX3 tid="t139" type="DATE" value="1989-09" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138" offsets="583 592">September</TIMEX3>, the smallest gain in a year.
+The slowdown <EVENT eid="e222" class="I_ACTION" offsets="636 642">raises</EVENT> <EVENT eid="e33" class="I_ACTION" offsets="643 652">questions</EVENT> about the economy's <EVENT eid="e292" class="STATE" offsets="673 681">strength</EVENT> because spending <EVENT eid="e35" class="OCCURRENCE" offsets="699 705">fueled</EVENT> much of the <TIMEX3 tid="t237" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138" offsets="718 731">third-quarter</TIMEX3> GNP <EVENT eid="e232" class="OCCURRENCE" offsets="736 742">growth</EVENT>.
+Meanwhile, personal income <EVENT eid="e36" class="OCCURRENCE" offsets="771 776">edged</EVENT> up 0.3%.
+Factory owners are <EVENT eid="e37" class="OCCURRENCE" offsets="805 811">buying</EVENT> new machinery at a healthy rate <TIMEX3 tid="t259" type="DATE" value="1989-FA" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138" offsets="844 853">this fall</TIMEX3>, machine-tool makers <EVENT eid="e39" class="REPORTING" offsets="875 878">say</EVENT>.
+But weak car sales <EVENT eid="e40" class="ASPECTUAL" offsets="899 904">raise</EVENT> <EVENT eid="e41" class="I_ACTION" offsets="905 914">questions</EVENT> about <TIMEX3 tid="t301" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138" offsets="921 927">future</TIMEX3> <EVENT eid="e42" class="OCCURRENCE" offsets="928 934">demand</EVENT> from the auto sector.
+---
+Southern's Gulf Power unit may <EVENT eid="e326" class="I_ACTION" offsets="992 997">plead</EVENT> guilty <TIMEX3 tid="t311" type="DATE" value="1989-WXX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138" offsets="1005 1014">this week</TIMEX3> to <EVENT eid="e45" class="I_ACTION" offsets="1018 1025">charges</EVENT> it illegally <EVENT eid="e46" class="OCCURRENCE" offsets="1039 1046">steered</EVENT> company money to politicians through third parties.
+The tentative <EVENT eid="e50" class="OCCURRENCE" offsets="1113 1117">pact</EVENT> would <EVENT eid="e51" class="ASPECTUAL" offsets="1124 1131">resolve</EVENT> part of a broad <EVENT eid="e53" class="OCCURRENCE" offsets="1148 1161">investigation</EVENT> of the Atlanta-based company <SIGNAL sid="s369" offsets="1191 1193">in</SIGNAL> <TIMEX3 tid="t370" type="DATE" value="1988" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138" offsets="1194 1207">the past year</TIMEX3>.
+---
+LIN Broadcasting and BellSouth <EVENT eid="e54" class="I_ACTION" offsets="1244 1253">sweetened</EVENT> their <EVENT eid="e371" class="I_ACTION" offsets="1260 1264">plan</EVENT> to <EVENT eid="e56" class="OCCURRENCE" offsets="1268 1273">merge</EVENT> cellular phone operations, <EVENT eid="e396" class="I_ACTION" offsets="1301 1309">offering</EVENT> LIN holders a special $42-a-share <EVENT eid="e372" class="OCCURRENCE" offsets="1344 1350">payout</EVENT>.
+But the new <EVENT eid="e59" class="OCCURRENCE" offsets="1364 1368">pact</EVENT> will <EVENT eid="e60" class="ASPECTUAL" offsets="1374 1379">force</EVENT> huge <EVENT eid="e417" class="STATE" offsets="1385 1389">debt</EVENT> on the new firm and could still <EVENT eid="e62" class="I_ACTION" offsets="1422 1426">fail</EVENT> to <EVENT eid="e65" class="OCCURRENCE" offsets="1430 1436">thwart</EVENT> rival suitor McCaw Cellular.
+---
+Unisys <EVENT eid="e66" class="REPORTING" offsets="1477 1483">posted</EVENT> a $648.2 million <EVENT eid="e67" class="OCCURRENCE" offsets="1501 1505">loss</EVENT> <SIGNAL sid="s456" offsets="1506 1509">for</SIGNAL> <TIMEX3 tid="t457" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t138" offsets="1510 1527">the third quarter</TIMEX3> <SIGNAL sid="s464" offsets="1528 1530">as</SIGNAL> it <EVENT eid="e68" class="OCCURRENCE" offsets="1534 1539">moved</EVENT> quickly to <EVENT eid="e69" class="ASPECTUAL" offsets="1551 1555">take</EVENT> <EVENT eid="e70" class="OCCURRENCE" offsets="1556 1566">write-offs</EVENT> for various problems and <EVENT eid="e71" class="OCCURRENCE" offsets="1592 1599">prepare</EVENT> for a <EVENT eid="e490" class="OCCURRENCE" offsets="1606 1616">turnaround</EVENT>.
+But some analysts <EVENT eid="e72" class="I_STATE" offsets="1636 1642">wonder</EVENT> how <EVENT eid="e689" class="STATE" offsets="1647 1653">strong</EVENT> the <EVENT eid="e73" class="OCCURRENCE" offsets="1658 1666">recovery</EVENT> will be.
+---
+RJR Nabisco <EVENT eid="e74" class="OCCURRENCE" offsets="1692 1698">agreed</EVENT> to <EVENT eid="e76" class="OCCURRENCE" offsets="1702 1706">sell</EVENT> three candy businesses to Nestle for $370 million.
+The <EVENT eid="e532" class="I_ACTION" offsets="1762 1768">accord</EVENT> <EVENT eid="e78" class="I_ACTION" offsets="1769 1774">helps</EVENT> RJR <EVENT eid="e79" class="OCCURRENCE" offsets="1779 1782">pay</EVENT> off debt and <EVENT eid="e80" class="OCCURRENCE" offsets="1796 1802">boosts</EVENT> Nestle's 7% share of the U.S. candy market to 12%.
+---GM and Ford are <EVENT eid="e81" class="I_STATE" offsets="1873 1881">expected</EVENT> to <EVENT eid="e83" class="OCCURRENCE" offsets="1885 1887">go</EVENT> head to head in the markets to <EVENT eid="e87" class="OCCURRENCE" offsets="1919 1922">buy</EVENT> up rival 15% stakes in Jaguar.
+GM <EVENT eid="e88" class="REPORTING" offsets="1957 1966">confirmed</EVENT> it <EVENT eid="e89" class="OCCURRENCE" offsets="1970 1978">received</EVENT> U.S. antitrust <EVENT eid="e553" class="I_ACTION" offsets="1994 2003">clearance</EVENT> to <EVENT eid="e91" class="OCCURRENCE" offsets="2007 2012">boost</EVENT> its holding.
+---
+Sansui Electric <EVENT eid="e93" class="I_ACTION" offsets="2046 2052">agreed</EVENT> to <EVENT eid="e95" class="OCCURRENCE" offsets="2056 2060">sell</EVENT> a 51% stake to Polly Peck of Britain for $110 million.
+Still, analysts <EVENT eid="e97" class="REPORTING" offsets="2132 2136">said</EVENT> the accord does n't <EVENT eid="e613" class="REPORTING" offsets="2157 2164">suggest</EVENT> Japan is <EVENT eid="e100" class="I_ACTION" offsets="2174 2181">opening</EVENT> up to more foreign <EVENT eid="e101" class="OCCURRENCE" offsets="2201 2210">takeovers</EVENT>.
+---
+Kellogg <EVENT eid="e102" class="ASPECTUAL" offsets="2224 2233">suspended</EVENT> <EVENT eid="e638" class="OCCURRENCE" offsets="2234 2238">work</EVENT> on a $1 billion cereal plant, <EVENT eid="e105" class="REPORTING" offsets="2269 2279">indicating</EVENT> a pessimistic <EVENT eid="e651" class="STATE" offsets="2294 2301">outlook</EVENT> by the cereal maker, which has been <EVENT eid="e106" class="OCCURRENCE" offsets="2338 2344">losing</EVENT> market share.
+---
+Insurers could <EVENT eid="e107" class="I_ACTION" offsets="2378 2381">see</EVENT> <EVENT eid="e109" class="OCCURRENCE" offsets="2382 2388">claims</EVENT> totaling nearly <EVENT eid="e690" class="STATE" offsets="2405 2407">$1</EVENT> billion from the San Francisco <EVENT eid="e668" class="OCCURRENCE" offsets="2439 2449">earthquake</EVENT>, far less than the <EVENT eid="e691" class="STATE" offsets="2469 2471">$4</EVENT> billion from <EVENT eid="e671" class="OCCURRENCE" offsets="2485 2494">Hurricane</EVENT> Hugo.
+---
+Nashua <EVENT eid="e111" class="OCCURRENCE" offsets="2512 2524">strengthened</EVENT> its poison-pill <EVENT eid="e555" class="I_ACTION" offsets="2541 2545">plan</EVENT> <SIGNAL sid="s112" offsets="2546 2551">after</SIGNAL> <EVENT eid="e113" class="REPORTING" offsets="2552 2562">announcing</EVENT> a Dutch firm is <EVENT eid="e114" class="I_ACTION" offsets="2579 2586">seeking</EVENT> to <EVENT eid="e116" class="OCCURRENCE" offsets="2590 2593">buy</EVENT> up to 25% of the New Hampshire copier company.
+---
+Mobil is <EVENT eid="e117" class="OCCURRENCE" offsets="2654 2661">cutting</EVENT> back its U.S. oil and gas exploration and production group by up to 15% as part of a <EVENT eid="e554" class="OCCURRENCE" offsets="2747 2760">restructuring</EVENT> of the business.
+---
+Markets ---
+Stocks: Volume 170,330,000 shares.
+Dow Jones industrials 2596.72, off 17.01; transportation 1190.43, off 14.76; utilities 215.86, up 0.19.
+Bonds: Shearson Lehman Hutton Treasury index 3406.31, off 19.29.
+Commodities: Dow Jones futures index 129.49, up 0.27; spot index 130.80, off 0.24.
+Dollar: 141.65 yen, off 0.45; 1.8300 marks, off 0.0100.</TEXT>
+<MAKEINSTANCE eid="e143" eiid="ei743" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2" eiid="ei744" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei745" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei746" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e144" eiid="ei747" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei748" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e319" eiid="ei749" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei750" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e160" eiid="ei751" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei752" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e147" eiid="ei753" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e16" eiid="ei754" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei755" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei756" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e146" eiid="ei757" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e22" eiid="ei758" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e195" eiid="ei759" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e145" eiid="ei760" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e28" eiid="ei761" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e29" eiid="ei762" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e30" eiid="ei763" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e222" eiid="ei764" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei765" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e292" eiid="ei766" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e35" eiid="ei767" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e232" eiid="ei768" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e36" eiid="ei769" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e37" eiid="ei770" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei771" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei772" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e41" eiid="ei773" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e42" eiid="ei774" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e326" eiid="ei775" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="may" />
+<MAKEINSTANCE eid="e45" eiid="ei777" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e46" eiid="ei778" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e50" eiid="ei779" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e51" eiid="ei780" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e53" eiid="ei781" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e54" eiid="ei782" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e371" eiid="ei783" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e56" eiid="ei784" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e396" eiid="ei785" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e372" eiid="ei786" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e59" eiid="ei787" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e60" eiid="ei788" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e417" eiid="ei789" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e62" eiid="ei790" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e65" eiid="ei791" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e66" eiid="ei792" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e67" eiid="ei793" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e68" eiid="ei794" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e69" eiid="ei795" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e70" eiid="ei796" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e71" eiid="ei797" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e490" eiid="ei798" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e72" eiid="ei799" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e73" eiid="ei800" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e74" eiid="ei801" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e76" eiid="ei802" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e532" eiid="ei803" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e78" eiid="ei804" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e79" eiid="ei805" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e80" eiid="ei806" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e81" eiid="ei807" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e83" eiid="ei808" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e87" eiid="ei809" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e88" eiid="ei810" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e89" eiid="ei811" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e553" eiid="ei812" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e91" eiid="ei813" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e93" eiid="ei814" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e95" eiid="ei815" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e97" eiid="ei816" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e613" eiid="ei817" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e100" eiid="ei818" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e101" eiid="ei819" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e102" eiid="ei820" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e638" eiid="ei821" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e105" eiid="ei822" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e651" eiid="ei823" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e106" eiid="ei824" tense="PRESENT" aspect="PERFECTIVE_PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e107" eiid="ei825" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e109" eiid="ei826" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e668" eiid="ei828" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e671" eiid="ei830" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e111" eiid="ei831" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e555" eiid="ei832" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e113" eiid="ei833" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e114" eiid="ei834" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e116" eiid="ei835" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e117" eiid="ei836" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e554" eiid="ei837" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e689" eiid="ei838" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e690" eiid="ei839" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e691" eiid="ei840" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l131" relType="SIMULTANEOUS" from="ei832" to="ei831" />
+<TLINK lid="l130" relType="AFTER" from="ei839" to="ei828" />
+<TLINK lid="l129" relType="AFTER" from="ei840" to="ei830" />
+<TLINK lid="l128" relType="IS_INCLUDED" from="ei821" to="t311" />
+<TLINK lid="l127" relType="SIMULTANEOUS" from="ei796" to="ei792" />
+<TLINK lid="l126" relType="AFTER" from="ei789" to="ei787" />
+<TLINK lid="l125" relType="SIMULTANEOUS" from="ei790" to="ei789" />
+<TLINK lid="l124" relType="AFTER" from="ei780" to="t138" />
+<TLINK lid="l123" relType="IS_INCLUDED" from="ei779" to="ei775" />
+<TLINK lid="l122" relType="IS_INCLUDED" from="ei777" to="t138" />
+<TLINK lid="l121" relType="IS_INCLUDED" from="ei773" to="t138" />
+<TLINK lid="l120" relType="IS_INCLUDED" from="ei771" to="t138" />
+<TLINK lid="l119" relType="AFTER" from="ei765" to="t138" />
+<TLINK lid="l118" relType="IS_INCLUDED" from="ei767" to="t237" />
+<TLINK lid="l117" relType="IS_INCLUDED" from="ei762" to="t138" />
+<TLINK lid="l116" relType="IS_INCLUDED" from="ei757" to="ei756" />
+<TLINK lid="l115" relType="INCLUDES" from="ei756" to="ei755" />
+<TLINK lid="l114" relType="BEFORE" from="ei750" to="ei751" />
+<TLINK lid="l1" relType="IS_INCLUDED" from="ei836" to="ei837" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="t138" to="ei744" />
+<TLINK lid="l3" relType="IS_INCLUDED" from="t138" to="ei745" />
+<TLINK lid="l4" relType="SIMULTANEOUS" from="ei744" to="ei745" />
+<TLINK lid="l5" relType="ENDED_BY" from="ei744" to="ei743" />
+<TLINK lid="l6" relType="IDENTITY" from="ei747" to="ei743" />
+<TLINK lid="l7" relType="BEGINS" from="ei747" to="ei748" />
+<TLINK lid="l8" relType="IDENTITY" from="ei743" to="ei753" />
+<TLINK lid="l9" relType="AFTER" from="ei751" to="ei749" />
+<TLINK lid="l10" relType="AFTER" from="t138" to="ei751" />
+<TLINK lid="l11" relType="AFTER" from="t138" to="ei752" />
+<TLINK lid="l12" relType="ENDS" from="ei752" to="ei753" />
+<TLINK lid="l13" relType="AFTER" from="t138" to="ei753" />
+<TLINK lid="l14" relType="IS_INCLUDED" from="t138" to="ei754" />
+<TLINK lid="l15" relType="INCLUDES" from="ei758" to="t138" />
+<TLINK lid="l16" relType="IDENTITY" from="ei761" to="ei758" />
+<TLINK lid="l17" relType="SIMULTANEOUS" from="ei763" to="t139" signalID="s141" />
+<TLINK lid="l18" relType="BEFORE" from="t139" to="t138" />
+<TLINK lid="l19" relType="INCLUDES" from="ei764" to="t138" />
+<TLINK lid="l20" relType="SIMULTANEOUS" from="ei768" to="t237" />
+<TLINK lid="l21" relType="SIMULTANEOUS" from="t237" to="t138" />
+<TLINK lid="l24" relType="SIMULTANEOUS" from="ei770" to="t259" />
+<TLINK lid="l25" relType="INCLUDES" from="t259" to="t139" />
+<TLINK lid="l26" relType="INCLUDES" from="ei772" to="t138" />
+<TLINK lid="l27" relType="IDENTITY" from="t301" to="ei774" />
+<TLINK lid="l28" relType="AFTER" from="t301" to="t138" />
+<TLINK lid="l29" relType="IS_INCLUDED" from="ei775" to="t311" />
+<TLINK lid="l30" relType="DURING" from="ei781" to="t370" signalID="s369" />
+<TLINK lid="l31" relType="INCLUDES" from="ei782" to="ei785" />
+<TLINK lid="l32" relType="IDENTITY" from="ei787" to="ei782" />
+<TLINK lid="l33" relType="BEGINS" from="ei787" to="ei788" />
+<TLINK lid="l34" relType="BEFORE" from="ei782" to="t138" />
+<TLINK lid="l35" relType="AFTER" from="ei775" to="t138" />
+<TLINK lid="l36" relType="BEFORE" from="ei792" to="t138" />
+<TLINK lid="l37" relType="IAFTER" from="ei793" to="t457" signalID="s456" />
+<TLINK lid="l38" relType="SIMULTANEOUS" from="ei792" to="ei794" signalID="s464" />
+<TLINK lid="l39" relType="BEFORE" from="ei797" to="ei798" />
+<TLINK lid="l40" relType="AFTER" from="ei798" to="t138" />
+<TLINK lid="l41" relType="INCLUDES" from="ei799" to="t138" />
+<TLINK lid="l42" relType="IDENTITY" from="ei800" to="ei798" />
+<TLINK lid="l43" relType="BEFORE" from="ei801" to="t138" />
+<TLINK lid="l44" relType="IDENTITY" from="ei803" to="ei801" />
+<TLINK lid="l45" relType="SIMULTANEOUS" from="ei803" to="ei804" />
+<TLINK lid="l46" relType="SIMULTANEOUS" from="ei803" to="ei806" />
+<TLINK lid="l47" relType="INCLUDES" from="ei807" to="t138" />
+<TLINK lid="l48" relType="BEFORE" from="ei810" to="t138" />
+<TLINK lid="l49" relType="DURING" from="ei811" to="ei812" />
+<TLINK lid="l50" relType="BEFORE" from="ei814" to="t138" />
+<TLINK lid="l51" relType="SIMULTANEOUS" from="ei816" to="ei814" />
+<TLINK lid="l52" relType="BEFORE" from="ei820" to="t138" />
+<TLINK lid="l53" relType="SIMULTANEOUS" from="ei820" to="ei822" />
+<TLINK lid="l54" relType="BEFORE" from="ei824" to="ei820" />
+<TLINK lid="l55" relType="AFTER" from="t138" to="ei825" />
+<TLINK lid="l56" relType="AFTER" from="ei826" to="ei828" />
+<TLINK lid="l57" relType="AFTER" from="ei826" to="ei830" />
+<TLINK lid="l58" relType="BEFORE" from="ei831" to="t138" />
+<TLINK lid="l59" relType="AFTER" from="ei831" to="ei833" signalID="s112" />
+<TLINK lid="l60" relType="INCLUDES" from="ei836" to="t138" />
+<SLINK lid="l113" relType="FACTIVE" from="ei831" to="ei832" />
+<SLINK lid="l112" relType="FACTIVE" from="ei811" to="ei812" />
+<SLINK lid="l111" relType="MODAL" from="ei797" to="ei798" />
+<SLINK lid="l110" relType="FACTIVE" from="ei775" to="ei777" />
+<SLINK lid="l109" relType="FACTIVE" from="ei767" to="ei768" />
+<SLINK lid="l108" relType="FACTIVE" from="ei764" to="ei765" />
+<SLINK lid="l106" relType="FACTIVE" from="ei762" to="ei761" />
+<SLINK lid="l105" relType="FACTIVE" from="ei749" to="ei750" />
+<SLINK lid="l104" relType="FACTIVE" from="ei744" to="ei743" />
+<SLINK lid="l61" relType="MODAL" from="ei745" to="ei746" />
+<SLINK lid="l62" relType="MODAL" from="ei754" to="ei755" />
+<SLINK lid="l63" relType="MODAL" from="ei758" to="ei759" />
+<SLINK lid="l64" relType="FACTIVE" from="ei759" to="ei760" />
+<SLINK lid="l65" relType="EVIDENTIAL" from="ei771" to="ei770" />
+<SLINK lid="l66" relType="MODAL" from="ei773" to="ei774" />
+<SLINK lid="l67" relType="MODAL" from="ei765" to="ei766" />
+<SLINK lid="l68" relType="MODAL" from="ei777" to="ei778" />
+<SLINK lid="l69" relType="FACTIVE" from="ei782" to="ei783" />
+<SLINK lid="l70" relType="MODAL" from="ei783" to="ei784" />
+<SLINK lid="l71" relType="MODAL" from="ei785" to="ei786" />
+<SLINK lid="l72" relType="COUNTER_FACTIVE" from="ei790" to="ei791" />
+<SLINK lid="l73" relType="EVIDENTIAL" from="ei792" to="ei793" />
+<SLINK lid="l74" relType="MODAL" from="ei794" to="ei795" />
+<SLINK lid="l75" relType="MODAL" from="ei794" to="ei797" />
+<SLINK lid="l76" relType="MODAL" from="ei801" to="ei802" />
+<SLINK lid="l77" relType="MODAL" from="ei804" to="ei805" />
+<SLINK lid="l78" relType="MODAL" from="ei807" to="ei808" />
+<SLINK lid="l79" relType="MODAL" from="ei808" to="ei809" />
+<SLINK lid="l80" relType="EVIDENTIAL" from="ei810" to="ei811" />
+<SLINK lid="l81" relType="MODAL" from="ei812" to="ei813" />
+<SLINK lid="l82" relType="MODAL" from="ei814" to="ei815" />
+<SLINK lid="l83" relType="EVIDENTIAL" from="ei816" to="ei817" />
+<SLINK lid="l84" relType="MODAL" from="ei817" to="ei818" />
+<SLINK lid="l85" relType="FACTIVE" from="ei818" to="ei819" />
+<SLINK lid="l86" relType="EVIDENTIAL" from="ei822" to="ei823" />
+<SLINK lid="l87" relType="EVIDENTIAL" from="ei825" to="ei826" />
+<SLINK lid="l88" relType="EVIDENTIAL" from="ei833" to="ei834" />
+<SLINK lid="l89" relType="MODAL" from="ei834" to="ei835" />
+<SLINK lid="l90" relType="MODAL" from="ei799" to="ei838" />
+<ALINK lid="l91" relType="CONTINUES" from="ei746" to="ei747" />
+<ALINK lid="l93" relType="CONTINUES" from="ei755" to="ei756" />
+<ALINK lid="l94" relType="INITIATES" from="ei756" to="ei757" />
+<ALINK lid="l99" relType="CULMINATES" from="ei780" to="ei781" />
+<ALINK lid="l102" relType="TERMINATES" from="ei820" to="ei821" />
+</TimeML>

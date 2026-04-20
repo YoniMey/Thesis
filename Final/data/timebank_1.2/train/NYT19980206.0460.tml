@@ -1,0 +1,324 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+NYT19980206.0460
+NEWS STORY<TIMEX3 tid="t190" type="TIME" value="1998-02-06T22:19:00" temporalFunction="false" functionInDocument="CREATION_TIME" offsets="0 19">02/06/1998 22:19:00</TIMEX3>
+A6974 Cx1f tta-z
+u f Cx13  Cx11  BC-ECON-REPORT-ART-NYT LR      02-06 0974
+BC-ECON-REPORT-ART-NYT
+(REPEATING to correct coding)
+UR JANUARY JOB TOTALS UP AT A ROBUST CLIP LR  QL
+UR (ART ADV: Graphic is being sent to NYT graphic clients.
+Non-subscribers can make individual purchase by calling
+212-556-4204.) LR  QL
+UR (JT LR ) QL
+UR By RICHARD W. STEVENSON LR  QC   QL
+UR c.1998 N.Y. Times News Service LR  QC   QL
+WASHINGTON _ <TEXT>The economy <EVENT eid="e1" class="OCCURRENCE" offsets="12 19">created</EVENT> jobs at a surprisingly robust
+pace <SIGNAL sid="s192" offsets="55 57">in</SIGNAL> <TIMEX3 tid="t191" type="DATE" value="1998-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="58 65">January</TIMEX3>, the government <EVENT eid="e4" class="REPORTING" offsets="82 90">reported</EVENT> <SIGNAL sid="s194" offsets="91 93">on</SIGNAL> <TIMEX3 tid="t193" type="DATE" value="1998-02-06" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="94 100">Friday</TIMEX3>, evidence that
+America's economic stamina has <EVENT eid="e6" class="OCCURRENCE" offsets="147 156">withstood</EVENT> any <EVENT eid="e7" class="OCCURRENCE" offsets="161 172">disruptions</EVENT> <EVENT eid="e224" class="OCCURRENCE" offsets="173 179">caused</EVENT> so far by the financial <EVENT eid="e228" class="OCCURRENCE" offsets="204 210">tumult</EVENT> in Asia.
+The Bureau of Labor Statistics <EVENT eid="e9" class="REPORTING" offsets="251 255">said</EVENT> the economy <EVENT eid="e10" class="OCCURRENCE" offsets="268 273">added</EVENT> 358,000
+jobs <TIMEX3 tid="t195" type="DATE" value="1998-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="287 297">last month</TIMEX3>, far above the 235,000 <EVENT eid="e12" class="OCCURRENCE" offsets="321 329">forecast</EVENT> by economists.
+It was the third consecutive month that job generation has been
+exceptionally strong. With growing opportunities for work <EVENT eid="e15" class="OCCURRENCE" offsets="467 474">drawing</EVENT>
+more people into the labor force, the unemployment rate <EVENT eid="e17" class="STATE" offsets="531 539">remained</EVENT> at
+4.7 percent <TIMEX3 tid="t196" type="DATE" value="1998-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="555 565">last month</TIMEX3>, just a notch above its quarter-century low.
+The <EVENT eid="e229" class="OCCURRENCE" offsets="615 621">demand</EVENT> for workers also <EVENT eid="e231" class="OCCURRENCE" offsets="639 642">led</EVENT> employers to <EVENT eid="e20" class="OCCURRENCE" offsets="656 661">raise</EVENT> wages again
+<TIMEX3 tid="t198" type="DATE" value="1998-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="674 684">last month</TIMEX3>. Average hourly earnings of production and
+nonsupervisory employees <EVENT eid="e23" class="OCCURRENCE" offsets="753 757">rose</EVENT> 4 cents, to $12.51. The gain <EVENT eid="e24" class="OCCURRENCE" offsets="787 791">left</EVENT>
+wages 3.8 percent higher than <TIMEX3 tid="t199" type="DATE" value="1997" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="822 836">a year earlier</TIMEX3>, <EVENT eid="e26" class="ASPECTUAL" offsets="838 847">extending</EVENT> a <EVENT eid="e2018" class="OCCURRENCE" offsets="850 855">trend</EVENT>
+that has <EVENT eid="e27" class="OCCURRENCE" offsets="865 870">given</EVENT> back to workers some of the earning power they <EVENT eid="e28" class="OCCURRENCE" offsets="918 922">lost</EVENT>
+to inflation in <TIMEX3 tid="t200" type="DATE" value="198" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="939 954">the last decade</TIMEX3>.
+But economists <EVENT eid="e30" class="REPORTING" offsets="971 975">said</EVENT> the wage <EVENT eid="e31" class="OCCURRENCE" offsets="985 993">increase</EVENT> was not enough to <EVENT eid="e32" class="OCCURRENCE" offsets="1012 1017">raise</EVENT>
+any concerns about higher inflation. And because the Federal
+Reserve has <EVENT eid="e34" class="OCCURRENCE" offsets="1091 1095">made</EVENT> clear that it <EVENT eid="e35" class="I_STATE" offsets="1110 1117">expects</EVENT> the economy to <EVENT eid="e37" class="OCCURRENCE" offsets="1133 1137">slow</EVENT> in
+<TIMEX3 tid="t201" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="1141 1154">coming months</TIMEX3> <SIGNAL sid="s341" offsets="1155 1157">as</SIGNAL> ripple effects from Asia <EVENT eid="e232" class="OCCURRENCE" offsets="1183 1188">reach</EVENT> the United States,
+investors <EVENT eid="e39" class="OCCURRENCE" offsets="1218 1229">disregarded</EVENT> the large jobs gains, <EVENT eid="e40" class="OCCURRENCE" offsets="1252 1259">betting</EVENT> that neither a
+<EVENT eid="e41" class="OCCURRENCE" offsets="1275 1279">rise</EVENT> in interest rates nor resurgent <EVENT eid="e43" class="OCCURRENCE" offsets="1312 1321">inflation</EVENT> is <EVENT eid="e44" class="I_STATE" offsets="1325 1332">looming</EVENT>.
+Stocks <EVENT eid="e45" class="OCCURRENCE" offsets="1341 1345">rose</EVENT>, <EVENT eid="e46" class="OCCURRENCE" offsets="1347 1354">pushing</EVENT> the Dow Jones industrial average up 72.24
+points, to 8,189.49, <EVENT eid="e47" class="OCCURRENCE" offsets="1418 1425">leaving</EVENT> the index within 70 points of its
+record high <EVENT eid="e356" class="OCCURRENCE" offsets="1472 1475">set</EVENT> <SIGNAL sid="s245" offsets="1476 1478">on</SIGNAL> <TIMEX3 tid="t202" type="DATE" value="1997-08-06" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="1479 1485">Aug. 6</TIMEX3>. In the bond market, a sensitive
+barometer of inflation anxiety, prices <EVENT eid="e52" class="OCCURRENCE" offsets="1558 1563">edged</EVENT> up , <EVENT eid="e53" class="OCCURRENCE" offsets="1569 1576">pushing</EVENT> down the
+yield on the benchmark 30-year Treasury bond to 5.92 percent from
+5.93 percent.
+``Job <EVENT eid="e55" class="OCCURRENCE" offsets="1672 1680">creation</EVENT> is sturdy and we have effective price
+stability,'' <EVENT eid="e57" class="REPORTING" offsets="1732 1736">said</EVENT> Paul McCulley, an economist at UBS Securities.
+``The bottom line is that we've got a lovely economy.''
+With potential inflation <EVENT eid="e61" class="OCCURRENCE" offsets="1865 1880">counterbalanced</EVENT> by worries about
+possible price <EVENT eid="e246" class="OCCURRENCE" offsets="1913 1921">declines</EVENT>, the Fed and its chairman, Alan Greenspan,
+have <EVENT eid="e62" class="I_ACTION" offsets="1970 1979">suggested</EVENT> that they <EVENT eid="e63" class="I_ACTION" offsets="1990 1996">intend</EVENT> to <EVENT eid="e65" class="OCCURRENCE" offsets="2000 2004">keep</EVENT> interest rates unchanged
+<SIGNAL sid="s247" offsets="2030 2035">until</SIGNAL> the economy <EVENT eid="e66" class="OCCURRENCE" offsets="2048 2053">tilts</EVENT> clearly in one direction or another.
+The job figures for <TIMEX3 tid="t203" type="DATE" value="1998-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="2111 2118">January</TIMEX3> <EVENT eid="e69" class="ASPECTUAL" offsets="2119 2127">extended</EVENT> a <EVENT eid="e70" class="OCCURRENCE" offsets="2130 2135">surge</EVENT> in employment <EVENT eid="e250" class="OCCURRENCE" offsets="2150 2155">gains</EVENT>
+that <EVENT eid="e72" class="ASPECTUAL" offsets="2161 2166">began</EVENT> <TIMEX3 tid="t204" type="DATE" value="1997-FA" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="2167 2176">last fall</TIMEX3>, just <SIGNAL sid="s73" offsets="2183 2187">when</SIGNAL> the labor market had <EVENT eid="e75" class="OCCURRENCE" offsets="2209 2215">showed</EVENT> signs
+of cooling. After <EVENT eid="e78" class="OCCURRENCE" offsets="2240 2250">accounting</EVENT> for a small downward <EVENT eid="e395" class="OCCURRENCE" offsets="2272 2280">revision</EVENT> <TIMEX3 tid="t205" type="DATE" value="1998-02-06" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="2281 2287">Friday</TIMEX3>
+to <TIMEX3 tid="t206" type="DATE" value="1997-12" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="2291 2299">December</TIMEX3>'s figures, the economy has been <EVENT eid="e81" class="OCCURRENCE" offsets="2332 2340">creating</EVENT> jobs at a rate
+of 358,000 a month for <TIMEX3 tid="t207" type="DURATION" value="P4M" temporalFunction="true" functionInDocument="NONE" endPoint="t190" offsets="2379 2399">the last four months</TIMEX3> _ and 381,000 over <TIMEX3 tid="t208" type="DURATION" value="P3M" temporalFunction="true" functionInDocument="NONE" endPoint="t190" offsets="2419 2440">the
+last three months</TIMEX3> _ <SIGNAL sid="s84" offsets="2443 2448">after</SIGNAL> <EVENT eid="e85" class="OCCURRENCE" offsets="2449 2458">averaging</EVENT> 242,000 for <TIMEX3 tid="t212" type="DURATION" value="P9M" temporalFunction="true" functionInDocument="NONE" beginPoint="t211" offsets="2471 2492">the first nine
+months</TIMEX3> of <TIMEX3 tid="t211" type="DATE" value="1997" temporalFunction="false" functionInDocument="NONE" offsets="2496 2500">1997</TIMEX3>.
+The surge in jobs <EVENT eid="e89" class="OCCURRENCE" offsets="2520 2528">reflects</EVENT> a remarkable confluence of positive
+and self-reinforcing economic forces. Inflation has been almost
+nonexistent, and consumer confidence has been extremely strong.
+<SIGNAL sid="s252" offsets="2693 2698">After</SIGNAL> a short, sharp <EVENT eid="e251" class="OCCURRENCE" offsets="2714 2718">drop</EVENT> <SIGNAL sid="s92" offsets="2719 2723">when</SIGNAL> Asia's financial problems first
+<EVENT eid="e93" class="OCCURRENCE" offsets="2756 2762">became</EVENT> clear, the stock market has <EVENT eid="e95" class="OCCURRENCE" offsets="2791 2800">rebounded</EVENT> and corporate profits
+have <EVENT eid="e96" class="STATE" offsets="2828 2836">remained</EVENT> healthy.
+Long-term interest rates, an important indicator of economic
+stability, have <EVENT eid="e98" class="OCCURRENCE" offsets="2923 2929">fallen</EVENT> <SIGNAL sid="s253" offsets="2930 2932">in</SIGNAL> <TIMEX3 tid="t213" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="2933 2952">the last few months</TIMEX3>. Lower rates have <EVENT eid="e99" class="I_ACTION" offsets="2971 2977">helped</EVENT> <EVENT eid="e100" class="OCCURRENCE" offsets="2978 2988">invigorate</EVENT> housing and other interest-sensitive sectors of
+the economy by <EVENT eid="e101" class="OCCURRENCE" offsets="3052 3058">making</EVENT> loans more affordable, and have <EVENT eid="e102" class="I_ACTION" offsets="3091 3098">allowed</EVENT>
+companies to <EVENT eid="e104" class="ASPECTUAL" offsets="3112 3120">continue</EVENT> <EVENT eid="e105" class="OCCURRENCE" offsets="3121 3130">investing</EVENT> heavily in more efficient
+equipment.
+The likelihood that the federal budget will <TIMEX3 tid="t214" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="3212 3216">soon</TIMEX3> <EVENT eid="e107" class="OCCURRENCE" offsets="3217 3221">move</EVENT> from
+deficit into surplus has further <EVENT eid="e109" class="OCCURRENCE" offsets="3260 3268">improved</EVENT> the outlook. The less
+money the government needs to borrow, the more is freed for private
+investment.
+President Clinton <EVENT eid="e115" class="OCCURRENCE" offsets="3389 3397">welcomed</EVENT> the job figures <SIGNAL sid="s255" offsets="3414 3416">at</SIGNAL> a news <EVENT eid="e254" class="OCCURRENCE" offsets="3424 3434">conference</EVENT>
+<TIMEX3 tid="t2181" type="DATE" value="1998-02-06" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="3435 3441">Friday</TIMEX3>. His advisers <EVENT eid="e117" class="REPORTING" offsets="3456 3460">said</EVENT> the results <EVENT eid="e256" class="OCCURRENCE" offsets="3473 3482">reflected</EVENT> not just from
+<EVENT eid="e122" class="OCCURRENCE" offsets="3497 3506">balancing</EVENT> the budget, but also <EVENT eid="e257" class="OCCURRENCE" offsets="3528 3539">initiatives</EVENT> like improved access to
+education and training and the opening of foreign markets to trade.
+``There are enormous economic and social benefits from our
+nation's high-employment economy,'' said Janet Yellen, the
+chairwoman of the White House's Council of Economic Advisers.
+Some of the biggest employment gains <EVENT eid="e134" class="OCCURRENCE" offsets="3849 3853">came</EVENT> in the construction
+industry, which <EVENT eid="e137" class="OCCURRENCE" offsets="3890 3895">added</EVENT> 92,000 jobs <SIGNAL sid="s217" offsets="3908 3910">in</SIGNAL> <TIMEX3 tid="t215" type="DATE" value="1998-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="3911 3918">January</TIMEX3>. The increase
+<EVENT eid="e140" class="OCCURRENCE" offsets="3933 3942">reflected</EVENT> the strength of the housing industry, which has been <EVENT eid="e258" class="OCCURRENCE" offsets="3996 4002">helped</EVENT> not just by declining interest rates but also by unusually
+warm weather.
+Service industries also <EVENT eid="e145" class="OCCURRENCE" offsets="4100 4106">showed</EVENT> solid job gains, as did
+manufacturers, two areas <EVENT eid="e146" class="I_STATE" offsets="4156 4164">expected</EVENT> to be hardest <EVENT eid="e148" class="OCCURRENCE" offsets="4179 4182">hit</EVENT> <SIGNAL sid="s149" offsets="4183 4187">when</SIGNAL> the
+effects of the Asian crisis <EVENT eid="e151" class="OCCURRENCE" offsets="4220 4223">hit</EVENT> the American economy. The major
+<EVENT eid="e259" class="OCCURRENCE" offsets="4256 4260">harm</EVENT> from Asia is likely to come from the <EVENT eid="e155" class="OCCURRENCE" offsets="4298 4304">plunge</EVENT> in the value of
+many Asian currencies relative to the dollar, a situation that is <EVENT eid="e160" class="I_STATE" offsets="4387 4395">expected</EVENT> to <EVENT eid="e162" class="OCCURRENCE" offsets="4399 4403">lead</EVENT> to a <EVENT eid="e163" class="OCCURRENCE" offsets="4409 4414">surge</EVENT> of inexpensive imports into the United
+States, <EVENT eid="e164" class="OCCURRENCE" offsets="4462 4469">hurting</EVENT> American competitors. And the <EVENT eid="e261" class="OCCURRENCE" offsets="4500 4508">weakness</EVENT> of the Asian
+economies is also likely to <EVENT eid="e166" class="OCCURRENCE" offsets="4550 4554">lead</EVENT> to decreased <EVENT eid="e167" class="OCCURRENCE" offsets="4568 4574">demand</EVENT> for American
+exports.
+``The economy has been <EVENT eid="e168" class="OCCURRENCE" offsets="4620 4627">running</EVENT> on the fumes of the strength from
+before the Asia shock,'' McCulley <EVENT eid="e169" class="REPORTING" offsets="4696 4700">said</EVENT>. ``Those fumes will <EVENT eid="e171" class="OCCURRENCE" offsets="4721 4728">exhaust</EVENT>
+themselves, and the manufacturing sector is going to <EVENT eid="e174" class="ASPECTUAL" offsets="4782 4787">start</EVENT> getting
+<EVENT eid="e176" class="OCCURRENCE" offsets="4796 4800">beat</EVENT> up in the spring.''
+The figures <EVENT eid="e178" class="OCCURRENCE" offsets="4833 4839">showed</EVENT> the unemployment rate for adult men <EVENT eid="e179" class="OCCURRENCE" offsets="4876 4884">declined</EVENT>
+to 3.8 percent <TIMEX3 tid="t218" type="DATE" value="1998-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="4900 4910">last month</TIMEX3> from 4.1 percent <SIGNAL sid="s220" offsets="4928 4930">in</SIGNAL> <TIMEX3 tid="t219" type="DATE" value="1997-12" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="4931 4939">December</TIMEX3>, the lowest
+figure for almost two decades. The rate for adult women <EVENT eid="e181" class="OCCURRENCE" offsets="5008 5012">rose</EVENT> 0.4
+percent, to 4.4 percent.
+For the first time, the Labor Department <EVENT eid="e183" class="OCCURRENCE" offsets="5083 5088">broke</EVENT> out unemployment
+by education level as well as gender, age and race. The analysis
+<EVENT eid="e186" class="OCCURRENCE" offsets="5171 5177">showed</EVENT> unemployment rates <EVENT eid="e187" class="OCCURRENCE" offsets="5197 5204">dropped</EVENT> steadily with higher levels of
+education. Among people with less than a high school education, the
+<EVENT eid="e2162" class="OCCURRENCE" offsets="5304 5308">rate</EVENT> <SIGNAL sid="s262" offsets="5309 5311">in</SIGNAL> <TIMEX3 tid="t222" type="DATE" value="1998-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t190" offsets="5312 5319">January</TIMEX3> was 7.2 percent.
+Among high school graduates, the rate was 3.9 percent, and
+college graduates, 1.9 percent.
+NYT-02-06-98 2219EST</TEXT>
+<MAKEINSTANCE eid="e100" eiid="ei2246" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei2193" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei2200" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e122" eiid="ei2257" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e37" eiid="ei2209" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei2203" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei2199" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e178" eiid="ei2281" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e44" eiid="ei2215" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e250" eiid="ei2232" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e45" eiid="ei2216" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e257" eiid="ei2258" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e160" eiid="ei2269" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e259" eiid="ei2267" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e163" eiid="ei2271" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e186" eiid="ei2285" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e41" eiid="ei2213" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e70" eiid="ei2231" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e232" eiid="ei2210" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e181" eiid="ei2283" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei2186" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e89" eiid="ei2239" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei2212" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e168" eiid="ei2276" tense="PRESENT" aspect="PERFECTIVE_PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e81" eiid="ei2237" tense="PRESENT" aspect="PERFECTIVE_PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei2194" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei2211" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e171" eiid="ei2278" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e251" eiid="ei2240" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e65" eiid="ei2228" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e146" eiid="ei2264" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e46" eiid="ei2217" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e164" eiid="ei2272" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e261" eiid="ei2273" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e187" eiid="ei2286" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e47" eiid="ei2218" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1" eiid="ei2184" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e101" eiid="ei2247" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e183" eiid="ei2284" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e104" eiid="ei2249" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2162" eiid="ei2287" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e30" eiid="ei2204" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e174" eiid="ei2279" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e162" eiid="ei2270" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e52" eiid="ei2220" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei2191" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e53" eiid="ei2221" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e258" eiid="ei2262" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e169" eiid="ei2277" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2018" eiid="ei2201" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e55" eiid="ei2222" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei2185" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e356" eiid="ei2219" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e57" eiid="ei2223" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e137" eiid="ei2260" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e179" eiid="ei2282" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e148" eiid="ei2265" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e166" eiid="ei2274" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei2208" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e63" eiid="ei2227" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e395" eiid="ei2236" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e229" eiid="ei2195" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e107" eiid="ei2251" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e98" eiid="ei2244" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e62" eiid="ei2226" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei2197" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e109" eiid="ei2252" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e145" eiid="ei2263" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e78" eiid="ei2235" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e95" eiid="ei2242" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e134" eiid="ei2259" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei2190" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e99" eiid="ei2245" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e231" eiid="ei2196" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e155" eiid="ei2268" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e140" eiid="ei2261" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e176" eiid="ei2280" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e72" eiid="ei2233" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei2206" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e102" eiid="ei2248" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e105" eiid="ei2250" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e85" eiid="ei2238" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e75" eiid="ei2234" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei2198" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e151" eiid="ei2266" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e61" eiid="ei2224" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei2192" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e93" eiid="ei2241" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e43" eiid="ei2214" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e167" eiid="ei2275" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e66" eiid="ei2229" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei2207" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e228" eiid="ei2189" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e69" eiid="ei2230" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e31" eiid="ei2205" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e96" eiid="ei2243" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e246" eiid="ei2225" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e256" eiid="ei2256" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e224" eiid="ei2188" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e115" eiid="ei2253" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e254" eiid="ei2254" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei2187" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e27" eiid="ei2202" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e117" eiid="ei2255" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l118" relType="BEFORE" from="ei2277" to="t190" />
+<TLINK lid="l117" relType="IS_INCLUDED" from="ei2269" to="t190" />
+<TLINK lid="l116" relType="IS_INCLUDED" from="ei2264" to="t190" />
+<TLINK lid="l115" relType="BEFORE" from="ei2255" to="t190" />
+<TLINK lid="l114" relType="INCLUDES" from="ei2250" to="ei2249" />
+<TLINK lid="l113" relType="BEFORE" from="ei2245" to="t190" />
+<TLINK lid="l112" relType="BEFORE" from="ei2248" to="t190" />
+<TLINK lid="l111" relType="IS_INCLUDED" from="ei2231" to="ei2230" />
+<TLINK lid="l110" relType="IS_INCLUDED" from="ei2232" to="t204" />
+<TLINK lid="l109" relType="BEFORE" from="ei2226" to="t190" />
+<TLINK lid="l108" relType="BEFORE" from="ei2223" to="t190" />
+<TLINK lid="l107" relType="IS_INCLUDED" from="ei2208" to="t190" />
+<TLINK lid="l106" relType="AFTER" from="ei2215" to="t190" />
+<TLINK lid="l105" relType="BEFORE" from="ei2204" to="t190" />
+<TLINK lid="l104" relType="AFTER" from="ei2200" to="t199" />
+<TLINK lid="l103" relType="BEFORE" from="ei2190" to="t190" />
+<TLINK lid="l1" relType="BEFORE" from="ei2261" to="t190" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei2184" to="t191" signalID="s192" />
+<TLINK lid="l3" relType="IS_INCLUDED" from="ei2185" to="t193" signalID="s194" />
+<TLINK lid="l4" relType="IDENTITY" from="ei2189" to="ei2188" />
+<TLINK lid="l5" relType="AFTER" from="ei2187" to="ei2188" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei2191" to="t195" />
+<TLINK lid="l7" relType="DURING" from="ei2194" to="t196" />
+<TLINK lid="l8" relType="IDENTITY" from="ei2195" to="ei2196" />
+<TLINK lid="l9" relType="BEFORE" from="ei2196" to="ei2197" />
+<TLINK lid="l10" relType="IS_INCLUDED" from="ei2197" to="t198" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="ei2203" to="t200" />
+<TLINK lid="l12" relType="IS_INCLUDED" from="ei2209" to="t201" />
+<TLINK lid="l13" relType="AFTER" from="ei2209" to="ei2210" signalID="s341" />
+<TLINK lid="l14" relType="IS_INCLUDED" from="ei2219" to="t202" signalID="s245" />
+<TLINK lid="l15" relType="BEFORE" from="ei2228" to="ei2229" signalID="s247" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei2233" to="t204" />
+<TLINK lid="l17" relType="IS_INCLUDED" from="ei2236" to="t205" />
+<TLINK lid="l18" relType="SIMULTANEOUS" from="ei2233" to="ei2234" signalID="s73" />
+<TLINK lid="l19" relType="SIMULTANEOUS" from="ei2237" to="t207" />
+<TLINK lid="l20" relType="SIMULTANEOUS" from="ei2237" to="t208" />
+<TLINK lid="l21" relType="AFTER" from="ei2237" to="ei2238" signalID="s84" />
+<TLINK lid="l22" relType="SIMULTANEOUS" from="ei2238" to="t212" />
+<TLINK lid="l23" relType="AFTER" from="ei2242" to="ei2240" signalID="s252" />
+<TLINK lid="l24" relType="SIMULTANEOUS" from="ei2240" to="ei2241" signalID="s92" />
+<TLINK lid="l25" relType="IS_INCLUDED" from="ei2244" to="t213" signalID="s253" />
+<TLINK lid="l26" relType="IS_INCLUDED" from="ei2251" to="t214" />
+<TLINK lid="l27" relType="IS_INCLUDED" from="ei2253" to="ei2254" signalID="s255" />
+<TLINK lid="l28" relType="IS_INCLUDED" from="ei2254" to="t2181" />
+<TLINK lid="l29" relType="IS_INCLUDED" from="ei2260" to="t215" signalID="s217" />
+<TLINK lid="l30" relType="SIMULTANEOUS" from="ei2265" to="ei2266" signalID="s149" />
+<TLINK lid="l31" relType="AFTER" from="ei2267" to="ei2268" />
+<TLINK lid="l32" relType="IS_INCLUDED" from="ei2282" to="t218" />
+<TLINK lid="l33" relType="SIMULTANEOUS" from="ei2186" to="ei2187" />
+<TLINK lid="l34" relType="INCLUDES" from="ei2193" to="t190" />
+<TLINK lid="l35" relType="BEFORE" from="ei2198" to="t190" />
+<TLINK lid="l36" relType="AFTER" from="ei2199" to="t199" />
+<TLINK lid="l37" relType="INCLUDES" from="ei2201" to="ei2202" />
+<TLINK lid="l38" relType="BEFORE" from="ei2207" to="t190" />
+<TLINK lid="l39" relType="AFTER" from="ei2211" to="ei2207" />
+<TLINK lid="l40" relType="SIMULTANEOUS" from="ei2212" to="ei2211" />
+<TLINK lid="l41" relType="SIMULTANEOUS" from="ei2216" to="ei2217" />
+<TLINK lid="l42" relType="SIMULTANEOUS" from="ei2216" to="ei2218" />
+<TLINK lid="l43" relType="SIMULTANEOUS" from="ei2220" to="ei2221" />
+<TLINK lid="l44" relType="SIMULTANEOUS" from="ei2224" to="ei2225" />
+<TLINK lid="l45" relType="IS_INCLUDED" from="ei2230" to="t203" />
+<TLINK lid="l46" relType="IS_INCLUDED" from="ei2237" to="t212" />
+<TLINK lid="l47" relType="AFTER" from="ei2235" to="t206" />
+<TLINK lid="l48" relType="INCLUDES" from="ei2239" to="t190" />
+<TLINK lid="l49" relType="AFTER" from="ei2243" to="ei2240" signalID="s252" />
+<TLINK lid="l50" relType="BEFORE" from="ei2247" to="ei2246" />
+<TLINK lid="l51" relType="BEFORE" from="ei2251" to="ei2252" />
+<TLINK lid="l52" relType="BEFORE" from="ei2259" to="t190" />
+<TLINK lid="l53" relType="BEFORE" from="ei2256" to="t190" />
+<TLINK lid="l54" relType="BEFORE" from="ei2262" to="t190" />
+<TLINK lid="l55" relType="BEFORE" from="ei2263" to="t190" />
+<TLINK lid="l56" relType="IBEFORE" from="ei2270" to="ei2271" />
+<TLINK lid="l57" relType="SIMULTANEOUS" from="ei2271" to="ei2272" />
+<TLINK lid="l58" relType="IDENTITY" from="ei2273" to="ei2274" />
+<TLINK lid="l59" relType="BEFORE" from="ei2274" to="ei2275" />
+<TLINK lid="l60" relType="AFTER" from="ei2281" to="ei2282" />
+<TLINK lid="l61" relType="IS_INCLUDED" from="ei2282" to="t219" signalID="s220" />
+<TLINK lid="l63" relType="BEFORE" from="ei2283" to="t190" />
+<TLINK lid="l64" relType="BEFORE" from="ei2284" to="t190" />
+<TLINK lid="l65" relType="BEFORE" from="ei2285" to="t190" />
+<TLINK lid="l66" relType="BEFORE" from="ei2286" to="ei2285" />
+<TLINK lid="l67" relType="IS_INCLUDED" from="ei2287" to="t222" signalID="s262" />
+<TLINK lid="l68" relType="IS_INCLUDED" from="ei2238" to="t211" />
+<SLINK lid="l102" relType="EVIDENTIAL" from="ei2285" to="ei2286" />
+<SLINK lid="l101" relType="MODAL" from="ei2270" to="ei2271" />
+<SLINK lid="l99" relType="MODAL" from="ei2212" to="ei2215" />
+<SLINK lid="l98" relType="EVIDENTIAL" from="ei2207" to="ei2208" />
+<SLINK lid="l96" relType="FACTIVE" from="ei2186" to="ei2187" />
+<SLINK lid="l69" relType="EVIDENTIAL" from="ei2185" to="ei2184" />
+<SLINK lid="l70" relType="EVIDENTIAL" from="ei2190" to="ei2191" />
+<SLINK lid="l71" relType="EVIDENTIAL" from="ei2204" to="ei2205" />
+<SLINK lid="l72" relType="EVIDENTIAL" from="ei2204" to="ei2206" />
+<SLINK lid="l73" relType="MODAL" from="ei2208" to="ei2209" />
+<SLINK lid="l74" relType="MODAL" from="ei2215" to="ei2213" />
+<SLINK lid="l75" relType="MODAL" from="ei2215" to="ei2214" />
+<SLINK lid="l76" relType="EVIDENTIAL" from="ei2223" to="ei2222" />
+<SLINK lid="l77" relType="MODAL" from="ei2226" to="ei2227" />
+<SLINK lid="l78" relType="MODAL" from="ei2227" to="ei2228" />
+<SLINK lid="l79" relType="MODAL" from="ei2245" to="ei2246" />
+<SLINK lid="l80" relType="MODAL" from="ei2248" to="ei2249" />
+<SLINK lid="l81" relType="EVIDENTIAL" from="ei2255" to="ei2256" />
+<SLINK lid="l82" relType="EVIDENTIAL" from="ei2255" to="ei2257" />
+<SLINK lid="l83" relType="EVIDENTIAL" from="ei2255" to="ei2258" />
+<SLINK lid="l84" relType="MODAL" from="ei2264" to="ei2265" />
+<SLINK lid="l85" relType="MODAL" from="ei2269" to="ei2270" />
+<SLINK lid="l86" relType="EVIDENTIAL" from="ei2277" to="ei2276" />
+<SLINK lid="l87" relType="EVIDENTIAL" from="ei2190" to="ei2192" />
+<SLINK lid="l88" relType="EVIDENTIAL" from="ei2277" to="ei2278" />
+<SLINK lid="l89" relType="EVIDENTIAL" from="ei2277" to="ei2279" />
+<ALINK lid="l91" relType="CONTINUES" from="ei2230" to="ei2231" />
+<ALINK lid="l92" relType="INITIATES" from="ei2233" to="ei2232" />
+<ALINK lid="l93" relType="CONTINUES" from="ei2249" to="ei2250" />
+<ALINK lid="l94" relType="INITIATES" from="ei2279" to="ei2280" />
+<ALINK lid="l95" relType="CONTINUES" from="ei2200" to="ei2201" />
+</TimeML>

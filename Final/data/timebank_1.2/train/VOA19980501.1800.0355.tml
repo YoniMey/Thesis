@@ -1,0 +1,59 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+VOA<TIMEX3 tid="t18" type="DATE" value="1998-05-01" temporalFunction="false" functionInDocument="CREATION_TIME">19980501</TIMEX3>.1800.0355
+NEWS STORY
+<TEXT>Israeli Prime Minister Benjamin Netanyahu <EVENT eid="e1" class="REPORTING" stem="say" offsets="42 46">says</EVENT> considerable <EVENT eid="e21" class="STATE" stem="gap" offsets="60 64">gaps</EVENT> <EVENT eid="e2" class="ASPECTUAL" stem="remain" offsets="65 71">remain</EVENT>
+between Israeli and Palestinian positions <SIGNAL sid="s44" offsets="114 120">before</SIGNAL> <TIMEX3 tid="t19" type="DATE" value="1998-W19" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t18" offsets="121 130">next week</TIMEX3>'s <EVENT eid="e22" class="OCCURRENCE" stem="talk" offsets="133 138">talks</EVENT> in
+London. He and Palestinian leader Yasser Arafat <EVENT eid="e3" class="OCCURRENCE" stem="meet" offsets="190 194">meet</EVENT> separately <TIMEX3 tid="t20" type="DATE" value="1998-05-04" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t18" offsets="206 212">Monday</TIMEX3> with
+US Secretary of State Madeleine Albright.
+<SIGNAL sid="s64" offsets="260 262">At</SIGNAL> a news <EVENT eid="e61" class="OCCURRENCE" stem="conference" offsets="270 280">conference</EVENT> with US Vice President Al Gore in Jerusalem, Mr.
+Netanyahu <EVENT eid="e4" class="I_ACTION" stem="suggest" offsets="340 349">suggested</EVENT> Israel might be <EVENT eid="e24" class="I_STATE" stem="will" offsets="366 373">willing</EVENT> to <EVENT eid="e25" class="OCCURRENCE" stem="move" offsets="377 381">move</EVENT> a little on issues
+<EVENT eid="e6" class="I_STATE" stem="hold" offsets="401 408">holding</EVENT> up <EVENT eid="e26" class="STATE" stem="peace" offsets="412 417">peace</EVENT>, but he <EVENT eid="e7" class="REPORTING" stem="say" offsets="426 430">said</EVENT> he <EVENT eid="e8" class="I_STATE" stem="expect" offsets="434 441">expects</EVENT> an equal <EVENT eid="e27" class="OCCURRENCE" stem="effort" offsets="451 457">effort</EVENT> from the
+Palestinians.
+<SIGNAL sid="s153" offsets="481 483">If</SIGNAL> Israel  is <EVENT eid="e9" class="I_ACTION" stem="ask" offsets="495 500">asked</EVENT> to uh <EVENT eid="e10" class="OCCURRENCE" stem="stretch" offsets="507 514">stretch</EVENT> itself on matters that are vital to its
+security concerns, then we must <EVENT eid="e12" class="PERCEPTION" stem="see" offsets="587 590">see</EVENT> an equal effort on the other side.
+Mr. Gore <EVENT eid="e15" class="I_ACTION" stem="call" offsets="635 641">called</EVENT> on Israel  to <EVENT eid="e16" class="ASPECTUAL" stem="continue" offsets="656 664">continue</EVENT> <EVENT eid="e17" class="OCCURRENCE" stem="take" offsets="665 671">taking</EVENT> <EVENT eid="e29" class="OCCURRENCE" stem="risk" offsets="672 677">risks</EVENT> for peace.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei160" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e21" eiid="ei161" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2" eiid="ei162" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei163" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e3" eiid="ei164" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e61" eiid="ei165" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei166" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei167" tense="NONE" aspect="PROGRESSIVE" polarity="POS" pos="VERB" modality="might" />
+<MAKEINSTANCE eid="e25" eiid="ei168" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei169" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei170" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei171" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei172" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e27" eiid="ei173" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e9" eiid="ei174" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei175" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e12" eiid="ei176" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="must" />
+<MAKEINSTANCE eid="e15" eiid="ei177" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei178" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei179" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei180" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l23" relType="IS_INCLUDED" from="ei161" to="t18" />
+<TLINK lid="l1" relType="IS_INCLUDED" from="ei163" to="t19" origin="USER" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei164" to="t20" origin="USER" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei179" to="ei180" origin="USER" />
+<TLINK lid="l4" relType="IS_INCLUDED" from="ei166" to="ei165" signalID="s64" origin="USER" />
+<TLINK lid="l5" relType="BEFORE" from="ei162" to="ei163" signalID="s44" origin="USER" />
+<TLINK lid="l6" relType="AFTER" from="ei174" to="t18" origin="USER" />
+<TLINK lid="l7" relType="BEFORE" from="ei177" to="t18" origin="USER" />
+<TLINK lid="l8" relType="SIMULTANEOUS" from="ei169" to="ei170" origin="USER" />
+<TLINK lid="l9" relType="BEFORE" from="ei171" to="t18" origin="USER" />
+<TLINK lid="l10" relType="INCLUDES" from="ei169" to="ei168" origin="USER" />
+<TLINK lid="l11" relType="BEFORE" from="ei160" to="t18" origin="USER" />
+<SLINK lid="l12" relType="CONDITIONAL" from="ei174" to="ei176" signalID="s153" />
+<SLINK lid="l13" relType="MODAL" from="ei166" to="ei167" />
+<SLINK lid="l14" relType="MODAL" from="ei167" to="ei168" />
+<SLINK lid="l15" relType="MODAL" from="ei169" to="ei170" />
+<SLINK lid="l16" relType="MODAL" from="ei177" to="ei178" />
+<SLINK lid="l17" relType="MODAL" from="ei174" to="ei175" />
+<SLINK lid="l18" relType="EVIDENTIAL" from="ei160" to="ei162" />
+<SLINK lid="l19" relType="EVIDENTIAL" from="ei171" to="ei172" />
+<SLINK lid="l20" relType="MODAL" from="ei172" to="ei173" />
+<ALINK lid="l21" relType="CONTINUES" from="ei162" to="ei161" />
+<ALINK lid="l22" relType="CONTINUES" from="ei178" to="ei179" />
+</TimeML>

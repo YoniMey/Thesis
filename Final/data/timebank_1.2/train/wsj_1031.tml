@@ -1,0 +1,50 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891026-0025
+= 891026
+891026-0025.
+Business Brief -- Philip Morris Cos.:
+@  Defense Measure Is Adopted
+@  By Foods, Tobacco Concern
+<TIMEX3 tid="t23" type="DATE" value="1989-10-26" temporalFunction="false" functionInDocument="CREATION_TIME">10/26/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>MO
+TOBACCO PRODUCTS (TOB)
+FOOD PRODUCTS (FOD)
+Philip Morris Cos., New York, <EVENT eid="e1" class="OCCURRENCE" stem="adopt" offsets="76 83">adopted</EVENT> a defense measure <EVENT eid="e3" class="OCCURRENCE" stem="design" offsets="102 110">designed</EVENT> to <EVENT eid="e5" class="OCCURRENCE" stem="make" offsets="114 118">make</EVENT> a hostile <EVENT eid="e6" class="OCCURRENCE" stem="takeover" offsets="129 137">takeover</EVENT> prohibitively expensive.
+The giant foods, tobacco and brewing company <EVENT eid="e7" class="REPORTING" stem="say" offsets="208 212">said</EVENT> it will <EVENT eid="e8" class="OCCURRENCE" stem="issue" offsets="221 226">issue</EVENT> common-share purchase rights to shareholders of <EVENT eid="e9" class="OCCURRENCE" stem="record" offsets="275 281">record</EVENT> <TIMEX3 tid="t24" type="DATE" value="1989-11-08" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t23" offsets="282 288">Nov. 8</TIMEX3>.
+Under certain circumstances, the rights would <EVENT eid="e10" class="I_STATE" stem="entitle" offsets="336 343">entitle</EVENT> Philip Morris holders to <EVENT eid="e13" class="OCCURRENCE" stem="buy" offsets="369 372">buy</EVENT> shares of either the company or its acquirer for half price.
+The board is n't  <EVENT eid="e27" class="STATE" stem="aware" offsets="452 457">aware</EVENT> of any <EVENT eid="e15" class="I_ACTION" stem="attempt" offsets="465 473">attempts</EVENT> to <EVENT eid="e17" class="OCCURRENCE" stem="take" offsets="477 481">take</EVENT> over Philip Morris, the company <EVENT eid="e18" class="REPORTING" stem="say" offsets="514 518">said</EVENT>.
+As of <TIMEX3 tid="t25" type="DATE" value="1989-09-30" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t23" offsets="526 534">Sept. 30</TIMEX3>, Philip Morris <EVENT eid="e28" class="STATE" stem="have" offsets="550 553">had</EVENT> 926 million shares outstanding.
+In composite trading on the New York Stock Exchange, Philip Morris shares <EVENT eid="e20" class="OCCURRENCE" stem="close" offsets="660 666">closed</EVENT> <TIMEX3 tid="t26" type="DATE" value="1989-10-25" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t23" offsets="667 676">yesterday</TIMEX3> at $43.50 each, down $1.</TEXT>
+<MAKEINSTANCE eid="e28" eiid="ei68" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei63" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei66" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei59" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei58" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e5" eiid="ei57" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei69" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei62" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e8" eiid="ei60" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei67" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei56" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei61" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e27" eiid="ei64" tense="PRESENT" aspect="NONE" polarity="NEG" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e1" eiid="ei55" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei65" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei67" to="t23" />
+<TLINK lid="l15" relType="AFTER" from="ei62" to="ei55" />
+<TLINK lid="l14" relType="BEFORE" from="ei56" to="ei55" />
+<TLINK lid="l1" relType="BEFORE" from="ei55" to="t23" />
+<TLINK lid="l2" relType="INCLUDES" from="t26" to="ei69" />
+<TLINK lid="l3" relType="IS_INCLUDED" from="ei68" to="t25" />
+<TLINK lid="l4" relType="SIMULTANEOUS" from="ei65" to="ei64" />
+<TLINK lid="l5" relType="INCLUDES" from="t24" to="ei61" />
+<TLINK lid="l6" relType="AFTER" from="t23" to="ei59" />
+<TLINK lid="l7" relType="AFTER" from="ei58" to="ei57" />
+<SLINK lid="l13" relType="MODAL" from="ei64" to="ei65" />
+<SLINK lid="l8" relType="EVIDENTIAL" from="ei67" to="ei64" />
+<SLINK lid="l9" relType="MODAL" from="ei65" to="ei66" />
+<SLINK lid="l10" relType="MODAL" from="ei62" to="ei63" />
+<SLINK lid="l11" relType="EVIDENTIAL" from="ei59" to="ei60" />
+<SLINK lid="l12" relType="MODAL" from="ei56" to="ei57" />
+</TimeML>

@@ -1,0 +1,53 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891030-0045
+= 891027
+891030-0045.
+Business Brief -- Rally's Inc.:
+@  Investor Group Is Seeking
+@  More Than 50% of Stock
+<TIMEX3 tid="t27" type="DATE" value="1989-10-27" temporalFunction="false" functionInDocument="CREATION_TIME">10/27/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>GPO RLLY
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+A group of investors led by Giant Group Ltd. and its chairman, Burt Sugarman, <EVENT eid="e2" class="REPORTING" stem="say" offsets="130 134">said</EVENT> it <EVENT eid="e28" class="I_ACTION" stem="file" offsets="138 143">filed</EVENT> with federal antitrust regulators for <EVENT eid="e29" class="I_ACTION" stem="clearance" offsets="182 191">clearance</EVENT> to <EVENT eid="e5" class="OCCURRENCE" stem="buy" offsets="195 198">buy</EVENT> more than 50% of the stock of Rally's Inc., a fast-food company based in Louisville, Ky.
+Rally's operates and franchises about 160 fast-food restaurants throughout the U.S.
+The company <EVENT eid="e9" class="OCCURRENCE" stem="go" offsets="384 388">went</EVENT> public earlier <TIMEX3 tid="t79" type="TIME" value="1989-10" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t27" offsets="404 414">this month</TIMEX3>, <EVENT eid="e10" class="OCCURRENCE" stem="offer" offsets="416 424">offering</EVENT> 1,745,000 shares of common stock at $15 a share.
+Giant has interests in cement making and newsprint.
+The investor group includes Restaurant Investment Partnership, a California general partnership, and three Rally's directors: Mr. Sugarman, James M. Trotter III and William E. Trotter II.
+The group currently holds 3,027,330 Rally's shares, or 45.2% of its commmon shares outstanding.
+Giant Group <EVENT eid="e16" class="STATE" stem="own" offsets="822 827">owned</EVENT> 22% of Rally's shares <SIGNAL sid="s18" offsets="850 856">before</SIGNAL> the initial public <EVENT eid="e17" class="OCCURRENCE" stem="offer" offsets="876 884">offering</EVENT>.
+A second group of three company directors, aligned with Rally's founder James Patterson, also is <EVENT eid="e20" class="I_ACTION" stem="seek" offsets="983 990">seeking</EVENT> <EVENT eid="e32" class="STATE" stem="control" offsets="991 998">control</EVENT> of the fast-food chain.
+It is estimated that the Patterson group <EVENT eid="e33" class="STATE" stem="control" offsets="1064 1072">controls</EVENT> more than 40% of Rally's stock.
+Rally officials weren't <EVENT eid="e34" class="STATE" stem="available" offsets="1129 1138">available</EVENT> to <EVENT eid="e24" class="OCCURRENCE" stem="comment" offsets="1142 1149">comment</EVENT> <TIMEX3 tid="t37" type="DATE" value="1989-10-26" mod="END" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t27" offsets="1150 1164">late yesterday</TIMEX3>.
+<SIGNAL sid="s42" offsets="1166 1169">For</SIGNAL> <TIMEX3 tid="t39" type="DURATION" value="P1Y" temporalFunction="true" functionInDocument="NONE" endPoint="t40" offsets="1170 1178">the year</TIMEX3> <SIGNAL sid="s41" offsets="1179 1184">ended</SIGNAL> <TIMEX3 tid="t40" type="DATE" value="1989-07-02" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t27" offsets="1185 1191">July 2</TIMEX3>, Rally <EVENT eid="e26" class="OCCURRENCE" stem="have" offsets="1199 1202">had</EVENT> net income of $2.4 million, or 34 cents a share, on revenue of $52.9 million.</TEXT>
+<MAKEINSTANCE eid="e2" eiid="ei150" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei151" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei152" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e5" eiid="ei153" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei154" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei155" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei156" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei157" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e20" eiid="ei158" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei159" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e33" eiid="ei160" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei161" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei162" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei163" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<TLINK lid="l1" relType="DURING" from="ei161" to="t37" origin="USER" />
+<TLINK lid="l2" relType="ENDED_BY" from="t39" to="t40" signalID="s41" origin="USER" />
+<TLINK lid="l3" relType="DURING" from="ei163" to="t39" signalID="s42" origin="USER" />
+<TLINK lid="l4" relType="AFTER" from="t27" to="ei150" origin="USER" />
+<TLINK lid="l5" relType="SIMULTANEOUS" from="ei154" to="t79" origin="USER" />
+<TLINK lid="l6" relType="SIMULTANEOUS" from="ei154" to="ei155" origin="USER" />
+<TLINK lid="l7" relType="BEFORE" from="ei156" to="ei157" signalID="s18" origin="USER" />
+<TLINK lid="l8" relType="IDENTITY" from="ei157" to="ei155" origin="USER" />
+<TLINK lid="l9" relType="INCLUDES" from="ei158" to="t27" origin="USER" />
+<TLINK lid="l10" relType="INCLUDES" from="t79" to="t27" origin="USER" />
+<TLINK lid="l11" relType="DURING" from="ei160" to="t27" origin="USER" />
+<SLINK lid="l12" relType="EVIDENTIAL" from="ei150" to="ei151" />
+<SLINK lid="l13" relType="MODAL" from="ei151" to="ei152" />
+<SLINK lid="l14" relType="MODAL" from="ei152" to="ei153" />
+<SLINK lid="l15" relType="MODAL" from="ei158" to="ei159" />
+<SLINK lid="l16" relType="MODAL" from="ei161" to="ei162" />
+</TimeML>

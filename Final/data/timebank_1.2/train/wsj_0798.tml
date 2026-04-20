@@ -1,0 +1,90 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891027-0097
+= 891027
+891027-0097.
+Hudson's Bay Gives
+@  Terms of Rights Offer
+@  To Raise $337 Million
+<TIMEX3 tid="t49" type="DATE" value="1989-10-27" temporalFunction="false" functionInDocument="CREATION_TIME">10/27/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>T.HBC
+BUYBACKS, REDEMPTIONS, SWAP OFFERS (BBK)
+TORONTO
+Hudson's Bay Co. <EVENT eid="e1" class="OCCURRENCE" stem="announce" offsets="72 81">announced</EVENT> terms of a previously proposed rights issue that is <EVENT eid="e2" class="I_STATE" stem="expect" offsets="134 142">expected</EVENT> to <EVENT eid="e4" class="OCCURRENCE" stem="raise" offsets="146 151">raise</EVENT> about 396 million Canadian dollars (US$337 million) net of expenses.
+Proceeds of the offering will be <EVENT eid="e7" class="OCCURRENCE" stem="use" offsets="254 258">used</EVENT> to <EVENT eid="e9" class="OCCURRENCE" stem="redeem" offsets="262 268">redeem</EVENT> C$264 million of preferred shares and to <EVENT eid="e11" class="OCCURRENCE" stem="reduce" offsets="310 316">reduce</EVENT> short-term debt, the company <EVENT eid="e12" class="REPORTING" stem="say" offsets="346 350">said</EVENT>.
+Canada's largest department store operator <EVENT eid="e13" class="REPORTING" stem="say" offsets="395 399">said</EVENT> the rights <EVENT eid="e41" class="OCCURRENCE" stem="offer" offsets="411 419">offering</EVENT> will <EVENT eid="e15" class="I_STATE" stem="entitle" offsets="425 432">entitle</EVENT> holders of its ordinary shares, except residents in the U.S. and Britain, to <EVENT eid="e17" class="OCCURRENCE" stem="subscribe" offsets="510 519">subscribe</EVENT> for two additional shares for every five shares held at a price of C$31.25 a share.
+The <EVENT eid="e42" class="OCCURRENCE" stem="record" offsets="608 614">record</EVENT> date is <TIMEX3 tid="t50" type="DATE" value="1989-11-09" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t49" offsets="623 629">Nov. 9</TIMEX3>.
+The company <EVENT eid="e21" class="STATE" stem="have" offsets="643 646">has</EVENT> about 31 million ordinary shares outstanding.
+On the Toronto Stock Exchange, Hudson's Bay shares <EVENT eid="e22" class="OCCURRENCE" stem="close" offsets="744 750">closed</EVENT> at <EVENT eid="e43" class="STATE" stem="C$" offsets="754 758">C$35</EVENT>, up 12.5 cents.
+Hudson's Bay <EVENT eid="e23" class="REPORTING" stem="say" offsets="788 792">said</EVENT> that Woodbridge Co., which <TIMEX3 tid="t51" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t49" offsets="820 829">currently</TIMEX3> <EVENT eid="e24" class="STATE" stem="hold" offsets="830 835">holds</EVENT> about 77% of the ordinary shares, will <EVENT eid="e25" class="OCCURRENCE" stem="subscribe" offsets="875 884">subscribe</EVENT> for all the shares to which it is entitled and for any shares that are n't otherwise taken up.
+Woodbridge is a holding company owned by Toronto's Thomson family.
+Hudson's Bay <EVENT eid="e30" class="REPORTING" stem="say" offsets="1060 1064">said</EVENT> it will <EVENT eid="e31" class="OCCURRENCE" stem="redeem" offsets="1073 1079">redeem</EVENT> 9.5 million Series H preferred shares <SIGNAL sid="s45" offsets="1118 1120">on</SIGNAL> <TIMEX3 tid="t52" type="DATE" value="1989-10-31" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t49" offsets="1121 1128">Oct. 31</TIMEX3> at a price of C$27.75 each.
+The <EVENT eid="e33" class="OCCURRENCE" stem="move" offsets="1161 1165">move</EVENT> was <EVENT eid="e34" class="I_ACTION" stem="approve" offsets="1170 1178">approved</EVENT> at a special shareholders' <EVENT eid="e35" class="OCCURRENCE" stem="meet" offsets="1206 1213">meeting</EVENT> <TIMEX3 tid="t53" type="DATE" value="1989-10-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t49" offsets="1214 1223">yesterday</TIMEX3>.
+Gary Lukassen, chief financial officer, <EVENT eid="e36" class="REPORTING" stem="say" offsets="1265 1269">said</EVENT> <EVENT eid="e188" class="OCCURRENCE" stem="redemption" offsets="1270 1280">redemption</EVENT> of the preferred shares, originally <EVENT eid="e38" class="OCCURRENCE" stem="issue" offsets="1317 1323">issued</EVENT> at C$25 each, will <EVENT eid="e39" class="ASPECTUAL" stem="eliminate" offsets="1343 1352">eliminate</EVENT> dividend <EVENT eid="e40" class="OCCURRENCE" stem="payment" offsets="1362 1370">payments</EVENT> of C$17.9 million annually.</TEXT>
+<MAKEINSTANCE eid="e30" eiid="ei231" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei216" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei222" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei226" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei239" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei218" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei234" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e42" eiid="ei224" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e1" eiid="ei213" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei238" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei228" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e188" eiid="ei237" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e24" eiid="ei229" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei230" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei220" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei217" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e43" eiid="ei227" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e17" eiid="ei223" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei235" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e21" eiid="ei225" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e41" eiid="ei221" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei215" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei219" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei233" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e40" eiid="ei240" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2" eiid="ei214" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e31" eiid="ei232" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei236" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l39" relType="AFTER" from="ei240" to="ei237" />
+<TLINK lid="l38" relType="IDENTITY" from="ei220" to="ei213" />
+<TLINK lid="l37" relType="IDENTITY" from="ei219" to="ei213" />
+<TLINK lid="l1" relType="BEFORE" from="ei213" to="t49" />
+<TLINK lid="l2" relType="INCLUDES" from="ei229" to="t49" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei226" to="ei227" />
+<TLINK lid="l4" relType="IS_INCLUDED" from="ei213" to="ei214" />
+<TLINK lid="l5" relType="DURING" from="ei229" to="t51" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="t49" to="ei214" />
+<TLINK lid="l7" relType="IDENTITY" from="ei224" to="ei223" />
+<TLINK lid="l8" relType="BEFORE" from="ei226" to="t49" />
+<TLINK lid="l9" relType="INCLUDES" from="ei225" to="t49" />
+<TLINK lid="l10" relType="AFTER" from="ei216" to="t49" />
+<TLINK lid="l11" relType="IDENTITY" from="ei231" to="ei228" />
+<TLINK lid="l12" relType="IS_INCLUDED" from="ei232" to="t52" signalID="s45" />
+<TLINK lid="l13" relType="BEFORE" from="ei238" to="ei239" />
+<TLINK lid="l14" relType="BEFORE" from="ei237" to="ei239" />
+<TLINK lid="l15" relType="BEFORE" from="ei238" to="ei237" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei224" to="t50" />
+<TLINK lid="l17" relType="IS_INCLUDED" from="ei235" to="t53" />
+<TLINK lid="l18" relType="SIMULTANEOUS" from="ei236" to="ei231" />
+<TLINK lid="l19" relType="BEFORE" from="ei235" to="t49" />
+<TLINK lid="l20" relType="IDENTITY" from="ei221" to="ei222" />
+<TLINK lid="l21" relType="BEFORE" from="ei222" to="ei223" />
+<TLINK lid="l22" relType="IS_INCLUDED" from="ei234" to="ei235" />
+<TLINK lid="l23" relType="BEFORE" from="ei234" to="ei233" />
+<TLINK lid="l24" relType="INCLUDES" from="ei233" to="ei232" />
+<SLINK lid="l35" relType="MODAL" from="ei234" to="ei233" />
+<SLINK lid="l25" relType="EVIDENTIAL" from="ei228" to="ei230" />
+<SLINK lid="l26" relType="MODAL" from="ei214" to="ei215" />
+<SLINK lid="l27" relType="MODAL" from="ei216" to="ei217" />
+<SLINK lid="l28" relType="MODAL" from="ei216" to="ei218" />
+<SLINK lid="l29" relType="EVIDENTIAL" from="ei219" to="ei216" />
+<SLINK lid="l30" relType="EVIDENTIAL" from="ei236" to="ei239" />
+<SLINK lid="l31" relType="EVIDENTIAL" from="ei220" to="ei222" />
+<SLINK lid="l32" relType="EVIDENTIAL" from="ei231" to="ei232" />
+<SLINK lid="l33" relType="MODAL" from="ei222" to="ei223" />
+<ALINK lid="l34" relType="TERMINATES" from="ei239" to="ei240" />
+</TimeML>

@@ -1,0 +1,12 @@
+Output Labels: BEFORE, AFTER, SIMULTANEOUS, UNKNOWN.
+
+Compare events strictly by their START times (the moment each event begins).
+Ignore end-points, durations, and how long each event lasts. Even if two events
+overlap in duration, the label is decided only by which one started first.
+
+Relation Definitions:
+
+* BEFORE       — Start(A) < Start(B). Event A begins before Event B.
+* AFTER        — Start(A) > Start(B). Event A begins after Event B.
+* SIMULTANEOUS — Start(A) ≈ Start(B). Both events begin at (essentially) the same point.
+* UNKNOWN      — The text does not determine the relative order of the start points.

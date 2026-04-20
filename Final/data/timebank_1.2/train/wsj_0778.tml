@@ -1,0 +1,290 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891027-0117
+= 891027
+891027-0117.
+Law:
+@  U.S. Threats to Seize Fees
+@  Scare Lawyers From Cases
+@  ----
+@  By Laurie P. Cohen
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t232" type="DATE" value="1989-10-27" temporalFunction="false" functionInDocument="CREATION_TIME">10/27/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>CRZYQ
+LAW AND LEGAL AFFAIRS (LAW)
+BANKRUPTCIES (BCY)
+JUSTICE DEPARTMENT (JUS)
+SECURITIES AND EXCHANGE COMMISSION (SEC)
+The government is <EVENT eid="e1" class="OCCURRENCE" offsets="137 147">sharpening</EVENT> its newest weapon against white-collar defendants: the <EVENT eid="e200" class="I_STATE" offsets="203 208">power</EVENT> to <EVENT eid="e4" class="I_ACTION" offsets="212 219">prevent</EVENT> them from <EVENT eid="e6" class="OCCURRENCE" offsets="230 236">paying</EVENT> their legal bills.
+And defense lawyers are <EVENT eid="e8" class="I_ACTION" offsets="280 287">warning</EVENT> that they wo n't <EVENT eid="e9" class="OCCURRENCE" offsets="305 310">stick</EVENT> around <SIGNAL sid="s11" offsets="318 320">if</SIGNAL> they do n't get <EVENT eid="e14" class="STATE" offsets="337 341">paid</EVENT>.
+The issue has come to a boil in Newark, N.J., where federal prosecutors have <EVENT eid="e16" class="I_ACTION" offsets="420 426">warned</EVENT> lawyers for Eddie Antar that <SIGNAL sid="s17" offsets="456 458">if</SIGNAL> the founder and former chairman of Crazy Eddie Inc. is <EVENT eid="e18" class="OCCURRENCE" offsets="514 522">indicted</EVENT>, the government may <EVENT eid="e19" class="OCCURRENCE" offsets="543 547">move</EVENT> to <EVENT eid="e22" class="OCCURRENCE" offsets="551 556">seize</EVENT> the money that Mr. Antar is <EVENT eid="e24" class="OCCURRENCE" offsets="585 590">using</EVENT> to <EVENT eid="e26" class="OCCURRENCE" offsets="594 597">pay</EVENT> legal fees.
+The <EVENT eid="e27" class="OCCURRENCE" offsets="614 621">warning</EVENT> by the U.S. attorney's office <SIGNAL sid="s201" offsets="652 659">follows</SIGNAL> two <EVENT eid="e29" class="OCCURRENCE" offsets="664 673">decisions</EVENT> by the U.S. Supreme Court <TIMEX3 tid="t233" type="DATE" value="1989-06" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t232" offsets="700 709">last June</TIMEX3>.
+In those cases, the high court <EVENT eid="e31" class="I_ACTION" offsets="742 747">ruled</EVENT> that federal law <EVENT eid="e33" class="OCCURRENCE" offsets="765 770">gives</EVENT> prosecutors broad <EVENT eid="e203" class="I_STATE" offsets="789 798">authority</EVENT> to <EVENT eid="e35" class="OCCURRENCE" offsets="802 807">seize</EVENT> assets of people accused of racketeering and drug-related crimes, including fees paid to lawyers before an indictment.
+<SIGNAL sid="s205" offsets="927 929">If</SIGNAL> the government <EVENT eid="e42" class="I_ACTION" offsets="945 953">succeeds</EVENT> in <EVENT eid="e44" class="OCCURRENCE" offsets="957 964">seizing</EVENT> Mr. Antar's assets, he could be <EVENT eid="e45" class="STATE" offsets="997 1001">left</EVENT> without top-flight legal representation, because his attorneys are likely to <EVENT eid="e48" class="ASPECTUAL" offsets="1079 1083">quit</EVENT>, <EVENT eid="e206" class="REPORTING" offsets="1085 1094">according</EVENT> to individuals familiar with the case.
+A <EVENT eid="e50" class="OCCURRENCE" offsets="1136 1143">seizure</EVENT> also would <EVENT eid="e51" class="OCCURRENCE" offsets="1155 1159">make</EVENT> the case the <EVENT eid="e207" class="STATE" offsets="1173 1180">largest</EVENT> -- and one of the first -- in which lawyers' fees have been confiscated in a prosecution unrelated to drugs.
+"The people who suffer in the short run are defendants, but the people who suffer in the long run are all of the people, because there wo n't be a vigorous private bar to defend the Bill of Rights," <EVENT eid="e66" class="REPORTING" offsets="1489 1493">says</EVENT> Gerald Lefcourt, a criminal defense attorney who <EVENT eid="e67" class="REPORTING" offsets="1543 1547">says</EVENT> he has <EVENT eid="e68" class="OCCURRENCE" offsets="1555 1561">turned</EVENT> down a number of cases to <EVENT eid="e71" class="I_ACTION" offsets="1588 1593">avoid</EVENT> possible fee <EVENT eid="e72" class="OCCURRENCE" offsets="1607 1615">seizures</EVENT>.
+Mr. Antar is being <EVENT eid="e73" class="I_ACTION" offsets="1636 1648">investigated</EVENT> by a federal grand jury in Newark, where prosecutors have <EVENT eid="e74" class="REPORTING" offsets="1707 1711">told</EVENT> him that they may <TIMEX3 tid="t234" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t232" offsets="1730 1734">soon</TIMEX3> <EVENT eid="e75" class="I_ACTION" offsets="1735 1739">seek</EVENT> an <EVENT eid="e77" class="OCCURRENCE" offsets="1743 1753">indictment</EVENT> on racketeering and securities fraud charges.
+Under the Racketeer Influenced and Corrupt Organizations law, or RICO, the government <EVENT eid="e84" class="STATE" offsets="1886 1889">has</EVENT> the authority to <EVENT eid="e86" class="I_ACTION" offsets="1907 1911">seek</EVENT> to <EVENT eid="e88" class="OCCURRENCE" offsets="1915 1921">freeze</EVENT> or <EVENT eid="e89" class="OCCURRENCE" offsets="1925 1930">seize</EVENT> a defendant's assets <SIGNAL sid="s91" offsets="1952 1958">before</SIGNAL> <EVENT eid="e90" class="OCCURRENCE" offsets="1959 1964">trial</EVENT>.
+<EVENT eid="e208" class="REPORTING" offsets="1966 1975">According</EVENT> to individuals familiar with Mr. Antar's case, prosecutors <EVENT eid="e93" class="OCCURRENCE" offsets="2035 2041">issued</EVENT> their warning <TIMEX3 tid="t235" type="DATE" value="1989-WXX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t232" offsets="2056 2065">this week</TIMEX3> <SIGNAL sid="s209" offsets="2066 2071">after</SIGNAL> one of Mr. Antar's attorneys <EVENT eid="e95" class="I_ACTION" offsets="2101 2106">asked</EVENT> whether legal fees might be <EVENT eid="e210" class="I_STATE" offsets="2135 2142">subject</EVENT> to <EVENT eid="e98" class="OCCURRENCE" offsets="2146 2153">seizure</EVENT>.
+In a letter, prosecutors <EVENT eid="e100" class="REPORTING" offsets="2180 2184">told</EVENT> Mr. Antar's lawyers that because of the <TIMEX3 tid="t236" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t232" offsets="2225 2231">recent</TIMEX3> Supreme Court <EVENT eid="e214" class="OCCURRENCE" offsets="2246 2253">rulings</EVENT>, they could <EVENT eid="e101" class="I_STATE" offsets="2266 2272">expect</EVENT> that any fees collected from Mr. Antar may be <EVENT eid="e104" class="OCCURRENCE" offsets="2319 2325">seized</EVENT>.
+Prosecutors have <EVENT eid="e106" class="REPORTING" offsets="2344 2348">told</EVENT> Mr. Antar's attorneys that they <EVENT eid="e107" class="I_STATE" offsets="2381 2388">believe</EVENT> Mr. Antar's allegedly ill-gotten gains are so great that any money he has used to pay attorneys <EVENT eid="e112" class="STATE" offsets="2485 2492">derives</EVENT> from illegal <EVENT eid="e113" class="OCCURRENCE" offsets="2506 2516">activities</EVENT>.
+Therefore, they <EVENT eid="e114" class="REPORTING" offsets="2534 2538">said</EVENT>, the money can be <EVENT eid="e116" class="OCCURRENCE" offsets="2557 2562">taken</EVENT> from the lawyers even <SIGNAL sid="s215" offsets="2585 2590">after</SIGNAL> they are <EVENT eid="e118" class="OCCURRENCE" offsets="2600 2604">paid</EVENT>.
+Justin Feldman and Jack Arseneault, attorneys for Mr. Antar, both <EVENT eid="e119" class="I_ACTION" offsets="2672 2680">declined</EVENT> to <EVENT eid="e121" class="OCCURRENCE" offsets="2684 2691">comment</EVENT> on the matter.
+In Newark, U.S. Attorney Samuel A. Alito <EVENT eid="e123" class="REPORTING" offsets="2748 2752">said</EVENT>, "I do n't <EVENT eid="e124" class="I_STATE" offsets="2764 2769">think</EVENT> there's any legal <EVENT eid="e126" class="STATE" offsets="2788 2794">reason</EVENT> to <EVENT eid="e216" class="I_ACTION" offsets="2798 2803">limit</EVENT> <EVENT eid="e217" class="STATE" offsets="2804 2814">forfeiture</EVENT> of attorney's fees to drug cases."
+Mr. Alito <EVENT eid="e128" class="REPORTING" offsets="2860 2864">said</EVENT> his office "just <EVENT eid="e129" class="I_ACTION" offsets="2882 2891">responded</EVENT> to an attorney's <EVENT eid="e130" class="I_ACTION" offsets="2909 2917">question</EVENT> about whether we would <EVENT eid="e131" class="OCCURRENCE" offsets="2941 2943">go</EVENT> after attorney's fees, and that is different from actually doing it, although we <EVENT eid="e218" class="I_STATE" offsets="3025 3032">reserve</EVENT> that <EVENT eid="e219" class="STATE" offsets="3038 3043">right</EVENT>."
+Mr. Antar was <EVENT eid="e137" class="OCCURRENCE" offsets="3060 3067">charged</EVENT> <TIMEX3 tid="t237" type="DATE" value="1989-09" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t232" offsets="3068 3078">last month</TIMEX3> <SIGNAL sid="s220" offsets="3079 3081">in</SIGNAL> a civil <EVENT eid="e138" class="OCCURRENCE" offsets="3090 3094">suit</EVENT> <EVENT eid="e140" class="OCCURRENCE" offsets="3095 3100">filed</EVENT> in federal court in Newark by the Securities and Exchange Commission.
+<SIGNAL sid="s221" offsets="3171 3173">In</SIGNAL> that <EVENT eid="e142" class="OCCURRENCE" offsets="3179 3183">suit</EVENT>, the SEC <EVENT eid="e143" class="I_ACTION" offsets="3193 3200">accused</EVENT> Mr. Antar of <EVENT eid="e144" class="I_ACTION" offsets="3214 3222">engaging</EVENT> in a "massive financial <EVENT eid="e145" class="OCCURRENCE" offsets="3247 3252">fraud</EVENT>" to <EVENT eid="e147" class="OCCURRENCE" offsets="3257 3266">overstate</EVENT> the earnings of Crazy Eddie, Edison, N.J., <SIGNAL sid="s239" offsets="3310 3314">over</SIGNAL> <TIMEX3 tid="t238" type="DURATION" value="P3Y" temporalFunction="false" functionInDocument="NONE" offsets="3315 3334">a three-year period</TIMEX3>.
+Through his lawyers, Mr. Antar has <EVENT eid="e148" class="REPORTING" offsets="3371 3377">denied</EVENT> <EVENT eid="e149" class="OCCURRENCE" offsets="3378 3389">allegations</EVENT> <SIGNAL sid="s151" offsets="3390 3392">in</SIGNAL> the SEC <EVENT eid="e150" class="OCCURRENCE" offsets="3401 3405">suit</EVENT> and <SIGNAL sid="s153" offsets="3410 3412">in</SIGNAL> civil <EVENT eid="e152" class="OCCURRENCE" offsets="3419 3424">suits</EVENT> <SIGNAL sid="s222" offsets="3425 3435">previously</SIGNAL> <EVENT eid="e154" class="OCCURRENCE" offsets="3436 3441">filed</EVENT> by shareholders against Mr. Antar and others.
+The SEC has <EVENT eid="e155" class="I_ACTION" offsets="3500 3507">alleged</EVENT> that Mr. Antar <EVENT eid="e156" class="I_STATE" offsets="3523 3528">aimed</EVENT> to <EVENT eid="e158" class="OCCURRENCE" offsets="3532 3536">pump</EVENT> up the company's stock price through false financial <EVENT eid="e159" class="STATE" offsets="3590 3600">statements</EVENT> in order to <EVENT eid="e164" class="OCCURRENCE" offsets="3613 3617">sell</EVENT> his stake and <EVENT eid="e166" class="OCCURRENCE" offsets="3632 3636">reap</EVENT> huge profits.
+Mr. Antar, the SEC <EVENT eid="e167" class="REPORTING" offsets="3670 3674">said</EVENT>, <EVENT eid="e168" class="OCCURRENCE" offsets="3676 3680">made</EVENT> more than $60 million from the <EVENT eid="e169" class="OCCURRENCE" offsets="3712 3716">sale</EVENT> of his shares <SIGNAL sid="s223" offsets="3731 3738">between</SIGNAL> <TIMEX3 tid="t240" type="DATE" value="1985" temporalFunction="false" functionInDocument="NONE" offsets="3739 3743">1985</TIMEX3> and <TIMEX3 tid="t241" type="DATE" value="1987" temporalFunction="false" functionInDocument="NONE" offsets="3748 3752">1987</TIMEX3>.
+The Justice Department has <EVENT eid="e171" class="REPORTING" offsets="3781 3791">emphasized</EVENT> that the government's fee-forfeiture power is to be <EVENT eid="e173" class="OCCURRENCE" offsets="3844 3848">used</EVENT> sparingly.
+<EVENT eid="e226" class="REPORTING" offsets="3860 3869">According</EVENT> to department policy, prosecutors must make a strong <EVENT eid="e176" class="I_ACTION" offsets="3923 3930">showing</EVENT> that lawyers' fees <EVENT eid="e177" class="OCCURRENCE" offsets="3950 3954">came</EVENT> from assets tainted by illegal profits <SIGNAL sid="s180" offsets="3994 4000">before</SIGNAL> any <EVENT eid="e179" class="I_ACTION" offsets="4005 4013">attempts</EVENT> at <EVENT eid="e181" class="OCCURRENCE" offsets="4017 4024">seizure</EVENT> are <EVENT eid="e183" class="I_ACTION" offsets="4029 4033">made</EVENT>.
+Still, criminal defense lawyers <EVENT eid="e184" class="I_STATE" offsets="4067 4072">worry</EVENT> that defendants are being <EVENT eid="e185" class="I_STATE" offsets="4099 4107">deprived</EVENT> of their Sixth Amendment <EVENT eid="e227" class="STATE" offsets="4133 4138">right</EVENT> to counsel and a fair <EVENT eid="e188" class="OCCURRENCE" offsets="4161 4166">trial</EVENT> <SIGNAL sid="s189" offsets="4167 4169">if</SIGNAL> the government can <EVENT eid="e190" class="OCCURRENCE" offsets="4189 4194">seize</EVENT> lawyers' fees.
+They also <EVENT eid="e228" class="I_STATE" offsets="4220 4225">worry</EVENT> that <SIGNAL sid="s192" offsets="4231 4233">if</SIGNAL> the government <EVENT eid="e193" class="I_ACTION" offsets="4249 4256">applies</EVENT> asset-forfeiture laws broadly, the best defense lawyers will be <EVENT eid="e230" class="I_STATE" offsets="4321 4330">unwilling</EVENT> to <EVENT eid="e196" class="OCCURRENCE" offsets="4334 4338">take</EVENT> criminal cases unless they are <EVENT eid="e198" class="I_STATE" offsets="4370 4377">assured</EVENT> of being <EVENT eid="e199" class="OCCURRENCE" offsets="4387 4391">paid</EVENT>.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei1988" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e200" eiid="ei1989" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei1990" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei1991" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei1992" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei1993" tense="FUTURE" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei1994" tense="NONE" aspect="NONE" polarity="NEG" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e16" eiid="ei1995" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei1996" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei1997" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="may" />
+<MAKEINSTANCE eid="e22" eiid="ei1998" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei1999" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei2000" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e27" eiid="ei2001" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e29" eiid="ei2002" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e31" eiid="ei2003" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei2004" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e203" eiid="ei2005" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e35" eiid="ei2006" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e42" eiid="ei2007" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e44" eiid="ei2008" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e45" eiid="ei2009" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e48" eiid="ei2010" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e206" eiid="ei2011" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e50" eiid="ei2012" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e51" eiid="ei2013" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e207" eiid="ei2014" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e66" eiid="ei2015" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e67" eiid="ei2016" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e68" eiid="ei2017" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e71" eiid="ei2018" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e72" eiid="ei2019" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e73" eiid="ei2020" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e74" eiid="ei2021" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e75" eiid="ei2022" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="may" />
+<MAKEINSTANCE eid="e77" eiid="ei2023" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e84" eiid="ei2024" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e86" eiid="ei2025" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e88" eiid="ei2026" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e89" eiid="ei2027" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e90" eiid="ei2028" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e208" eiid="ei2029" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e93" eiid="ei2030" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e95" eiid="ei2031" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e210" eiid="ei2032" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" modality="might" />
+<MAKEINSTANCE eid="e98" eiid="ei2033" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e100" eiid="ei2034" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e214" eiid="ei2035" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e101" eiid="ei2036" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="could" />
+<MAKEINSTANCE eid="e104" eiid="ei2037" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="may" />
+<MAKEINSTANCE eid="e106" eiid="ei2038" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e107" eiid="ei2039" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e112" eiid="ei2040" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e113" eiid="ei2041" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e114" eiid="ei2042" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e116" eiid="ei2043" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="can" />
+<MAKEINSTANCE eid="e118" eiid="ei2044" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e119" eiid="ei2045" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e121" eiid="ei2046" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e123" eiid="ei2047" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e124" eiid="ei2048" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e126" eiid="ei2049" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<MAKEINSTANCE eid="e216" eiid="ei2050" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e217" eiid="ei2051" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e128" eiid="ei2052" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e129" eiid="ei2053" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e130" eiid="ei2054" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e131" eiid="ei2055" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e218" eiid="ei2056" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e219" eiid="ei2057" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e137" eiid="ei2058" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e138" eiid="ei2059" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e140" eiid="ei2060" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e142" eiid="ei2061" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e143" eiid="ei2062" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e144" eiid="ei2063" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e145" eiid="ei2064" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e147" eiid="ei2065" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e148" eiid="ei2066" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e149" eiid="ei2067" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e150" eiid="ei2068" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e152" eiid="ei2069" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e154" eiid="ei2070" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e155" eiid="ei2071" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e156" eiid="ei2072" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e158" eiid="ei2073" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e159" eiid="ei2074" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e164" eiid="ei2075" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e166" eiid="ei2076" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e167" eiid="ei2077" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e168" eiid="ei2078" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e169" eiid="ei2079" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e171" eiid="ei2080" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e173" eiid="ei2081" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e226" eiid="ei2082" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e176" eiid="ei2083" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" modality="must" />
+<MAKEINSTANCE eid="e177" eiid="ei2084" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e179" eiid="ei2085" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e181" eiid="ei2086" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e183" eiid="ei2087" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e184" eiid="ei2088" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e185" eiid="ei2089" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e227" eiid="ei2090" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e188" eiid="ei2091" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e190" eiid="ei2092" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="can" />
+<MAKEINSTANCE eid="e228" eiid="ei2093" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e193" eiid="ei2094" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e230" eiid="ei2095" tense="FUTURE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e196" eiid="ei2096" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e198" eiid="ei2097" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" modality="none" />
+<MAKEINSTANCE eid="e199" eiid="ei2098" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l135" relType="IS_INCLUDED" from="ei2090" to="t232" />
+<TLINK lid="l134" relType="IS_INCLUDED" from="ei2025" to="t232" />
+<TLINK lid="l1" relType="INCLUDES" from="ei1988" to="t232" />
+<TLINK lid="l2" relType="INCLUDES" from="ei1989" to="t232" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei1988" to="ei1989" />
+<TLINK lid="l4" relType="BEFORE" from="ei2097" to="ei2096" />
+<TLINK lid="l5" relType="INCLUDES" from="ei1992" to="t232" />
+<TLINK lid="l6" relType="IAFTER" from="ei1992" to="ei1988" />
+<TLINK lid="l7" relType="AFTER" from="ei1993" to="ei1994" />
+<TLINK lid="l8" relType="AFTER" from="ei1997" to="ei1996" />
+<TLINK lid="l9" relType="ENDS" from="ei1998" to="ei1999" />
+<TLINK lid="l10" relType="IDENTITY" from="ei2001" to="ei1995" />
+<TLINK lid="l11" relType="AFTER" from="ei2001" to="ei2002" signalID="s201" />
+<TLINK lid="l12" relType="IS_INCLUDED" from="ei2002" to="t233" />
+<TLINK lid="l13" relType="BEFORE" from="ei2001" to="t232" />
+<TLINK lid="l14" relType="IDENTITY" from="ei2002" to="ei2003" />
+<TLINK lid="l15" relType="BEFORE" from="ei2002" to="t232" />
+<TLINK lid="l16" relType="BEGINS" from="ei2004" to="ei2005" />
+<TLINK lid="l17" relType="INCLUDES" from="ei2088" to="t232" />
+<TLINK lid="l18" relType="AFTER" from="ei2009" to="ei2007" />
+<TLINK lid="l19" relType="INCLUDES" from="ei2009" to="ei2010" />
+<TLINK lid="l20" relType="BEFORE" from="ei2011" to="t232" />
+<TLINK lid="l21" relType="IDENTITY" from="ei2012" to="ei2008" />
+<TLINK lid="l22" relType="IDENTITY" from="ei2012" to="ei2013" />
+<TLINK lid="l23" relType="BEFORE" from="ei2013" to="ei2014" />
+<TLINK lid="l24" relType="IDENTITY" from="ei2015" to="ei2016" />
+<TLINK lid="l25" relType="BEFORE" from="ei2016" to="t232" />
+<TLINK lid="l26" relType="INCLUDES" from="ei2020" to="t232" />
+<TLINK lid="l27" relType="IDENTITY" from="ei2085" to="ei2087" />
+<TLINK lid="l28" relType="BEFORE" from="ei2021" to="t232" />
+<TLINK lid="l29" relType="IS_INCLUDED" from="ei2022" to="t234" />
+<TLINK lid="l30" relType="INCLUDES" from="ei2024" to="t232" />
+<TLINK lid="l31" relType="AFTER" from="ei2096" to="ei2094" />
+<TLINK lid="l32" relType="BEFORE" from="ei2026" to="ei2028" signalID="s91" />
+<TLINK lid="l33" relType="BEFORE" from="ei2027" to="ei2028" signalID="s91" />
+<TLINK lid="l34" relType="BEFORE" from="ei2029" to="t232" />
+<TLINK lid="l35" relType="IS_INCLUDED" from="ei2030" to="t235" />
+<TLINK lid="l36" relType="AFTER" from="ei2030" to="ei2031" signalID="s209" />
+<TLINK lid="l37" relType="AFTER" from="ei2034" to="ei2031" />
+<TLINK lid="l38" relType="BEFORE" from="ei2034" to="ei2030" />
+<TLINK lid="l39" relType="AFTER" from="ei2036" to="ei2035" />
+<TLINK lid="l40" relType="IS_INCLUDED" from="ei2035" to="t236" />
+<TLINK lid="l41" relType="IDENTITY" from="ei2038" to="ei2034" />
+<TLINK lid="l42" relType="BEFORE" from="ei2041" to="ei2040" />
+<TLINK lid="l43" relType="IDENTITY" from="ei2042" to="ei2038" />
+<TLINK lid="l44" relType="BEFORE" from="ei2042" to="t232" />
+<TLINK lid="l45" relType="AFTER" from="ei2043" to="ei2044" signalID="s215" />
+<TLINK lid="l46" relType="AFTER" from="ei2045" to="ei2042" />
+<TLINK lid="l47" relType="BEFORE" from="ei2047" to="t232" />
+<TLINK lid="l48" relType="IDENTITY" from="ei2052" to="ei2047" />
+<TLINK lid="l49" relType="AFTER" from="ei2053" to="ei2054" />
+<TLINK lid="l50" relType="IS_INCLUDED" from="ei2058" to="t237" />
+<TLINK lid="l51" relType="IDENTITY" from="ei2093" to="ei2088" />
+<TLINK lid="l52" relType="IS_INCLUDED" from="ei2059" to="t237" />
+<TLINK lid="l53" relType="IS_INCLUDED" from="ei2058" to="ei2059" signalID="s220" />
+<TLINK lid="l54" relType="SIMULTANEOUS" from="ei2059" to="ei2060" />
+<TLINK lid="l55" relType="IS_INCLUDED" from="ei2062" to="ei2061" signalID="s221" />
+<TLINK lid="l56" relType="BEFORE" from="ei2063" to="ei2064" />
+<TLINK lid="l57" relType="IS_INCLUDED" from="ei2063" to="t238" signalID="s239" />
+<TLINK lid="l58" relType="BEFORE" from="ei2063" to="t232" />
+<TLINK lid="l59" relType="AFTER" from="ei2066" to="ei2058" />
+<TLINK lid="l60" relType="AFTER" from="ei2066" to="ei2062" />
+<TLINK lid="l61" relType="IS_INCLUDED" from="ei2067" to="ei2068" signalID="s151" />
+<TLINK lid="l62" relType="IS_INCLUDED" from="ei2067" to="ei2069" signalID="s153" />
+<TLINK lid="l63" relType="BEFORE" from="ei2070" to="ei2066" signalID="s222" />
+<TLINK lid="l64" relType="BEFORE" from="ei2070" to="ei2060" signalID="s222" />
+<TLINK lid="l65" relType="BEFORE" from="ei2074" to="ei2073" />
+<TLINK lid="l66" relType="INCLUDES" from="ei2072" to="ei2074" />
+<TLINK lid="l67" relType="IDENTITY" from="ei2077" to="ei2071" />
+<TLINK lid="l68" relType="AFTER" from="ei2078" to="ei2079" />
+<TLINK lid="l69" relType="BEGUN_BY" from="ei2079" to="t240" signalID="s223" />
+<TLINK lid="l70" relType="ENDED_BY" from="ei2079" to="t241" />
+<TLINK lid="l71" relType="BEFORE" from="ei2077" to="t232" />
+<TLINK lid="l72" relType="BEFORE" from="ei2080" to="t232" />
+<TLINK lid="l73" relType="BEFORE" from="ei2082" to="t232" />
+<TLINK lid="l74" relType="AFTER" from="ei2089" to="ei2092" />
+<TLINK lid="l75" relType="BEFORE" from="ei2083" to="ei2085" signalID="s180" />
+<SLINK lid="l133" relType="MODAL" from="ei2024" to="ei2025" />
+<SLINK lid="l132" relType="EVIDENTIAL" from="ei2011" to="ei2010" />
+<SLINK lid="l76" relType="CONDITIONAL" from="ei1994" to="ei1993" signalID="s11" />
+<SLINK lid="l77" relType="CONDITIONAL" from="ei1996" to="ei1997" signalID="s17" />
+<SLINK lid="l78" relType="CONDITIONAL" from="ei2007" to="ei2009" signalID="s205" />
+<SLINK lid="l79" relType="CONDITIONAL" from="ei2094" to="ei2095" signalID="s192" />
+<SLINK lid="l80" relType="CONDITIONAL" from="ei2092" to="ei2089" signalID="s189" />
+<SLINK lid="l81" relType="MODAL" from="ei1989" to="ei1990" />
+<SLINK lid="l82" relType="COUNTER_FACTIVE" from="ei1990" to="ei1991" />
+<SLINK lid="l83" relType="MODAL" from="ei1992" to="ei1993" />
+<SLINK lid="l84" relType="MODAL" from="ei1995" to="ei1997" />
+<SLINK lid="l85" relType="MODAL" from="ei1997" to="ei1998" />
+<SLINK lid="l86" relType="MODAL" from="ei1999" to="ei2000" />
+<SLINK lid="l87" relType="MODAL" from="ei2003" to="ei2004" />
+<SLINK lid="l88" relType="FACTIVE" from="ei2088" to="ei2089" />
+<SLINK lid="l89" relType="MODAL" from="ei2005" to="ei2006" />
+<SLINK lid="l90" relType="FACTIVE" from="ei2007" to="ei2008" />
+<SLINK lid="l91" relType="EVIDENTIAL" from="ei2011" to="ei2009" />
+<SLINK lid="l92" relType="EVIDENTIAL" from="ei2016" to="ei2017" />
+<SLINK lid="l93" relType="MODAL" from="ei2017" to="ei2018" />
+<SLINK lid="l94" relType="COUNTER_FACTIVE" from="ei2018" to="ei2019" />
+<SLINK lid="l95" relType="EVIDENTIAL" from="ei2097" to="ei2098" />
+<SLINK lid="l96" relType="EVIDENTIAL" from="ei2021" to="ei2022" />
+<SLINK lid="l97" relType="MODAL" from="ei2022" to="ei2023" />
+<SLINK lid="l98" relType="MODAL" from="ei2025" to="ei2026" />
+<SLINK lid="l99" relType="MODAL" from="ei2025" to="ei2027" />
+<SLINK lid="l100" relType="EVIDENTIAL" from="ei2029" to="ei2030" />
+<SLINK lid="l101" relType="MODAL" from="ei2031" to="ei2032" />
+<SLINK lid="l102" relType="MODAL" from="ei2032" to="ei2033" />
+<SLINK lid="l103" relType="EVIDENTIAL" from="ei2034" to="ei2036" />
+<SLINK lid="l104" relType="MODAL" from="ei2036" to="ei2037" />
+<SLINK lid="l105" relType="EVIDENTIAL" from="ei2038" to="ei2039" />
+<SLINK lid="l106" relType="MODAL" from="ei2039" to="ei2040" />
+<SLINK lid="l107" relType="EVIDENTIAL" from="ei2042" to="ei2043" />
+<SLINK lid="l108" relType="COUNTER_FACTIVE" from="ei2045" to="ei2046" />
+<SLINK lid="l109" relType="EVIDENTIAL" from="ei2047" to="ei2048" />
+<SLINK lid="l110" relType="MODAL" from="ei2048" to="ei2049" />
+<SLINK lid="l111" relType="MODAL" from="ei2049" to="ei2050" />
+<SLINK lid="l112" relType="FACTIVE" from="ei2050" to="ei2051" />
+<SLINK lid="l113" relType="MODAL" from="ei2095" to="ei2096" />
+<SLINK lid="l114" relType="MODAL" from="ei2085" to="ei2086" />
+<SLINK lid="l115" relType="FACTIVE" from="ei2093" to="ei2095" />
+<SLINK lid="l116" relType="EVIDENTIAL" from="ei2052" to="ei2053" />
+<SLINK lid="l117" relType="MODAL" from="ei2054" to="ei2055" />
+<SLINK lid="l118" relType="EVIDENTIAL" from="ei2052" to="ei2056" />
+<SLINK lid="l119" relType="MODAL" from="ei2056" to="ei2057" />
+<SLINK lid="l120" relType="MODAL" from="ei2062" to="ei2063" />
+<SLINK lid="l121" relType="MODAL" from="ei2064" to="ei2065" />
+<SLINK lid="l122" relType="NEG_EVIDENTIAL" from="ei2066" to="ei2067" />
+<SLINK lid="l123" relType="MODAL" from="ei2071" to="ei2072" />
+<SLINK lid="l124" relType="MODAL" from="ei2072" to="ei2073" />
+<SLINK lid="l125" relType="EVIDENTIAL" from="ei2077" to="ei2078" />
+<SLINK lid="l126" relType="EVIDENTIAL" from="ei2080" to="ei2081" />
+<SLINK lid="l127" relType="EVIDENTIAL" from="ei2082" to="ei2083" />
+<SLINK lid="l128" relType="EVIDENTIAL" from="ei2083" to="ei2084" />
+<SLINK lid="l129" relType="MODAL" from="ei2090" to="ei2091" />
+<SLINK lid="l130" relType="MODAL" from="ei2073" to="ei2075" />
+<SLINK lid="l131" relType="MODAL" from="ei2073" to="ei2076" />
+</TimeML>

@@ -1,0 +1,54 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891026-0152
+= 891026
+891026-0152.
+Chandler Insurance Earnings
+<TIMEX3 tid="t21" type="DATE" value="1989-10-26" temporalFunction="false" functionInDocument="CREATION_TIME">10/26/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>CHANF
+GRAND CAYMAN, Cayman Islands
+Chandler Insurance Co. <EVENT eid="e1" class="REPORTING" stem="say" offsets="58 62">said</EVENT> it <EVENT eid="e2" class="I_STATE" stem="expect" offsets="66 73">expects</EVENT> to <EVENT eid="e4" class="REPORTING" stem="report" offsets="77 83">report</EVENT> <TIMEX3 tid="t22" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t21" offsets="84 97">third-quarter</TIMEX3> net income <EVENT eid="e5" class="OCCURRENCE" stem="jump" offsets="109 115">jumped</EVENT> 97% to $2.8 million, or 51 cents a share.
+<SIGNAL sid="s24" offsets="158 160">In</SIGNAL> <TIMEX3 tid="t60" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t22" offsets="161 185">the year-earlier quarter</TIMEX3>, the automobile and trucking insurer <EVENT eid="e6" class="STATE" stem="have" offsets="223 226">had</EVENT> <EVENT eid="e25" class="STATE" stem="earnings" offsets="227 235">earnings</EVENT> of $1.4 million, or 48 cents a share on a restated basis, on revenue of $16.5 million.
+In an <EVENT eid="e7" class="OCCURRENCE" stem="interview" offsets="329 338">interview</EVENT>, W. Brent LeGere, chairman and chief executive officer, <EVENT eid="e8" class="REPORTING" stem="say" offsets="395 399">said</EVENT> he <EVENT eid="e9" class="I_STATE" stem="expect" offsets="403 410">expects</EVENT> revenue <SIGNAL sid="s27" offsets="419 421">in</SIGNAL> <TIMEX3 tid="t26" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t21" offsets="422 440">the latest quarter</TIMEX3> to <EVENT eid="e11" class="OCCURRENCE" stem="total" offsets="444 449">total</EVENT> about $28 million.
+The earnings-per-share figures reflect a 25% stock <EVENT eid="e29" class="OCCURRENCE" stem="dividend" offsets="520 528">dividend</EVENT> <SIGNAL sid="s30" offsets="529 531">in</SIGNAL> <TIMEX3 tid="t31" type="DATE" value="1989-06" temporalFunction="false" functionInDocument="NONE" offsets="532 541">June 1989</TIMEX3>.
+Mr. LeGere <EVENT eid="e14" class="I_ACTION" stem="attribute" offsets="554 564">attributed</EVENT> the earnings <EVENT eid="e15" class="OCCURRENCE" stem="increase" offsets="578 586">increase</EVENT> to <EVENT eid="e17" class="OCCURRENCE" stem="growth" offsets="590 596">growth</EVENT> in the company's longhaul trucking insurance lines and the <EVENT eid="e32" class="I_STATE" stem="ability" offsets="656 663">ability</EVENT> to <EVENT eid="e20" class="ASPECTUAL" stem="keep" offsets="667 671">keep</EVENT> premium rates <EVENT eid="e33" class="STATE" stem="firm" offsets="686 690">firm</EVENT>.</TEXT>
+<MAKEINSTANCE eid="e33" eiid="ei141" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e25" eiid="ei130" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e9" eiid="ei133" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei134" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei135" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e5" eiid="ei128" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei126" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei132" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei139" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e14" eiid="ei136" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei138" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei131" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e15" eiid="ei137" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei127" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei140" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei129" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1" eiid="ei125" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l22" relType="SIMULTANEOUS" from="ei141" to="ei140" />
+<TLINK lid="l1" relType="BEFORE" from="ei131" to="t21" />
+<TLINK lid="l2" relType="BEFORE" from="ei125" to="t21" />
+<TLINK lid="l3" relType="DURING" from="ei128" to="t22" />
+<TLINK lid="l4" relType="IS_INCLUDED" from="ei129" to="t60" signalID="s24" />
+<TLINK lid="l5" relType="IDENTITY" from="ei129" to="ei130" />
+<TLINK lid="l6" relType="INCLUDES" from="ei131" to="ei132" />
+<TLINK lid="l7" relType="ENDS" from="ei134" to="t26" signalID="s27" />
+<TLINK lid="l8" relType="IS_INCLUDED" from="ei135" to="t31" signalID="s30" />
+<TLINK lid="l9" relType="IS_INCLUDED" from="ei136" to="ei131" />
+<TLINK lid="l10" relType="AFTER" from="ei137" to="ei138" />
+<TLINK lid="l11" relType="AFTER" from="ei137" to="ei139" />
+<TLINK lid="l12" relType="SIMULTANEOUS" from="ei139" to="ei138" />
+<SLINK lid="l21" relType="MODAL" from="ei136" to="ei138" />
+<SLINK lid="l13" relType="EVIDENTIAL" from="ei125" to="ei126" />
+<SLINK lid="l14" relType="MODAL" from="ei126" to="ei127" />
+<SLINK lid="l15" relType="EVIDENTIAL" from="ei127" to="ei128" />
+<SLINK lid="l16" relType="EVIDENTIAL" from="ei132" to="ei133" />
+<SLINK lid="l17" relType="MODAL" from="ei133" to="ei134" />
+<SLINK lid="l18" relType="FACTIVE" from="ei136" to="ei137" />
+<SLINK lid="l19" relType="MODAL" from="ei139" to="ei140" />
+<ALINK lid="l20" relType="CONTINUES" from="ei140" to="ei141" />
+</TimeML>

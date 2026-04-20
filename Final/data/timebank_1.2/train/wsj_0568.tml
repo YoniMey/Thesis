@@ -1,0 +1,337 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891030-0132
+= 891030
+891030-0132.
+Unisys' $648.2 Million 3rd-Period Loss
+@  Shows Intensified Fight for Turnaround
+@  ----
+@  By Paul B. Carroll
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t208" type="DATE" value="1989-10-30" temporalFunction="false" functionInDocument="CREATION_TIME">10/30/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>UIS
+EARNINGS (ERN)
+COMPUTERS AND INFORMATION TECHNOLOGY (CPR)
+Unisys Corp.'s <EVENT eid="e1" class="I_ACTION" offsets="77 89">announcement</EVENT> <TIMEX3 tid="t209" type="DATE" value="1989-10-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="90 96">Friday</TIMEX3> of a $648.2 million <EVENT eid="e2" class="STATE" offsets="117 121">loss</EVENT> <SIGNAL sid="s210" offsets="122 125">for</SIGNAL> <TIMEX3 tid="t211" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="126 143">the third quarter</TIMEX3> showed that the company is <EVENT eid="e212" class="OCCURRENCE" offsets="171 177">moving</EVENT> even faster than <EVENT eid="e5" class="I_STATE" offsets="195 203">expected</EVENT> to <EVENT eid="e7" class="OCCURRENCE" offsets="207 211">take</EVENT> <EVENT eid="e2065" class="OCCURRENCE" offsets="212 222">write-offs</EVENT> on its various problems and <EVENT eid="e9" class="I_ACTION" offsets="251 258">prepare</EVENT> for a <EVENT eid="e213" class="OCCURRENCE" offsets="265 275">turnaround</EVENT> <TIMEX3 tid="t214" type="DATE" value="1990" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="276 285">next year</TIMEX3>.
+At the same time, the sheer size of the <EVENT eid="e11" class="STATE" offsets="327 331">loss</EVENT>, coupled with a slowing of <EVENT eid="e13" class="OCCURRENCE" offsets="359 365">orders</EVENT>, <EVENT eid="e14" class="OCCURRENCE" offsets="367 371">made</EVENT> some securities analysts <EVENT eid="e16" class="I_STATE" offsets="397 403">wonder</EVENT> just how <EVENT eid="e216" class="STATE" offsets="413 419">strong</EVENT> that turnaround will be at the computer maker and defense-electronics concern.
+"Unisys is <EVENT eid="e17" class="I_STATE" offsets="510 517">getting</EVENT> <EVENT eid="e18" class="STATE" offsets="518 527">clobbered</EVENT>.
+Just clobbered," <EVENT eid="e20" class="REPORTING" offsets="546 550">said</EVENT> Ulric Weil, an analyst at Weil amp Associates who had once been <EVENT eid="e2785" class="STATE" offsets="615 619">high</EVENT> on the company.
+"The quarter was terrible, and the future looks anything but encouraging."
+Unisys, whose revenue <EVENT eid="e22" class="OCCURRENCE" offsets="733 739">inched</EVENT> up 3.7% <SIGNAL sid="s2134" offsets="748 750">in</SIGNAL> <TIMEX3 tid="t2135" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t211" offsets="751 762">the quarter</TIMEX3> to <EVENT eid="e2786" class="STATE" offsets="766 771">$2.35</EVENT> billion from <EVENT eid="e2787" class="STATE" offsets="785 790">$2.27</EVENT> billion in <TIMEX3 tid="t225" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t211" offsets="802 826">the year-earlier quarter</TIMEX3>, <EVENT eid="e226" class="STATE" offsets="828 831">had</EVENT> an operating <EVENT eid="e23" class="STATE" offsets="845 849">loss</EVENT> of about $30 million.
+On top of that, the Blue Bell, Pa., concern <EVENT eid="e24" class="OCCURRENCE" offsets="916 920">took</EVENT> a $230 million <EVENT eid="e227" class="OCCURRENCE" offsets="936 942">charge</EVENT> related to the <EVENT eid="e26" class="OCCURRENCE" offsets="958 965">layoffs</EVENT> of 8,000 employees.
+That is at the high end of the range of 7,000 to 8,000 employees that Unisys <EVENT eid="e28" class="REPORTING" offsets="1063 1067">said</EVENT> <TIMEX3 tid="t228" type="DATE" value="1989-09" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="1068 1079">a month ago</TIMEX3> would be <EVENT eid="e29" class="STATE" offsets="1089 1093">laid</EVENT> off.
+Unisys <EVENT eid="e31" class="REPORTING" offsets="1106 1110">said</EVENT> that should <EVENT eid="e32" class="I_STATE" offsets="1123 1127">help</EVENT> it <EVENT eid="e34" class="OCCURRENCE" offsets="1131 1135">save</EVENT> $500 million a year in costs, again at the high end of the <SIGNAL sid="s231" offsets="1195 1205">previously</SIGNAL> <EVENT eid="e230" class="REPORTING" offsets="1206 1214">reported</EVENT> range of $400 million to $500 million.
+The company also <EVENT eid="e37" class="OCCURRENCE" offsets="1271 1275">took</EVENT> a <EVENT eid="e38" class="OCCURRENCE" offsets="1278 1287">write-off</EVENT> of $150 million to <EVENT eid="e40" class="OCCURRENCE" offsets="1307 1312">cover</EVENT> <EVENT eid="e229" class="STATE" offsets="1313 1319">losses</EVENT> on some fixed-price defense contracts, as some new managers <EVENT eid="e43" class="OCCURRENCE" offsets="1380 1384">took</EVENT> a hard <EVENT eid="e44" class="OCCURRENCE" offsets="1392 1396">look</EVENT> at the prospects for that slow-growing <EVENT eid="e45" class="OCCURRENCE" offsets="1436 1444">business</EVENT>.
+In addition, Unisys <EVENT eid="e47" class="OCCURRENCE" offsets="1466 1469">set</EVENT> up an unspecified reserve -- apparently $60 million to $70 million -- to <EVENT eid="e49" class="OCCURRENCE" offsets="1543 1548">cover</EVENT> the minimum amount it will have to <EVENT eid="e52" class="OCCURRENCE" offsets="1584 1587">pay</EVENT> the government because of its <EVENT eid="e53" class="OCCURRENCE" offsets="1618 1629">involvement</EVENT> in the defense-procurement <EVENT eid="e54" class="OCCURRENCE" offsets="1657 1664">scandal</EVENT>.
+Unisys also <EVENT eid="e56" class="REPORTING" offsets="1678 1683">noted</EVENT> that it <EVENT eid="e57" class="OCCURRENCE" offsets="1692 1696">paid</EVENT> $78.8 million in taxes <SIGNAL sid="s234" offsets="1720 1726">during</SIGNAL> <TIMEX3 tid="t235" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t211" offsets="1727 1738">the quarter</TIMEX3>, even though tax payments normally would be minimal in a quarter that produced such a big loss.
+The tax <EVENT eid="e63" class="OCCURRENCE" offsets="1843 1851">payments</EVENT> will <EVENT eid="e64" class="OCCURRENCE" offsets="1857 1862">leave</EVENT> Unisys with $225 million in loss carry-forwards that will <EVENT eid="e67" class="ASPECTUAL" offsets="1921 1924">cut</EVENT> tax <EVENT eid="e68" class="OCCURRENCE" offsets="1929 1937">payments</EVENT> <SIGNAL sid="s236" offsets="1938 1940">in</SIGNAL> <TIMEX3 tid="t237" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="1941 1956">future quarters</TIMEX3>.
+In addition, Unisys <EVENT eid="e70" class="REPORTING" offsets="1978 1982">said</EVENT> it <EVENT eid="e2328" class="OCCURRENCE" offsets="1986 1993">reduced</EVENT> computer inventories a further $100 million <SIGNAL sid="s238" offsets="2038 2044">during</SIGNAL> <TIMEX3 tid="t239" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t211" offsets="2045 2056">the quarter</TIMEX3>, <EVENT eid="e73" class="OCCURRENCE" offsets="2058 2065">leaving</EVENT> it within $100 million of its <EVENT eid="e240" class="I_STATE" offsets="2096 2100">goal</EVENT> of a <EVENT eid="e241" class="STATE" offsets="2106 2115">reduction</EVENT> of $500 million <SIGNAL sid="s242" offsets="2132 2134">by</SIGNAL> <TIMEX3 tid="t243" type="DATE" value="1989" mod="END" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="2135 2154">the end of the year</TIMEX3>.
+Still, Unisys <EVENT eid="e76" class="REPORTING" offsets="2170 2174">said</EVENT> its European business was <EVENT eid="e244" class="STATE" offsets="2201 2205">weak</EVENT> <SIGNAL sid="s245" offsets="2206 2212">during</SIGNAL> <TIMEX3 tid="t246" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t211" offsets="2213 2224">the quarter</TIMEX3>, a worrisome sign given that the company has <EVENT eid="e80" class="I_STATE" offsets="2270 2276">relied</EVENT> on solid results overseas to <EVENT eid="e84" class="I_ACTION" offsets="2306 2314">overcome</EVENT> <EVENT eid="e247" class="STATE" offsets="2315 2323">weakness</EVENT> in the U.S. <SIGNAL sid="s248" offsets="2336 2340">over</SIGNAL> <TIMEX3 tid="t249" type="DATE" value="PAST_REF" temporalFunction="false" functionInDocument="NONE" offsets="2341 2366">the past several quarters</TIMEX3>.
+The company also <EVENT eid="e85" class="REPORTING" offsets="2385 2393">reported</EVENT> slower <EVENT eid="e250" class="STATE" offsets="2401 2407">growth</EVENT> in another important business: systems that use the Unix operating system.
+That would be a huge <EVENT eid="e2410" class="STATE" offsets="2504 2511">problem</EVENT> <SIGNAL sid="s2412" offsets="2512 2514">if</SIGNAL> it were to <EVENT eid="e2409" class="ASPECTUAL" offsets="2526 2534">continue</EVENT>, because Unisys is <EVENT eid="e2405" class="OCCURRENCE" offsets="2554 2561">betting</EVENT> its business on the <EVENT eid="e2406" class="I_STATE" offsets="2582 2592">assumption</EVENT> that customers <EVENT eid="e2407" class="I_STATE" offsets="2608 2612">want</EVENT> to <EVENT eid="e2408" class="OCCURRENCE" offsets="2616 2620">move</EVENT> away from using operating systems that run on only one manufacturer's equipment and toward systems -- mainly Unix -- that work on almost anyone's machines.
+In addition, Unisys must <EVENT eid="e105" class="I_ACTION" offsets="2802 2806">deal</EVENT> with its increasingly oppressive debt <EVENT eid="e253" class="STATE" offsets="2845 2849">load</EVENT>.
+Debt has <EVENT eid="e107" class="OCCURRENCE" offsets="2860 2865">risen</EVENT> to around <EVENT eid="e2788" class="STATE" offsets="2876 2878">$4</EVENT> billion, or about 50% of total capitalization.
+That means Unisys must <EVENT eid="e110" class="OCCURRENCE" offsets="2949 2952">pay</EVENT> about $100 million in interest <TIMEX3 tid="t256" type="SET" value="P1Q" temporalFunction="false" functionInDocument="NONE" quant="every" offsets="2984 2997">every quarter</TIMEX3>, on top of $27 million in dividends on preferred stock.
+Jim Unruh, Unisys's president, <EVENT eid="e115" class="REPORTING" offsets="3085 3089">said</EVENT> he is <EVENT eid="e116" class="OCCURRENCE" offsets="3096 3107">approaching</EVENT> next year with caution.
+He <EVENT eid="e118" class="REPORTING" offsets="3135 3139">said</EVENT> the strength of the world-wide economy is <EVENT eid="e1991" class="STATE" offsets="3182 3189">suspect</EVENT>, and does n't see much revenue growth in the cards.
+He also <EVENT eid="e124" class="REPORTING" offsets="3250 3254">said</EVENT> that the price wars <EVENT eid="e126" class="OCCURRENCE" offsets="3275 3282">flaring</EVENT> up in parts of the computer industry will <EVENT eid="e128" class="ASPECTUAL" offsets="3325 3333">continue</EVENT> <SIGNAL sid="s258" offsets="3334 3341">through</SIGNAL> <TIMEX3 tid="t259" type="DATE" value="1990" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="3342 3351">next year</TIMEX3>.
+He <EVENT eid="e129" class="REPORTING" offsets="3356 3360">said</EVENT> the <EVENT eid="e1992" class="OCCURRENCE" offsets="3365 3369">move</EVENT> toward standard operating systems means customers are n't <EVENT eid="e1993" class="OCCURRENCE" offsets="3428 3434">locked</EVENT> into buying from their traditional computer supplier and can force prices down.
+That, he <EVENT eid="e138" class="REPORTING" offsets="3524 3528">said</EVENT>, is why Unisys is <EVENT eid="e139" class="OCCURRENCE" offsets="3547 3558">overhauling</EVENT> its whole business: It <EVENT eid="e141" class="I_STATE" offsets="3582 3587">needs</EVENT> to <EVENT eid="e143" class="OCCURRENCE" offsets="3591 3598">prepare</EVENT> for a world in which profit margins will be <EVENT eid="e1995" class="STATE" offsets="3643 3648">lower</EVENT> than computer companies have been <EVENT eid="e145" class="OCCURRENCE" offsets="3683 3687">used</EVENT> to.
+"We've <EVENT eid="e146" class="OCCURRENCE" offsets="3699 3709">approached</EVENT> this not as a response to a temporary condition in the industry but as a fundamental change the industry is going through," Mr. Unruh <EVENT eid="e152" class="REPORTING" offsets="3844 3848">said</EVENT>.
+"The information-systems industry is still going to be a high-growth <EVENT eid="e1997" class="STATE" offsets="3919 3927">business</EVENT>, and we're <EVENT eid="e1996" class="I_STATE" offsets="3939 3948">confident</EVENT> that we <EVENT eid="e157" class="STATE" offsets="3957 3961">have</EVENT> tremendous assets as a company.
+But we do n't <EVENT eid="e158" class="I_STATE" offsets="4008 4016">minimize</EVENT> the <EVENT eid="e160" class="OCCURRENCE" offsets="4021 4031">challenges</EVENT> of <TIMEX3 tid="t1998" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="4035 4048">the near term</TIMEX3>."
+Securities analysts were even more <EVENT eid="e1999" class="STATE" offsets="4086 4094">cautious</EVENT>, having been <EVENT eid="e162" class="OCCURRENCE" offsets="4108 4114">burned</EVENT> <SIGNAL sid="s2619" offsets="4115 4125">repeatedly</SIGNAL> on Unisys <TIMEX3 tid="t2000" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="4136 4145">this year</TIMEX3>.
+Some had <EVENT eid="e163" class="I_ACTION" offsets="4156 4165">predicted</EVENT> <EVENT eid="e2784" class="OCCURRENCE" offsets="4166 4174">earnings</EVENT> of more than <EVENT eid="e2789" class="STATE" offsets="4188 4190">$4</EVENT> a share for <TIMEX3 tid="t2003" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="4203 4212">this year</TIMEX3>, up from <TIMEX3 tid="t2008" type="DATE" value="1988" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="4222 4231">last year</TIMEX3>'s fully diluted <EVENT eid="e2790" class="STATE" offsets="4248 4253">$3.27</EVENT> a share on earnings of $680.6 million.
+But the company <EVENT eid="e165" class="REPORTING" offsets="4309 4313">said</EVENT> <TIMEX3 tid="t2009" type="DATE" value="1989-10-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="4314 4320">Friday</TIMEX3> that it <EVENT eid="e166" class="OCCURRENCE" offsets="4329 4332">had</EVENT> <EVENT eid="e2010" class="STATE" offsets="4333 4339">losses</EVENT> of $673.3 million <SIGNAL sid="s2011" offsets="4358 4365">through</SIGNAL> <TIMEX3 tid="t2012" type="DURATION" value="P9M" temporalFunction="true" functionInDocument="NONE" endPoint="t208" offsets="4366 4387">the first nine months</TIMEX3>, compared with <EVENT eid="e2015" class="STATE" offsets="4403 4411">earnings</EVENT> <TIMEX3 tid="t2013" type="DATE" value="1988" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="4412 4418">a year</TIMEX3> <SIGNAL sid="s2014" offsets="4419 4426">earlier</SIGNAL> of $382.2 million, or $2.22 a share fully diluted, as revenue <EVENT eid="e169" class="OCCURRENCE" offsets="4489 4495">inched</EVENT> up 1.4% to <EVENT eid="e2791" class="STATE" offsets="4507 4512">$7.13</EVENT> billion from <EVENT eid="e2792" class="STATE" offsets="4526 4531">$7.03</EVENT> billion.
+And Unisys is <EVENT eid="e170" class="I_STATE" offsets="4555 4563">expected</EVENT> to <EVENT eid="e172" class="OCCURRENCE" offsets="4567 4569">do</EVENT> little better than break even <SIGNAL sid="s2020" offsets="4600 4602">in</SIGNAL> <TIMEX3 tid="t2021" type="DATE" value="1989-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="4603 4621">the fourth quarter</TIMEX3>.
+So Steve Milunovich at First Boston <EVENT eid="e174" class="REPORTING" offsets="4659 4663">said</EVENT> he is <EVENT eid="e175" class="OCCURRENCE" offsets="4670 4677">cutting</EVENT> his <EVENT eid="e2710" class="STATE" offsets="4682 4690">earnings</EVENT> <EVENT eid="e2709" class="I_STATE" offsets="4691 4699">estimate</EVENT> <SIGNAL sid="s2023" offsets="4700 4703">for</SIGNAL> <TIMEX3 tid="t2022" type="DATE" value="1990" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="4704 4713">next year</TIMEX3> to <EVENT eid="e2793" class="STATE" offsets="4717 4719">$2</EVENT> a share <SIGNAL sid="s2025" offsets="4728 4732">from</SIGNAL> <EVENT eid="e2027" class="STATE" offsets="4733 4735">$3</EVENT>.
+"I was feeling like I was too high to begin with," he said.
+Mr. Weil of Weil amp Associates <EVENT eid="e180" class="REPORTING" offsets="4829 4833">said</EVENT> he will <EVENT eid="e181" class="STATE" offsets="4842 4848">remain</EVENT> at $1 a share <SIGNAL sid="s2028" offsets="4863 4866">for</SIGNAL> <TIMEX3 tid="t2029" type="DATE" value="1990" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="4867 4876">next year</TIMEX3> but <EVENT eid="e182" class="REPORTING" offsets="4881 4885">said</EVENT> he <EVENT eid="e183" class="I_STATE" offsets="4889 4896">wonders</EVENT> whether even that low target is <EVENT eid="e2794" class="STATE" offsets="4929 4931">at</EVENT> risk.
+"The break-even point <SIGNAL sid="s2033" offsets="4960 4963">for</SIGNAL> <TIMEX3 tid="t2034" type="DATE" value="1990" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="4964 4973">next year</TIMEX3> is much <EVENT eid="e2032" class="STATE" offsets="4982 4987">lower</EVENT>, but is it <EVENT eid="e2795" class="STATE" offsets="4999 5002">low</EVENT> enough?" he <EVENT eid="e187" class="I_ACTION" offsets="5015 5020">asked</EVENT>.
+Reflecting the <EVENT eid="e2035" class="STATE" offsets="5037 5044">concern</EVENT>, Unisys stock <EVENT eid="e189" class="OCCURRENCE" offsets="5059 5063">fell</EVENT> a further 75 cents to <EVENT eid="e2036" class="STATE" offsets="5086 5092">$16.25</EVENT> in composite trading <TIMEX3 tid="t2038" type="DATE" value="1989-10-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t208" offsets="5114 5120">Friday</TIMEX3> on the New York Stock Exchange.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei2806" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2" eiid="ei2807" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e212" eiid="ei2808" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei2809" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei2810" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2065" eiid="ei2811" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e9" eiid="ei2812" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e213" eiid="ei2813" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e11" eiid="ei2814" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e13" eiid="ei2815" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e14" eiid="ei2816" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei2817" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e216" eiid="ei2818" tense="FUTURE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e17" eiid="ei2819" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei2820" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei2821" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei2823" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e226" eiid="ei2826" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei2827" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e24" eiid="ei2828" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e227" eiid="ei2829" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei2830" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e28" eiid="ei2831" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei2832" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e31" eiid="ei2833" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei2834" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="should" />
+<MAKEINSTANCE eid="e34" eiid="ei2835" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e230" eiid="ei2836" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e37" eiid="ei2837" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei2838" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e40" eiid="ei2839" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e229" eiid="ei2840" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e43" eiid="ei2841" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e44" eiid="ei2842" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e45" eiid="ei2843" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" modality="none" />
+<MAKEINSTANCE eid="e47" eiid="ei2844" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e49" eiid="ei2845" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e52" eiid="ei2846" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" modality="have to" />
+<MAKEINSTANCE eid="e53" eiid="ei2847" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e54" eiid="ei2848" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e56" eiid="ei2849" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e57" eiid="ei2850" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e63" eiid="ei2851" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e64" eiid="ei2852" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e67" eiid="ei2853" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e68" eiid="ei2854" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e70" eiid="ei2855" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2328" eiid="ei2856" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e73" eiid="ei2857" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e240" eiid="ei2858" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e241" eiid="ei2859" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e76" eiid="ei2860" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e244" eiid="ei2861" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e80" eiid="ei2862" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e84" eiid="ei2863" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e247" eiid="ei2864" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e85" eiid="ei2865" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e250" eiid="ei2866" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2410" eiid="ei2867" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" modality="would" />
+<MAKEINSTANCE eid="e2409" eiid="ei2868" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2405" eiid="ei2869" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2406" eiid="ei2870" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2407" eiid="ei2871" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2408" eiid="ei2872" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e105" eiid="ei2873" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="must" />
+<MAKEINSTANCE eid="e253" eiid="ei2874" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e107" eiid="ei2875" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e110" eiid="ei2877" tense="NONE" aspect="NONE" polarity="POS" cardinality="every" pos="VERB" modality="must" />
+<MAKEINSTANCE eid="e115" eiid="ei2878" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e116" eiid="ei2879" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e118" eiid="ei2880" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1991" eiid="ei2881" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e124" eiid="ei2882" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e126" eiid="ei2883" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e128" eiid="ei2884" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e129" eiid="ei2885" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1992" eiid="ei2886" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e1993" eiid="ei2887" tense="PRESENT" aspect="NONE" polarity="NEG" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e138" eiid="ei2888" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e139" eiid="ei2889" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e141" eiid="ei2890" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e143" eiid="ei2891" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1995" eiid="ei2892" tense="FUTURE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e145" eiid="ei2893" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e146" eiid="ei2894" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e152" eiid="ei2895" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1997" eiid="ei2896" tense="FUTURE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e1996" eiid="ei2897" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e157" eiid="ei2898" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e158" eiid="ei2899" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e160" eiid="ei2900" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e1999" eiid="ei2901" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e162" eiid="ei2902" tense="PASTPART" aspect="PERFECTIVE" polarity="POS" cardinality="plural" pos="VERB" />
+<MAKEINSTANCE eid="e163" eiid="ei2903" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e165" eiid="ei2906" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e166" eiid="ei2907" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2010" eiid="ei2908" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2015" eiid="ei2909" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e169" eiid="ei2910" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e170" eiid="ei2913" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e172" eiid="ei2914" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e174" eiid="ei2915" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e175" eiid="ei2916" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2710" eiid="ei2917" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2709" eiid="ei2918" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2027" eiid="ei2920" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e180" eiid="ei2921" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e181" eiid="ei2922" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e182" eiid="ei2923" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e183" eiid="ei2924" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2032" eiid="ei2926" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e187" eiid="ei2928" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2035" eiid="ei2929" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e189" eiid="ei2930" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2036" eiid="ei2931" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e2784" eiid="ei2932" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e2785" eiid="ei2933" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e2786" eiid="ei2934" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e2787" eiid="ei2935" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e2788" eiid="ei2936" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e2789" eiid="ei2937" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e2790" eiid="ei2938" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e2791" eiid="ei2939" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e2792" eiid="ei2940" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e2793" eiid="ei2941" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e2794" eiid="ei2942" tense="PRESENT" aspect="NONE" polarity="POS" pos="PREPOSITION" />
+<MAKEINSTANCE eid="e2795" eiid="ei2943" tense="PRESENT" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l158" relType="IDENTITY" from="ei2928" to="ei2921" />
+<TLINK lid="l157" relType="IS_INCLUDED" from="ei2943" to="t2034" />
+<TLINK lid="l156" relType="IS_INCLUDED" from="ei2942" to="t208" />
+<TLINK lid="l155" relType="BEFORE" from="ei2915" to="t208" />
+<TLINK lid="l154" relType="AFTER" from="ei2941" to="ei2920" />
+<TLINK lid="l153" relType="IS_INCLUDED" from="ei2910" to="t2013" />
+<TLINK lid="l152" relType="IS_INCLUDED" from="ei2938" to="t2008" />
+<TLINK lid="l151" relType="IS_INCLUDED" from="ei2937" to="t2003" />
+<TLINK lid="l150" relType="IS_INCLUDED" from="ei2883" to="t208" />
+<TLINK lid="l149" relType="AFTER" from="ei2936" to="ei2875" />
+<TLINK lid="l148" relType="IDENTITY" from="ei2854" to="ei2850" />
+<TLINK lid="l147" relType="INCLUDES" from="ei2843" to="ei2840" />
+<TLINK lid="l146" relType="IDENTITY" from="ei2833" to="ei2806" />
+<TLINK lid="l145" relType="BEFORE" from="ei2935" to="ei2823" />
+<TLINK lid="l144" relType="AFTER" from="ei2934" to="ei2823" />
+<TLINK lid="l143" relType="BEFORE" from="ei2933" to="ei2806" />
+<TLINK lid="l1" relType="IS_INCLUDED" from="ei2930" to="t2038" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei2806" to="t209" />
+<TLINK lid="l3" relType="DURING" from="ei2807" to="t211" signalID="s210" />
+<TLINK lid="l4" relType="BEFORE" from="ei2808" to="ei2807" />
+<TLINK lid="l5" relType="BEFORE" from="ei2809" to="ei2808" />
+<TLINK lid="l6" relType="IDENTITY" from="ei2810" to="ei2811" />
+<TLINK lid="l7" relType="IS_INCLUDED" from="ei2813" to="t214" />
+<TLINK lid="l8" relType="BEFORE" from="ei2806" to="t208" />
+<TLINK lid="l9" relType="SIMULTANEOUS" from="ei2814" to="ei2815" />
+<TLINK lid="l10" relType="IDENTITY" from="ei2814" to="ei2816" />
+<TLINK lid="l11" relType="IDENTITY" from="ei2815" to="ei2816" />
+<TLINK lid="l12" relType="BEFORE" from="ei2816" to="ei2817" />
+<TLINK lid="l13" relType="BEFORE" from="ei2821" to="t208" />
+<TLINK lid="l14" relType="ENDED_BY" from="ei2819" to="ei2820" />
+<TLINK lid="l15" relType="DURING" from="ei2823" to="t2135" signalID="s2134" />
+<TLINK lid="l16" relType="SIMULTANEOUS" from="ei2826" to="ei2823" />
+<TLINK lid="l17" relType="IDENTITY" from="ei2826" to="ei2827" />
+<TLINK lid="l18" relType="IDENTITY" from="ei2828" to="ei2829" />
+<TLINK lid="l19" relType="IS_INCLUDED" from="ei2828" to="t2135" signalID="s2134" />
+<TLINK lid="l20" relType="BEFORE" from="ei2830" to="ei2828" />
+<TLINK lid="l21" relType="IS_INCLUDED" from="ei2831" to="t228" />
+<TLINK lid="l22" relType="AFTER" from="ei2835" to="ei2836" signalID="s231" />
+<TLINK lid="l23" relType="AFTER" from="ei2832" to="ei2836" signalID="s231" />
+<TLINK lid="l24" relType="IDENTITY" from="ei2837" to="ei2838" />
+<TLINK lid="l25" relType="IS_INCLUDED" from="ei2837" to="t208" />
+<TLINK lid="l26" relType="IDENTITY" from="ei2841" to="ei2842" />
+<TLINK lid="l27" relType="BEFORE" from="ei2841" to="ei2837" />
+<TLINK lid="l28" relType="SIMULTANEOUS" from="ei2844" to="ei2837" />
+<TLINK lid="l29" relType="AFTER" from="ei2845" to="ei2846" />
+<TLINK lid="l30" relType="AFTER" from="ei2846" to="ei2847" />
+<TLINK lid="l31" relType="IS_INCLUDED" from="ei2847" to="ei2848" />
+<TLINK lid="l32" relType="BEFORE" from="ei2849" to="t208" />
+<TLINK lid="l33" relType="DURING" from="ei2850" to="t235" signalID="s234" />
+<TLINK lid="l34" relType="IDENTITY" from="ei2851" to="ei2852" />
+<TLINK lid="l35" relType="BEFORE" from="ei2851" to="ei2853" />
+<TLINK lid="l36" relType="IS_INCLUDED" from="ei2853" to="t237" signalID="s236" />
+<TLINK lid="l37" relType="IDENTITY" from="ei2855" to="ei2849" />
+<TLINK lid="l38" relType="IS_INCLUDED" from="ei2856" to="t239" signalID="s238" />
+<TLINK lid="l39" relType="IDENTITY" from="ei2856" to="ei2857" />
+<TLINK lid="l40" relType="BEFORE" from="ei2856" to="ei2859" />
+<TLINK lid="l41" relType="BEFORE" from="ei2858" to="ei2856" />
+<TLINK lid="l42" relType="ENDED_BY" from="ei2859" to="t243" signalID="s242" />
+<TLINK lid="l43" relType="IDENTITY" from="ei2860" to="ei2855" />
+<TLINK lid="l44" relType="IS_INCLUDED" from="ei2861" to="t246" signalID="s245" />
+<TLINK lid="l45" relType="BEFORE" from="ei2862" to="ei2861" />
+<TLINK lid="l46" relType="DURING" from="ei2864" to="t249" signalID="s248" />
+<TLINK lid="l47" relType="IDENTITY" from="ei2865" to="ei2860" />
+<TLINK lid="l48" relType="BEFORE" from="ei2868" to="ei2867" />
+<TLINK lid="l49" relType="INCLUDES" from="ei2869" to="t208" />
+<TLINK lid="l50" relType="SIMULTANEOUS" from="ei2870" to="ei2869" />
+<TLINK lid="l51" relType="BEFORE" from="ei2869" to="ei2867" />
+<TLINK lid="l52" relType="SIMULTANEOUS" from="ei2873" to="ei2869" />
+<TLINK lid="l53" relType="BEFORE" from="ei2875" to="t208" />
+<TLINK lid="l54" relType="BEFORE" from="ei2875" to="ei2877" />
+<TLINK lid="l55" relType="IS_INCLUDED" from="ei2877" to="t256" />
+<TLINK lid="l56" relType="IDENTITY" from="ei2880" to="ei2878" />
+<TLINK lid="l57" relType="DURING" from="ei2884" to="t259" signalID="s258" />
+<TLINK lid="l58" relType="IDENTITY" from="ei2882" to="ei2880" />
+<TLINK lid="l59" relType="BEFORE" from="ei2882" to="t208" />
+<TLINK lid="l60" relType="IDENTITY" from="ei2885" to="ei2882" />
+<TLINK lid="l61" relType="SIMULTANEOUS" from="ei2886" to="ei2887" />
+<TLINK lid="l62" relType="IDENTITY" from="ei2888" to="ei2885" />
+<TLINK lid="l63" relType="BEFORE" from="ei2887" to="ei2889" />
+<TLINK lid="l64" relType="BEFORE" from="ei2890" to="ei2889" />
+<TLINK lid="l65" relType="BEFORE" from="ei2887" to="ei2890" />
+<TLINK lid="l66" relType="ENDED_BY" from="ei2889" to="ei2891" />
+<TLINK lid="l67" relType="AFTER" from="ei2892" to="ei2893" />
+<TLINK lid="l68" relType="IDENTITY" from="ei2895" to="ei2882" />
+<TLINK lid="l69" relType="IS_INCLUDED" from="ei2900" to="t1998" />
+<TLINK lid="l70" relType="SIMULTANEOUS" from="ei2901" to="ei2897" />
+<TLINK lid="l71" relType="BEFORE" from="ei2902" to="ei2901" />
+<TLINK lid="l72" relType="IS_INCLUDED" from="ei2902" to="t2000" signalID="s2619" />
+<TLINK lid="l73" relType="BEFORE" from="ei2903" to="ei2901" />
+<TLINK lid="l74" relType="IS_INCLUDED" from="ei2906" to="t2009" />
+<TLINK lid="l75" relType="IDENTITY" from="ei2907" to="ei2908" />
+<TLINK lid="l76" relType="DURING" from="ei2908" to="t2012" signalID="s2011" />
+<TLINK lid="l77" relType="BEFORE" from="ei2909" to="ei2908" signalID="s2014" />
+<TLINK lid="l78" relType="INCLUDES" from="ei2913" to="t208" />
+<TLINK lid="l79" relType="IS_INCLUDED" from="ei2914" to="t2021" signalID="s2020" />
+<TLINK lid="l80" relType="IS_INCLUDED" from="ei2917" to="t2022" signalID="s2023" />
+<TLINK lid="l81" relType="BEGUN_BY" from="ei2916" to="ei2920" signalID="s2025" />
+<TLINK lid="l82" relType="BEFORE" from="ei2921" to="t208" />
+<TLINK lid="l83" relType="IS_INCLUDED" from="ei2922" to="t2029" signalID="s2028" />
+<TLINK lid="l84" relType="IDENTITY" from="ei2923" to="ei2921" />
+<TLINK lid="l85" relType="IS_INCLUDED" from="ei2926" to="t2034" signalID="s2033" />
+<TLINK lid="l86" relType="INCLUDES" from="ei2929" to="ei2924" />
+<TLINK lid="l87" relType="BEFORE" from="ei2929" to="ei2930" />
+<TLINK lid="l88" relType="ENDED_BY" from="ei2930" to="ei2931" />
+<TLINK lid="l89" relType="BEGINS" from="ei2909" to="t2013" signalID="s2014" />
+<TLINK lid="l90" relType="ENDS" from="ei2908" to="t2013" signalID="s2014" />
+<SLINK lid="l142" relType="MODAL" from="ei2928" to="ei2943" />
+<SLINK lid="l141" relType="MODAL" from="ei2924" to="ei2942" />
+<SLINK lid="l140" relType="FACTIVE" from="ei2847" to="ei2848" />
+<SLINK lid="l91" relType="CONDITIONAL" from="ei2868" to="ei2867" signalID="s2412" />
+<SLINK lid="l92" relType="EVIDENTIAL" from="ei2806" to="ei2807" />
+<SLINK lid="l93" relType="MODAL" from="ei2809" to="ei2808" />
+<SLINK lid="l94" relType="MODAL" from="ei2808" to="ei2810" />
+<SLINK lid="l95" relType="MODAL" from="ei2808" to="ei2812" />
+<SLINK lid="l96" relType="MODAL" from="ei2812" to="ei2813" />
+<SLINK lid="l97" relType="MODAL" from="ei2817" to="ei2818" />
+<SLINK lid="l98" relType="EVIDENTIAL" from="ei2821" to="ei2819" />
+<SLINK lid="l99" relType="EVIDENTIAL" from="ei2831" to="ei2832" />
+<SLINK lid="l100" relType="EVIDENTIAL" from="ei2833" to="ei2834" />
+<SLINK lid="l101" relType="MODAL" from="ei2834" to="ei2835" />
+<SLINK lid="l102" relType="MODAL" from="ei2837" to="ei2839" />
+<SLINK lid="l103" relType="FACTIVE" from="ei2839" to="ei2840" />
+<SLINK lid="l104" relType="MODAL" from="ei2844" to="ei2845" />
+<SLINK lid="l105" relType="EVIDENTIAL" from="ei2849" to="ei2850" />
+<SLINK lid="l106" relType="EVIDENTIAL" from="ei2855" to="ei2856" />
+<SLINK lid="l107" relType="MODAL" from="ei2858" to="ei2859" />
+<SLINK lid="l108" relType="EVIDENTIAL" from="ei2860" to="ei2861" />
+<SLINK lid="l109" relType="MODAL" from="ei2862" to="ei2863" />
+<SLINK lid="l110" relType="FACTIVE" from="ei2863" to="ei2864" />
+<SLINK lid="l111" relType="EVIDENTIAL" from="ei2865" to="ei2866" />
+<SLINK lid="l112" relType="MODAL" from="ei2870" to="ei2871" />
+<SLINK lid="l113" relType="MODAL" from="ei2871" to="ei2872" />
+<SLINK lid="l114" relType="FACTIVE" from="ei2873" to="ei2874" />
+<SLINK lid="l115" relType="EVIDENTIAL" from="ei2878" to="ei2879" />
+<SLINK lid="l116" relType="EVIDENTIAL" from="ei2880" to="ei2881" />
+<SLINK lid="l117" relType="EVIDENTIAL" from="ei2882" to="ei2884" />
+<SLINK lid="l118" relType="EVIDENTIAL" from="ei2885" to="ei2887" />
+<SLINK lid="l119" relType="EVIDENTIAL" from="ei2888" to="ei2889" />
+<SLINK lid="l120" relType="MODAL" from="ei2890" to="ei2891" />
+<SLINK lid="l121" relType="MODAL" from="ei2891" to="ei2892" />
+<SLINK lid="l122" relType="EVIDENTIAL" from="ei2895" to="ei2894" />
+<SLINK lid="l123" relType="EVIDENTIAL" from="ei2895" to="ei2897" />
+<SLINK lid="l124" relType="MODAL" from="ei2897" to="ei2898" />
+<SLINK lid="l125" relType="EVIDENTIAL" from="ei2895" to="ei2896" />
+<SLINK lid="l126" relType="EVIDENTIAL" from="ei2895" to="ei2899" />
+<SLINK lid="l127" relType="FACTIVE" from="ei2899" to="ei2900" />
+<SLINK lid="l128" relType="EVIDENTIAL" from="ei2906" to="ei2907" />
+<SLINK lid="l129" relType="MODAL" from="ei2913" to="ei2914" />
+<SLINK lid="l130" relType="EVIDENTIAL" from="ei2915" to="ei2916" />
+<SLINK lid="l131" relType="FACTIVE" from="ei2916" to="ei2918" />
+<SLINK lid="l132" relType="EVIDENTIAL" from="ei2921" to="ei2922" />
+<SLINK lid="l133" relType="EVIDENTIAL" from="ei2923" to="ei2924" />
+<SLINK lid="l134" relType="EVIDENTIAL" from="ei2923" to="ei2926" />
+<SLINK lid="l135" relType="MODAL" from="ei2903" to="ei2932" />
+<SLINK lid="l136" relType="MODAL" from="ei2841" to="ei2842" />
+<ALINK lid="l137" relType="TERMINATES" from="ei2853" to="ei2854" />
+<ALINK lid="l138" relType="CONTINUES" from="ei2868" to="ei2866" />
+<ALINK lid="l139" relType="CONTINUES" from="ei2884" to="ei2883" />
+</TimeML>

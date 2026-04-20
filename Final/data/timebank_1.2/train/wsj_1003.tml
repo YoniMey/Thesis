@@ -1,0 +1,323 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891026-0053
+= 891026
+891026-0053.
+Bethlehem Steel
+@  Net Fell 54%
+@  In 3rd Period
+@  ---
+@  Higher Costs, Less Volume
+@  Are Cited; 2 Others Post
+@  Lower Operating Profits
+@  ----
+@  By Clare Ansberry
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t178" type="DATE" value="1989-10-26" temporalFunction="false" functionInDocument="CREATION_TIME">10/26/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>BS AS NII
+STEEL MANUFACTURERS (STL)
+EARNINGS (ERN)
+Bethlehem Steel Corp., <EVENT eid="e1" class="OCCURRENCE" offsets="74 82">hammered</EVENT> by higher costs and lower shipments to key automotive and service-center customers, <EVENT eid="e5" class="REPORTING" offsets="167 173">posted</EVENT> a 54% <EVENT eid="e179" class="OCCURRENCE" offsets="180 184">drop</EVENT> <SIGNAL sid="s6" offsets="185 187">in</SIGNAL> <TIMEX3 tid="t180" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="188 201">third-quarter</TIMEX3> profit.
+Separately, two more of the nation's top steelmakers -- Armco Inc. and National Intergroup Inc. -- <EVENT eid="e7" class="REPORTING" offsets="309 317">reported</EVENT> lower operating earnings in their steel businesses, <EVENT eid="e10" class="OCCURRENCE" offsets="370 377">marking</EVENT> what is generally <EVENT eid="e11" class="OCCURRENCE" offsets="396 404">believed</EVENT> to be the <EVENT eid="e288" class="ASPECTUAL" offsets="415 418">end</EVENT> of a <TIMEX3 tid="t283" type="DURATION" value="P2Y" temporalFunction="false" functionInDocument="NONE" offsets="424 432">two-year</TIMEX3> <EVENT eid="e13" class="OCCURRENCE" offsets="433 437">boom</EVENT> in the industry.
+Wall Street analysts <EVENT eid="e16" class="I_STATE" offsets="476 482">expect</EVENT> the disappointing <EVENT eid="e310" class="STATE" offsets="501 506">trend</EVENT> to <EVENT eid="e18" class="ASPECTUAL" offsets="510 518">continue</EVENT> into <TIMEX3 tid="t182" type="DATE" value="1989-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="524 542">the fourth quarter</TIMEX3> and through at least the <TIMEX3 tid="t183" type="DATE" value="1990-H1" temporalFunction="false" functionInDocument="NONE" offsets="568 594">first two quarters of 1990</TIMEX3>, <SIGNAL sid="s19" offsets="596 600">when</SIGNAL> the industry will increasingly <EVENT eid="e21" class="PERCEPTION" offsets="632 635">see</EVENT> the <EVENT eid="e184" class="OCCURRENCE" offsets="640 646">effect</EVENT> of price <EVENT eid="e185" class="OCCURRENCE" offsets="656 663">erosion</EVENT> in major product lines, such as rolled sheet used for cars, appliances and construction.
+"It does n't <EVENT eid="e26" class="OCCURRENCE" offsets="766 770">bode</EVENT> well for <TIMEX3 tid="t190" type="DATE" value="FUTURE_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="780 795">coming quarters</TIMEX3>," <EVENT eid="e29" class="REPORTING" offsets="798 802">said</EVENT> John Jacobson, who follows the steel industry for AUS Consultants.
+In fact, he <EVENT eid="e33" class="I_STATE" offsets="882 888">thinks</EVENT> several steelmakers will <EVENT eid="e34" class="REPORTING" offsets="914 920">report</EVENT> actual <EVENT eid="e191" class="OCCURRENCE" offsets="928 934">losses</EVENT> through <TIMEX3 tid="t192" type="DATE" value="1990-Q3" temporalFunction="false" functionInDocument="NONE" offsets="943 968">the third quarter of 1990</TIMEX3>.
+Bethlehem, the nation's second largest steelmaker, <EVENT eid="e35" class="OCCURRENCE" offsets="1021 1027">earned</EVENT> $46.9 million, or 54 cents a share.
+The figures <EVENT eid="e373" class="STATE" offsets="1076 1083">include</EVENT> $15 million in costs related to a blast furnace <EVENT eid="e375" class="OCCURRENCE" offsets="1132 1138">outage</EVENT> and $8 million in <EVENT eid="e376" class="OCCURRENCE" offsets="1157 1163">losses</EVENT> from unauthorized work <EVENT eid="e377" class="OCCURRENCE" offsets="1187 1194">outages</EVENT> at the company's coal operations.
+In the <TIMEX3 tid="t196" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t180" offsets="1236 1251">year-ago period</TIMEX3>, Bethlehem <EVENT eid="e44" class="OCCURRENCE" offsets="1263 1269">earned</EVENT> $101.4 million, or $1.27 a share, <EVENT eid="e398" class="STATE" offsets="1304 1313">including</EVENT> a $3.8 million <EVENT eid="e197" class="OCCURRENCE" offsets="1329 1333">gain</EVENT> from early <EVENT eid="e45" class="OCCURRENCE" offsets="1345 1355">retirement</EVENT> of debt.
+<TIMEX3 tid="t198" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="1365 1378">Third-quarter</TIMEX3> sales <EVENT eid="e47" class="OCCURRENCE" offsets="1385 1392">dropped</EVENT> 11% to <EVENT eid="e693" class="STATE" offsets="1400 1405">$1.27</EVENT> billion from <EVENT eid="e694" class="STATE" offsets="1419 1424">$1.43</EVENT> billion <TIMEX3 tid="t199" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t198" offsets="1433 1443">a year ago</TIMEX3>.
+In composite trading on the New York Stock Exchange, Bethlehem shares <EVENT eid="e49" class="OCCURRENCE" offsets="1515 1519">rose</EVENT> 50 cents to <EVENT eid="e469" class="STATE" offsets="1532 1539">$17.375</EVENT>.
+Of all the major steelmakers, Bethlehem would <EVENT eid="e50" class="PERCEPTION" offsets="1587 1591">seem</EVENT> to be the most <EVENT eid="e201" class="I_STATE" offsets="1607 1617">vulnerable</EVENT> to a <EVENT eid="e53" class="OCCURRENCE" offsets="1623 1631">slowdown</EVENT>.
+It hasn't <EVENT eid="e490" class="OCCURRENCE" offsets="1643 1654">diversified</EVENT> beyond steel, nor has it <EVENT eid="e56" class="OCCURRENCE" offsets="1680 1686">linked</EVENT> up with a joint venture partner to <EVENT eid="e59" class="OCCURRENCE" offsets="1722 1727">share</EVENT> costs and risks.
+However, in spite of the difficult industrywide environment of high cost and low volume, Bethlehem "<EVENT eid="e206" class="OCCURRENCE" offsets="1845 1848">had</EVENT> pretty good earnings numbers," <EVENT eid="e63" class="REPORTING" offsets="1880 1884">said</EVENT> Michelle Galanter Applebaum, an analyst with Salomon Brothers Inc. Ms. Applebaum had <EVENT eid="e64" class="OCCURRENCE" offsets="1970 1979">estimated</EVENT> <TIMEX3 tid="t207" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="1980 1993">third-quarter</TIMEX3> earnings of 55 cents a shhha55 cents a share,   ents a share, but  ssa share, but <EVENT eid="e67" class="REPORTING" offsets="2076 2080">said</EVENT> the <EVENT eid="e209" class="OCCURRENCE" offsets="2085 2091">losses</EVENT> for the unusual items were <EVENT eid="e548" class="STATE" offsets="2119 2125">larger</EVENT> than <EVENT eid="e68" class="I_STATE" offsets="2131 2139">expected</EVENT>.
+Still, Bethlehem's core basic steel operations <EVENT eid="e70" class="OCCURRENCE" offsets="2188 2199">experienced</EVENT> a steep <EVENT eid="e210" class="OCCURRENCE" offsets="2208 2212">drop</EVENT> in operating profit to <EVENT eid="e695" class="STATE" offsets="2236 2241">$58.6</EVENT> million from <EVENT eid="e696" class="STATE" offsets="2255 2261">$186.4</EVENT> million <TIMEX3 tid="t211" type="DATE" value="1988-10-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="2270 2280">a year ago</TIMEX3>, <SIGNAL sid="s72" offsets="2282 2286">when</SIGNAL> the industry <EVENT eid="e74" class="OCCURRENCE" offsets="2300 2307">enjoyed</EVENT> strong <EVENT eid="e246" class="STATE" offsets="2315 2321">demand</EVENT> and <EVENT eid="e247" class="STATE" offsets="2326 2333">pricing</EVENT>.
+The company <EVENT eid="e76" class="REPORTING" offsets="2347 2351">said</EVENT> its shipments <EVENT eid="e78" class="OCCURRENCE" offsets="2366 2374">declined</EVENT> as a result of a <EVENT eid="e80" class="OCCURRENCE" offsets="2392 2401">reduction</EVENT> in inventories by service centers, a lackluster automotive market and <EVENT eid="e84" class="OCCURRENCE" offsets="2472 2482">increasing</EVENT> competitive pressures in the construction market.
+<SIGNAL sid="s614" offsets="2533 2549">At the same time</SIGNAL>, production costs, compared with <TIMEX3 tid="t215" type="DATE" value="1988-10-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="2583 2593">a year ago</TIMEX3>, were <EVENT eid="e89" class="OCCURRENCE" offsets="2600 2607">boosted</EVENT> by higher raw material and employment costs, which <EVENT eid="e91" class="OCCURRENCE" offsets="2659 2667">resulted</EVENT> from the company's new labor <EVENT eid="e92" class="OCCURRENCE" offsets="2697 2701">pact</EVENT> <EVENT eid="e218" class="STATE" offsets="2702 2711">effective</EVENT> <TIMEX3 tid="t219" type="DATE" value="1990-06-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="2712 2718">June 1</TIMEX3>.
+"We <EVENT eid="e93" class="I_STATE" offsets="2724 2734">anticipate</EVENT> that steel market conditions will <EVENT eid="e94" class="OCCURRENCE" offsets="2769 2776">exhibit</EVENT> a further moderate <EVENT eid="e222" class="OCCURRENCE" offsets="2796 2803">decline</EVENT> in <TIMEX3 tid="t220" type="DATE" value="1989-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="2807 2825">the fourth quarter</TIMEX3> as the automotive sector <EVENT eid="e95" class="STATE" offsets="2851 2858">remains</EVENT> weak and customers <EVENT eid="e96" class="ASPECTUAL" offsets="2878 2886">continue</EVENT> to <EVENT eid="e98" class="OCCURRENCE" offsets="2890 2896">adjust</EVENT> inventories," <EVENT eid="e100" class="REPORTING" offsets="2911 2915">said</EVENT> Bethlehem Chairman Walter F. Williams.
+He <EVENT eid="e223" class="REPORTING" offsets="2958 2963">noted</EVENT> , however, that the company's order entry has <EVENT eid="e104" class="OCCURRENCE" offsets="3010 3019">increased</EVENT> from the low levels of <TIMEX3 tid="t224" type="DATE" value="1989-SU" mod="START" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="3043 3059">the early summer</TIMEX3>, <EVENT eid="e106" class="OCCURRENCE" offsets="3061 3070">following</EVENT> the end of labor <EVENT eid="e107" class="OCCURRENCE" offsets="3088 3100">negotiations</EVENT>.
+steel business, <EVENT eid="e109" class="REPORTING" offsets="3118 3122">said</EVENT> <TIMEX3 tid="t225" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="3123 3136">third-quarter</TIMEX3> net income <EVENT eid="e110" class="OCCURRENCE" offsets="3148 3155">dropped</EVENT> 8% to <EVENT eid="e697" class="STATE" offsets="3162 3165">$33</EVENT> million, or 35 cents a share, from <EVENT eid="e698" class="STATE" offsets="3201 3204">$36</EVENT> million, or 39 cents a share in <TIMEX3 tid="t227" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t225" offsets="3237 3257">the year-ago quarter</TIMEX3>.
+Sales <EVENT eid="e112" class="OCCURRENCE" offsets="3265 3272">dropped</EVENT> to <EVENT eid="e699" class="STATE" offsets="3276 3282">$441.1</EVENT> million from <EVENT eid="e700" class="STATE" offsets="3296 3302">$820.4</EVENT> million, because the company no longer <EVENT eid="e114" class="OCCURRENCE" offsets="3342 3354">consolidates</EVENT> its Eastern Steel division, which is <TIMEX3 tid="t730" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="3392 3395">now</TIMEX3> a joint <EVENT eid="e115" class="OCCURRENCE" offsets="3404 3411">venture</EVENT> with Kawasaki Steel Corp.
+Along with <EVENT eid="e230" class="OCCURRENCE" offsets="3449 3456">reduced</EVENT> volume, analysts <EVENT eid="e116" class="REPORTING" offsets="3474 3478">said</EVENT> the nation's fifth largest steelmaker was <EVENT eid="e117" class="OCCURRENCE" offsets="3521 3525">hurt</EVENT> by <EVENT eid="e118" class="OCCURRENCE" offsets="3529 3536">holding</EVENT> higher-cost inventory <SIGNAL sid="s120" offsets="3559 3563">when</SIGNAL> raw material costs of such key products as nickel <EVENT eid="e122" class="OCCURRENCE" offsets="3614 3621">dropped</EVENT>.
+Operating profit <EVENT eid="e123" class="OCCURRENCE" offsets="3640 3647">dropped</EVENT> 46% in its specialty flat-rolled steel segment.
+Moreover, the company <EVENT eid="e125" class="REPORTING" offsets="3718 3722">said</EVENT> higher sales and shipments to service centers from its Armco Steel Co. joint venture <EVENT eid="e129" class="I_ACTION" offsets="3808 3814">failed</EVENT> to <EVENT eid="e231" class="OCCURRENCE" offsets="3818 3824">offset</EVENT> weakness in the automotive market, higher production costs and a poorer product mix.
+Armco shares <EVENT eid="e133" class="OCCURRENCE" offsets="3923 3929">closed</EVENT> unchanged at <EVENT eid="e233" class="STATE" offsets="3943 3950">$10.625</EVENT> in composite trading on the New York Stock Exchange.
+National Intergroup, which <EVENT eid="e136" class="STATE" offsets="4031 4035">owns</EVENT> 50% of the nation's sixth largest steelmaker -- National Steel Corp. -- <EVENT eid="e137" class="OCCURRENCE" offsets="4108 4114">posted</EVENT> net income for the <TIMEX3 tid="t234" type="DATE" value="1989-Q2" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="4134 4155">fiscal second-quarter</TIMEX3> of $8.6 million, or 33 cents a share, compared with a net <EVENT eid="e139" class="OCCURRENCE" offsets="4214 4218">loss</EVENT> of $50.3 million.
+Sales <EVENT eid="e141" class="OCCURRENCE" offsets="4243 4252">increased</EVENT> in the <TIMEX3 tid="t236" type="DATE" value="1989-QX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t235" offsets="4260 4267">quarter</TIMEX3> <EVENT eid="e142" class="ASPECTUAL" offsets="4268 4273">ended</EVENT> <TIMEX3 tid="t235" type="DATE" value="1989-09-30" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t178" offsets="4274 4282">Sept. 30</TIMEX3> to <EVENT eid="e701" class="STATE" offsets="4286 4292">$747.8</EVENT> million from <EVENT eid="e702" class="STATE" offsets="4306 4312">$623.5</EVENT> million <TIMEX3 tid="t239" type="DATE" value="1988-QX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t236" offsets="4321 4331">a year ago</TIMEX3>.
+<TIMEX3 tid="t240" type="DATE" value="1989-Q2" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t234" offsets="4333 4350">The latest period</TIMEX3> <EVENT eid="e143" class="OCCURRENCE" offsets="4351 4359">includes</EVENT> <EVENT eid="e242" class="OCCURRENCE" offsets="4360 4365">gains</EVENT> of $9.1 million from early <EVENT eid="e144" class="OCCURRENCE" offsets="4393 4403">retirement</EVENT> of debt and tax loss <EVENT eid="e146" class="OCCURRENCE" offsets="4425 4438">carry-forward</EVENT>.
+<TIMEX3 tid="t838" type="DATE" value="1988-Q2" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t240" offsets="4440 4449">Last year</TIMEX3>'s results were <EVENT eid="e148" class="OCCURRENCE" offsets="4465 4469">hurt</EVENT> by $41.3 million in restructuring <EVENT eid="e149" class="OCCURRENCE" offsets="4504 4511">charges</EVENT>.
+National Intergroup stock <EVENT eid="e151" class="OCCURRENCE" offsets="4539 4545">closed</EVENT> at <EVENT eid="e243" class="STATE" offsets="4549 4552">$15</EVENT>, unchanged in composite trading on the New York Stock Exchange.
+The company <EVENT eid="e154" class="REPORTING" offsets="4629 4634">noted</EVENT> that its Fox-Meyer Drug Co., Ben Franklin Stores Inc. and Permian Corp. operations <EVENT eid="e155" class="I_ACTION" offsets="4718 4724">showed</EVENT> <EVENT eid="e156" class="OCCURRENCE" offsets="4725 4737">improvements</EVENT> as a <EVENT eid="e157" class="OCCURRENCE" offsets="4743 4749">result</EVENT> of restructuring <EVENT eid="e158" class="OCCURRENCE" offsets="4767 4772">moves</EVENT>.
+However, its equity in the net income of National Steel <EVENT eid="e159" class="OCCURRENCE" offsets="4830 4838">declined</EVENT> to <EVENT eid="e703" class="STATE" offsets="4842 4846">$6.3</EVENT> million from <EVENT eid="e704" class="STATE" offsets="4860 4865">$10.9</EVENT> million as a <EVENT eid="e160" class="OCCURRENCE" offsets="4879 4885">result</EVENT> of softer <EVENT eid="e161" class="STATE" offsets="4896 4902">demand</EVENT> and lost <EVENT eid="e248" class="OCCURRENCE" offsets="4912 4918">orders</EVENT> <EVENT eid="e163" class="OCCURRENCE" offsets="4919 4928">following</EVENT> prolonged labor <EVENT eid="e164" class="OCCURRENCE" offsets="4945 4950">talks</EVENT> and a <EVENT eid="e249" class="I_ACTION" offsets="4957 4967">threatened</EVENT> <EVENT eid="e165" class="OCCURRENCE" offsets="4968 4974">strike</EVENT>.
+National Intergroup is <EVENT eid="e166" class="OCCURRENCE" offsets="4999 5010">negotiating</EVENT> for the <EVENT eid="e167" class="OCCURRENCE" offsets="5019 5023">sale</EVENT> of its 50% interest in National Steel to <EVENT eid="e250" class="OCCURRENCE" offsets="5065 5076">concentrate</EVENT> more fully on drug distribution operations.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei929" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei930" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e179" eiid="ei931" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei932" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei933" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei934" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e288" eiid="ei935" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e13" eiid="ei936" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e16" eiid="ei937" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e310" eiid="ei938" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e18" eiid="ei939" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e21" eiid="ei940" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e184" eiid="ei941" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e185" eiid="ei942" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei943" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei944" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei945" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei946" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e191" eiid="ei947" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e35" eiid="ei948" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e373" eiid="ei949" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e375" eiid="ei950" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e376" eiid="ei951" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e377" eiid="ei952" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e44" eiid="ei953" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e398" eiid="ei954" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e197" eiid="ei955" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e45" eiid="ei956" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e47" eiid="ei957" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e49" eiid="ei960" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e469" eiid="ei961" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e50" eiid="ei962" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e201" eiid="ei963" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e53" eiid="ei964" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e490" eiid="ei965" tense="PAST" aspect="PERFECTIVE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e56" eiid="ei966" tense="PAST" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e59" eiid="ei967" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e206" eiid="ei968" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e63" eiid="ei969" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e64" eiid="ei970" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e67" eiid="ei971" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e209" eiid="ei972" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e548" eiid="ei973" tense="PAST" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e68" eiid="ei974" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e70" eiid="ei975" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e210" eiid="ei976" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e74" eiid="ei979" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e246" eiid="ei980" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e247" eiid="ei981" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e76" eiid="ei982" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e78" eiid="ei983" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e80" eiid="ei984" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e84" eiid="ei985" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e89" eiid="ei986" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e91" eiid="ei987" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e92" eiid="ei988" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e218" eiid="ei989" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e93" eiid="ei990" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e94" eiid="ei991" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e222" eiid="ei992" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e95" eiid="ei993" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e96" eiid="ei994" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e98" eiid="ei995" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e100" eiid="ei996" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e223" eiid="ei997" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e104" eiid="ei998" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e106" eiid="ei999" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e107" eiid="ei1000" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e109" eiid="ei1001" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e110" eiid="ei1002" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e112" eiid="ei1005" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e114" eiid="ei1008" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e115" eiid="ei1009" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e230" eiid="ei1010" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e116" eiid="ei1011" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e117" eiid="ei1012" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e118" eiid="ei1013" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e122" eiid="ei1014" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e123" eiid="ei1015" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e125" eiid="ei1016" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e129" eiid="ei1017" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e231" eiid="ei1018" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e133" eiid="ei1019" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e233" eiid="ei1020" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e136" eiid="ei1021" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e137" eiid="ei1022" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e139" eiid="ei1023" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e141" eiid="ei1024" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e142" eiid="ei1025" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e143" eiid="ei1028" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e242" eiid="ei1029" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e144" eiid="ei1030" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e146" eiid="ei1031" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e148" eiid="ei1032" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e149" eiid="ei1033" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e151" eiid="ei1034" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e243" eiid="ei1035" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e154" eiid="ei1036" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e155" eiid="ei1037" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e156" eiid="ei1038" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e157" eiid="ei1039" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e158" eiid="ei1040" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e159" eiid="ei1041" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e160" eiid="ei1044" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e161" eiid="ei1045" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e248" eiid="ei1046" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e163" eiid="ei1047" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e164" eiid="ei1048" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e249" eiid="ei1049" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e165" eiid="ei1050" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e166" eiid="ei1051" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e167" eiid="ei1052" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e250" eiid="ei1053" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e693" eiid="ei1054" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e694" eiid="ei1055" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e695" eiid="ei1056" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e696" eiid="ei1057" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e697" eiid="ei1058" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e698" eiid="ei1059" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e699" eiid="ei1060" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e700" eiid="ei1061" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e701" eiid="ei1062" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e702" eiid="ei1063" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e703" eiid="ei1064" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e704" eiid="ei1065" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l147" relType="BEFORE" from="ei1065" to="ei1041" />
+<TLINK lid="l146" relType="AFTER" from="ei1064" to="ei1041" />
+<TLINK lid="l145" relType="BEFORE" from="ei1036" to="t178" />
+<TLINK lid="l144" relType="AFTER" from="ei1062" to="ei1024" />
+<TLINK lid="l143" relType="BEFORE" from="ei1063" to="ei1024" />
+<TLINK lid="l142" relType="BEFORE" from="ei1016" to="t178" />
+<TLINK lid="l141" relType="AFTER" from="ei1060" to="ei1005" />
+<TLINK lid="l140" relType="BEFORE" from="ei1061" to="ei1005" />
+<TLINK lid="l139" relType="BEFORE" from="ei1011" to="t178" />
+<TLINK lid="l138" relType="BEFORE" from="ei1005" to="t178" />
+<TLINK lid="l137" relType="IS_INCLUDED" from="ei1008" to="t178" />
+<TLINK lid="l136" relType="BEFORE" from="ei1059" to="ei1002" />
+<TLINK lid="l135" relType="AFTER" from="ei1058" to="ei1002" />
+<TLINK lid="l134" relType="IDENTITY" from="ei997" to="ei996" />
+<TLINK lid="l133" relType="BEFORE" from="ei996" to="t178" />
+<TLINK lid="l132" relType="DURING" from="ei995" to="t220" />
+<TLINK lid="l131" relType="BEFORE" from="ei982" to="t178" />
+<TLINK lid="l130" relType="AFTER" from="ei1056" to="ei976" />
+<TLINK lid="l129" relType="BEFORE" from="ei1057" to="ei976" />
+<TLINK lid="l128" relType="IS_INCLUDED" from="ei962" to="t178" />
+<TLINK lid="l127" relType="AFTER" from="ei1054" to="ei957" />
+<TLINK lid="l126" relType="BEFORE" from="ei1055" to="ei957" />
+<TLINK lid="l125" relType="IS_INCLUDED" from="ei945" to="t178" />
+<TLINK lid="l124" relType="BEFORE" from="ei944" to="t178" />
+<TLINK lid="l123" relType="IS_INCLUDED" from="ei937" to="t178" />
+<TLINK lid="l122" relType="IS_INCLUDED" from="ei935" to="ei936" />
+<TLINK lid="l1" relType="DURING" from="ei929" to="t178" />
+<TLINK lid="l2" relType="BEFORE" from="ei930" to="t178" />
+<TLINK lid="l3" relType="AFTER" from="ei930" to="ei931" />
+<TLINK lid="l4" relType="ENDS" from="ei931" to="t180" signalID="s6" />
+<TLINK lid="l5" relType="BEFORE" from="ei932" to="t178" />
+<TLINK lid="l6" relType="SIMULTANEOUS" from="ei932" to="ei933" />
+<TLINK lid="l7" relType="DURING" from="ei934" to="t178" />
+<TLINK lid="l8" relType="DURING" from="ei936" to="t283" />
+<TLINK lid="l9" relType="INCLUDES" from="ei938" to="t182" />
+<TLINK lid="l10" relType="INCLUDES" from="ei938" to="t183" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="ei940" to="t183" signalID="s19" />
+<TLINK lid="l12" relType="AFTER" from="ei942" to="ei941" />
+<TLINK lid="l13" relType="AFTER" from="t190" to="t178" />
+<TLINK lid="l14" relType="AFTER" from="ei946" to="t178" />
+<TLINK lid="l15" relType="BEFORE" from="ei947" to="ei946" />
+<TLINK lid="l16" relType="INCLUDES" from="ei946" to="t192" />
+<TLINK lid="l17" relType="BEFORE" from="ei948" to="t178" />
+<TLINK lid="l18" relType="SIMULTANEOUS" from="ei949" to="ei948" />
+<TLINK lid="l19" relType="AFTER" from="ei948" to="ei950" />
+<TLINK lid="l20" relType="BEFORE" from="ei951" to="ei948" />
+<TLINK lid="l21" relType="BEFORE" from="ei952" to="ei951" />
+<TLINK lid="l22" relType="INCLUDES" from="t196" to="ei953" />
+<TLINK lid="l23" relType="SIMULTANEOUS" from="ei954" to="ei953" />
+<TLINK lid="l24" relType="BEFORE" from="ei955" to="ei953" />
+<TLINK lid="l25" relType="BEFORE" from="ei956" to="ei955" />
+<TLINK lid="l26" relType="ENDED_BY" from="t198" to="ei957" />
+<TLINK lid="l27" relType="BEFORE" from="ei960" to="ei961" />
+<TLINK lid="l28" relType="BEFORE" from="ei960" to="t178" />
+<TLINK lid="l29" relType="BEFORE" from="ei965" to="t178" />
+<TLINK lid="l30" relType="BEFORE" from="ei966" to="t178" />
+<TLINK lid="l31" relType="AFTER" from="ei969" to="ei968" />
+<TLINK lid="l32" relType="BEFORE" from="ei969" to="t178" />
+<TLINK lid="l33" relType="BEFORE" from="ei970" to="t207" />
+<TLINK lid="l34" relType="SIMULTANEOUS" from="ei971" to="ei969" />
+<TLINK lid="l35" relType="IS_INCLUDED" from="ei972" to="t207" />
+<TLINK lid="l36" relType="BEFORE" from="ei974" to="ei971" />
+<TLINK lid="l37" relType="SIMULTANEOUS" from="ei975" to="ei976" />
+<TLINK lid="l38" relType="IS_INCLUDED" from="ei979" to="t211" signalID="s72" />
+<TLINK lid="l39" relType="INCLUDES" from="ei979" to="ei980" />
+<TLINK lid="l40" relType="INCLUDES" from="ei979" to="ei981" />
+<TLINK lid="l41" relType="AFTER" from="ei983" to="ei984" />
+<TLINK lid="l42" relType="AFTER" from="ei983" to="ei985" />
+<TLINK lid="l43" relType="AFTER" from="ei986" to="t215" />
+<TLINK lid="l44" relType="SIMULTANEOUS" from="ei987" to="ei986" />
+<TLINK lid="l45" relType="SIMULTANEOUS" from="ei986" to="ei983" signalID="s614" />
+<TLINK lid="l46" relType="AFTER" from="ei987" to="ei988" />
+<TLINK lid="l47" relType="IS_INCLUDED" from="ei989" to="t219" />
+<TLINK lid="l48" relType="AFTER" from="ei991" to="t178" />
+<TLINK lid="l49" relType="INCLUDES" from="t220" to="ei992" />
+<TLINK lid="l50" relType="DURING" from="ei993" to="t220" />
+<TLINK lid="l51" relType="DURING" from="ei994" to="t220" />
+<TLINK lid="l52" relType="AFTER" from="t224" to="ei998" />
+<TLINK lid="l53" relType="SIMULTANEOUS" from="ei999" to="ei998" />
+<TLINK lid="l54" relType="AFTER" from="ei1000" to="ei998" />
+<TLINK lid="l55" relType="BEFORE" from="ei1001" to="t178" />
+<TLINK lid="l56" relType="ENDED_BY" from="t225" to="ei1002" />
+<TLINK lid="l57" relType="DURING" from="ei1009" to="t730" />
+<TLINK lid="l58" relType="BEFORE" from="ei1010" to="t178" />
+<TLINK lid="l59" relType="BEFORE" from="ei1013" to="ei1012" />
+<TLINK lid="l60" relType="DURING" from="ei1013" to="ei1014" signalID="s120" />
+<TLINK lid="l61" relType="BEFORE" from="ei1015" to="t178" />
+<TLINK lid="l62" relType="BEFORE" from="ei1019" to="t178" />
+<TLINK lid="l63" relType="DURING" from="ei1020" to="ei1019" />
+<TLINK lid="l64" relType="DURING" from="ei1021" to="t178" />
+<TLINK lid="l65" relType="AFTER" from="ei1022" to="t234" />
+<TLINK lid="l66" relType="ENDS" from="ei1023" to="t234" />
+<TLINK lid="l67" relType="IS_INCLUDED" from="ei1024" to="t236" />
+<TLINK lid="l68" relType="ENDED_BY" from="t236" to="ei1025" />
+<TLINK lid="l69" relType="SIMULTANEOUS" from="ei1025" to="t235" />
+<TLINK lid="l70" relType="SIMULTANEOUS" from="t240" to="ei1028" />
+<TLINK lid="l71" relType="INCLUDES" from="ei1028" to="ei1029" />
+<TLINK lid="l72" relType="AFTER" from="ei1029" to="ei1030" />
+<TLINK lid="l73" relType="AFTER" from="ei1029" to="ei1031" />
+<TLINK lid="l74" relType="INCLUDES" from="t838" to="ei1032" />
+<TLINK lid="l75" relType="AFTER" from="ei1032" to="ei1033" />
+<TLINK lid="l76" relType="DURING" from="ei1035" to="ei1034" />
+<TLINK lid="l77" relType="SIMULTANEOUS" from="ei1039" to="ei1038" />
+<TLINK lid="l78" relType="AFTER" from="ei1039" to="ei1040" />
+<TLINK lid="l79" relType="SIMULTANEOUS" from="ei1044" to="ei1041" />
+<TLINK lid="l80" relType="AFTER" from="ei1044" to="ei1045" />
+<TLINK lid="l81" relType="AFTER" from="ei1044" to="ei1046" />
+<TLINK lid="l82" relType="SIMULTANEOUS" from="ei1047" to="ei1046" />
+<TLINK lid="l83" relType="AFTER" from="ei1046" to="ei1048" />
+<TLINK lid="l84" relType="AFTER" from="ei1046" to="ei1049" />
+<TLINK lid="l85" relType="DURING" from="ei1051" to="t178" />
+<TLINK lid="l86" relType="AFTER" from="ei1052" to="ei1051" />
+<SLINK lid="l121" relType="EVIDENTIAL" from="ei1001" to="ei1002" />
+<SLINK lid="l120" relType="FACTIVE" from="ei989" to="ei988" />
+<SLINK lid="l119" relType="FACTIVE" from="ei979" to="ei981" />
+<SLINK lid="l118" relType="FACTIVE" from="ei979" to="ei980" />
+<SLINK lid="l117" relType="FACTIVE" from="ei975" to="ei976" />
+<SLINK lid="l116" relType="FACTIVE" from="ei941" to="ei942" />
+<SLINK lid="l115" relType="MODAL" from="ei934" to="ei935" />
+<SLINK lid="l87" relType="EVIDENTIAL" from="ei930" to="ei931" />
+<SLINK lid="l88" relType="MODAL" from="ei937" to="ei939" />
+<SLINK lid="l90" relType="EVIDENTIAL" from="ei940" to="ei941" />
+<SLINK lid="l91" relType="EVIDENTIAL" from="ei944" to="ei943" />
+<SLINK lid="l92" relType="MODAL" from="ei945" to="ei946" />
+<SLINK lid="l93" relType="EVIDENTIAL" from="ei946" to="ei947" />
+<SLINK lid="l94" relType="MODAL" from="ei962" to="ei963" />
+<SLINK lid="l95" relType="MODAL" from="ei963" to="ei964" />
+<SLINK lid="l96" relType="MODAL" from="ei966" to="ei967" />
+<SLINK lid="l97" relType="EVIDENTIAL" from="ei969" to="ei968" />
+<SLINK lid="l98" relType="EVIDENTIAL" from="ei971" to="ei973" />
+<SLINK lid="l99" relType="EVIDENTIAL" from="ei982" to="ei983" />
+<SLINK lid="l100" relType="MODAL" from="ei990" to="ei991" />
+<SLINK lid="l101" relType="FACTIVE" from="ei991" to="ei992" />
+<SLINK lid="l102" relType="EVIDENTIAL" from="ei996" to="ei990" />
+<SLINK lid="l103" relType="EVIDENTIAL" from="ei997" to="ei998" />
+<SLINK lid="l104" relType="EVIDENTIAL" from="ei1011" to="ei1012" />
+<SLINK lid="l105" relType="EVIDENTIAL" from="ei1016" to="ei1017" />
+<SLINK lid="l106" relType="COUNTER_FACTIVE" from="ei1017" to="ei1018" />
+<SLINK lid="l107" relType="EVIDENTIAL" from="ei1036" to="ei1037" />
+<SLINK lid="l108" relType="EVIDENTIAL" from="ei1037" to="ei1038" />
+<SLINK lid="l109" relType="MODAL" from="ei1049" to="ei1050" />
+<SLINK lid="l110" relType="MODAL" from="ei1051" to="ei1052" />
+<SLINK lid="l111" relType="MODAL" from="ei1052" to="ei1053" />
+<ALINK lid="l112" relType="TERMINATES" from="ei935" to="ei936" />
+<ALINK lid="l113" relType="CONTINUES" from="ei939" to="ei938" />
+<ALINK lid="l114" relType="CONTINUES" from="ei994" to="ei995" />
+</TimeML>

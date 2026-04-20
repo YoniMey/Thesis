@@ -1,0 +1,66 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891101-0018
+= 891101
+891101-0018.
+Business Brief -- Cilcorp Inc.:
+@  Some Assets to Be Acquired
+@  From Hunter Environmental
+<TIMEX3 tid="t30" type="DATE" value="1989-11-01" temporalFunction="false" functionInDocument="CREATION_TIME">11/01/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>CER HESI
+BUYBACKS, REDEMPTIONS, SWAP OFFERS (BBK)
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+Cilcorp Inc., Peoria, Ill., <EVENT eid="e1" class="REPORTING" stem="say" offsets="121 125">said</EVENT> it <EVENT eid="e2" class="I_ACTION" stem="agree" offsets="129 135">agreed</EVENT>  to <EVENT eid="e3" class="OCCURRENCE" stem="acquire" offsets="140 147">acquire</EVENT> the environmental consulting and analytical service businesses of Hunter Environmental Services Inc. of Southport, Conn.
+The utility holding company <EVENT eid="e6" class="REPORTING" stem="say" offsets="297 301">said</EVENT> Hunter  will <EVENT eid="e7" class="OCCURRENCE" stem="receive" offsets="315 322">receive</EVENT> 390,000 shares of a new series of Cilcorp convertible preferred stock with a face value of $39 million for the businesses.
+Cilcorp  will  also <EVENT eid="e8" class="I_ACTION" stem="assume" offsets="466 472">assume</EVENT> $22 million of Hunter's existing <EVENT eid="e36" class="STATE" stem="debt" offsets="506 510">debt</EVENT>.
+As part of the <EVENT eid="e37" class="I_ACTION" stem="agreement" offsets="527 536">agreement</EVENT>, Cilcorp <EVENT eid="e10" class="REPORTING" stem="say" offsets="546 550">said</EVENT> it  will <EVENT eid="e11" class="OCCURRENCE" stem="pay" offsets="560 563">pay</EVENT> Hunter $4 million in exchange for agreements not to compete.
+Cilcorp <EVENT eid="e15" class="REPORTING" stem="say" offsets="633 637">said</EVENT> the businesses  to  be <EVENT eid="e16" class="OCCURRENCE" stem="acquire" offsets="661 669">acquired</EVENT> <EVENT eid="e38" class="OCCURRENCE" stem="have" offsets="670 673">had</EVENT> <EVENT eid="e39" class="OCCURRENCE" stem="revenue" offsets="674 681">revenue</EVENT> of $76 million <SIGNAL sid="s130" offsets="697 700">for</SIGNAL> <TIMEX3 tid="t33" type="DURATION" value="P1Y" temporalFunction="true" functionInDocument="NONE" endPoint="t32" offsets="701 709">the year</TIMEX3> <SIGNAL sid="s146" offsets="710 715">ended</SIGNAL> <TIMEX3 tid="t32" type="DATE" value="1989-03-31" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t30" offsets="716 724">March 31</TIMEX3>.
+Separately, Cilcorp <EVENT eid="e18" class="REPORTING" stem="say" offsets="746 750">said</EVENT> it <EVENT eid="e19" class="I_STATE" stem="plan" offsets="754 759">plans</EVENT>  to <EVENT eid="e20" class="OCCURRENCE" stem="purchase" offsets="764 772">purchase</EVENT> as many as 1.4 million shares, or 10% of its common stock outstanding from time to time on the open market and through privately negotiated transactions.
+The company, which <TIMEX3 tid="t34" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t30" offsets="946 955">currently</TIMEX3> <EVENT eid="e26" class="OCCURRENCE" stem="have" offsets="956 959">has</EVENT> 13.5 million common shares outstanding, <EVENT eid="e27" class="REPORTING" stem="say" offsets="1000 1004">said</EVENT> it <EVENT eid="e28" class="OCCURRENCE" stem="have" offsets="1008 1011">has</EVENT> no specific <EVENT eid="e41" class="I_ACTION" stem="plan" offsets="1024 1029">plans</EVENT> for the shares.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei211" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei212" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei213" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei215" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei216" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei217" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei218" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e37" eiid="ei219" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei220" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei221" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei222" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei223" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei224" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei225" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e18" eiid="ei226" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei227" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei228" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei229" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e27" eiid="ei230" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei231" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e41" eiid="ei232" tense="NONE" aspect="NONE" polarity="NEG" pos="NOUN" />
+<TLINK lid="l29" relType="IS_INCLUDED" from="ei232" to="t30" />
+<TLINK lid="l28" relType="BEFORE" from="ei220" to="t30" />
+<TLINK lid="l1" relType="IS_INCLUDED" from="ei230" to="t30" origin="USER" />
+<TLINK lid="l2" relType="SIMULTANEOUS" from="t34" to="ei229" origin="USER" />
+<TLINK lid="l3" relType="SIMULTANEOUS" from="ei222" to="ei211" origin="USER" />
+<TLINK lid="l4" relType="INCLUDES" from="t34" to="t30" origin="USER" />
+<TLINK lid="l5" relType="IS_INCLUDED" from="ei221" to="ei219" origin="USER" />
+<TLINK lid="l6" relType="IDENTITY" from="ei213" to="ei223" origin="USER" />
+<TLINK lid="l7" relType="IDENTITY" from="ei224" to="ei225" origin="USER" />
+<TLINK lid="l8" relType="IS_INCLUDED" from="ei226" to="t30" origin="USER" />
+<TLINK lid="l9" relType="ENDED_BY" from="t33" to="t32" signalID="s146" origin="USER" />
+<TLINK lid="l10" relType="IS_INCLUDED" from="ei225" to="t33" signalID="s130" origin="USER" />
+<TLINK lid="l12" relType="IS_INCLUDED" from="ei211" to="t30" origin="USER" />
+<TLINK lid="l13" relType="IDENTITY" from="ei219" to="ei212" origin="USER" />
+<TLINK lid="l14" relType="SIMULTANEOUS" from="ei215" to="ei211" origin="USER" />
+<SLINK lid="l27" relType="FACTIVE" from="ei217" to="ei218" />
+<SLINK lid="l16" relType="EVIDENTIAL" from="ei222" to="ei223" />
+<SLINK lid="l17" relType="EVIDENTIAL" from="ei230" to="ei231" />
+<SLINK lid="l19" relType="EVIDENTIAL" from="ei215" to="ei216" />
+<SLINK lid="l20" relType="EVIDENTIAL" from="ei220" to="ei221" />
+<SLINK lid="l21" relType="MODAL" from="ei227" to="ei228" />
+<SLINK lid="l22" relType="EVIDENTIAL" from="ei226" to="ei227" />
+<SLINK lid="l23" relType="EVIDENTIAL" from="ei211" to="ei212" />
+<SLINK lid="l24" relType="MODAL" from="ei212" to="ei213" />
+<SLINK lid="l25" relType="EVIDENTIAL" from="ei222" to="ei224" />
+</TimeML>

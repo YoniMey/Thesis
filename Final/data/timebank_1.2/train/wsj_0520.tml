@@ -1,0 +1,137 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891030-0181
+= 891030
+891030-0181.
+Dutch Firm Seeks
+@  To Buy Up to 25%
+@  Of Nashua's Stock
+@  ----
+@  By Lawrence Ingrassia
+@  Staff Reporter of The Wall Street Journal
+<TIMEX3 tid="t76" type="DATE" value="1989-10-30" temporalFunction="false" functionInDocument="CREATION_TIME">10/30/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>NSH
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+BUYBACKS, REDEMPTIONS, SWAP OFFERS (BBK)
+NASHUA, N.H.
+Nashua Corp., <EVENT eid="e1" class="STATE" offsets="115 122">rumored</EVENT> a potential takeover target <SIGNAL sid="s75" offsets="151 154">for</SIGNAL> <TIMEX3 tid="t77" type="DURATION" value="P6M" temporalFunction="false" functionInDocument="NONE" offsets="155 165">six months</TIMEX3>, <EVENT eid="e3" class="REPORTING" offsets="167 171">said</EVENT> that a Dutch company has <EVENT eid="e4" class="I_ACTION" offsets="197 203">sought</EVENT> U.S. <EVENT eid="e5" class="I_STATE" offsets="209 217">approval</EVENT> to <EVENT eid="e7" class="OCCURRENCE" offsets="221 224">buy</EVENT> up to 25% of Nashua's shares.
+Nashua <SIGNAL sid="s78" offsets="262 273">immediately</SIGNAL> <EVENT eid="e8" class="OCCURRENCE" offsets="274 283">responded</EVENT> by <EVENT eid="e9" class="OCCURRENCE" offsets="287 300">strengthening</EVENT> a poison-pill plan and <EVENT eid="e10" class="REPORTING" offsets="324 330">saying</EVENT> it will <EVENT eid="e11" class="OCCURRENCE" offsets="339 342">buy</EVENT> back up to one million of its shares, or 10.4% of the 9.6 million outstanding.
+Nashua, whose major business is selling copiers, facsimile machines and related supplies, <EVENT eid="e15" class="REPORTING" offsets="512 516">said</EVENT> Reiss amp Co. B.V. of the Netherlands <EVENT eid="e16" class="OCCURRENCE" offsets="555 560">filed</EVENT> a <EVENT eid="e17" class="I_ACTION" offsets="563 570">request</EVENT> with the Federal Trade Commission under the Hart-Scott-Rodino Act for <EVENT eid="e18" class="I_STATE" offsets="641 651">permission</EVENT> to <EVENT eid="e20" class="OCCURRENCE" offsets="655 658">buy</EVENT> more than $15 million of Nashua's stock but less than 25%.
+<SIGNAL sid="s79" offsets="718 728">Previously</SIGNAL>, an affiliate of Unicorp Canada <EVENT eid="e21" class="OCCURRENCE" offsets="761 770">disclosed</EVENT> a stake of less than 5% in Nashua, <EVENT eid="e80" class="REPORTING" offsets="806 815">according</EVENT> to Daniel M. Junius, Nashua's treasurer.
+Nashua's stock has <EVENT eid="e23" class="OCCURRENCE" offsets="876 886">fluctuated</EVENT> sharply on takeover speculation, <EVENT eid="e26" class="OCCURRENCE" offsets="920 926">rising</EVENT> to a high <SIGNAL sid="s87" offsets="937 940">for</SIGNAL> <TIMEX3 tid="t88" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t76" offsets="941 949">the year</TIMEX3> of <EVENT eid="e268" class="STATE" offsets="953 960">$42.875</EVENT> a share in <TIMEX3 tid="t89" type="DATE" value="1989-06" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t76" offsets="972 976">June</TIMEX3> <SIGNAL sid="s84" offsets="977 981">from</SIGNAL> <EVENT eid="e82" class="STATE" offsets="982 988">$29.75</EVENT> <SIGNAL sid="s86" offsets="989 991">in</SIGNAL> <TIMEX3 tid="t90" type="DATE" value="1989-03" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t76" offsets="992 997">March</TIMEX3>.
+But the company has <EVENT eid="e91" class="STATE" offsets="1019 1022">had</EVENT> weak <EVENT eid="e27" class="OCCURRENCE" offsets="1028 1035">results</EVENT> so far <TIMEX3 tid="t92" type="DATE" value="1989-10-30" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t76" offsets="1043 1052">this year</TIMEX3>, with <EVENT eid="e249" class="STATE" offsets="1059 1067">earnings</EVENT> <EVENT eid="e28" class="OCCURRENCE" offsets="1068 1077">declining</EVENT> 43% to <EVENT eid="e270" class="STATE" offsets="1085 1090">$13.7</EVENT> million, or $1.43 a share, on a 4% decline in <EVENT eid="e266" class="STATE" offsets="1137 1144">revenue</EVENT> to <EVENT eid="e269" class="STATE" offsets="1148 1154">$713.5</EVENT> million <SIGNAL sid="s97" offsets="1163 1170">through</SIGNAL> the <TIMEX3 tid="t100" type="DURATION" value="P9M" temporalFunction="false" functionInDocument="NONE" offsets="1175 1192">first nine months</TIMEX3> of <TIMEX3 tid="t1000" type="DATE" value="1989" temporalFunction="true" anchorTimeID="t76" offsets="1196 1204">the year</TIMEX3>.
+Its stock has <EVENT eid="e30" class="OCCURRENCE" offsets="1220 1227">slumped</EVENT> <TIMEX3 tid="t101" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t76" offsets="1228 1236">recently</TIMEX3> , <EVENT eid="e31" class="OCCURRENCE" offsets="1239 1246">closing</EVENT> unchanged <TIMEX3 tid="t103" type="DATE" value="1989-10-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t76" offsets="1257 1263">Friday</TIMEX3> at $29 a share in composite trading on the New York Stock Exchange; at that price, the company has a market value of about $278.4 million.
+Nashua <EVENT eid="e35" class="I_ACTION" offsets="1410 1419">announced</EVENT> the Reiss <EVENT eid="e104" class="OCCURRENCE" offsets="1430 1437">request</EVENT> <SIGNAL sid="s37" offsets="1438 1443">after</SIGNAL> the <EVENT eid="e105" class="STATE" offsets="1448 1454">market</EVENT> <EVENT eid="e38" class="ASPECTUAL" offsets="1455 1461">closed</EVENT>.
+Mr. Junius <EVENT eid="e39" class="REPORTING" offsets="1474 1478">said</EVENT> Nashua's "<EVENT eid="e106" class="I_STATE" offsets="1489 1498">intention</EVENT> is to <EVENT eid="e41" class="STATE" offsets="1505 1511">remain</EVENT> an independent public company."
+The company <EVENT eid="e42" class="REPORTING" offsets="1556 1560">said</EVENT> it <EVENT eid="e43" class="OCCURRENCE" offsets="1564 1571">amended</EVENT> its shareholder rights plan by <EVENT eid="e45" class="OCCURRENCE" offsets="1603 1611">reducing</EVENT> to 10% from 20% the level of ownership by an outsider that would trigger the issuance to other holders of rights to buy additional shares of Nashua common at half price.
+In addition, the company's board <EVENT eid="e53" class="I_ACTION" offsets="1815 1825">authorized</EVENT> the <EVENT eid="e54" class="OCCURRENCE" offsets="1830 1838">purchase</EVENT> of up to an additional one million shares.
+Under a <EVENT eid="e107" class="STATE" offsets="1890 1897">program</EVENT> <EVENT eid="e56" class="I_ACTION" offsets="1898 1906">approved</EVENT> by the company <SIGNAL sid="s108" offsets="1922 1924">in</SIGNAL> <TIMEX3 tid="t109" type="DATE" value="1987" temporalFunction="false" functionInDocument="NONE" offsets="1925 1929">1987</TIMEX3> that did n't specify a share amount, Nashua had <EVENT eid="e59" class="OCCURRENCE" offsets="1978 1987">purchased</EVENT> 481,000 shares <SIGNAL sid="s110" offsets="2003 2010">through</SIGNAL> <TIMEX3 tid="t111" type="DATE" value="1989-09-29" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t76" offsets="2011 2019">Sept. 29</TIMEX3>.
+Alex Henderson, an analyst at Prudential-Bache Securities, <EVENT eid="e60" class="REPORTING" offsets="2080 2084">said</EVENT> that while Nashua's performance <TIMEX3 tid="t112" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t76" offsets="2117 2126">this year</TIMEX3> has been "<EVENT eid="e113" class="STATE" offsets="2137 2146">atrocious</EVENT>," the company nonetheless is attractive as a "classic breakup candidate because there's no similarity between its {four} businesses."
+He <EVENT eid="e65" class="I_ACTION" offsets="2284 2293">estimated</EVENT> the breakup <EVENT eid="e114" class="STATE" offsets="2306 2311">value</EVENT> at $55 a share.
+In addition to selling Japanese-made photocopiers and facsimile machines in Europe and copier supplies in the U.S., Nashua has three other major businesses: labels and tapes, data storage disks for computers and mail-order photofinishing.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei1990" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei1991" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei1992" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei1993" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei1994" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei1995" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei1996" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei1997" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei1998" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei1999" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei2000" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei2001" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e18" eiid="ei2002" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e20" eiid="ei2003" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e21" eiid="ei2004" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e80" eiid="ei2005" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei2006" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei2007" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e82" eiid="ei2009" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e91" eiid="ei2010" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e27" eiid="ei2011" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e249" eiid="ei2012" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e28" eiid="ei2013" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e266" eiid="ei2015" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e30" eiid="ei2017" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e31" eiid="ei2018" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei2020" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e104" eiid="ei2021" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e105" eiid="ei2022" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e38" eiid="ei2023" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e39" eiid="ei2024" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e106" eiid="ei2025" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e41" eiid="ei2026" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e42" eiid="ei2027" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e43" eiid="ei2028" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e45" eiid="ei2029" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e53" eiid="ei2030" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e54" eiid="ei2031" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e107" eiid="ei2032" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e56" eiid="ei2033" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e59" eiid="ei2034" tense="PAST" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e60" eiid="ei2035" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e113" eiid="ei2036" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e65" eiid="ei2037" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e114" eiid="ei2038" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e268" eiid="ei2039" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e269" eiid="ei2040" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e270" eiid="ei2041" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l57" relType="AFTER" from="ei2038" to="t76" />
+<TLINK lid="l56" relType="BEFORE" from="ei2030" to="t76" />
+<TLINK lid="l55" relType="BEFORE" from="ei2022" to="ei2020" />
+<TLINK lid="l54" relType="AFTER" from="ei2041" to="ei2013" />
+<TLINK lid="l53" relType="IS_INCLUDED" from="ei2013" to="t92" />
+<TLINK lid="l52" relType="AFTER" from="ei2040" to="ei2013" />
+<TLINK lid="l51" relType="AFTER" from="ei2039" to="ei2007" />
+<TLINK lid="l50" relType="IS_INCLUDED" from="ei2005" to="t76" />
+<TLINK lid="l1" relType="BEGINS" from="t100" to="t1000" />
+<TLINK lid="l2" relType="BEFORE" from="ei1991" to="t76" />
+<TLINK lid="l3" relType="BEFORE" from="ei1990" to="t76" />
+<TLINK lid="l4" relType="DURING" from="ei1990" to="t77" signalID="s75" />
+<TLINK lid="l5" relType="IAFTER" from="ei1995" to="ei1991" signalID="s78" />
+<TLINK lid="l6" relType="IDENTITY" from="ei1995" to="ei1996" />
+<TLINK lid="l7" relType="IDENTITY" from="ei1995" to="ei1997" />
+<TLINK lid="l8" relType="IDENTITY" from="ei1999" to="ei1997" />
+<TLINK lid="l9" relType="BEFORE" from="ei2004" to="ei2000" signalID="s79" />
+<TLINK lid="l10" relType="BEFORE" from="ei2006" to="t76" />
+<TLINK lid="l11" relType="INCLUDES" from="ei2006" to="ei2007" />
+<TLINK lid="l12" relType="BEGUN_BY" from="ei2007" to="ei2009" signalID="s84" />
+<TLINK lid="l13" relType="IS_INCLUDED" from="ei2009" to="t90" signalID="s86" />
+<TLINK lid="l14" relType="DURING" from="ei2007" to="t88" signalID="s87" />
+<TLINK lid="l15" relType="BEFORE" from="ei2010" to="t76" />
+<TLINK lid="l16" relType="IDENTITY" from="ei2010" to="ei2011" />
+<TLINK lid="l17" relType="DURING" from="ei2010" to="t92" />
+<TLINK lid="l18" relType="DURING" from="ei2012" to="t92" />
+<TLINK lid="l19" relType="DURING" from="ei2015" to="t100" signalID="s97" />
+<TLINK lid="l20" relType="IS_INCLUDED" from="ei2017" to="t101" />
+<TLINK lid="l21" relType="ENDED_BY" from="ei2017" to="ei2018" />
+<TLINK lid="l22" relType="IS_INCLUDED" from="ei2018" to="t103" />
+<TLINK lid="l23" relType="IS_INCLUDED" from="ei2020" to="t76" />
+<TLINK lid="l24" relType="AFTER" from="ei2020" to="ei2023" signalID="s37" />
+<TLINK lid="l25" relType="IDENTITY" from="ei2027" to="ei2024" />
+<TLINK lid="l26" relType="AFTER" from="ei2028" to="ei2029" />
+<TLINK lid="l27" relType="IS_INCLUDED" from="ei2033" to="t109" signalID="s108" />
+<TLINK lid="l28" relType="IS_INCLUDED" from="ei2034" to="ei2032" />
+<TLINK lid="l29" relType="ENDED_BY" from="ei2034" to="t111" signalID="s110" />
+<TLINK lid="l30" relType="IS_INCLUDED" from="ei2036" to="t112" />
+<TLINK lid="l31" relType="IS_INCLUDED" from="ei2037" to="ei2035" />
+<SLINK lid="l49" relType="MODAL" from="ei2037" to="ei2038" />
+<SLINK lid="l32" relType="EVIDENTIAL" from="ei1991" to="ei1992" />
+<SLINK lid="l33" relType="MODAL" from="ei1992" to="ei1993" />
+<SLINK lid="l34" relType="MODAL" from="ei1993" to="ei1994" />
+<SLINK lid="l35" relType="EVIDENTIAL" from="ei1997" to="ei1998" />
+<SLINK lid="l36" relType="EVIDENTIAL" from="ei1999" to="ei2000" />
+<SLINK lid="l37" relType="FACTIVE" from="ei2000" to="ei2001" />
+<SLINK lid="l38" relType="MODAL" from="ei2001" to="ei2002" />
+<SLINK lid="l39" relType="MODAL" from="ei2002" to="ei2003" />
+<SLINK lid="l40" relType="EVIDENTIAL" from="ei2005" to="ei2004" />
+<SLINK lid="l41" relType="EVIDENTIAL" from="ei2020" to="ei2021" />
+<SLINK lid="l42" relType="EVIDENTIAL" from="ei2024" to="ei2025" />
+<SLINK lid="l43" relType="MODAL" from="ei2025" to="ei2026" />
+<SLINK lid="l44" relType="EVIDENTIAL" from="ei2027" to="ei2028" />
+<SLINK lid="l45" relType="MODAL" from="ei2030" to="ei2031" />
+<SLINK lid="l46" relType="FACTIVE" from="ei2033" to="ei2032" />
+<SLINK lid="l47" relType="EVIDENTIAL" from="ei2035" to="ei2036" />
+<ALINK lid="l48" relType="TERMINATES" from="ei2023" to="ei2022" />
+</TimeML>

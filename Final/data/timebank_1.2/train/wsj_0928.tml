@@ -1,0 +1,128 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891026-0130
+= 891026
+891026-0130.
+Sun Microsystems Inc.
+@  Posts 1st-Quarter Net
+@  Totaling $5.2 Million
+<TIMEX3 tid="t61" type="DATE" value="1989-10-26" temporalFunction="false" functionInDocument="CREATION_TIME">10/26/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>SUNW
+EARNINGS (ERN)
+COMPUTERS AND INFORMATION TECHNOLOGY (CPR)
+MOUNTAIN VIEW, Calif.
+Sun Microsystems Inc., <EVENT eid="e1" class="OCCURRENCE" offsets="108 116">snapping</EVENT> back to profitability <SIGNAL sid="s3" offsets="139 144">after</SIGNAL> its first quarterly <EVENT eid="e2" class="OCCURRENCE" offsets="165 169">loss</EVENT> as a public firm, <EVENT eid="e4" class="REPORTING" offsets="188 192">said</EVENT> it <EVENT eid="e5" class="OCCURRENCE" offsets="196 202">earned</EVENT> $5.2 million, or seven cents a share, <SIGNAL sid="s63" offsets="241 243">in</SIGNAL> <TIMEX3 tid="t64" type="DATE" value="1989-Q1" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="244 268">the fiscal first quarter</TIMEX3>.
+Sun, a maker of computer workstations, <EVENT eid="e6" class="REPORTING" offsets="309 317">reported</EVENT> sales of <EVENT eid="e240" class="STATE" offsets="327 333">$538.5</EVENT> million for <TIMEX3 tid="t68" type="DURATION" value="P1Q" temporalFunction="true" functionInDocument="NONE" endPoint="t69" offsets="346 357">the quarter</TIMEX3> <SIGNAL sid="s146" offsets="358 363">ended</SIGNAL> <TIMEX3 tid="t69" type="DATE" value="1989-09-29" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="364 372">Sept. 29</TIMEX3>, up 39% from <EVENT eid="e241" class="STATE" offsets="386 392">$388.5</EVENT> million <TIMEX3 tid="t73" type="DATE" value="1988-QX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t68" offsets="401 415">a year earlier</TIMEX3>.
+<SIGNAL sid="s75" offsets="417 419">In</SIGNAL> <TIMEX3 tid="t74" type="DATE" value="1988-Q1" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t64" offsets="420 435">the 1988 period</TIMEX3>, the company <EVENT eid="e8" class="OCCURRENCE" offsets="449 455">earned</EVENT> $20.6 million, or 26 cents a share.
+Sun's results were slightly better than expectations.
+<SIGNAL sid="s76" offsets="546 553">Earlier</SIGNAL> <TIMEX3 tid="t77" type="DATE" value="1989-10" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="554 564">this month</TIMEX3>, the company <EVENT eid="e10" class="REPORTING" offsets="578 582">said</EVENT> it <EVENT eid="e11" class="I_STATE" offsets="586 594">expected</EVENT> to <EVENT eid="e13" class="OCCURRENCE" offsets="598 603">break</EVENT> even <SIGNAL sid="s79" offsets="609 612">for</SIGNAL> <TIMEX3 tid="t78" type="DURATION" value="1989-Q1" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t64" offsets="613 624">the quarter</TIMEX3> on sales of $530 million.
+In a <EVENT eid="e15" class="OCCURRENCE" offsets="656 665">statement</EVENT>, Scott McNealy, Sun's chief executive officer, <EVENT eid="e16" class="REPORTING" offsets="713 717">said</EVENT> the company's performance was <EVENT eid="e18" class="OCCURRENCE" offsets="748 756">hampered</EVENT> by problems tied to the <EVENT eid="e20" class="OCCURRENCE" offsets="781 793">introduction</EVENT> of a major new family of computers <SIGNAL sid="s81" offsets="829 831">in</SIGNAL> <TIMEX3 tid="t83" type="DATE" value="1988-04" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="832 837">April</TIMEX3>.
+One of those new computers, called Sparcstation 1, <EVENT eid="e239" class="I_STATE" offsets="890 899">accounted</EVENT> for nearly half of the 28,000 systems Sun <EVENT eid="e23" class="OCCURRENCE" offsets="942 949">shipped</EVENT> <SIGNAL sid="s85" offsets="950 952">in</SIGNAL> <TIMEX3 tid="t84" type="DATE" value="1989-Q1" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t64" offsets="953 964">the quarter</TIMEX3>, he <EVENT eid="e24" class="REPORTING" offsets="969 973">said</EVENT>.
+More than two-thirds of the systems <EVENT eid="e25" class="OCCURRENCE" offsets="1011 1018">shipped</EVENT>, meanwhile , were products <EVENT eid="e26" class="OCCURRENCE" offsets="1046 1056">introduced</EVENT> <SIGNAL sid="s86" offsets="1057 1059">in</SIGNAL> <TIMEX3 tid="t87" type="DATE" value="1989-04" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="1060 1065">April</TIMEX3>.
+But <EVENT eid="e88" class="STATE" offsets="1071 1079">problems</EVENT> in manufacturing, forecasting demand and getting the bugs out of a new management information system <EVENT eid="e32" class="OCCURRENCE" offsets="1181 1185">made</EVENT> it extremely difficult for Sun to <EVENT eid="e34" class="I_ACTION" offsets="1220 1224">meet</EVENT> <EVENT eid="e35" class="OCCURRENCE" offsets="1225 1231">demand</EVENT> for its newest computers well <SIGNAL sid="s90" offsets="1262 1266">into</SIGNAL> <TIMEX3 tid="t89" type="DATE" value="1989-SU" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="1267 1277">the summer</TIMEX3>.
+These <EVENT eid="e91" class="STATE" offsets="1285 1293">problems</EVENT> also <EVENT eid="e36" class="OCCURRENCE" offsets="1299 1307">resulted</EVENT> in Sun <EVENT eid="e37" class="REPORTING" offsets="1315 1324">reporting</EVENT> a $20.3 million <EVENT eid="e38" class="OCCURRENCE" offsets="1341 1345">loss</EVENT> <SIGNAL sid="s92" offsets="1346 1349">for</SIGNAL> <TIMEX3 tid="t94" type="DATE" value="1989-Q4" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="1350 1368">its fourth quarter</TIMEX3> <SIGNAL sid="s93" offsets="1369 1374">ended</SIGNAL> <TIMEX3 tid="t95" type="DATE" value="1989-06-30" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="1375 1382">June 30</TIMEX3>.
+Mr. McNealy <EVENT eid="e40" class="REPORTING" offsets="1396 1400">said</EVENT> the issues that <EVENT eid="e41" class="OCCURRENCE" offsets="1417 1421">hurt</EVENT> Sun's performance <SIGNAL sid="s97" offsets="1440 1447">earlier</SIGNAL> <TIMEX3 tid="t96" type="DATE" value="1989" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="1448 1457">this year</TIMEX3> are now " largely" behind the firm, and he <EVENT eid="e44" class="I_ACTION" offsets="1501 1510">indicated</EVENT> that Sun's profitability should <EVENT eid="e45" class="OCCURRENCE" offsets="1543 1551">increase</EVENT> <SIGNAL sid="s98" offsets="1552 1562">throughout</SIGNAL> <TIMEX3 tid="t99" type="DURATION" value="P1Y" temporalFunction="false" functionInDocument="NONE" offsets="1563 1578">the fiscal year</TIMEX3>.
+Sun also <EVENT eid="e47" class="REPORTING" offsets="1589 1597">reported</EVENT> a <EVENT eid="e100" class="STATE" offsets="1600 1606">record</EVENT> backlog of orders.
+While this indicates continued strong <EVENT eid="e50" class="OCCURRENCE" offsets="1664 1670">demand</EVENT> for the company's desk-top computers, Sun <EVENT eid="e51" class="I_STATE" offsets="1713 1718">faces</EVENT> increasing <EVENT eid="e53" class="OCCURRENCE" offsets="1730 1741">competition</EVENT> from Digital Equipment Corp. and Hewlett-Packard Co. <TIMEX3 tid="t101" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="1795 1803">Recently</TIMEX3>, analysts have <EVENT eid="e54" class="REPORTING" offsets="1819 1823">said</EVENT> Sun also is <EVENT eid="e102" class="I_STATE" offsets="1836 1846">vulnerable</EVENT> to <EVENT eid="e55" class="OCCURRENCE" offsets="1850 1861">competition</EVENT> from International Business Machines Corp., which <EVENT eid="e56" class="I_STATE" offsets="1912 1917">plans</EVENT> to <EVENT eid="e58" class="OCCURRENCE" offsets="1921 1930">introduce</EVENT> a group of workstations <TIMEX3 tid="t103" type="DATE" value="1990" mod="START" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t61" offsets="1955 1970">early next year</TIMEX3>, and Next Inc.</TEXT>
+<MAKEINSTANCE eid="e15" eiid="ei2003" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei1993" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e45" eiid="ei2023" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="should" />
+<MAKEINSTANCE eid="e58" eiid="ei2033" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e56" eiid="ei2032" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e91" eiid="ei2016" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e41" eiid="ei2021" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei2017" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e51" eiid="ei2027" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei2010" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e11" eiid="ei2000" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e102" eiid="ei2030" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e88" eiid="ei2012" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e38" eiid="ei2019" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e23" eiid="ei2008" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e54" eiid="ei2029" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei1995" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei2005" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e40" eiid="ei2020" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei1998" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei2014" tense="INFINITIVE" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei1992" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e37" eiid="ei2018" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e50" eiid="ei2026" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e16" eiid="ei2004" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e47" eiid="ei2024" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei2015" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei2011" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1" eiid="ei1991" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e24" eiid="ei2009" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei2001" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e20" eiid="ei2006" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e5" eiid="ei1994" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e239" eiid="ei2007" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e55" eiid="ei2031" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei1999" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e100" eiid="ei2025" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e53" eiid="ei2028" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e32" eiid="ei2013" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e44" eiid="ei2022" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e240" eiid="ei2034" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<MAKEINSTANCE eid="e241" eiid="ei2035" tense="NONE" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l62" relType="IDENTITY" from="ei2018" to="ei2024" />
+<TLINK lid="l61" relType="IS_INCLUDED" from="ei2035" to="t64" />
+<TLINK lid="l60" relType="IS_INCLUDED" from="ei2034" to="t68" />
+<TLINK lid="l1" relType="IS_INCLUDED" from="ei2033" to="t103" />
+<TLINK lid="l2" relType="AFTER" from="ei1991" to="ei1992" signalID="s3" />
+<TLINK lid="l4" relType="BEFORE" from="ei1993" to="t61" />
+<TLINK lid="l5" relType="SIMULTANEOUS" from="ei1994" to="ei1991" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei1994" to="t64" signalID="s63" />
+<TLINK lid="l7" relType="IDENTITY" from="ei1995" to="ei1993" />
+<TLINK lid="l8" relType="ENDED_BY" from="t68" to="t69" signalID="s146" />
+<TLINK lid="l9" relType="IS_INCLUDED" from="ei1998" to="t74" signalID="s75" />
+<TLINK lid="l10" relType="IS_INCLUDED" from="ei1999" to="t77" />
+<TLINK lid="l11" relType="BEFORE" from="ei1999" to="ei1993" signalID="s76" />
+<TLINK lid="l12" relType="IS_INCLUDED" from="ei2001" to="t78" signalID="s79" />
+<TLINK lid="l13" relType="INCLUDES" from="ei2003" to="ei2004" />
+<TLINK lid="l14" relType="BEFORE" from="ei2006" to="ei2005" />
+<TLINK lid="l15" relType="IS_INCLUDED" from="ei2006" to="t83" signalID="s81" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei2008" to="t84" signalID="s85" />
+<TLINK lid="l17" relType="AFTER" from="ei2010" to="ei2011" />
+<TLINK lid="l18" relType="IS_INCLUDED" from="ei2011" to="t87" signalID="s86" />
+<TLINK lid="l19" relType="IDENTITY" from="ei2011" to="ei2006" />
+<TLINK lid="l20" relType="IDENTITY" from="ei2009" to="ei2004" />
+<TLINK lid="l21" relType="IDENTITY" from="ei2012" to="ei2013" />
+<TLINK lid="l22" relType="BEFORE" from="ei2012" to="ei2014" />
+<TLINK lid="l23" relType="IS_INCLUDED" from="ei2014" to="t89" signalID="s90" />
+<TLINK lid="l25" relType="IDENTITY" from="ei2016" to="ei2012" />
+<TLINK lid="l26" relType="IDENTITY" from="ei2016" to="ei2017" />
+<TLINK lid="l27" relType="BEFORE" from="ei2017" to="ei2019" />
+<TLINK lid="l28" relType="DURING" from="ei2019" to="t94" signalID="s92" />
+<TLINK lid="l29" relType="ENDED_BY" from="t94" to="t95" signalID="s93" />
+<TLINK lid="l30" relType="IS_INCLUDED" from="ei2021" to="t96" />
+<TLINK lid="l31" relType="BEFORE" from="ei2021" to="t61" signalID="s97" />
+<TLINK lid="l32" relType="IDENTITY" from="ei2020" to="ei2009" />
+<TLINK lid="l33" relType="IDENTITY" from="ei2022" to="ei2020" />
+<TLINK lid="l34" relType="DURING" from="ei2023" to="t99" signalID="s98" />
+<TLINK lid="l35" relType="IDENTITY" from="ei2024" to="ei1995" />
+<TLINK lid="l36" relType="IBEFORE" from="ei2026" to="ei2025" />
+<TLINK lid="l37" relType="INCLUDES" from="ei2027" to="t61" />
+<TLINK lid="l38" relType="INCLUDES" from="t101" to="ei2029" />
+<TLINK lid="l39" relType="INCLUDES" from="ei2030" to="t61" />
+<TLINK lid="l40" relType="INCLUDES" from="ei2032" to="t61" />
+<TLINK lid="l41" relType="SIMULTANEOUS" from="ei2030" to="ei2032" />
+<SLINK lid="l59" relType="MODAL" from="ei2013" to="ei2014" />
+<SLINK lid="l58" relType="EVIDENTIAL" from="ei1995" to="ei2034" />
+<SLINK lid="l42" relType="EVIDENTIAL" from="ei1993" to="ei1994" />
+<SLINK lid="l43" relType="EVIDENTIAL" from="ei1999" to="ei2000" />
+<SLINK lid="l44" relType="MODAL" from="ei2000" to="ei2001" />
+<SLINK lid="l45" relType="EVIDENTIAL" from="ei2004" to="ei2005" />
+<SLINK lid="l46" relType="EVIDENTIAL" from="ei2009" to="ei2007" />
+<SLINK lid="l47" relType="FACTIVE" from="ei2007" to="ei2008" />
+<SLINK lid="l48" relType="FACTIVE" from="ei2014" to="ei2015" />
+<SLINK lid="l50" relType="EVIDENTIAL" from="ei2018" to="ei2019" />
+<SLINK lid="l51" relType="EVIDENTIAL" from="ei2020" to="ei2021" />
+<SLINK lid="l52" relType="EVIDENTIAL" from="ei2022" to="ei2023" />
+<SLINK lid="l53" relType="EVIDENTIAL" from="ei2024" to="ei2025" />
+<SLINK lid="l54" relType="FACTIVE" from="ei2027" to="ei2028" />
+<SLINK lid="l55" relType="EVIDENTIAL" from="ei2029" to="ei2030" />
+<SLINK lid="l56" relType="MODAL" from="ei2030" to="ei2031" />
+<SLINK lid="l57" relType="MODAL" from="ei2032" to="ei2033" />
+</TimeML>

@@ -1,0 +1,59 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+PRI<TIMEX3 tid="t37" type="DATE" value="1998-02-05" temporalFunction="false" functionInDocument="CREATION_TIME">19980205</TIMEX3>.2000.1998
+NEWS STORY
+<TEXT>Thousands of people in Germany have been <EVENT eid="e1" class="OCCURRENCE" offsets="41 54">demonstrating</EVENT>
+<TIMEX3 tid="t38" type="DATE" value="1998-02-05" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t37" offsets="55 60">today</TIMEX3> against the high <EVENT eid="e50" class="STATE" offsets="78 83">level</EVENT> of unemployment in the country.
+Latest figures show a sharp <EVENT eid="e4" class="OCCURRENCE" offsets="144 148">rise</EVENT>, with nearly five million
+Germans out of work.
+Caroline Wyatt reports.
+<EVENT eid="e6" class="OCCURRENCE" offsets="220 228">Chanting</EVENT> Helmut Kohl must <EVENT eid="e7" class="OCCURRENCE" offsets="246 248">go</EVENT> the unemployed <EVENT eid="e9" class="OCCURRENCE" offsets="264 268">took</EVENT> to the
+streets of the German capital, Berlin, <EVENT eid="e41" class="I_ACTION" offsets="315 324">mirroring</EVENT> <EVENT eid="e10" class="OCCURRENCE" offsets="325 333">protests</EVENT>
+around the country.
+Joblessness is <TIMEX3 tid="t42" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t37" offsets="369 372">now</TIMEX3> <EVENT eid="e51" class="STATE" offsets="373 375">at</EVENT> its highest level in Germany since the
+second world <EVENT eid="e12" class="OCCURRENCE" offsets="428 431">war</EVENT>.
+With the general <EVENT eid="e14" class="OCCURRENCE" offsets="450 458">election</EVENT> due <TIMEX3 tid="t44" type="DATE" value="1998-09" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t37" offsets="463 477">this September</TIMEX3>, record figures
+could n't have <EVENT eid="e19" class="OCCURRENCE" offsets="509 513">come</EVENT> at a worst time for Chancellor Kohl.
+His <EVENT eid="e22" class="I_ACTION" offsets="555 562">promise</EVENT> to <EVENT eid="e24" class="OCCURRENCE" offsets="566 570">half</EVENT> unemployment <SIGNAL sid="s46" offsets="584 586">by</SIGNAL> <TIMEX3 tid="t45" type="DATE" value="2000" temporalFunction="false" functionInDocument="NONE" offsets="587 608">the year two thousand</TIMEX3> has <TIMEX3 tid="t47" type="DATE" value="PRESENT_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t37" offsets="613 616">now</TIMEX3> been <EVENT eid="e25" class="ASPECTUAL" offsets="622 631">abandoned</EVENT>.
+And the German electorate appears increasingly <EVENT eid="e49" class="I_STATE" offsets="680 685">eager</EVENT> to <EVENT eid="e28" class="OCCURRENCE" offsets="689 697">dispense</EVENT> with the services of Europe's longest serving leader.
+Caroline Wyatt, BBC news, Bonn.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei2001" tense="PRESENT" aspect="PERFECTIVE_PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei2003" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e6" eiid="ei2005" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei2006" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="must" />
+<MAKEINSTANCE eid="e9" eiid="ei2007" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e41" eiid="ei2008" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei2009" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e12" eiid="ei2011" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e14" eiid="ei2012" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e19" eiid="ei2013" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei2015" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e24" eiid="ei2016" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei2017" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e49" eiid="ei2018" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e28" eiid="ei2019" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e50" eiid="ei2020" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e51" eiid="ei2021" tense="PRESENT" aspect="NONE" polarity="POS" pos="OTHER" />
+<TLINK lid="l24" relType="BEFORE" from="ei2015" to="t37" />
+<TLINK lid="l22" relType="AFTER" from="ei2021" to="ei2003" />
+<TLINK lid="l21" relType="BEFORE" from="ei2011" to="t37" />
+<TLINK lid="l20" relType="BEFORE" from="ei2003" to="ei2020" />
+<TLINK lid="l19" relType="IS_INCLUDED" from="ei2020" to="t38" />
+<TLINK lid="l1" relType="IS_INCLUDED" from="ei2001" to="t38" />
+<TLINK lid="l2" relType="IDENTITY" from="t38" to="t37" />
+<TLINK lid="l3" relType="IDENTITY" from="ei2007" to="ei2001" />
+<TLINK lid="l4" relType="IS_INCLUDED" from="ei2005" to="ei2007" />
+<TLINK lid="l5" relType="DURING" from="ei2007" to="ei2008" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei2012" to="t44" />
+<TLINK lid="l7" relType="BEFORE" from="t38" to="t44" />
+<TLINK lid="l8" relType="BEFORE" from="ei2013" to="ei2012" />
+<TLINK lid="l9" relType="BEFORE" from="ei2013" to="t38" />
+<TLINK lid="l10" relType="IDENTITY" from="t47" to="t42" />
+<TLINK lid="l11" relType="INCLUDES" from="t47" to="ei2017" />
+<TLINK lid="l12" relType="ENDED_BY" from="ei2016" to="t45" signalID="s46" />
+<TLINK lid="l13" relType="DURING" from="ei2018" to="t47" />
+<SLINK lid="l14" relType="MODAL" from="ei2018" to="ei2019" />
+<SLINK lid="l15" relType="EVIDENTIAL" from="ei2005" to="ei2006" />
+<SLINK lid="l16" relType="FACTIVE" from="ei2008" to="ei2009" />
+<SLINK lid="l17" relType="MODAL" from="ei2015" to="ei2016" />
+<ALINK lid="l18" relType="TERMINATES" from="ei2017" to="ei2015" />
+</TimeML>

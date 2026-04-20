@@ -1,0 +1,55 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891102-0014
+= 891102
+891102-0014.
+Xerox Will Lay Off 300
+@  At Personal Insurance Unit
+<TIMEX3 tid="t19" type="DATE" value="1989-11-02" temporalFunction="false" functionInDocument="CREATION_TIME">11/02/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>XRX
+Xerox Corp.  has <EVENT eid="e1" class="REPORTING" offsets="21 25">told</EVENT> employees in its Crum amp Forster personal insurance operations that it  is <EVENT eid="e2" class="OCCURRENCE" offsets="102 108">laying</EVENT> off about 300 people, or 25% of the staff.
+A spokeswoman for Crum amp Forster <EVENT eid="e3" class="REPORTING" offsets="187 191">said</EVENT> employees  were <EVENT eid="e4" class="REPORTING" offsets="208 212">told</EVENT> <TIMEX3 tid="t21" type="DATE" value="1989-W44" mod="START" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t19" offsets="213 228">early this week</TIMEX3> that numerous staff functions for the personal insurance lines  were going  to  be <EVENT eid="e6" class="STATE" offsets="312 323">centralized</EVENT> as a cost-cutting move.
+She <EVENT eid="e7" class="REPORTING" offsets="352 356">said</EVENT> the <EVENT eid="e82" class="OCCURRENCE" offsets="361 365">move</EVENT> would <EVENT eid="e8" class="OCCURRENCE" offsets="372 378">result</EVENT> in a after-tax charge of less than $4 million to be <EVENT eid="e10" class="OCCURRENCE" offsets="431 437">spread</EVENT> over <TIMEX3 tid="t23" type="DURATION" value="P9M" temporalFunction="true" functionInDocument="NONE" beginPoint="t19" offsets="443 466">the next three quarters</TIMEX3>.
+By comparison, for <TIMEX3 tid="t24" type="DURATION" value="P9M" temporalFunction="false" functionInDocument="NONE" offsets="487 508">the first nine months</TIMEX3>, Xerox <EVENT eid="e11" class="OCCURRENCE" offsets="516 522">earned</EVENT> $492 million, or $4.55 a share, on revenue of $12.97 billion.
+Earnings at Xerox's financial-services operations actually <EVENT eid="e12" class="OCCURRENCE" offsets="644 648">rose</EVENT> slightly, but that was largely because capital gains at Crum amp Forster <EVENT eid="e13" class="OCCURRENCE" offsets="722 728">offset</EVENT> Hurricane Hugo payments and the reserves set up  to cover future payments.
+Property/casualty insurance has been a <EVENT eid="e109" class="STATE" offsets="843 848">tough</EVENT> business in <TIMEX3 tid="t25" type="DURATION" value="PXM" temporalFunction="false" functionInDocument="NONE" offsets="861 876">recent quarters</TIMEX3>, as pricing has been cutthroat and natural <EVENT eid="e17" class="OCCURRENCE" offsets="920 929">disasters</EVENT> such as Hurricane <EVENT eid="e127" class="OCCURRENCE" offsets="948 952">Hugo</EVENT> and the California <EVENT eid="e29" class="OCCURRENCE" offsets="972 982">earthquake</EVENT>  have <EVENT eid="e18" class="I_ACTION" offsets="989 997">resulted</EVENT> in huge <EVENT eid="e126" class="OCCURRENCE" offsets="1006 1014">payments</EVENT>.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei131" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei132" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei133" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei134" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei136" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei137" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e82" eiid="ei138" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e8" eiid="ei139" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e10" eiid="ei140" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei141" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei142" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e13" eiid="ei143" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e109" eiid="ei144" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e17" eiid="ei145" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e29" eiid="ei147" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e18" eiid="ei148" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e126" eiid="ei149" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e127" eiid="ei150" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l21" relType="IDENTITY" from="ei150" to="ei145" />
+<TLINK lid="l20" relType="AFTER" from="ei136" to="t19" />
+<TLINK lid="l1" relType="SIMULTANEOUS" from="ei137" to="ei133" />
+<TLINK lid="l2" relType="SIMULTANEOUS" from="ei139" to="ei140" />
+<TLINK lid="l3" relType="IDENTITY" from="ei132" to="ei138" />
+<TLINK lid="l4" relType="BEFORE" from="ei131" to="t19" />
+<TLINK lid="l5" relType="BEFORE" from="ei138" to="ei139" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei140" to="t23" />
+<TLINK lid="l7" relType="IS_INCLUDED" from="ei141" to="t24" />
+<TLINK lid="l8" relType="BEFORE" from="ei142" to="t19" />
+<TLINK lid="l9" relType="BEFORE" from="ei143" to="ei142" />
+<TLINK lid="l10" relType="DURING" from="ei144" to="t25" />
+<TLINK lid="l11" relType="INCLUDES" from="ei145" to="ei147" />
+<TLINK lid="l12" relType="BEFORE" from="ei145" to="ei148" />
+<TLINK lid="l13" relType="SIMULTANEOUS" from="ei149" to="ei148" />
+<TLINK lid="l14" relType="IS_INCLUDED" from="ei134" to="t21" />
+<TLINK lid="l15" relType="BEFORE" from="ei133" to="t19" />
+<SLINK lid="l19" relType="EVIDENTIAL" from="ei134" to="ei136" />
+<SLINK lid="l16" relType="EVIDENTIAL" from="ei137" to="ei139" />
+<SLINK lid="l17" relType="EVIDENTIAL" from="ei133" to="ei134" />
+<SLINK lid="l18" relType="EVIDENTIAL" from="ei131" to="ei132" />
+</TimeML>

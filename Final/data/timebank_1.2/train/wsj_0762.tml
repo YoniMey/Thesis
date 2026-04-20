@@ -1,0 +1,53 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891027-0133
+= 891027
+891027-0133.
+Dividend News:
+@  Cambrex Corp.
+<TIMEX3 tid="t22" type="DATE" value="1989-10-27" temporalFunction="false" functionInDocument="CREATION_TIME">10/27/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>CBAM
+DIVIDENDS (DIV)
+CAMBREX Corp., Bayonne, N.J., <EVENT eid="e1" class="OCCURRENCE" offsets="51 59">declared</EVENT> its initial quarterly of five cents a share, <EVENT eid="e24" class="STATE" offsets="105 112">payable</EVENT> <TIMEX3 tid="t23" type="DATE" value="1989-12-01" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t22" offsets="113 119">Dec. 1</TIMEX3> to stock of <EVENT eid="e2" class="STATE" offsets="132 138">record</EVENT> <TIMEX3 tid="t25" type="DATE" value="1989-11-10" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t22" offsets="139 146">Nov. 10</TIMEX3>.
+The maker of specialty chemicals has about 5.9 million shares outstanding.
+The company <EVENT eid="e4" class="REPORTING" offsets="235 239">said</EVENT> the <EVENT eid="e5" class="OCCURRENCE" offsets="244 248">move</EVENT> <EVENT eid="e6" class="OCCURRENCE" offsets="249 259">recognizes</EVENT> its strong financial <EVENT eid="e15" class="STATE" offsets="281 289">position</EVENT>.
+Although profits were " <EVENT eid="e7" class="OCCURRENCE" offsets="315 323">squeezed</EVENT>" <SIGNAL sid="s19" offsets="325 327">in</SIGNAL> <TIMEX3 tid="t26" type="DATE" value="1989" temporalFunction="false" functionInDocument="NONE" offsets="328 332">1989</TIMEX3>, mainly as a result of higher raw-material costs, the company <EVENT eid="e9" class="REPORTING" offsets="395 399">said</EVENT> it is <EVENT eid="e16" class="I_STATE" offsets="406 415">confident</EVENT> about future <EVENT eid="e17" class="OCCURRENCE" offsets="429 437">earnings</EVENT> and cash <EVENT eid="e10" class="OCCURRENCE" offsets="447 451">flow</EVENT> <SIGNAL sid="s20" offsets="452 455">for</SIGNAL> <TIMEX3 tid="t27" type="DATE" value="1990" mod="ON_OR_AFTER" temporalFunction="false" functionInDocument="NONE" offsets="456 471">1990 and beyond</TIMEX3>.
+In national over-the-counter <EVENT eid="e11" class="OCCURRENCE" offsets="502 509">trading</EVENT> <TIMEX3 tid="t28" type="DATE" value="1989-10-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t22" offsets="510 519">yesterday</TIMEX3>, Cambrex shares <EVENT eid="e12" class="OCCURRENCE" offsets="536 540">rose</EVENT> 50 cents to <EVENT eid="e14" class="OCCURRENCE" offsets="553 558">close</EVENT> at <EVENT eid="e18" class="STATE" offsets="562 573">$13 a share</EVENT>.</TEXT>
+<MAKEINSTANCE eid="e11" eiid="ei2003" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e15" eiid="ei1997" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e24" eiid="ei1992" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e2" eiid="ei1993" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e12" eiid="ei2004" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei2002" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e9" eiid="ei1999" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e1" eiid="ei1991" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei1995" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e6" eiid="ei1996" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei2006" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e17" eiid="ei2001" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e14" eiid="ei2005" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei1994" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei1998" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e16" eiid="ei2000" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<TLINK lid="l1" relType="BEFORE" from="ei1991" to="t22" />
+<TLINK lid="l2" relType="ENDED_BY" from="ei2004" to="ei2006" />
+<TLINK lid="l3" relType="ENDED_BY" from="ei1992" to="t23" />
+<TLINK lid="l4" relType="ENDED_BY" from="ei2004" to="ei2005" />
+<TLINK lid="l5" relType="ENDED_BY" from="ei1993" to="t25" />
+<TLINK lid="l6" relType="BEFORE" from="ei1994" to="t22" />
+<TLINK lid="l7" relType="SIMULTANEOUS" from="ei1995" to="ei1996" />
+<TLINK lid="l8" relType="IDENTITY" from="ei1995" to="ei1991" />
+<TLINK lid="l9" relType="BEFORE" from="ei1998" to="t22" />
+<TLINK lid="l10" relType="IS_INCLUDED" from="ei1998" to="t26" signalID="s19" />
+<TLINK lid="l11" relType="BEFORE" from="ei1999" to="t22" />
+<TLINK lid="l12" relType="INCLUDES" from="ei2003" to="ei2004" />
+<TLINK lid="l13" relType="SIMULTANEOUS" from="ei2005" to="ei2006" />
+<TLINK lid="l14" relType="IS_INCLUDED" from="ei2003" to="t28" />
+<TLINK lid="l15" relType="SIMULTANEOUS" from="ei2002" to="t27" signalID="s20" />
+<TLINK lid="l16" relType="ENDED_BY" from="ei2003" to="ei2005" />
+<SLINK lid="l17" relType="EVIDENTIAL" from="ei1994" to="ei1996" />
+<SLINK lid="l18" relType="FACTIVE" from="ei1996" to="ei1997" />
+<SLINK lid="l19" relType="EVIDENTIAL" from="ei1999" to="ei2000" />
+<SLINK lid="l20" relType="MODAL" from="ei2000" to="ei2001" />
+<SLINK lid="l21" relType="MODAL" from="ei2000" to="ei2002" />
+</TimeML>

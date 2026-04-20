@@ -1,0 +1,49 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+ed<TIMEX3 tid="t14" type="DATE" value="1998-01-11" temporalFunction="false" functionInDocument="CREATION_TIME">980111</TIMEX3>.1130.0089
+NEWS STORY
+<TEXT>The lights are <EVENT eid="e21" class="STATE" offsets="15 18">out</EVENT> and the heat is <EVENT eid="e22" class="STATE" offsets="35 38">off</EVENT> and those vital signs are not <EVENT eid="e25" class="STATE" offsets="69 75">likely</EVENT>  to <EVENT eid="e1" class="OCCURRENCE" offsets="80 86">change</EVENT> much <SIGNAL sid="s26" offsets="92 96">over</SIGNAL> <TIMEX3 tid="t15" type="DURATION" value="PXD" temporalFunction="true" functionInDocument="NONE" beginPoint="t14" offsets="97 118">the next several days</TIMEX3> for p- people in parts of the northeastern US and eastern Canada.
+A powerful ice storm <EVENT eid="e2" class="ASPECTUAL" offsets="206 215">continues</EVENT>  to <EVENT eid="e3" class="STATE" offsets="220 228">maintain</EVENT> its <EVENT eid="e27" class="STATE" offsets="233 237">grip</EVENT>.
+<TIMEX3 tid="t16" type="DATE" value="1998-01-10" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t14" offsets="239 248">Yesterday</TIMEX3> New York governor George Pataki <EVENT eid="e4" class="OCCURRENCE" offsets="281 287">toured</EVENT> five counties that  have  been <EVENT eid="e5" class="I_ACTION" offsets="319 327">declared</EVENT> under a <EVENT eid="e34" class="STATE" offsets="336 341">state</EVENT> of emergency. He <EVENT eid="e6" class="ASPECTUAL" offsets="359 364">added</EVENT> one more <TIMEX3 tid="t17" type="DATE" value="1998-01-11" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t14" offsets="374 379">today</TIMEX3>.
+Helicopters  are <EVENT eid="e7" class="OCCURRENCE" offsets="398 404">flying</EVENT> over northern New York <TIMEX3 tid="t18" type="DATE" value="1998-01-11" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t14" offsets="428 433">today</TIMEX3> <EVENT eid="e8" class="I_ACTION" offsets="434 440">trying</EVENT>  to <EVENT eid="e9" class="OCCURRENCE" offsets="445 451">locate</EVENT> people <EVENT eid="e10" class="OCCURRENCE" offsets="459 467">stranded</EVENT> without food, heat or medicine.
+In Maine, about a half million people still don't <EVENT eid="e32" class="STATE" offsets="550 554">have</EVENT> power and they 're going to have  to <EVENT eid="e12" class="STATE" offsets="592 596">live</EVENT> without it <SIGNAL sid="s36" offsets="608 611">for</SIGNAL> <TIMEX3 tid="t20" type="DURATION" value="PXD" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t14" offsets="612 619">a while</TIMEX3>.</TEXT>
+<MAKEINSTANCE eid="e21" eiid="ei152" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e22" eiid="ei153" tense="PRESENT" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e25" eiid="ei154" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e1" eiid="ei155" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei156" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei157" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e27" eiid="ei158" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e4" eiid="ei159" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei160" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e6" eiid="ei162" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei163" tense="PRESENT" aspect="PROGRESSIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei164" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei165" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei166" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei167" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei169" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei170" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l23" relType="DURING" from="ei162" to="t17" />
+<TLINK lid="l22" relType="IS_INCLUDED" from="ei170" to="t14" />
+<TLINK lid="l1" relType="IS_INCLUDED" from="ei167" to="t14" />
+<TLINK lid="l2" relType="SIMULTANEOUS" from="ei169" to="t20" signalID="s36" />
+<TLINK lid="l3" relType="AFTER" from="ei169" to="t14" />
+<TLINK lid="l4" relType="AFTER" from="ei165" to="ei166" />
+<TLINK lid="l5" relType="INCLUDES" from="t16" to="ei159" />
+<TLINK lid="l6" relType="IDENTITY" from="ei157" to="ei158" />
+<TLINK lid="l7" relType="SIMULTANEOUS" from="ei163" to="ei164" />
+<TLINK lid="l8" relType="IS_INCLUDED" from="ei163" to="t18" />
+<TLINK lid="l9" relType="IS_INCLUDED" from="ei163" to="t14" />
+<TLINK lid="l10" relType="IDENTITY" from="t17" to="t14" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="ei152" to="t14" />
+<TLINK lid="l12" relType="IS_INCLUDED" from="ei153" to="t14" />
+<TLINK lid="l13" relType="BEFORE" from="ei160" to="t14" />
+<TLINK lid="l14" relType="BEFORE" from="t16" to="t14" />
+<TLINK lid="l15" relType="IS_INCLUDED" from="ei154" to="t14" />
+<TLINK lid="l16" relType="IS_INCLUDED" from="ei155" to="t15" signalID="s26" />
+<TLINK lid="l17" relType="IS_INCLUDED" from="ei156" to="t14" />
+<SLINK lid="l21" relType="EVIDENTIAL" from="ei160" to="ei170" />
+<SLINK lid="l18" relType="MODAL" from="ei164" to="ei165" />
+<SLINK lid="l19" relType="MODAL" from="ei154" to="ei155" />
+<ALINK lid="l20" relType="CONTINUES" from="ei156" to="ei157" />
+</TimeML>

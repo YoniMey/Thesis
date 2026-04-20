@@ -1,0 +1,113 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+APW19980227.0489
+NEWS STORY<TIMEX3 tid="t40" type="TIME" value="1998-02-27T08:13:00" temporalFunction="false" functionInDocument="CREATION_TIME" offsets="0 19">02/27/1998 08:13:00</TIMEX3>
+w2394 Cx1f wstm-
+u i Cx13  Cx11  BC-OAU-Rwanda     02-27 0216
+BC-OAU-Rwanda
+OAU to investigate Rwandan genocide
+ADDIS ABABA, Ethiopia (AP) _ <TEXT>The Organization of African Unity
+<EVENT eid="e2" class="REPORTING" stem="say" offsets="34 38">said</EVENT> <TIMEX3 tid="t41" type="DATE" value="1998-02-27" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t40" offsets="39 45">Friday</TIMEX3> it would <EVENT eid="e3" class="I_ACTION" stem="investigate" offsets="55 66">investigate</EVENT> the Hutu-organized <EVENT eid="e4" class="OCCURRENCE" stem="genocide" offsets="86 94">genocide</EVENT> of
+more than 500,000 minority Tutsis in Rwanda <TIMEX3 tid="t42" type="DATE" value="1994" mod="APPROX" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t40" offsets="142 163">nearly four years ago</TIMEX3>.
+Foreign ministers of member-states <EVENT eid="e5" class="OCCURRENCE" stem="meet" offsets="200 207">meeting</EVENT> in the Ethiopian
+capital <EVENT eid="e6" class="I_ACTION" stem="agree" offsets="233 239">agreed</EVENT> to <EVENT eid="e7" class="OCCURRENCE" stem="set" offsets="243 246">set</EVENT> up a seven-member panel to <EVENT eid="e8" class="I_ACTION" stem="investigate" offsets="274 285">investigate</EVENT> who
+<EVENT eid="e9" class="OCCURRENCE" stem="shoot" offsets="290 294">shot</EVENT> down Rwandan President Juvenal Habyarimana's plane <SIGNAL sid="s48" offsets="346 348">on</SIGNAL> <TIMEX3 tid="t43" type="DATE" value="1994-04-06" temporalFunction="false" functionInDocument="NONE" offsets="349 362">April 6,
+1994</TIMEX3>.
+The <EVENT eid="e10" class="OCCURRENCE" stem="assassination" offsets="368 381">assassination</EVENT> <EVENT eid="e11" class="I_ACTION" stem="touch" offsets="382 389">touched</EVENT> off a murderous <EVENT eid="e12" class="OCCURRENCE" stem="rampage" offsets="406 413">rampage</EVENT> by Hutu
+security forces and civilians, who <EVENT eid="e14" class="OCCURRENCE" stem="slaughter" offsets="457 468">slaughtered</EVENT> mainly Tutsis but
+also Hutus who <EVENT eid="e15" class="I_STATE" stem="favour" offsets="502 509">favored</EVENT> <EVENT eid="e16" class="OCCURRENCE" stem="reconciliation" offsets="510 524">reconciliation</EVENT> with the minority. It also
+<EVENT eid="e17" class="ASPECTUAL" stem="reignite" offsets="552 561">reignited</EVENT> the civil <EVENT eid="e18" class="OCCURRENCE" stem="war" offsets="572 575">war</EVENT>.
+The panel also will <EVENT eid="e19" class="I_ACTION" stem="look" offsets="597 601">look</EVENT> at the <EVENT eid="e20" class="OCCURRENCE" stem="exodus" offsets="609 615">exodus</EVENT> of about 2 million Rwanda
+Hutus to neighboring countries where they <EVENT eid="e22" class="STATE" stem="live" offsets="684 689">lived</EVENT> in U.N.-run refugee
+camps <SIGNAL sid="s49" offsets="716 719">for</SIGNAL> <TIMEX3 tid="t44" type="DURATION" value="P2Y6M" temporalFunction="false" functionInDocument="NONE" offsets="720 731">2 1/2 years</TIMEX3>.
+The <EVENT eid="e24" class="OCCURRENCE" stem="investigation" offsets="737 750">investigation</EVENT> will <EVENT eid="e25" class="I_ACTION" stem="consider" offsets="756 764">consider</EVENT> the <EVENT eid="e26" class="STATE" stem="role" offsets="769 773">role</EVENT> of ``internal and
+external forces <SIGNAL sid="s51" offsets="808 816">prior to</SIGNAL> the <EVENT eid="e27" class="OCCURRENCE" stem="genocide" offsets="821 829">genocide</EVENT> and <SIGNAL sid="s52" offsets="834 846">subsequently</SIGNAL>, and the
+<EVENT eid="e28" class="STATE" stem="role" offsets="856 860">role</EVENT> of the United Nations and its agencies and the OAU <SIGNAL sid="s53" offsets="912 936">before,
+during and after</SIGNAL> the <EVENT eid="e29" class="OCCURRENCE" stem="genocide" offsets="941 949">genocide</EVENT>,'' the OAU <EVENT eid="e30" class="REPORTING" stem="say" offsets="961 965">said</EVENT>.
+The panel will be <EVENT eid="e31" class="STATE" stem="base" offsets="985 990">based</EVENT> in Addis Ababa, and will <EVENT eid="e32" class="ASPECTUAL" stem="finish" offsets="1016 1022">finish</EVENT> its
+<EVENT eid="e33" class="OCCURRENCE" stem="investigation" offsets="1027 1040">investigation</EVENT> <SIGNAL sid="s54" offsets="1041 1047">within</SIGNAL> <TIMEX3 tid="t45" type="DURATION" value="P1Y" mod="EQUAL_OR_LESS" temporalFunction="false" functionInDocument="NONE" offsets="1048 1054">a year</TIMEX3>, it <EVENT eid="e34" class="REPORTING" stem="say" offsets="1059 1063">said</EVENT>. It is to be <EVENT eid="e35" class="STATE" stem="fund" offsets="1077 1083">funded</EVENT> by
+voluntary <EVENT eid="e36" class="OCCURRENCE" stem="contribution" offsets="1097 1110">contributions</EVENT> from within and outside the continent.
+(aa-kjd)
+(PROFILE
+(WS SL:BC-OAU-Rwanda; CT:i;
+(REG:EURO;)
+(REG:BRIT;)
+(REG:SCAN;)
+(REG:ENGL;)
+(REG:AFRI;)
+(LANG:ENGLISH;))
+)
+AP-NY-02-27-98 0813EST</TEXT>
+<MAKEINSTANCE eid="e3" eiid="ei2056" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e11" eiid="ei2064" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei2069" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei2060" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei2079" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e16" eiid="ei2068" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei2076" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e34" eiid="ei2084" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei2078" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e33" eiid="ei2083" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e6" eiid="ei2059" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei2073" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e35" eiid="ei2085" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei2062" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei2075" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e32" eiid="ei2082" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei2086" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e8" eiid="ei2061" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei2071" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e31" eiid="ei2081" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei2057" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e30" eiid="ei2080" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei2067" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e5" eiid="ei2058" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei2066" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei2055" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e18" eiid="ei2070" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e12" eiid="ei2065" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e24" eiid="ei2074" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e10" eiid="ei2063" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e27" eiid="ei2077" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e20" eiid="ei2072" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e26" eiid="ei2087" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l42" relType="IS_INCLUDED" from="ei2080" to="t41" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei2057" to="ei2058" />
+<TLINK lid="l3" relType="INCLUDES" from="ei2058" to="ei2055" />
+<TLINK lid="l4" relType="INCLUDES" from="ei2058" to="ei2059" />
+<TLINK lid="l5" relType="IS_INCLUDED" from="ei2062" to="ei2063" signalID="s48" />
+<TLINK lid="l7" relType="IDENTITY" from="ei2063" to="ei2064" />
+<TLINK lid="l8" relType="BEFORE" from="ei2064" to="ei2065" />
+<TLINK lid="l9" relType="INCLUDES" from="ei2065" to="ei2066" />
+<TLINK lid="l10" relType="BEFORE" from="ei2067" to="ei2065" />
+<TLINK lid="l11" relType="IDENTITY" from="ei2063" to="ei2069" />
+<TLINK lid="l12" relType="BEFORE" from="ei2069" to="ei2070" />
+<TLINK lid="l13" relType="BEFORE" from="ei2072" to="ei2073" />
+<TLINK lid="l14" relType="DURING" from="ei2073" to="ei2074" signalID="s49" />
+<TLINK lid="l15" relType="INCLUDES" from="ei2074" to="ei2061" />
+<TLINK lid="l16" relType="INCLUDES" from="ei2074" to="ei2071" />
+<TLINK lid="l17" relType="INCLUDES" from="ei2074" to="ei2075" />
+<TLINK lid="l18" relType="BEFORE" from="ei2076" to="ei2077" signalID="s51" />
+<TLINK lid="l19" relType="AFTER" from="ei2087" to="ei2077" signalID="s52" />
+<TLINK lid="l20" relType="INCLUDES" from="ei2078" to="ei2079" signalID="s53" />
+<TLINK lid="l21" relType="AFTER" from="ei2081" to="t40" />
+<TLINK lid="l22" relType="AFTER" from="ei2082" to="t40" />
+<TLINK lid="l23" relType="DURING" from="ei2083" to="ei2084" signalID="s54" />
+<TLINK lid="l24" relType="IDENTITY" from="ei2083" to="ei2074" />
+<TLINK lid="l25" relType="AFTER" from="ei2085" to="t40" />
+<TLINK lid="l26" relType="INCLUDES" from="ei2085" to="ei2086" />
+<SLINK lid="l41" relType="FACTIVE" from="ei2075" to="ei2078" />
+<SLINK lid="l27" relType="EVIDENTIAL" from="ei2055" to="ei2056" />
+<SLINK lid="l28" relType="FACTIVE" from="ei2056" to="ei2057" />
+<SLINK lid="l29" relType="MODAL" from="ei2059" to="ei2060" />
+<SLINK lid="l30" relType="MODAL" from="ei2060" to="ei2061" />
+<SLINK lid="l31" relType="FACTIVE" from="ei2061" to="ei2062" />
+<SLINK lid="l32" relType="MODAL" from="ei2067" to="ei2068" />
+<SLINK lid="l33" relType="FACTIVE" from="ei2071" to="ei2072" />
+<SLINK lid="l34" relType="FACTIVE" from="ei2075" to="ei2076" />
+<SLINK lid="l35" relType="EVIDENTIAL" from="ei2080" to="ei2075" />
+<SLINK lid="l36" relType="EVIDENTIAL" from="ei2084" to="ei2081" />
+<SLINK lid="l37" relType="EVIDENTIAL" from="ei2084" to="ei2082" />
+<ALINK lid="l40" relType="REINITIATES" from="ei2069" to="ei2070" />
+<ALINK lid="l39" relType="INITIATES" from="ei2064" to="ei2065" />
+<ALINK lid="l38" relType="CULMINATES" from="ei2082" to="ei2083" />
+</TimeML>

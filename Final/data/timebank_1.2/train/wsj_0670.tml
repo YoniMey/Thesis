@@ -1,0 +1,87 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+WSJ891030-0027
+= 891030
+891030-0027.
+National Intergroup
+@  To Report Charge
+@  For Third Quarter
+<TIMEX3 tid="t51" type="DATE" value="1989-10-30" temporalFunction="false" functionInDocument="CREATION_TIME">10/30/89</TIMEX3>
+WALL STREET JOURNAL (J)
+<TEXT>NII
+TENDER OFFERS, MERGERS, ACQUISITIONS (TNM)
+PITTSBURGH
+National Intergroup Inc. <EVENT eid="e1" class="REPORTING" offsets="83 87">said</EVENT> it <EVENT eid="e2" class="I_STATE" offsets="91 98">expects</EVENT> to <EVENT eid="e4" class="REPORTING" offsets="102 108">report</EVENT> a <EVENT eid="e48" class="STATE" offsets="111 117">charge</EVENT> of $5.3 million related to the <EVENT eid="e6" class="OCCURRENCE" offsets="149 153">sale</EVENT> of its aluminum unit's extrusion division <SIGNAL sid="s49" offsets="196 199">for</SIGNAL> <TIMEX3 tid="t52" type="DATE" value="1989-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t51" offsets="200 217">the third quarter</TIMEX3>.
+The company <EVENT eid="e7" class="REPORTING" offsets="231 235">said</EVENT> it has <EVENT eid="e8" class="I_ACTION" offsets="243 249">agreed</EVENT> to <EVENT eid="e10" class="OCCURRENCE" offsets="253 257">sell</EVENT> the extrusion division for $15 million to R.D. Werner Co., a closely held firm based in Greenville, Pa.
+The <EVENT eid="e123" class="STATE" offsets="366 372">charge</EVENT> is offset by an after-tax <EVENT eid="e54" class="STATE" offsets="399 403">gain</EVENT> of about $30 million <SIGNAL sid="s55" offsets="425 427">in</SIGNAL> <TIMEX3 tid="t53" type="DATE" value="1989-Q3" temporalFunction="false" functionInDocument="NONE" anchorTimeID="t52" offsets="428 439">the quarter</TIMEX3> from the <SIGNAL sid="s56" offsets="449 459">previously</SIGNAL> <EVENT eid="e57" class="REPORTING" offsets="460 469">announced</EVENT> <EVENT eid="e14" class="I_STATE" offsets="470 474">pact</EVENT> to <EVENT eid="e17" class="OCCURRENCE" offsets="478 482">sell</EVENT> National Aluminum's rolling division.
+National Intergroup <SIGNAL sid="s58" offsets="541 543">in</SIGNAL> <TIMEX3 tid="t59" type="DATE" value="1988-Q3" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t52" offsets="544 570">the year-ago third quarter</TIMEX3> <EVENT eid="e19" class="OCCURRENCE" offsets="571 577">earned</EVENT> $22.5 million, or 97 cents a share, including a <EVENT eid="e60" class="OCCURRENCE" offsets="626 630">gain</EVENT> of $18 million from the <EVENT eid="e20" class="OCCURRENCE" offsets="655 659">sale</EVENT> of a steel tube company.
+Revenue was $778.6 million.
+The company also <EVENT eid="e22" class="REPORTING" offsets="730 734">said</EVENT> it <EVENT eid="e23" class="ASPECTUAL" offsets="738 747">continues</EVENT> to <EVENT eid="e25" class="I_ACTION" offsets="751 758">explore</EVENT> all options concerning the possible <EVENT eid="e28" class="OCCURRENCE" offsets="795 799">sale</EVENT> of National Aluminum's 54.5% stake in an aluminum smelter in Hawesville, Ky.
+The <EVENT eid="e31" class="OCCURRENCE" offsets="881 885">sale</EVENT> of the extrusion division is <EVENT eid="e198" class="I_STATE" offsets="915 922">subject</EVENT> to audit <EVENT eid="e34" class="OCCURRENCE" offsets="932 943">adjustments</EVENT> for working capital changes through the closing.
+The <EVENT eid="e39" class="STATE" offsets="997 1006">agreement</EVENT> also provides for potential <EVENT eid="e41" class="OCCURRENCE" offsets="1035 1043">payments</EVENT> of additional proceeds to National Aluminum <SIGNAL sid="s221" offsets="1088 1092">over</SIGNAL> <TIMEX3 tid="t220" type="DURATION" value="P2Y" temporalFunction="true" functionInDocument="NONE" beginPoint="t51" offsets="1093 1111">the next two years</TIMEX3>, depending on the plant's shipping <EVENT eid="e66" class="STATE" offsets="1147 1153">levels</EVENT>.
+The extrusion unit produces bare and painted custom extrusions for building products and construction industries.
+<SIGNAL sid="s67" offsets="1269 1271">In</SIGNAL> <TIMEX3 tid="t68" type="DATE" value="1989" temporalFunction="false" functionInDocument="NONE" offsets="1272 1283">fiscal 1989</TIMEX3>, it <EVENT eid="e69" class="STATE" offsets="1288 1291">had</EVENT> <EVENT eid="e70" class="STATE" offsets="1292 1297">sales</EVENT> of about $40 million and an operating <EVENT eid="e47" class="STATE" offsets="1336 1340">loss</EVENT> of $1.5 million.</TEXT>
+<MAKEINSTANCE eid="e1" eiid="ei1990" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e2" eiid="ei1991" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e4" eiid="ei1992" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e48" eiid="ei1993" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e6" eiid="ei1994" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e7" eiid="ei1995" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei1996" tense="PRESENT" aspect="PERFECTIVE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei1997" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e123" eiid="ei1998" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e54" eiid="ei1999" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e57" eiid="ei2000" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei2001" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e17" eiid="ei2002" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e19" eiid="ei2003" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e60" eiid="ei2004" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e20" eiid="ei2005" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e22" eiid="ei2006" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e23" eiid="ei2007" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei2008" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei2009" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e31" eiid="ei2010" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e198" eiid="ei2011" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e34" eiid="ei2012" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e39" eiid="ei2013" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e41" eiid="ei2014" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e66" eiid="ei2015" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" modality="depending on" />
+<MAKEINSTANCE eid="e69" eiid="ei2016" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e70" eiid="ei2017" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e47" eiid="ei2018" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<TLINK lid="l37" relType="INCLUDES" from="ei2008" to="ei2007" />
+<TLINK lid="l1" relType="IS_INCLUDED" from="ei2017" to="t68" signalID="s67" />
+<TLINK lid="l2" relType="BEFORE" from="ei1990" to="t51" />
+<TLINK lid="l3" relType="BEFORE" from="ei1994" to="ei1993" />
+<TLINK lid="l4" relType="BEFORE" from="ei1994" to="ei1990" />
+<TLINK lid="l5" relType="BEFORE" from="ei1993" to="ei1990" />
+<TLINK lid="l6" relType="IS_INCLUDED" from="ei1993" to="t52" signalID="s49" />
+<TLINK lid="l7" relType="IDENTITY" from="ei1995" to="ei1990" />
+<TLINK lid="l8" relType="IS_INCLUDED" from="ei1999" to="t53" signalID="s55" />
+<TLINK lid="l9" relType="IDENTITY" from="ei1998" to="ei1993" />
+<TLINK lid="l10" relType="BEFORE" from="ei2001" to="ei1999" />
+<TLINK lid="l11" relType="AFTER" from="ei1998" to="ei2000" signalID="s56" />
+<TLINK lid="l12" relType="IS_INCLUDED" from="ei2003" to="t59" signalID="s58" />
+<TLINK lid="l13" relType="IS_INCLUDED" from="ei2004" to="ei2003" />
+<TLINK lid="l14" relType="AFTER" from="ei2004" to="ei2005" />
+<TLINK lid="l15" relType="IDENTITY" from="ei2006" to="ei1995" />
+<TLINK lid="l16" relType="IDENTITY" from="ei2010" to="ei1994" />
+<TLINK lid="l18" relType="BEFORE" from="ei2012" to="ei2010" />
+<TLINK lid="l19" relType="INCLUDES" from="ei2011" to="t51" />
+<TLINK lid="l20" relType="IDENTITY" from="ei2013" to="ei1996" />
+<TLINK lid="l21" relType="DURING" from="ei2014" to="t220" signalID="s221" />
+<TLINK lid="l22" relType="BEFORE" from="ei2015" to="ei2014" />
+<TLINK lid="l23" relType="IDENTITY" from="ei2016" to="ei2017" />
+<TLINK lid="l24" relType="IS_INCLUDED" from="ei2018" to="t68" signalID="s67" />
+<SLINK lid="l25" relType="EVIDENTIAL" from="ei1990" to="ei1991" />
+<SLINK lid="l26" relType="MODAL" from="ei1991" to="ei1992" />
+<SLINK lid="l27" relType="EVIDENTIAL" from="ei1992" to="ei1993" />
+<SLINK lid="l28" relType="EVIDENTIAL" from="ei1995" to="ei1996" />
+<SLINK lid="l29" relType="MODAL" from="ei1996" to="ei1997" />
+<SLINK lid="l30" relType="EVIDENTIAL" from="ei2000" to="ei2001" />
+<SLINK lid="l31" relType="MODAL" from="ei2001" to="ei2002" />
+<SLINK lid="l32" relType="EVIDENTIAL" from="ei2006" to="ei2007" />
+<SLINK lid="l33" relType="MODAL" from="ei2008" to="ei2009" />
+<SLINK lid="l34" relType="MODAL" from="ei2011" to="ei2012" />
+<ALINK lid="l36" relType="CONTINUES" from="ei2007" to="ei2008" />
+</TimeML>

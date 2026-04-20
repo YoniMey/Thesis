@@ -1,0 +1,83 @@
+<TimeML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://timeml.org/timeMLdocs/TimeML_1.2.1.xsd">
+APW19980626.0364
+NEWS STORY<TIMEX3 tid="t39" type="TIME" value="1998-06-26T07:07:00" temporalFunction="false" functionInDocument="CREATION_TIME" offsets="0 19">06/26/1998 07:07:00</TIMEX3>
+w2640 Cx1f wstm-
+r i Cx13  Cx11  BC-Germany-RightistsFine     06-26 0198
+BC-Germany-Rightists Fined
+German far-right party fined for violating donor laws
+BONN, Germany (AP) _ <TEXT>A phony address listed on disclosure forms
+for a French donor  will <EVENT eid="e3" class="STATE" offsets="68 72">cost</EVENT> the far-right German People's Union
+about 549,000 marks (dlrs 305,000), parliament <EVENT eid="e5" class="REPORTING" offsets="156 160">said</EVENT> <TIMEX3 tid="t40" type="DATE" value="1998-06-26" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t39" offsets="161 167">Friday</TIMEX3>.
+Parliamentary president Rita Suessmuth <EVENT eid="e6" class="REPORTING" offsets="208 212">said</EVENT> the People's Union
+correctly <EVENT eid="e7" class="OCCURRENCE" offsets="242 248">listed</EVENT> Jacques de Mathan as  having <EVENT eid="e8" class="OCCURRENCE" offsets="278 285">donated</EVENT> about 274,500
+marks <SIGNAL sid="s1997" offsets="306 308">in</SIGNAL> <TIMEX3 tid="t41" type="DATE" value="1995" temporalFunction="false" functionInDocument="NONE" offsets="309 313">1995</TIMEX3>, but <EVENT eid="e9" class="OCCURRENCE" offsets="319 323">gave</EVENT> a false address for him.
+German law <EVENT eid="e10" class="I_STATE" offsets="360 368">requires</EVENT> parties  to <EVENT eid="e11" class="OCCURRENCE" offsets="381 388">publish</EVENT> the name and address of
+anyone who <EVENT eid="e12" class="OCCURRENCE" offsets="424 431">donates</EVENT> more than 20,000 marks (dlrs 11,000).
+The anti-foreigner party <EVENT eid="e14" class="REPORTING" offsets="495 499">said</EVENT> it <EVENT eid="e15" class="I_STATE" offsets="503 509">wanted</EVENT>  to <EVENT eid="e16" class="OCCURRENCE" offsets="514 521">protect</EVENT> the donor
+from possible <EVENT eid="e17" class="OCCURRENCE" offsets="546 553">attacks</EVENT>.
+Suessmuth  <EVENT eid="e36" class="REPORTING" offsets="566 570">said</EVENT> , however, that the law  does not <EVENT eid="e20" class="I_STATE" offsets="605 610">allow</EVENT> for
+<EVENT eid="e22" class="OCCURRENCE" offsets="615 624">providing</EVENT> a false address for any reason. The fine is twice the
+donation, as provided for under German party financing laws.
+Party spokesman Bernd Droese <EVENT eid="e25" class="REPORTING" offsets="769 773">said</EVENT> the People's Union would <EVENT eid="e26" class="OCCURRENCE" offsets="799 808">challenge</EVENT> the fine in court.
+The extremist party <TIMEX3 tid="t42" type="DATE" value="PAST_REF" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t39" offsets="848 856">recently</TIMEX3> <EVENT eid="e28" class="OCCURRENCE" offsets="857 861">took</EVENT> a surprising 13 percent of the
+vote <SIGNAL sid="s30" offsets="898 900">in</SIGNAL> <EVENT eid="e29" class="OCCURRENCE" offsets="901 910">elections</EVENT> in a <EVENT eid="e38" class="STATE" offsets="916 925">depressed</EVENT> eastern German state, and <EVENT eid="e32" class="I_STATE" offsets="952 957">hopes</EVENT>  to <EVENT eid="e33" class="I_STATE" offsets="962 965">win</EVENT> its first seats in the federal parliament <TIMEX3 tid="t43" type="DATE" value="1998-09" temporalFunction="true" functionInDocument="NONE" anchorTimeID="t39" offsets="1008 1022">this September</TIMEX3>.
+UR (pfg-xx)
+(PROFILE
+(WS SL:BC-Germany-Rightists Fined; CT:i;
+(REG:EURO;)
+(REG:BRIT;)
+(REG:SCAN;)
+(REG:ENGL;)
+(LANG:ENGLISH;))
+)
+AP-NY-06-26-98 0707EDT</TEXT>
+<MAKEINSTANCE eid="e20" eiid="ei2127" tense="PRESENT" aspect="NONE" polarity="NEG" pos="VERB" />
+<MAKEINSTANCE eid="e12" eiid="ei2121" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e38" eiid="ei2133" tense="NONE" aspect="NONE" polarity="POS" pos="ADJECTIVE" />
+<MAKEINSTANCE eid="e6" eiid="ei2115" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e11" eiid="ei2120" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e10" eiid="ei2119" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e22" eiid="ei2128" tense="PRESPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e8" eiid="ei2117" tense="PASTPART" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e28" eiid="ei2131" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e25" eiid="ei2129" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e14" eiid="ei2122" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e26" eiid="ei2130" tense="NONE" aspect="NONE" polarity="POS" pos="VERB" modality="would" />
+<MAKEINSTANCE eid="e5" eiid="ei2114" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e7" eiid="ei2116" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e29" eiid="ei2132" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e16" eiid="ei2124" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e17" eiid="ei2125" tense="NONE" aspect="NONE" polarity="POS" pos="NOUN" />
+<MAKEINSTANCE eid="e32" eiid="ei2134" tense="PRESENT" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e9" eiid="ei2118" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e36" eiid="ei2126" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e3" eiid="ei2113" tense="FUTURE" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e15" eiid="ei2123" tense="PAST" aspect="NONE" polarity="POS" pos="VERB" />
+<MAKEINSTANCE eid="e33" eiid="ei2135" tense="INFINITIVE" aspect="NONE" polarity="POS" pos="VERB" />
+<TLINK lid="l26" relType="IS_INCLUDED" from="ei2134" to="t39" />
+<TLINK lid="l25" relType="BEFORE" from="ei2129" to="t39" />
+<TLINK lid="l24" relType="BEFORE" from="ei2122" to="t39" />
+<TLINK lid="l1" relType="IS_INCLUDED" from="ei2135" to="t43" />
+<TLINK lid="l2" relType="IS_INCLUDED" from="ei2114" to="t40" />
+<TLINK lid="l3" relType="IDENTITY" from="ei2115" to="ei2114" />
+<TLINK lid="l4" relType="AFTER" from="ei2116" to="ei2117" />
+<TLINK lid="l5" relType="IS_INCLUDED" from="ei2117" to="t41" signalID="s1997" />
+<TLINK lid="l6" relType="INCLUDES" from="ei2119" to="t39" />
+<TLINK lid="l7" relType="AFTER" from="ei2120" to="ei2121" />
+<TLINK lid="l8" relType="IDENTITY" from="ei2126" to="ei2115" />
+<TLINK lid="l9" relType="IS_INCLUDED" from="ei2131" to="t42" />
+<TLINK lid="l10" relType="IS_INCLUDED" from="ei2131" to="ei2132" signalID="s30" />
+<TLINK lid="l11" relType="IS_INCLUDED" from="ei2132" to="t42" />
+<TLINK lid="l12" relType="INCLUDES" from="ei2133" to="t42" />
+<SLINK lid="l13" relType="EVIDENTIAL" from="ei2114" to="ei2113" />
+<SLINK lid="l14" relType="EVIDENTIAL" from="ei2115" to="ei2116" />
+<SLINK lid="l15" relType="EVIDENTIAL" from="ei2115" to="ei2118" />
+<SLINK lid="l16" relType="MODAL" from="ei2119" to="ei2120" />
+<SLINK lid="l17" relType="EVIDENTIAL" from="ei2122" to="ei2123" />
+<SLINK lid="l18" relType="MODAL" from="ei2123" to="ei2124" />
+<SLINK lid="l19" relType="FACTIVE" from="ei2124" to="ei2125" />
+<SLINK lid="l20" relType="EVIDENTIAL" from="ei2126" to="ei2127" />
+<SLINK lid="l21" relType="MODAL" from="ei2127" to="ei2128" />
+<SLINK lid="l22" relType="EVIDENTIAL" from="ei2129" to="ei2130" />
+<SLINK lid="l23" relType="MODAL" from="ei2134" to="ei2135" />
+</TimeML>
