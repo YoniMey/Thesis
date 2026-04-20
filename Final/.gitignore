@@ -32,6 +32,13 @@ Thumbs.db
 *.html
 calibrations/
 dashboard_old_backup/
+experiments/results/
+results/
+results_old/
+results_old_*/
+experiments_dashboard/node_modules/
+experiments_dashboard/dist/
+nul
 
 # Node (dashboard)
 dashboard/node_modules/

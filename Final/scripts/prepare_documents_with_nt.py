@@ -35,7 +35,7 @@ from tqdm import tqdm
 project_root = Path(__file__).parent.parent
 sys.path.insert(0, str(project_root))
 sys.path.insert(0, str(project_root / "src"))
-sys.path.insert(0, str(project_root / "data"))
+sys.path.insert(0, str(project_root / "data" / "raw"))
 
 from narrative_time import conversion_utils as nt_utils
 from TimebankNT import nt2tml
@@ -47,16 +47,16 @@ from tre.domain.document import Document
 # =============================================================================
 
 # Input: NT format annotations file
-NT_INPUT_FILE = "data/TimebankNT/nt_format/tbd_a1_tml.jsonl"
+NT_INPUT_FILE = "data/raw/TimebankNT/nt_format/tbd_a1_tml.jsonl"
 
 # Intermediate: TimeML output directory
-TIMEML_OUTPUT_DIR = "data/TimebankNT/nt_converted_to_tml/a1_pipeline"
+TIMEML_OUTPUT_DIR = "data/raw/TimebankNT/nt_converted_to_tml/a1_pipeline"
 
 # Intermediate: NT metadata JSON file (for merging with Documents)
-NT_METADATA_FILE = "data/TimebankNT/nt_metadata_a1.json"
+NT_METADATA_FILE = "data/raw/TimebankNT/nt_metadata_a1.json"
 
 # Output: Final pickle file with Document objects
-DOCUMENTS_OUTPUT_FILE = "data/a1_documents_with_nt.pkl"
+DOCUMENTS_OUTPUT_FILE = "data/_deprecated/a1_documents_with_nt.pkl"
 
 # Processing options
 USE_START_POINT_TLINKS = True   # Use start point semantics for TLinks

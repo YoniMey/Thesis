@@ -27,12 +27,34 @@ RESULT_SOURCES = [
     (BASE_DIR / "results" / "tlinks_closure_experiments", "start_point_closure"),
     (BASE_DIR / "results" / "pairs_batch_experiments", "start_point_pairs"),
     (BASE_DIR / "results" / "isolation_experiments", "isolated"),
+    (BASE_DIR / "experiments" / "results" / "exp4_baseline_pairs", "start_point_pairs"),
 ]
 
 # List of documents to exclude from metrics recomputation
 DOCS_TO_EXCLUDE = [
     "ed980111.1130.0089",
 ]
+
+# Path substrings that flag a run as only_known_pairs=True (e.g. MATRES).
+# Gold-UNKNOWN pairs are dropped before any metric or confusion matrix is computed.
+ONLY_KNOWN_PAIRS_PATH_MARKERS = ["matres"]
+
+
+def _path_marks_only_known_pairs(pkl_path: Path) -> bool:
+    """True if any path segment contains an only-known-pairs marker."""
+    path_str = str(pkl_path).lower()
+    return any(marker in path_str for marker in ONLY_KNOWN_PAIRS_PATH_MARKERS)
+
+
+def _apply_only_known_pairs_to_experiment(res, only_known_pairs: bool):
+    """Stamp the flag on an ExperimentResults + every DocumentResult, and
+    re-filter gold_tlinks in place. Safe for cached pickles that predate the
+    flag — self.gold_tlinks is used as the source so filtering is idempotent
+    (applying True twice is a no-op; True→False can only be recovered from a
+    fresh experiment run, not from an already-filtered cache)."""
+    res.only_known_pairs = only_known_pairs
+    for doc_res in getattr(res, "doc_results", {}).values():
+        doc_res.set_only_known_pairs(only_known_pairs)
 
 def backup_results_folder():
     """
@@ -48,10 +70,10 @@ def backup_results_folder():
     results_old_dir = BASE_DIR / "results_old"
 
     if results_old_dir.exists():
-        # Add timestamp to avoid overwriting existing backup
-        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        results_old_dir = BASE_DIR / f"results_old_{timestamp}"
-        print(f"[INFO] results_old exists, using: {results_old_dir.name}")
+        # Skip re-backup: existing results_old already protects against data loss,
+        # and timestamped alternatives push nested paths past Windows MAX_PATH.
+        print(f"[SKIP] Backup already exists: {results_old_dir.name}")
+        return True
 
     try:
         print(f"\n{'='*60}")
@@ -167,6 +189,17 @@ def process_pickle(pkl_path, json_mode, output_dir=None, nt_types_by_doc=None):
             removed_count = original_count - len(res.doc_results)
             if removed_count > 0:
                 print(f"  Excluded {removed_count} documents defined in DOCS_TO_EXCLUDE.")
+
+        # 3b. Apply only_known_pairs filter for runs flagged by path (e.g. MATRES).
+        # Must happen before compute_all so every downstream metric, per-view
+        # subset, and confusion matrix is derived from the filtered gold set.
+        if not is_isolation:
+            existing_flag = bool(getattr(res, "only_known_pairs", False))
+            path_flag = _path_marks_only_known_pairs(pkl_path)
+            target_flag = existing_flag or path_flag
+            if target_flag != existing_flag:
+                print(f"  Applying only_known_pairs=True (path match: {path_flag})")
+            _apply_only_known_pairs_to_experiment(res, target_flag)
 
         # 4. Recompute metrics for each document
         print(f"  Recomputing document metrics...")
@@ -296,7 +329,16 @@ def main():
             print(f"[SKIP] Directory not found: {results_dir}")
             continue
 
-        pkl_files = list(results_dir.glob("*.pkl"))
+        # rglob so we descend into per-run subdirectories (e.g. exp4_baseline_pairs/gpt_oss_120b_matres/).
+        # Skip per-document caches — those contain DocumentResult pickles, not ExperimentResults.
+        DOC_CACHE_DIR_PREFIXES = ("doc_cache",)
+        pkl_files = [
+            p for p in results_dir.rglob("*.pkl")
+            if not any(
+                part.startswith(DOC_CACHE_DIR_PREFIXES)
+                for part in p.relative_to(results_dir).parts[:-1]
+            )
+        ]
 
         if not pkl_files:
             print(f"[SKIP] No pickle files found in {results_dir}")
