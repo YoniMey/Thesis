@@ -78,7 +78,7 @@
         "temperature": 0.3,
         "max_tokens": 50000,
         "timeout": 200,
-        "provider": {"order": ["baseten/fp4", "atlas-cloud/fp8"]}
+        "provider": {"order": ["novita/fp8", "atlas-cloud/fp8"]}
     },
     "GPT OSS 120B": {
         "model_name": "openai/gpt-oss-120b",
@@ -116,6 +116,15 @@
         "timeout": 200,
         "provider": {"order": ["novita/bf16", "alibaba"]}
     },
+    "Qwen3.5 27B": {
+        "model_name": "qwen/qwen3.5-27b",
+        "api_key_name": "OPENROUTER_API_KEY",
+        "api_base_url": "https://openrouter.ai/api/v1",
+        "temperature": 0.3,
+        "max_tokens": 50000,
+        "timeout": 200,
+        "provider": {"order": ["atlas-cloud/fp8"]}
+    },
     "MiniMax M2": {
         "model_name": "minimax/minimax-m2",
         "api_key_name": "OPENROUTER_API_KEY",
@@ -142,8 +151,32 @@
         "max_tokens": 50000,
         "timeout": 200,
         "provider": null
+    },
+    "MiniMax M2.5": {
+        "model_name": "minimax/minimax-m2.5",
+        "api_key_name": "OPENROUTER_API_KEY",
+        "api_base_url": "https://openrouter.ai/api/v1",
+        "temperature": 0.3,
+        "max_tokens": 50000,
+        "timeout": 200,
+        "provider": {"order": ["sambanova", "fireworks"]}
+    },
+    "MiniMax M2.1": {
+        "model_name": "minimax/minimax-m2.1",
+        "api_key_name": "OPENROUTER_API_KEY",
+        "api_base_url": "https://openrouter.ai/api/v1",
+        "temperature": 0.3,
+        "max_tokens": 50000,
+        "timeout": 200,
+        "provider": {"order": ["friendli", "nebius/fp8"]}
+    },
+    "Step 3.5 Flash": {
+        "model_name": "stepfun/fp8",
+        "api_key_name": "OPENROUTER_API_KEY",
+        "api_base_url": "https://openrouter.ai/api/v1",
+        "temperature": 0.3,
+        "max_tokens": 50000,
+        "timeout": 200,
+        "provider": null
     }
-
-
-
 }
