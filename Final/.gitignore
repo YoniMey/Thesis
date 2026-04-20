@@ -38,6 +38,7 @@ results_old/
 results_old_*/
 experiments_dashboard/node_modules/
 experiments_dashboard/dist/
+experiments_dashboard/public/data/
 nul
 
 # Node (dashboard)
